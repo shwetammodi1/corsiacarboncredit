@@ -5,8 +5,8 @@ date: "2026-11-20"
 topic: "Carbon Market Guides"
 tags: ["Singapore eligibility criteria carbon credits", "International Carbon Credit Framework", "Singapore carbon tax", "Article 6", "Implementation Agreements"]
 image: "/media/singapore-eligibility-criteria-carbon-credits.jpg"
-metaTitle: "Singapore Carbon Credit Eligibility Criteria: Rules Guide"
-metaDescription: "Singapore carbon credit eligibility criteria: the seven ICC principles, host-country authorisation, Article 6 adjustments and the 5% carbon tax offset."
+metaTitle: "Singapore Carbon Credit Eligibility Criteria (Carbon Tax)"
+metaDescription: "Which international carbon credits can Singapore companies use against carbon tax? The 7 eligibility principles, Article 6 rules and the 5% limit."
 ---
 
 **Singapore's carbon credit eligibility criteria** decide which international carbon credits carbon tax-liable companies can use to offset **up to 5% of their taxable emissions**. Under Singapore's **International Carbon Credit (ICC) Framework**, a credit must meet **all seven eligibility principles**:

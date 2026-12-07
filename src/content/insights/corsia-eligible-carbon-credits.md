@@ -5,8 +5,8 @@ date: "2026-11-27"
 topic: "Buying Credits"
 tags: ["CORSIA eligible credits", "CORSIA carbon offset units", "CORSIA eligible emissions units", "CORSIA approved carbon credits", "CORSIA compliance credits"]
 image: "/media/corsia-eligible-credits-carbon-offset-units-1500x1000.jpg"
-metaTitle: "CORSIA Eligible Credits and Carbon Offset Units: Full Guide"
-metaDescription: "CORSIA eligible credits and carbon offset units explained: what they are, how they work, what makes a credit eligible, approved programmes and how to verify."
+metaTitle: "CORSIA Eligible Carbon Credits: Emissions Units Explained"
+metaDescription: "What are CORSIA eligible carbon credits (Eligible Emissions Units)? See which programmes ICAO approves, vintage rules and how to verify a unit."
 ---
 
 **What are CORSIA eligible credits?** They are carbon credits that meet ICAO's rules for a specific CORSIA compliance period, so airlines can cancel them to meet their offsetting requirements. ICAO's official name for them is **CORSIA Eligible Emissions Units**. People often call them **CORSIA carbon offset units**, because each unit offsets one tonne of CO₂ equivalent. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) explains how they work, what makes a credit eligible and how to check a unit before you rely on it.

@@ -5,8 +5,8 @@ date: "2026-11-23"
 topic: "Carbon Market Guides"
 tags: ["ACCU price chart", "Australian carbon credit unit price", "carbon credit price Australia", "Australian carbon market", "ACCU historical prices"]
 image: "/media/carbon-credit-price-australia-chart.jpg"
-metaTitle: "Carbon Credit Price Australia Chart: ACCU Prices and Trends"
-metaDescription: "Carbon credit price Australia chart: sourced ACCU spot prices from 2021 to 2026, the 2022 record, today's price, market drivers and how ACCUs compare."
+metaTitle: "Carbon Credit Price Australia: ACCU Price Chart 2021–2026"
+metaDescription: "ACCU price chart from 2021 to 2026 with sourced spot prices, the 2022 record high, the latest 2026 spot price and what moves Australian carbon credit prices."
 ---
 
 **What does the Australia carbon credit price chart show?** Australian Carbon Credit Units (ACCUs) are Australia's government-issued carbon credits, each representing **one tonne of CO₂ equivalent**. The generic ACCU spot price rose from about **A$16.50 in January 2021** to a record **A$57.50 in late January 2022**, then fell to around **A$30** by March 2022. Since then it has traded mostly between **A$30 and A$43**, and closed at **A$38.05 on 19 November 2026** (CORE Markets). For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
