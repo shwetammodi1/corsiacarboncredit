@@ -92,12 +92,15 @@ const gitDates = (() => {
 })();
 const datesOf = (a) => (a.source === "sanity" ? { first: a.date || a.updated, last: a.updated } : gitDates.get(a.file) || { first: today, last: today });
 const absUrl = (u) => (u.startsWith("http") ? u : site.url + u);
+// An article counts as modified only when its own lastUpdated (markdown) or updated (Sanity) field
+// says so; commits and rebuilds alone do not change it. Without that field it is the publish date.
+const publishedOf = (a) => a.date || datesOf(a).first;
+const modifiedOf = (a) => [publishedOf(a), a.lastUpdated || a.updated].filter(Boolean).sort().pop();
 
 // Article / TechArticle structured data for knowledge base and insights pages.
 function articleLd(a, path, type, section) {
-  const g = datesOf(a);
-  const published = a.date || g.first;
-  const modified = [a.date, a.lastUpdated, g.last].filter(Boolean).sort().pop();
+  const published = publishedOf(a);
+  const modified = modifiedOf(a);
   return {
     "@context": "https://schema.org",
     "@type": type,
@@ -1144,7 +1147,7 @@ function assets() {
     const m = p.match(/^\/(knowledge-base|blog)\/([^/]+)\/$/);
     const a = m && (m[1] === "blog" ? insights : kb).find((x) => x.slug === m[2]);
     if (!a) return today;
-    return [a.date, a.lastUpdated, datesOf(a).last].filter(Boolean).sort().pop();
+    return modifiedOf(a);
   };
   fs.writeFileSync(path.join(OUT, "sitemap.xml"),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => `  <url><loc>${site.url}${p}</loc><lastmod>${lastmodOf(p)}</lastmod></url>`).join("\n")}\n</urlset>\n`);
