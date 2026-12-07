@@ -42,7 +42,8 @@ function loadDir(dir) {
 }
 
 // Markdown and Sanity articles together. A Sanity document with the same slug as a
-// markdown file replaces it, so an existing article can be moved into Sanity and edited there.
+// markdown file replaces it, so an existing article can be moved into Sanity and edited there,
+// unless the markdown file sets `sanityOverride: true` to take the article back from Sanity.
 const INSIGHT_TOPICS = ["CORSIA Fundamentals", "Airline Compliance", "Carbon Market Guides", "Buying Credits", "Case Studies", "India Carbon Market"];
 const DEFAULT_IMAGE = { insights: u("1469474968028-56623f02e42e", 1200), kb: u("1501854140801-50d01698950b", 1200) };
 function merge(kind, local, remote) {
@@ -60,6 +61,8 @@ function merge(kind, local, remote) {
       console.warn(`  Sanity post "${a.slug}": topic "${a.topic ?? ""}" is not one of ${INSIGHT_TOPICS.join(", ")} — filed under Carbon Market Guides`);
       a.topic = "Carbon Market Guides";
     }
+    // A markdown copy with `sanityOverride: true` is the live version; edits to the Sanity document are ignored.
+    if (bySlug.get(a.slug)?.sanityOverride) { console.log(`  ${kind}/${a.slug}.md replaces its Sanity document`); continue; }
     if (bySlug.has(a.slug)) console.log(`  Sanity replaces ${kind}/${a.slug}.md`);
     bySlug.set(a.slug, kind === "insights" ? { ...a, image: a.image || DEFAULT_IMAGE.insights } : a);
   }

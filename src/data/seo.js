@@ -47,27 +47,4 @@ export const seo = {
     title: "Terms of Use",
     description: "Terms for using the CORSIA Carbon Credit website: indicative listings, no on-site payments, information not advice, and no ICAO affiliation.",
   },
-
-  // Blog posts that live in Sanity. These win over the post's Meta title / Meta description
-  // in Sanity, so edit them here (or remove the entry before editing them in the studio).
-  "/blog/corsia-full-form-meaning-purpose-and-working-in-aviation/": {
-    title: "CORSIA Full Form: Meaning, Phases & How It Works (2026)",
-    description: "CORSIA full form is Carbon Offsetting and Reduction Scheme for International Aviation. See what it means, its phases and how airlines comply.",
-  },
-  "/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/": {
-    title: "What Is a CORSIA Carbon Credit? Simple Guide for Airlines",
-    description: "A CORSIA carbon credit is an ICAO-eligible emissions unit airlines use to offset emissions growth. Learn which units qualify and how to check them.",
-  },
-  "/blog/corsia-carbon-credits-price-costs-and-pricing-factors/": {
-    title: "CORSIA Carbon Credit Price 2026: Costs & Price Drivers",
-    description: "CORSIA eligible carbon credit prices explained: dated price signals, why eligible units often cost more and how airlines budget for compliance.",
-  },
-  "/blog/corsia-carbon-credit-requirements-eligibility-guide/": {
-    title: "CORSIA Carbon Credit Requirements: Eligibility Checklist",
-    description: "Check CORSIA carbon credit requirements step by step: ICAO-approved programmes, Phase 1 vintage rules and the documents to ask for before buying.",
-  },
-  "/blog/what-is-carbon-credit-meaning-types-and-how-it-works/": {
-    title: "What Is a Carbon Credit? Meaning, Types & How It Works",
-    description: "A carbon credit equals one tonne of CO2e reduced or removed. Learn the main types of carbon credits, how they are created and how to judge quality.",
-  },
 };
