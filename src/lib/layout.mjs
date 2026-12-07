@@ -154,7 +154,7 @@ const breadcrumbGraph = (crumbs) => ({
 
 const ldScript = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`;
 
-export function page({ path, title, description, body, jsonld, ogImage, ogType = "website", noindex, preload = "", breadcrumbs }) {
+export function page({ path, title, description, body, jsonld, ogImage, ogType = "website", noindex, preload = "", breadcrumbs, canonical }) {
   // Per-page overrides in src/data/seo.js win over the defaults passed in by the builder.
   const o = seo[path] || {};
   title = o.title ?? title;
@@ -162,7 +162,8 @@ export function page({ path, title, description, body, jsonld, ogImage, ogType =
   // Keep titles near the ~60 characters search results show; long titles drop the site name.
   const suffix = ` · ${site.name}`;
   const fullTitle = o.fullTitle ?? (!title ? `${site.name} — CORSIA-eligible & voluntary carbon credits` : title.length + suffix.length <= 64 ? title + suffix : title);
-  const url = site.url + path;
+  // A page can point its canonical (and og:url) at another page that covers the same topic.
+  const url = canonical || site.url + path;
   const desc = clip(description || site.description, 158);
   const og = ogImage && ogImage.startsWith("http") && !ogImage.endsWith(".svg")
     ? ogImage

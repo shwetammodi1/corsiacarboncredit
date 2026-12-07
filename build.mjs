@@ -146,7 +146,9 @@ function emit(urlPath, html) {
   const file = urlPath.endsWith("/") ? path.join(OUT, urlPath, "index.html") : path.join(OUT, urlPath);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
-  if (urlPath.endsWith("/") && !html.includes('<meta name="robots" content="noindex">')) pages.push(urlPath);
+  // The sitemap lists indexable pages that are their own canonical.
+  const canonical = html.match(/<link rel="canonical" href="([^"]*)">/)?.[1];
+  if (urlPath.endsWith("/") && !html.includes('<meta name="robots" content="noindex">') && (!canonical || canonical === site.url + urlPath)) pages.push(urlPath);
 }
 const dateLong = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 const dateFull = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -968,7 +970,7 @@ ${related.length ? `<section class="section section--rule section--paper2" style
 </div></section>` : ""}
 ${ctaBand()}`;
     emit(`/blog/${a.slug}/`, page({
-      path: `/blog/${a.slug}/`, title: a.metaTitle || a.title, description: a.metaDescription || a.excerpt, body, ogType: "article", ogImage: a.ogImage,
+      path: `/blog/${a.slug}/`, title: a.metaTitle || a.title, description: a.metaDescription || a.excerpt, body, ogType: "article", ogImage: a.ogImage, canonical: a.canonical,
       breadcrumbs: [{ name: "Blog", url: "/blog/" }, { name: a.title, url: `/blog/${a.slug}/` }],
       jsonld: articleLd(a, `/blog/${a.slug}/`, "BlogPosting", a.topic),
     }));

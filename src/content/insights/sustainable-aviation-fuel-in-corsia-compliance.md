@@ -8,6 +8,7 @@ tags: ["Sustainable Aviation Fuel in CORSIA", "CORSIA Eligible Fuels", "CORSIA S
 image: "/media/sustainable-aviation-fuel-in-corsia-compliance-1600x900.jpg"
 metaTitle: "Sustainable Aviation Fuel in CORSIA: Role, Rules and Claims"
 metaDescription: "How SAF supports CORSIA compliance: eligible fuels, sustainability criteria, life cycle emissions, certification and how qualifying fuel cuts offsetting duties."
+canonical: "https://corsiacarboncredit.in/blog/corsia-eligible-fuels-sustainable-aviation-fuel/"
 ---
 
 **What is the role of sustainable aviation fuel in CORSIA compliance?** Under ICAO's CORSIA, an airline can **reduce its carbon offsetting requirement** by claiming the life cycle emissions reductions of fuel that qualifies as a **CORSIA eligible fuel**. To qualify, the fuel must meet ICAO's **sustainability criteria**, including at least a **10% life cycle emissions reduction** against fossil jet fuel. It must also come from producers certified by an **ICAO-approved certification scheme**. SAF lowers the offsetting requirement. It does **not** remove it, and it does not make flights carbon-neutral.
