@@ -2,6 +2,7 @@
 title: "Singapore Carbon Credit Eligibility Criteria: A Complete Guide"
 excerpt: "How Singapore decides which international carbon credits can offset its carbon tax: the ICC Framework, the seven eligibility principles, host-country authorisation, how projects are assessed and the 5% limit."
 date: "2026-11-20"
+lastUpdated: "2026-12-07"
 topic: "Carbon Market Guides"
 tags: ["Singapore eligibility criteria carbon credits", "International Carbon Credit Framework", "Singapore carbon tax", "Article 6", "Implementation Agreements"]
 image: "/media/singapore-eligibility-criteria-carbon-credits.jpg"
@@ -102,6 +103,18 @@ The project must **not cause a material increase in emissions elsewhere**. If it
 ### The 2021–2030 window
 
 In addition, the emissions reductions or removals **must have occurred between 1 January 2021 and 31 December 2030**. Credits from older vintages do not qualify, however strong they are.
+
+### The seven principles at a glance
+
+| Principle | What it means | What the seller should show |
+|---|---|---|
+| Not double-counted | The reduction is counted only once under the Paris Agreement | Host-country authorisation and the corresponding adjustment |
+| Additionality | It goes beyond host-country law and conservative business as usual | Evidence the reduction is not legally required and would not happen anyway |
+| Real | It is measured against a realistic, conservative baseline | The baseline assessment in the project design |
+| Quantified and independently verified | It is calculated conservatively and verified by an accredited third party before issuance | Monitoring data and the independent verification report |
+| Permanence | It is not reversible, or reversals are monitored, mitigated and compensated | Reversal risk measures, such as a buffer |
+| No net harm | The project complies with host-country laws and international obligations | Permits and evidence of compliance, including land rights |
+| No leakage | It does not materially raise emissions elsewhere | A leakage assessment and measures to address it |
 
 ## Why Does Singapore Follow These Seven Eligibility Principles?
 
@@ -283,6 +296,15 @@ Eligibility does **not** guarantee any particular credit price, commercial retur
 - **Sustainability and climate finance professionals:** the framework shows how Article 6 can link domestic carbon pricing with international climate finance.
 
 In every case, **check current eligibility before making commercial commitments**, because lists and agreements change.
+
+### India example: an Indian project selling to Singapore buyers
+
+*Illustrative scenario.* A biogas project developer in Maharashtra wants to sell credits to a Singapore refinery for use against the carbon tax. Before negotiating, it should know that:
+
+- **India is not on Singapore's list** of 14 countries with signed or substantively concluded Implementation Agreements, as of 20 November 2026. Without one, its credits cannot be ICCs, however strong the project.
+- If an agreement is concluded later, the project would need a **methodology on India's Eligibility List**, reductions within **2021–2030**, and all seven principles.
+- The **Government of India would have to authorise** the credits and apply a **corresponding adjustment**, so the tonnes no longer count towards India's own target.
+- Singapore's Article 6 cooperation also requires a **5% share of proceeds** for adaptation and the **cancellation of 2%** of authorised credits at issuance.
 
 ## Future Outlook for Singapore's International Carbon Credit Market
 

@@ -94,7 +94,7 @@ const absUrl = (u) => (u.startsWith("http") ? u : site.url + u);
 function articleLd(a, path, type, section) {
   const g = datesOf(a);
   const published = a.date || g.first;
-  const modified = [a.date, g.last].filter(Boolean).sort().pop();
+  const modified = [a.date, a.lastUpdated, g.last].filter(Boolean).sort().pop();
   return {
     "@context": "https://schema.org",
     "@type": type,
@@ -143,6 +143,7 @@ function emit(urlPath, html) {
   if (urlPath.endsWith("/") && !html.includes('<meta name="robots" content="noindex">')) pages.push(urlPath);
 }
 const dateLong = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+const dateFull = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 // ---------------------------------------------------------------- components
 // SDG tiles keep the official UN colours; text switches to dark ink where white would fall below 4.5:1.
@@ -944,7 +945,7 @@ ${ctaBand()}`;
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><a href="/blog/?topic=${encodeURIComponent(a.topic)}">${esc(a.topic)}</a></nav>
     <h1 class="h1">${esc(a.title)}</h1>
     <p class="lede">${esc(a.excerpt)}</p>
-    <div class="art-meta"><span>${dateLong(a.date)}</span><span>${r.minutes} min read</span><span>By the CORSIA Carbon Credit desk</span></div>
+    <div class="art-meta"><span>${dateLong(a.date)}</span>${a.lastUpdated ? `<span>Last updated: ${dateFull(a.lastUpdated)}</span>` : ""}<span>${r.minutes} min read</span><span>By the CORSIA Carbon Credit desk</span></div>
   </header>
   <div class="doc-grid doc-grid--2">
     <article>
@@ -1140,7 +1141,7 @@ function assets() {
     const m = p.match(/^\/(knowledge-base|blog)\/([^/]+)\/$/);
     const a = m && (m[1] === "blog" ? insights : kb).find((x) => x.slug === m[2]);
     if (!a) return today;
-    return [a.date, datesOf(a).last].filter(Boolean).sort().pop();
+    return [a.date, a.lastUpdated, datesOf(a).last].filter(Boolean).sort().pop();
   };
   fs.writeFileSync(path.join(OUT, "sitemap.xml"),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => `  <url><loc>${site.url}${p}</loc><lastmod>${lastmodOf(p)}</lastmod></url>`).join("\n")}\n</urlset>\n`);

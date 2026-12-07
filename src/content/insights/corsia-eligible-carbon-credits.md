@@ -2,6 +2,7 @@
 title: "CORSIA Eligible Credits and CORSIA Carbon Offset Units: A Complete Guide"
 excerpt: "What CORSIA eligible credits and carbon offset units are, how they work from issuance to cancellation, what makes a credit eligible, which programmes supply them, how eligibility differs by compliance period, and how to verify units."
 date: "2026-11-27"
+lastUpdated: "2026-12-07"
 topic: "Buying Credits"
 tags: ["CORSIA eligible credits", "CORSIA carbon offset units", "CORSIA eligible emissions units", "CORSIA approved carbon credits", "CORSIA compliance credits"]
 image: "/media/corsia-eligible-credits-carbon-offset-units-1500x1000.jpg"
@@ -123,18 +124,20 @@ A voluntary credit can be high quality and still be ineligible for CORSIA, for e
 
 ## Which Carbon Credit Programmes Supply CORSIA Eligible Units?
 
-**ICAO's April 2026 CORSIA Eligible Emissions Units document lists ten programmes approved for the First Phase (2024–2026).**
+**ICAO's April 2026 CORSIA Eligible Emissions Units document lists ten programmes approved for the First Phase (2024–2026).** ICAO's November 2026 edition, which also covers 2027–2029, still lists ten First Phase programmes. Check it for each programme's current scope.
 
-- **American Carbon Registry (ACR):** a US-based programme issuing credits for projects such as landfill gas and forestry.
-- **Architecture for REDD+ Transactions (ART):** credits jurisdictional forest programmes under its TREES standard.
-- **BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL):** a World Bank-managed fund for jurisdiction-wide land-use programmes.
-- **Climate Action Reserve (CAR):** uses standardised protocols, mainly for projects in North America.
-- **Forest Carbon Partnership Facility (FCPF):** a World Bank partnership for jurisdictional REDD+ programmes.
-- **Global Carbon Council (GCC):** a Qatar-based programme with many projects in South Asia, including India.
-- **Gold Standard:** focuses on sustainable development benefits alongside climate impact.
-- **Isometric:** focuses on carbon removal.
-- **Premium T-VER (Thailand):** the premium tier of Thailand's programme, run by the Thailand Greenhouse Gas Management Organization.
-- **Verra's Verified Carbon Standard (VCS):** the largest programme by volume, with some methodologies excluded for the First Phase.
+| Programme | Common project types | Note |
+|---|---|---|
+| American Carbon Registry (ACR) | Landfill gas, forestry and other projects | US-based |
+| Architecture for REDD+ Transactions (ART) | Jurisdictional forest programmes, under its TREES standard | Credits national or subnational programmes, not single projects |
+| BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL) | Jurisdiction-wide land-use programmes | Managed by the World Bank |
+| Climate Action Reserve (CAR) | Projects under standardised protocols | Mainly North America |
+| Forest Carbon Partnership Facility (FCPF) | Jurisdictional REDD+ programmes | A World Bank partnership |
+| Global Carbon Council (GCC) | Various, with many projects in South Asia, including India | Qatar-based |
+| Gold Standard | Projects with sustainable development benefits alongside climate impact | Focuses on co-benefits |
+| Isometric | Carbon removal | Removal-focused |
+| Premium T-VER | Projects in Thailand | Premium tier, run by the Thailand Greenhouse Gas Management Organization |
+| Verra's Verified Carbon Standard (VCS) | A wide range of project types | Largest by volume; some methodologies excluded for the First Phase |
 
 For all of them, First Phase units must:
 
@@ -214,6 +217,17 @@ For all of them, First Phase units must:
 - The buyer purchases the units, receives them in its account and cancels them for CORSIA for 2024–2026.
 
 If any step had failed, such as a 2019 vintage or a missing label, the units would not have been eligible for the First Phase.
+
+### India example: common Indian project types and CORSIA
+
+Common project types in India include **renewable energy**, **improved cookstoves** and **biogas**, registered with programmes such as Verra, Gold Standard and the Global Carbon Council. Registration alone does not make their credits CORSIA eligible. For the First Phase, each unit must:
+
+- be issued under an ICAO-approved programme, within its approved scope, using a methodology that is not excluded
+- come from an activity that started on or after **1 January 2016**, with a **2021–2026 vintage**
+- have a **Letter of Authorisation** from the Government of India and a **corresponding adjustment**, or an approved compensation arrangement
+- carry the programme's **First Phase label** in the registry
+
+Older vintages, or units without India's authorisation, cannot be used for the First Phase, however good the project.
 
 ## What Is the Role of ICAO in CORSIA Carbon Offset Units?
 

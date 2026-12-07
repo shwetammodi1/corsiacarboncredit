@@ -2,6 +2,7 @@
 title: "Carbon Credit Price Australia Chart: Historical Trends and Market Analysis"
 excerpt: "A sourced ACCU price chart and history, from early Emissions Reduction Fund auctions to the 2022 record and the latest 2026 spot prices, with price drivers, project types and comparisons with CORSIA and the EU ETS."
 date: "2026-11-23"
+lastUpdated: "2026-12-07"
 topic: "Carbon Market Guides"
 tags: ["ACCU price chart", "Australian carbon credit unit price", "carbon credit price Australia", "Australian carbon market", "ACCU historical prices"]
 image: "/media/carbon-credit-price-australia-chart.jpg"
@@ -182,6 +183,14 @@ These prices **cannot be compared as interchangeable products**:
 - **CORSIA eligible emissions units** must come from programmes approved by ICAO, with host-country authorisation and corresponding adjustments.
 
 **ACCUs are not automatically CORSIA eligible.** For a unit to qualify, its programme must be on ICAO's approved list for the compliance period and the unit must meet unit-level conditions. Check ICAO's latest list of eligible emissions units. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains these checks, and our [carbon credit price now](/blog/carbon-credit-price-now/) guide gives dated international prices.
+
+### India example: reading the ACCU price in rupees (illustrative)
+
+*Illustrative assumption: AUD 1 = INR 56. Check a live exchange rate before relying on any conversion.* An Indian reader wants to see the latest ACCU spot price in rupee terms:
+
+- A$38.05 × 56 ≈ **INR 2,131 per ACCU**, that is, per tonne of CO₂e
+
+This only translates the currency. It does not mean an Indian company could use ACCUs, or that Indian credits would sell at this price. ACCUs come only from Australian projects and are used mainly for Australian compliance under the Safeguard Mechanism. India's **Carbon Credit Trading Scheme (CCTS)** issues its own **Carbon Credit Certificates**, held in the Grid-India registry, for India's own obligations. The two schemes have different rules, buyers and supply, so their prices cannot be compared directly.
 
 ## How to Read and Understand an ACCU Price Chart
 

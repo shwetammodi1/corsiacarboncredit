@@ -2,6 +2,7 @@
 title: "What Is the Price of Carbon Credits Per Ton? A Complete Pricing Guide"
 excerpt: "What one carbon credit costs per tonne of CO₂e in 2026, with dated figures by market and project type, what drives price, CORSIA unit prices, and how to estimate a purchase budget."
 date: "2026-11-18"
+lastUpdated: "2026-12-07"
 topic: "Buying Credits"
 tags: ["carbon credit price per ton", "cost of one carbon credit", "voluntary carbon market prices", "CORSIA carbon credit price", "carbon offset price per ton"]
 image: "/media/carbon-credit-price-per-ton.jpg"
@@ -132,6 +133,15 @@ The higher cost buys more durable storage, but the organisation also weighs co-b
 20,000 × USD 15 = **USD 300,000**, before fees.
 
 It must also confirm that each unit is eligible and cancel the units for CORSIA. Our article on [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains the eligibility checks.
+
+### India example: budgeting per tonne in rupees (illustrative)
+
+*Illustrative assumptions only: USD 1 = INR 85, and the Q3 2026 voluntary average of about USD 6.92 per tonne from the table above.* A manufacturer in Gujarat wants to retire 2,000 voluntary credits for its own climate goal:
+
+- Price per tonne: 6.92 × 85 ≈ **INR 588**
+- Budget: 2,000 × INR 588 ≈ **INR 11.8 lakh**, before brokerage, registry and due diligence costs
+
+If the company is also an obligated entity under India's **Carbon Credit Trading Scheme (CCTS)**, this budget does not cover its compliance. The CCTS uses **Carbon Credit Certificates (CCCs)**, a separate domestic unit held in the Grid-India registry. Voluntary credits are not automatically accepted under the CCTS, so CCCs need their own budget line, based on CCTS rules rather than the voluntary prices above.
 
 ## How to Evaluate Whether a Carbon Credit Is Worth Its Price
 

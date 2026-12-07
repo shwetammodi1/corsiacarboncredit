@@ -2,6 +2,7 @@
 title: "What Is Carbon Trading and Carbon Credit? Meaning, Process, Types and How They Work"
 excerpt: "Carbon trading is the buying and selling of carbon units; a carbon credit is one such unit for a tonne of CO₂e reduced or removed. How both work, market types, prices and CORSIA."
 date: "2026-11-19"
+lastUpdated: "2026-12-07"
 topic: "Carbon Market Guides"
 tags: ["what is carbon trading", "what is a carbon credit", "cap and trade", "compliance carbon market", "CORSIA carbon credits"]
 image: "/media/what-is-carbon-trading-and-carbon-credit.jpg"
@@ -120,6 +121,15 @@ These are **two different mechanisms**. Allowances meet its legal obligation. Cr
 
 **CORSIA** is a separate, **sector-specific** international framework for aviation. It is not the same as every other carbon market.
 
+### India example: how an industrial unit takes part in the CCTS
+
+India's **Carbon Credit Trading Scheme (CCTS), 2023**, made under the Energy Conservation Act, 2001, creates the Indian Carbon Market. The **Bureau of Energy Efficiency (BEE)** administers it, and **Grid-India** runs the registry. It has two mechanisms, and both issue **Carbon Credit Certificates (CCCs)**, each worth one tonne of CO₂e:
+
+- **Compliance mechanism:** obligated entities in notified sectors must meet **greenhouse gas emission intensity targets**.
+- **Offset mechanism:** non-obligated entities can register eligible reduction projects and earn CCCs after verification.
+
+*Illustrative scenario.* A plant named as an obligated entity monitors its emissions intensity each year. If it does better than its target, it can be issued CCCs to sell. If it falls short, it must buy and surrender CCCs to cover the gap. A textile unit that is not obligated could instead register an efficiency project under the offset mechanism and sell the CCCs it earns.
+
 ## What Is the Difference Between Carbon Trading and Carbon Credits?
 
 | Basis | Carbon trading | Carbon credit |
@@ -134,6 +144,14 @@ These are **two different mechanisms**. Allowances meet its legal obligation. Cr
 
 - An allowance is a permit to emit, issued under a cap.
 - A credit is evidence of a reduction or removal from a project.
+
+| Basis | Emissions allowance | Carbon credit |
+|---|---|---|
+| Issued by | A government, under an emissions cap | A crediting programme, such as Verra or Gold Standard |
+| Represents | A permit to emit one tonne | One tonne of CO₂e reduced or removed by a project |
+| How it is created | Handed out or auctioned, up to the cap | Issued after a project's results are verified |
+| Main use | Surrendered by covered companies to match their emissions | Retired for voluntary claims, or surrendered where a scheme allows |
+| Example | EU ETS allowances | Reforestation or improved cookstove credits |
 
 ## How Are Carbon Credit Prices Determined?
 
