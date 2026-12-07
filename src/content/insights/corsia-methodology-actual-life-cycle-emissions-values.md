@@ -2,6 +2,7 @@
 title: "CORSIA Methodology for Calculating Actual Life Cycle Emissions Values"
 excerpt: "How CORSIA measures the full life cycle emissions of sustainable aviation fuel, how actual values are calculated and verified, and how they differ from ICAO default values."
 date: "2026-11-13"
+lastUpdated: "2026-12-07"
 topic: "Airline Compliance"
 tags: ["CORSIA", "sustainable aviation fuel", "life cycle assessment", "CORSIA eligible fuels", "carbon intensity"]
 image: "/media/corsia-actual-life-cycle-emissions-values.png"
@@ -100,6 +101,8 @@ An actual core LCA value can be used when a producer can show **lower** core emi
 | Typical outcome | Rewards efficient, low-carbon operations | Conservative figure for the average pathway |
 
 Results differ between pathways because feedstocks, processing energy, hydrogen sources, transport distances and co-product mixes all vary. Two plants using the same technology can produce different actual values.
+
+Our companion overview of the [CORSIA methodology for calculating actual life cycle emissions values](https://corsiacarboncredit.in/blog/corsia-methodology-for-actual-life-cycle-emissions-values/) covers the same method with a step-by-step workflow and the evidence producers keep.
 
 ## Data, Documentation and Verification Requirements
 
