@@ -2,6 +2,7 @@
 title: "What Is the Difference Between CORSIA Eligible Credits and Regular Carbon Credits?"
 excerpt: "The difference between CORSIA eligible credits and regular carbon credits: purpose, ICAO approval, unit conditions, vintage, host-country authorisation, corresponding adjustments, price factors and how to check eligibility."
 date: "2026-11-28"
+lastUpdated: "2026-12-07"
 topic: "Buying Credits"
 tags: ["difference between CORSIA eligible credits and regular carbon credits", "CORSIA eligible credits", "regular carbon credits", "voluntary carbon credits", "CORSIA credit requirements"]
 image: "/media/corsia-eligible-credits-vs-regular-carbon-credits-1600x900.jpg"
@@ -9,9 +10,9 @@ metaTitle: "CORSIA Eligible Credits vs Regular Carbon Credits Explained"
 metaDescription: "The difference between CORSIA eligible credits and regular carbon credits: ICAO approval, vintage, authorisation, price factors and how to check eligibility."
 ---
 
-**What is the difference between CORSIA eligible credits and regular carbon credits?** CORSIA eligible credits are carbon credits that meet ICAO's specific rules for use under the aviation scheme for a particular compliance period, so airlines can cancel them to meet their offsetting requirements. Regular carbon credits are issued under a programme's own rules and are usually used for voluntary climate claims. They may be high quality, but they **do not automatically qualify for CORSIA**. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) explains the differences and how to tell them apart.
+**What is the difference between CORSIA eligible credits and regular carbon credits?** CORSIA eligible credits are carbon credits that meet ICAO's specific rules for use under the aviation scheme for a particular compliance period, so airlines can cancel them to meet their offsetting requirements. Regular carbon credits are issued under a programme's own rules and are usually used for voluntary climate claims. They may be high quality, but they **do not automatically qualify for CORSIA**. Side by side, the two are compared on standards, eligibility rules, cost and the checks a buyer can run.
 
-Information in this guide was checked on **28 November 2026**. ICAO updates its eligibility decisions over time, so always check its latest *CORSIA Eligible Emissions Units* document. For how airlines use these units in practice, see our guide on [how CORSIA carbon offsets work for international airlines](https://corsiacarboncredit.in/blog/how-does-corsia-work/).
+For how airlines use these units in practice, see our guide on [how CORSIA carbon offsets work for international airlines](https://corsiacarboncredit.in/blog/how-does-corsia-work/).
 
 ## What Are CORSIA Eligible Credits?
 
@@ -305,6 +306,8 @@ Each compliance period accepts only certain vintages and approved programmes. A 
 - Regular voluntary credits are not necessarily lower quality, but they cannot replace CORSIA units for compliance.
 - CORSIA eligibility does not guarantee a price premium.
 - Check every unit yourself before buying.
+
+**Note:** ICAO's eligibility decisions can change between editions, so check its latest *CORSIA Eligible Emissions Units* document for any credit you compare.
 
 ### Sources
 

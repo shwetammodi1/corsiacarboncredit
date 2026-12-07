@@ -2,6 +2,7 @@
 title: "CORSIA Phase 1 vs Phase 2: Key Differences and Requirements"
 excerpt: "CORSIA Phase 1 vs Phase 2 explained: timelines, voluntary and criteria-based State participation, exemptions, the 85% of 2019 baseline, MRV, offsetting calculations, eligible units and how airlines can prepare for 2027."
 date: "2026-12-01"
+lastUpdated: "2026-12-07"
 topic: "Airline Compliance"
 tags: ["CORSIA Phase 1 vs Phase 2", "CORSIA Second Phase requirements", "CORSIA First Phase requirements", "CORSIA State participation", "CORSIA offsetting obligations"]
 image: "/media/corsia-phase-1-vs-phase-2-1600x900.jpg"
@@ -9,9 +10,7 @@ metaTitle: "CORSIA Phase 1 vs Phase 2: Key Differences and Requirements"
 metaDescription: "CORSIA Phase 1 vs Phase 2: timelines, State participation and exemptions, the 85% of 2019 baseline, MRV, offsetting obligations and eligible unit rules."
 ---
 
-**What is the difference between CORSIA Phase 1 and Phase 2?** The **First Phase (2024–2026)** relies on **voluntary State participation**: offsetting applies only on routes between States that chose to take part. The **Second Phase (2027–2035)** applies to States that meet ICAO's **2018 activity criteria**, with exemptions for least developed countries, small island developing States, landlocked developing countries and States with very small shares of activity, unless they volunteer. The baseline, **85% of 2019 emissions**, is the same in both phases, MRV continues every year, and eligible carbon credits must be approved separately for each compliance period. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) compares CORSIA Phase 1 vs Phase 2 area by area.
-
-Information in this guide was checked on **1 December 2026**. CORSIA rules, State lists and eligible programmes are updated by ICAO, so confirm the current position in ICAO's official documents before relying on any detail.
+**What is the difference between CORSIA Phase 1 and Phase 2?** The **First Phase (2024–2026)** relies on **voluntary State participation**: offsetting applies only on routes between States that chose to take part. The **Second Phase (2027–2035)** applies to States that meet ICAO's **2018 activity criteria**, with exemptions for least developed countries, small island developing States, landlocked developing countries and States with very small shares of activity, unless they volunteer. The baseline, **85% of 2019 emissions**, is the same in both phases, MRV continues every year, and eligible carbon credits must be approved separately for each compliance period. Area by area, the comparison covers State participation, unit requirements, the three-year compliance periods and how airlines can prepare for Phase 2.
 
 ## Introduction
 
@@ -276,6 +275,8 @@ Check covered routes, review MRV, estimate obligations, follow ICAO updates, rev
 - MRV continues every year, separate from offsetting.
 - Offsetting is fully sectoral until 2032, then 85% sectoral and 15% individual.
 - Eligible units must be approved for each compliance period.
+
+**Note:** ICAO updates CORSIA's rules, State lists and eligible programmes, so confirm the current position in its official documents, such as the *CORSIA Eligible Emissions Units* document, before relying on any detail.
 
 ### Sources
 

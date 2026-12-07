@@ -2,6 +2,7 @@
 title: "How to Choose the Right CORSIA Eligible Carbon Credits for Airlines?"
 excerpt: "How airlines can choose the right CORSIA eligible carbon credits: programme approval, compliance period, vintage, host-country authorisation, project quality, registry checks, suppliers, prices and a due diligence checklist."
 date: "2026-12-01"
+lastUpdated: "2026-12-07"
 topic: "Buying Credits"
 tags: ["CORSIA eligible carbon credits", "CORSIA eligible emissions units", "CORSIA carbon credit selection", "CORSIA compliance credits", "CORSIA credit verification"]
 image: "/media/how-to-choose-corsia-eligible-carbon-credits-1600x900.jpg"
@@ -9,9 +10,7 @@ metaTitle: "How to Choose the Right CORSIA Eligible Carbon Credits for Airlines"
 metaDescription: "How airlines choose CORSIA eligible carbon credits: programme approval, compliance period, vintage, host-country authorisation, registry records and suppliers."
 ---
 
-**How do airlines choose the right CORSIA eligible carbon credits?** Start with the compliance period you are buying for. Then confirm that each unit comes from a programme ICAO has approved for that period, falls within the approved scope and vintage, carries the required host-country authorisation and the programme's CORSIA label, and sits in a registry account where it can be transferred to you and cancelled. Only then compare project quality, suppliers and price. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) explains how to choose the right CORSIA eligible carbon credits for airlines, one decision at a time.
-
-Information in this guide was checked on **1 December 2026**. ICAO updates its eligibility decisions during the year, so download the latest *CORSIA Eligible Emissions Units* document from the [ICAO website](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) before relying on any unit. Nothing here is legal advice or a guarantee of compliance.
+**How do airlines choose the right CORSIA eligible carbon credits?** Start with the compliance period you are buying for. Then confirm that each unit comes from a programme ICAO has approved for that period, falls within the approved scope and vintage, carries the required host-country authorisation and the programme's CORSIA label, and sits in a registry account where it can be transferred to you and cancelled. Only then compare project quality, suppliers and price. Each decision is broken down, from eligibility and integrity checks to comparing suppliers, with a step-by-step process and a selection checklist at the end.
 
 ## Introduction
 
@@ -281,6 +280,8 @@ Yes. Many airlines buy using their own estimates before their State notifies the
 - Registry records are the evidence. Check serial numbers, ownership and status.
 - Compare suppliers and contract terms, not just price.
 - Compliance comes from cancellation and reporting, not purchase.
+
+**Note:** ICAO updates its eligibility decisions during the year, so download the latest *CORSIA Eligible Emissions Units* document from the [ICAO website](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) before relying on any unit. Nothing here is legal advice or a guarantee of compliance.
 
 ### Sources
 

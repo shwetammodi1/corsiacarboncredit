@@ -2,6 +2,7 @@
 title: "CORSIA Carbon Credit Prices: How Much Do They Cost?"
 excerpt: "How much CORSIA eligible carbon credits cost in 2026, with dated price assessments, what drives prices, how they compare with voluntary credits and allowances, how airlines estimate costs, and how to buy and compare units."
 date: "2026-11-27"
+lastUpdated: "2026-12-07"
 topic: "Buying Credits"
 tags: ["CORSIA carbon credit prices", "CORSIA carbon credit price per ton", "CORSIA eligible emissions units price", "CORSIA compliance costs", "aviation carbon credit prices"]
 image: "/media/corsia-carbon-credit-prices-how-much-1600x900.jpg"
@@ -11,7 +12,7 @@ metaDescription: "CORSIA carbon credit prices in 2026: dated assessments around 
 
 **How much do CORSIA carbon credits cost?** There is no fixed or official price. In late 2026, published assessments put first-phase CORSIA eligible units at about **US$13 per tonne of CO₂e**: Fastmarkets assessed spot units at **US$13.00 on 18 November 2026**. Earlier in the year, prices ranged from **US$19.00** in January down to a low of **US$9.45** in July. For more guides on eligible units and airline compliance, explore [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
 
-Prices for an individual deal depend on the programme, project, vintage, authorisation status, delivery date and contract terms. Information in this guide was checked on **27 November 2026**. CORSIA prices move quickly, so check a current, dated source before you budget or buy.
+Prices for an individual deal depend on the programme, project, vintage, authorisation status, delivery date and contract terms.
 
 If you are ready to purchase, our step-by-step guide on [how to buy CORSIA eligible carbon credits](https://corsiacarboncredit.in/blog/how-to-buy-corsia-eligible-carbon-credits/) walks through the full process.
 
@@ -335,6 +336,8 @@ Compare units for the same compliance period, vintage, currency, delivery date a
 - Check eligibility before price. An ineligible unit has no compliance value.
 
 For more guides on eligible units, prices and airline compliance, explore the resources at [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+
+**Note:** CORSIA prices move quickly, so check a current, dated price assessment before you budget or buy, and confirm eligibility in ICAO's latest *CORSIA Eligible Emissions Units* document.
 
 ### Sources
 

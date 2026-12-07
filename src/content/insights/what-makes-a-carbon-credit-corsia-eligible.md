@@ -2,6 +2,7 @@
 title: "What Makes a Carbon Credit Eligible Under ICAO CORSIA Standards?"
 excerpt: "What makes a carbon credit eligible under ICAO CORSIA standards: the Emissions Unit Eligibility Criteria, TAB and Council approval, unit-level conditions, a buyer's document checklist, reasons credits fail and common misconceptions."
 date: "2026-12-02"
+lastUpdated: "2026-12-07"
 topic: "Buying Credits"
 tags: ["ICAO CORSIA carbon credit eligibility", "CORSIA eligible carbon credits", "CORSIA emissions unit eligibility criteria", "CORSIA carbon credit requirements", "CORSIA carbon credit verification"]
 image: "/media/what-makes-a-carbon-credit-corsia-eligible-1600x900.jpg"
@@ -9,9 +10,7 @@ metaTitle: "What Makes a Carbon Credit CORSIA Eligible? ICAO Standards"
 metaDescription: "What makes a carbon credit CORSIA eligible: ICAO's integrity criteria, programme approval, unit-level conditions, the documents to check and why credits fail."
 ---
 
-**What makes a carbon credit eligible under ICAO CORSIA standards?** Two things must both be true. First, the credit must come from an **emissions unit programme that the ICAO Council has approved** for the relevant compliance period, after its Technical Advisory Body found the programme meets ICAO's integrity criteria. Second, **the individual unit** must meet every condition attached to that approval, including approved activity types and methodologies, eligible dates, host-country authorisation where required, and a traceable registry record. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) explains both tests and how buyers can check them.
-
-Information in this guide was checked on **2 December 2026**. The latest edition of ICAO's *CORSIA Eligible Emissions Units* document we could confirm is dated **April 2026**. ICAO updates its decisions during the year, so check the [current ICAO document](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) before relying on any programme or unit.
+**What makes a carbon credit eligible under ICAO CORSIA standards?** Two things must both be true. First, the credit must come from an **emissions unit programme that the ICAO Council has approved** for the relevant compliance period, after its Technical Advisory Body found the programme meets ICAO's integrity criteria. Second, **the individual unit** must meet every condition attached to that approval, including approved activity types and methodologies, eligible dates, host-country authorisation where required, and a traceable registry record.
 
 ## Introduction
 
@@ -260,6 +259,8 @@ Yes. ICAO assesses programmes period by period and can add, condition or change 
 - Scope, methodology, dates and authorisation can each make a unit ineligible.
 - Registry evidence, not supplier claims, proves a unit's details.
 - Always check the latest ICAO document before buying.
+
+**Note:** The latest edition of ICAO's *CORSIA Eligible Emissions Units* document we could confirm is dated April 2026. ICAO updates its decisions during the year, so check the [current ICAO document](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) before relying on any programme or unit.
 
 ### Sources
 

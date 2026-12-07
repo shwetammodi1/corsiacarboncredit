@@ -2,6 +2,7 @@
 title: "Why Are CORSIA Eligible Carbon Credits Important for Aviation Sustainability?"
 excerpt: "Why CORSIA eligible carbon credits matter for aviation sustainability: addressing emissions that cannot yet be cut, funding verified projects, environmental integrity, co-benefits, how they work with sustainable aviation fuels and their limits."
 date: "2026-11-28"
+lastUpdated: "2026-12-07"
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA eligible carbon credits", "aviation sustainability", "CORSIA eligible emissions units", "aviation decarbonization", "sustainable aviation fuels"]
 image: "/media/corsia-carbon-credits-aviation-sustainability-1500x1000.jpg"
@@ -9,9 +10,9 @@ metaTitle: "CORSIA Eligible Carbon Credits and Aviation Sustainability"
 metaDescription: "Why CORSIA eligible carbon credits matter for aviation sustainability: their role, integrity rules, co-benefits, how they work with SAF and their limitations."
 ---
 
-**Why are CORSIA eligible carbon credits important for aviation sustainability?** Aircraft emissions cannot yet be cut fast enough through technology and cleaner fuels alone. CORSIA eligible carbon credits let airlines compensate for growth in international aviation CO₂ by funding **verified emission reductions and removals elsewhere**, under ICAO's integrity rules. They do **not** remove the CO₂ that aircraft emit, and they work best alongside fuel efficiency, sustainable aviation fuels and new technology. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) explains their role, benefits and limits.
+**Why are CORSIA eligible carbon credits important for aviation sustainability?** Aircraft emissions cannot yet be cut fast enough through technology and cleaner fuels alone. CORSIA eligible carbon credits let airlines compensate for growth in international aviation CO₂ by funding **verified emission reductions and removals elsewhere**, under ICAO's integrity rules. They do **not** remove the CO₂ that aircraft emit, and they work best alongside fuel efficiency, sustainable aviation fuels and new technology. Covered here: the projects behind eligible units, the safeguards ICAO applies to them, and how credits fit alongside sustainable aviation fuels.
 
-Information in this guide was checked on **28 November 2026**. ICAO's eligibility decisions change over time, so check the latest *CORSIA Eligible Emissions Units* document before relying on any unit. How these credits are checked is explained in our guide to [CORSIA carbon credit verification](https://corsiacarboncredit.in/blog/corsia-carbon-credit-verification/).
+How these credits are checked is explained in our guide to [CORSIA carbon credit verification](https://corsiacarboncredit.in/blog/corsia-carbon-credit-verification/).
 
 ## What Is Aviation Sustainability?
 
@@ -316,6 +317,8 @@ Demand is expected to grow as the Second Phase begins in 2027, while sustainable
 - Co-benefits are possible but must be shown by project evidence.
 - Eligible fuels and credits are complementary, not interchangeable.
 - Offsetting cannot replace direct emissions reductions.
+
+**Note:** Before relying on any unit, check it against the most recent edition of ICAO's *CORSIA Eligible Emissions Units* document, because eligibility decisions change over time.
 
 ### Sources
 

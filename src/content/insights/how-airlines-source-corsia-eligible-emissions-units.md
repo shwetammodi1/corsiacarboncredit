@@ -2,6 +2,7 @@
 title: "How Can Airlines Source High-Quality CORSIA Eligible Emissions Units?"
 excerpt: "How airlines can source high-quality CORSIA eligible emissions units: sourcing channels, quality checks, supplier due diligence, documents to request, a 12-step procurement process, comparing offers, risks and long-term access to supply."
 date: "2026-12-03"
+lastUpdated: "2026-12-07"
 topic: "Buying Credits"
 tags: ["CORSIA emissions unit sourcing", "CORSIA carbon credit procurement", "CORSIA eligible carbon credit suppliers", "CORSIA carbon credit due diligence", "CORSIA eligible emissions units"]
 image: "/media/how-airlines-source-corsia-eligible-emissions-units-1600x900.jpg"
@@ -9,9 +10,7 @@ metaTitle: "How Airlines Can Source High-Quality CORSIA Eligible Units"
 metaDescription: "How airlines source high-quality CORSIA eligible emissions units: sourcing channels, supplier due diligence, documents to request and comparing offers safely."
 ---
 
-**How can airlines source high-quality CORSIA eligible emissions units?** Start from ICAO's latest list of approved programmes for the compliance period you need. Then source units through programme registries, specialist suppliers, project developers or trading platforms, but treat every channel the same way: ask for **unit-level evidence**, such as serial numbers, vintage, methodology, the CORSIA label and the host-country Letter of Authorisation. Check it independently in the registry, protect the purchase with a contract, and cancel the units for CORSIA before the deadline. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) explains each step.
-
-Information in this guide was checked on **3 December 2026**. ICAO updates eligible programmes and conditions during the year, and supply and prices change quickly. Check the latest [ICAO CORSIA Eligible Emissions Units](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) document before you buy. Nothing here guarantees eligibility, availability or price.
+**How can airlines source high-quality CORSIA eligible emissions units?** Start from ICAO's latest list of approved programmes for the compliance period you need. Then source units through programme registries, specialist suppliers, project developers or trading platforms, but treat every channel the same way: ask for **unit-level evidence**, such as serial numbers, vintage, methodology, the CORSIA label and the host-country Letter of Authorisation. Check it independently in the registry, protect the purchase with a contract, and cancel the units for CORSIA before the deadline.
 
 ## Introduction
 
@@ -311,6 +310,8 @@ Buy early enough to secure supply, often before the State notifies the final req
 - Ask for registry evidence and authorisation documents, not marketing claims.
 - Compare offers on eligibility, delivery certainty and terms, not just price.
 - Plan early and diversify sources to secure supply.
+
+**Note:** ICAO updates eligible programmes and conditions during the year, and supply and prices change quickly. Check the latest [ICAO CORSIA Eligible Emissions Units](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) document before you buy; nothing here guarantees eligibility, availability or price.
 
 ### Sources
 

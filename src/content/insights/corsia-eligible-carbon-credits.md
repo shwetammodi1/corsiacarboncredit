@@ -10,14 +10,14 @@ metaTitle: "CORSIA Eligible Carbon Credits: Emissions Units Explained"
 metaDescription: "What are CORSIA eligible carbon credits (Eligible Emissions Units)? See which programmes ICAO approves, vintage rules and how to verify a unit."
 ---
 
-**What are CORSIA eligible credits?** They are carbon credits that meet ICAO's rules for a specific CORSIA compliance period, so airlines can cancel them to meet their offsetting requirements. ICAO's official name for them is **CORSIA Eligible Emissions Units**. People often call them **CORSIA carbon offset units**, because each unit offsets one tonne of CO₂ equivalent. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) explains how they work, what makes a credit eligible and how to check a unit before you rely on it.
+**What are CORSIA eligible credits?** They are carbon credits that meet ICAO's rules for a specific CORSIA compliance period, so airlines can cancel them to meet their offsetting requirements. ICAO's official name for them is **CORSIA Eligible Emissions Units**. People often call them **CORSIA carbon offset units**, because each unit offsets one tonne of CO₂ equivalent. From issuance to cancellation, the life of a unit is traced step by step, along with the programmes that supply eligible units and a checklist for verifying one.
 
 A credit qualifies only if **two things are true**:
 
 - its **programme** is approved by the ICAO Council for the relevant compliance period
 - the **individual unit** meets every condition of that approval, including scope, vintage, host-country authorisation and the CORSIA label in the registry
 
-Information in this guide was checked on **27 November 2026**. ICAO's decisions change over time, so always check the latest version of its *CORSIA Eligible Emissions Units* document. For the full list of programmes and their registries, see our guide to [CORSIA approved carbon credit programs and registries](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/).
+For the full list of programmes and their registries, see our guide to [CORSIA approved carbon credit programs and registries](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/).
 
 ## What Are CORSIA Eligible Credits?
 
@@ -332,6 +332,8 @@ The units are transferred to the airline's registry account or held for it. The 
 - Eligibility differs between compliance periods.
 - Buying is not enough: units must be cancelled and reported.
 - Verify every unit yourself against ICAO's latest document and the registry.
+
+**Note:** ICAO's eligibility decisions are revised from time to time, and its current *CORSIA Eligible Emissions Units* document is the reference for any unit.
 
 ### Sources
 

@@ -2,6 +2,7 @@
 title: "How Do CORSIA Carbon Offsets Work for International Airlines?"
 excerpt: "How CORSIA carbon offsets work for international airlines: covered routes, the three phases, how offsetting requirements are calculated, eligible emissions units, buying and cancelling units, eligible fuels and compliance."
 date: "2026-11-28"
+lastUpdated: "2026-12-07"
 topic: "CORSIA Fundamentals"
 tags: ["how do CORSIA carbon offsets work", "CORSIA carbon offsets", "how CORSIA works", "CORSIA airline offsetting requirements", "CORSIA eligible emissions units"]
 image: "/media/how-corsia-carbon-offsets-work-for-airlines-1600x900.jpg"
@@ -9,9 +10,9 @@ metaTitle: "How CORSIA Carbon Offsets Work for International Airlines"
 metaDescription: "How do CORSIA carbon offsets work for international airlines? Covered routes, phases, how offsetting is calculated, eligible units, cancellation and fuels."
 ---
 
-**How do CORSIA carbon offsets work for international airlines?** Covered airlines monitor the CO₂ from their international flights, report it each year to their administering State and have it independently verified. For flights between two States that both take part in offsetting, the State calculates the airline's share of the sector's emissions growth above a baseline of **85% of 2019 emissions**. The airline meets that requirement by buying and **cancelling CORSIA eligible emissions units**, after deducting any reductions from CORSIA eligible fuels. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) explains each step.
+**How do CORSIA carbon offsets work for international airlines?** Covered airlines monitor the CO₂ from their international flights, report it each year to their administering State and have it independently verified. For flights between two States that both take part in offsetting, the State calculates the airline's share of the sector's emissions growth above a baseline of **85% of 2019 emissions**. The airline meets that requirement by buying and **cancelling CORSIA eligible emissions units**, after deducting any reductions from CORSIA eligible fuels. Coverage, phases, the offset calculation, buying and cancelling units, and the role of sustainable aviation fuels are each explained for international airlines.
 
-Information in this guide was checked on **28 November 2026**. CORSIA's rules are set by ICAO and applied through national law, so confirm the details with your administering State. For the units themselves, see our guide to [CORSIA eligible credits and carbon offset units](https://corsiacarboncredit.in/blog/corsia-eligible-carbon-credits/).
+For the units themselves, see our guide to [CORSIA eligible credits and carbon offset units](https://corsiacarboncredit.in/blog/corsia-eligible-carbon-credits/).
 
 ## What Is CORSIA and Why Does It Matter to International Airlines?
 
@@ -301,6 +302,8 @@ Airlines report emissions every year, but they cancel units once for each three-
 - Buying is not enough: units must be transferred, cancelled and reported.
 - Eligible fuels reduce the requirement directly, separately from offsets.
 - Penalties are set by national law, not ICAO.
+
+**Note:** Each State applies ICAO's CORSIA rules through its own national law, so check the details with your administering State.
 
 ### Sources
 

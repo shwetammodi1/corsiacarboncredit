@@ -2,6 +2,7 @@
 title: "What Are the Benefits of CORSIA Compliance for Airlines and the Aviation Industry?"
 excerpt: "The benefits of CORSIA compliance for airlines, the aviation industry and the carbon market: better emissions data, regulatory preparedness, efficiency incentives, eligible fuels, a global framework, and the costs and limits to weigh against them."
 date: "2026-12-03"
+lastUpdated: "2026-12-07"
 topic: "Airline Compliance"
 tags: ["benefits of CORSIA compliance", "CORSIA benefits for airlines", "CORSIA aviation sustainability", "CORSIA environmental benefits", "CORSIA and aviation industry"]
 image: "/media/benefits-of-corsia-compliance-1600x900.jpg"
@@ -9,9 +10,7 @@ metaTitle: "Benefits of CORSIA Compliance for Airlines and Aviation"
 metaDescription: "Benefits of CORSIA compliance for airlines and aviation: better emissions data, a global framework, efficiency and fuel incentives, and the costs and limits."
 ---
 
-**What are the benefits of CORSIA compliance for airlines and the aviation industry?** For airlines, CORSIA brings **reliable, verified emissions data**, **structured compliance processes**, **incentives to save fuel** and a **recognised way to address emissions growth** through eligible emissions units and eligible fuels. For the industry, it provides a **single global framework** instead of a patchwork of national schemes, and creates demand for **high-integrity carbon credits**. It also brings costs, and it does **not** make an airline carbon-neutral or replace direct emissions cuts. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) explains the benefits and their limits.
-
-Information in this guide was checked on **3 December 2026**. CORSIA rules are set by ICAO and implemented by each State, so check current official guidance for your airline's situation.
+**What are the benefits of CORSIA compliance for airlines and the aviation industry?** For airlines, CORSIA brings **reliable, verified emissions data**, **structured compliance processes**, **incentives to save fuel** and a **recognised way to address emissions growth** through eligible emissions units and eligible fuels. For the industry, it provides a **single global framework** instead of a patchwork of national schemes, and creates demand for **high-integrity carbon credits**. It also brings costs, and it does **not** make an airline carbon-neutral or replace direct emissions cuts.
 
 ## Introduction
 
@@ -301,6 +300,8 @@ It addresses emissions growth while technology, operations and sustainable fuels
 - Eligible fuels can reduce offsetting requirements.
 - CORSIA has real costs and does not make airlines carbon-neutral.
 - Offsetting complements, but does not replace, direct emissions reductions.
+
+**Note:** CORSIA rules are set by ICAO and implemented by each State, so check current guidance from ICAO and your State authority for your airline's situation.
 
 ### Sources
 

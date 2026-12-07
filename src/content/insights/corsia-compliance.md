@@ -2,6 +2,7 @@
 title: "How Can Airlines Meet Their CORSIA Carbon Offset Obligations? A CORSIA Compliance Guide"
 excerpt: "How airlines meet their CORSIA carbon offset obligations step by step: who is covered, MRV, how obligations are calculated, eligible fuels, sourcing, buying and cancelling eligible units, roles, phases, challenges and a checklist."
 date: "2026-11-28"
+lastUpdated: "2026-12-07"
 topic: "Airline Compliance"
 tags: ["CORSIA carbon offset obligations", "CORSIA compliance requirements", "CORSIA offsetting obligations", "CORSIA compliance process", "airline carbon offset requirements"]
 image: "/media/how-airlines-meet-corsia-carbon-offset-obligations-1600x900.jpg"
@@ -9,9 +10,9 @@ metaTitle: "CORSIA Compliance: How Airlines Meet Offset Obligations"
 metaDescription: "How can airlines meet their CORSIA carbon offset obligations? A 10-step compliance guide: MRV, calculations, eligible fuels, buying and cancelling units."
 ---
 
-**How can airlines meet their CORSIA carbon offset obligations?** They monitor CO₂ from their international flights, submit verified emissions reports to their administering State each year, and wait for the State to calculate their offsetting requirement on routes between participating States. They then deduct any reductions from eligible fuels, buy enough **CORSIA eligible emissions units**, cancel them for the compliance period and report the cancellation. For the 2024–2026 period, units must be cancelled by **31 January 2028**. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) explains each step.
+**How can airlines meet their CORSIA carbon offset obligations?** They monitor CO₂ from their international flights, submit verified emissions reports to their administering State each year, and wait for the State to calculate their offsetting requirement on routes between participating States. They then deduct any reductions from eligible fuels, buy enough **CORSIA eligible emissions units**, cancel them for the compliance period and report the cancellation. For the 2024–2026 period, units must be cancelled by **31 January 2028**. Each step is set out below, from who is covered and how obligations are calculated to buying, cancelling and a final compliance checklist.
 
-Information in this guide was checked on **28 November 2026**. ICAO sets the rules, but national law applies them, so always confirm the details with your administering State. Units must meet ICAO's conditions, not just a programme's: our guide to the [difference between CORSIA eligible credits and regular carbon credits](https://corsiacarboncredit.in/blog/corsia-eligible-credits-vs-regular-carbon-credits/) explains why.
+Units must meet ICAO's conditions, not just a programme's: our guide to the [difference between CORSIA eligible credits and regular carbon credits](https://corsiacarboncredit.in/blog/corsia-eligible-credits-vs-regular-carbon-credits/) explains why.
 
 ## What Are CORSIA Carbon Offset Obligations?
 
@@ -313,6 +314,8 @@ The consequences depend on the administering State's national law. States can es
 - Buying is not enough: units must be cancelled and reported, by 31 January 2028 for 2024–2026.
 - Plan procurement early, because eligible supply is limited.
 - Penalties are set by national law, not ICAO.
+
+**Note:** ICAO sets the rules and national law applies them, so confirm your obligations, deadlines and reporting formats with your administering State.
 
 ### Sources
 

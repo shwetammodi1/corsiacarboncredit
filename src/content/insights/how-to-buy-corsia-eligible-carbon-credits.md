@@ -2,6 +2,7 @@
 title: "How to Buy CORSIA Eligible Carbon Credits in 2026: A Complete Step-by-Step Guide"
 excerpt: "A practical buyer's guide to CORSIA eligible carbon credits in 2026: confirming your requirement, checking eligibility, choosing a buying channel, due diligence, contracts, registry transfer, cancellation and reporting."
 date: "2026-11-27"
+lastUpdated: "2026-12-07"
 topic: "Buying Credits"
 tags: ["how to buy CORSIA eligible carbon credits", "buy CORSIA carbon credits", "CORSIA eligible emissions units", "CORSIA procurement", "CORSIA carbon credits 2026"]
 image: "/media/how-to-buy-corsia-eligible-carbon-credits-1600x900.jpg"
@@ -9,9 +10,7 @@ metaTitle: "How to Buy CORSIA Eligible Carbon Credits in 2026: Guide"
 metaDescription: "How to buy CORSIA eligible carbon credits in 2026, step by step: check eligibility, pick a buying channel, run due diligence, sign contracts and cancel units."
 ---
 
-**How do you buy CORSIA eligible carbon credits in 2026?** You confirm how many units you need, check that each unit meets ICAO's rules for the compliance period, buy from a project developer, trader or exchange, transfer the units into an account you control, then cancel them for CORSIA and report the cancellation to your State. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) walks through each step in order, with the documents to ask for and the mistakes that cost buyers money.
-
-Information in this guide was checked on **27 November 2026**. CORSIA rules, approved programmes and prices change, so confirm the current position with ICAO's published documents, your national authority and your supplier before you sign anything.
+**How do you buy CORSIA eligible carbon credits in 2026?** You confirm how many units you need, check that each unit meets ICAO's rules for the compliance period, buy from a project developer, trader or exchange, transfer the units into an account you control, then cancel them for CORSIA and report the cancellation to your State.
 
 If you first need to understand what makes a unit eligible, read our guide to [what CORSIA eligible emissions units are](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/). This article focuses on the buying process itself.
 
@@ -295,3 +294,5 @@ Only if the units meet the eligibility conditions for 2027–2029 and are labell
 - Due diligence and a strong contract protect you from units that are not eligible.
 - Prices moved from $19.00 in January to $13.00 in November 2026, so compare quotes with dated assessments.
 - Your obligation is met only when you cancel units for CORSIA and report the cancellation to your State by 31 January 2028 for the first phase.
+
+**Note:** Approved programmes, CORSIA rules and prices change, so confirm the current position with ICAO's published documents, your national authority and your supplier before you sign anything.

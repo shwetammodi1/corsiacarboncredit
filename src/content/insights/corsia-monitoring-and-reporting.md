@@ -2,6 +2,7 @@
 title: "How Does Carbon Offset Monitoring and Reporting Work Under CORSIA?"
 excerpt: "How CORSIA monitoring, reporting and verification work: Emissions Monitoring Plans, fuel use methods, ICAO CORSIA CERT, the 30 April Emissions Report, third-party verification, State review, offsetting calculations and unit cancellation reports."
 date: "2026-12-01"
+lastUpdated: "2026-12-07"
 topic: "Airline Compliance"
 tags: ["CORSIA monitoring and reporting", "CORSIA MRV system", "CORSIA emissions monitoring plan", "ICAO CORSIA CERT", "CORSIA emissions unit cancellation"]
 image: "/media/corsia-monitoring-and-reporting-1600x900.jpg"
@@ -9,9 +10,7 @@ metaTitle: "How Does Carbon Offset Monitoring and Reporting Work Under CORSIA?"
 metaDescription: "How CORSIA monitoring and reporting work: monitoring plans, fuel use methods, CERT, annual Emissions Reports, verification, State review and unit cancellation."
 ---
 
-**How does carbon offset monitoring and reporting work under CORSIA?** Each year, a covered aeroplane operator **monitors** the fuel used on its international flights under a State-approved Emissions Monitoring Plan and converts it to CO₂. It then has an independent, accredited body **verify** the figures and **reports** them to its State in an annual Emissions Report, generally by **30 April** of the following year. The State reviews the report and passes data to ICAO. These verified figures feed into the State's calculation of any **offsetting requirement**, which the operator later meets by **cancelling eligible emissions units** and filing a verified cancellation report. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) explains each step.
-
-Information in this guide was checked on **1 December 2026**. It follows ICAO's general rules in Annex 16, Volume IV. National authorities can set detailed procedures within that framework, so always check your State's requirements.
+**How does carbon offset monitoring and reporting work under CORSIA?** Each year, a covered aeroplane operator **monitors** the fuel used on its international flights under a State-approved Emissions Monitoring Plan and converts it to CO₂. It then has an independent, accredited body **verify** the figures and **reports** them to its State in an annual Emissions Report, generally by **30 April** of the following year. The State reviews the report and passes data to ICAO. These verified figures feed into the State's calculation of any **offsetting requirement**, which the operator later meets by **cancelling eligible emissions units** and filing a verified cancellation report. Monitoring plans, annual reports, verification, cancellation reports, deadlines and recordkeeping are each explained in the order an airline meets them.
 
 ## Introduction
 
@@ -325,6 +324,8 @@ They cancel units in the programme registry, record the serial numbers, prepare 
 - Verified Emissions Reports are generally due by 30 April each year.
 - Verification is independent and separate from the State's review.
 - Offsetting and unit cancellation follow later, with their own deadlines.
+
+**Note:** The steps above follow ICAO's general rules in Annex 16, Volume IV. Your national authority can set more detailed procedures within that framework, so check your State's requirements.
 
 ### Sources
 

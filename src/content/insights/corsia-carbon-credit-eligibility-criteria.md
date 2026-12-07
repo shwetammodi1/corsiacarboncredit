@@ -2,6 +2,7 @@
 title: "What Are CORSIA Carbon Credit Eligibility Criteria?"
 excerpt: "CORSIA carbon credit eligibility criteria explained: ICAO's programme design elements and integrity criteria, how TAB and the ICAO Council approve programmes, and the unit-level conditions on dates, scope, registries and authorisation."
 date: "2026-12-01"
+lastUpdated: "2026-12-07"
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA carbon credit eligibility criteria", "CORSIA emissions unit criteria", "CORSIA eligible emissions units", "ICAO CORSIA eligibility requirements", "CORSIA approved programmes"]
 image: "/media/corsia-carbon-credit-eligibility-criteria-1600x900.jpg"
@@ -9,9 +10,7 @@ metaTitle: "What Are CORSIA Carbon Credit Eligibility Criteria?"
 metaDescription: "CORSIA carbon credit eligibility criteria explained: ICAO's integrity rules, how TAB and the Council approve programmes and the conditions each unit must meet."
 ---
 
-**What are CORSIA carbon credit eligibility criteria?** They are the standards ICAO uses to decide which carbon-crediting programmes can supply units to airlines under CORSIA. Known formally as the **CORSIA Emissions Unit Eligibility Criteria (EUC)**, they have two parts: **programme design elements**, which test a programme's rules and systems, and **carbon offset credit integrity assessment criteria**, which test whether its credits represent real, additional, verified and permanent reductions counted only once. Passing them makes a *programme* eligible. Each *unit* must then also meet the conditions ICAO attaches to that approval, such as eligible dates, scope, exclusions, registry labelling and host-country authorisation. This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) explains both layers.
-
-Information in this guide was checked on **1 December 2026**. The latest edition of ICAO's *CORSIA Eligible Emissions Units* document we could confirm is dated **April 2026**. Always check the [current ICAO document](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) before relying on a programme or unit.
+**What are CORSIA carbon credit eligibility criteria?** They are the standards ICAO uses to decide which carbon-crediting programmes can supply units to airlines under CORSIA. Known formally as the **CORSIA Emissions Unit Eligibility Criteria (EUC)**, they have two parts: **programme design elements**, which test a programme's rules and systems, and **carbon offset credit integrity assessment criteria**, which test whether its credits represent real, additional, verified and permanent reductions counted only once. Passing them makes a *programme* eligible. Each *unit* must then also meet the conditions ICAO attaches to that approval, such as eligible dates, scope, exclusions, registry labelling and host-country authorisation. The sections below cover who sets the criteria, how they apply to programmes and to single units, and the reasons credits most often fail.
 
 ## Introduction
 
@@ -275,6 +274,8 @@ No. Each compliance period is assessed separately. A programme needs approval fo
 - Eligibility is granted per compliance period.
 - Dates, scope, exclusions, registry labels and authorisation all affect each unit.
 - Only the current ICAO document is the final reference.
+
+**Note:** At the time of writing, the most recent edition of ICAO's *CORSIA Eligible Emissions Units* document we could confirm was dated April 2026. Always check the [current ICAO document](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) before relying on a programme or unit.
 
 ### Sources
 

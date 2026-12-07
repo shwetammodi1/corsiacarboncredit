@@ -2,6 +2,7 @@
 title: "CORSIA Approved Carbon Credit Programs and Registries: A Complete Guide"
 excerpt: "Which carbon credit programmes ICAO has approved for CORSIA in 2026, how the TAB and Council approve them, what each programme's registry does, the ICAO CORSIA Central Registry, and how to verify an eligible unit."
 date: "2026-11-27"
+lastUpdated: "2026-12-07"
 topic: "Carbon Market Guides"
 tags: ["CORSIA approved carbon credit programs and registries", "ICAO approved carbon credit programs", "CORSIA approved registries", "CORSIA eligible emissions units", "CORSIA Central Registry"]
 image: "/media/corsia-approved-carbon-credit-programs-and-registries-1600x900.jpg"
@@ -9,9 +10,7 @@ metaTitle: "CORSIA Approved Carbon Credit Programs and Registries Guide"
 metaDescription: "CORSIA approved carbon credit programs and registries in 2026: the ten first-phase programmes, how ICAO approves them, what registries do and how to verify."
 ---
 
-**What are CORSIA approved carbon credit programs and registries?** CORSIA approved programmes are carbon-crediting programmes, such as Verra, Gold Standard and the Global Carbon Council, that the **ICAO Council** has approved to supply eligible emissions units for a CORSIA compliance period. Each programme runs, or uses, a **registry** that records the units it issues, who owns them and when they are cancelled. ICAO's April 2026 document lists **ten programmes** approved for the First Phase (2024–2026). This guide from [CORSIA Carbon Credits](https://corsiacarboncredit.in/) explains how programmes are approved, how registries work and how to verify a unit.
-
-Information in this guide was checked on **27 November 2026**. ICAO updates its list after Council decisions, so always check the latest version of its CORSIA eligible emissions units document before buying.
+**What are CORSIA approved carbon credit programs and registries?** CORSIA approved programmes are carbon-crediting programmes, such as Verra, Gold Standard and the Global Carbon Council, that the **ICAO Council** has approved to supply eligible emissions units for a CORSIA compliance period. Each programme runs, or uses, a **registry** that records the units it issues, who owns them and when they are cancelled. ICAO's April 2026 document lists **ten programmes** approved for the First Phase (2024–2026). Read on for how ICAO approves programmes, the 2026 list, how registries and the ICAO Central Registry fit together, and how to check a unit yourself.
 
 Programme approval is one of the core requirements of CORSIA's First Phase. Our guide to [CORSIA Phase 1 requirements](https://corsiacarboncredit.in/blog/corsia-phase-1-requirements/) explains how it fits with monitoring, reporting and offsetting.
 
@@ -344,6 +343,8 @@ Download the latest CORSIA Eligible Emissions Units document from ICAO's website
 - Never rely only on a supplier's eligibility claim.
 
 To learn how to check eligible units and buy them with confidence, read our guide to [CORSIA eligible emissions units](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/) and explore the resources at [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+
+**Note:** ICAO updates its list of approved programmes after Council decisions, so check the latest *CORSIA Eligible Emissions Units* document before buying.
 
 ### Sources
 
