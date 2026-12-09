@@ -1,18 +1,18 @@
 ---
-title: "CORSIA Carbon Credit Prices: How Much Do They Cost?"
+title: "CORSIA Carbon Credit Price Trend: Eligible vs Non-Eligible Units"
 excerpt: "How much CORSIA eligible carbon credits cost in 2026, with dated price assessments, what drives prices, how they compare with voluntary credits and allowances, how airlines estimate costs, and how to buy and compare units."
 date: "2026-11-27"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["CORSIA carbon credit prices", "CORSIA carbon credit price per ton", "CORSIA eligible emissions units price", "CORSIA compliance costs", "aviation carbon credit prices"]
 image: "/media/corsia-carbon-credit-prices-how-much-1600x900.jpg"
-metaTitle: "CORSIA Carbon Credit Prices: How Much Do They Cost in 2026?"
-metaDescription: "CORSIA carbon credit prices in 2026: dated assessments around US$13 per tonne, what drives prices, comparisons with voluntary credits and how to buy units."
+metaTitle: "CORSIA Credit Price Trend: Eligible vs Non-Eligible Units"
+metaDescription: "How CORSIA eligible credit prices moved in 2026, from US$19 to a US$9.45 low and back to US$13, compared with non-eligible voluntary credits and by phase."
 ---
 
-**How much do CORSIA carbon credits cost?** There is no fixed or official price. In late 2026, published assessments put first-phase CORSIA eligible units at about **US$13 per tonne of CO₂e**: Fastmarkets assessed spot units at **US$13.00 on 18 November 2026**. Earlier in the year, prices ranged from **US$19.00** in January down to a low of **US$9.45** in July. For more guides on eligible units and airline compliance, explore [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+CORSIA eligible unit prices swung sharply in 2026. Published assessments for first-phase (2024–2026) units fell from **US$19.00 per tonne of CO₂e** in January (Fastmarkets) to a low of **US$9.45** in July (S&P Global Platts), then recovered to **US$13.00 on 18 November 2026** (Fastmarkets). Over the same year, voluntary credits that cannot be used for CORSIA traded lower on average: Sylvera reported an average voluntary market price of about **US$6.92 per tonne in Q3 2026**.
 
-Prices for an individual deal depend on the programme, project, vintage, authorisation status, delivery date and contract terms.
+This page follows that trend: how first-phase prices moved through 2026, how they compare with non-eligible voluntary credits, and how the vintage window (2021 to 2026 for the first phase) and the move to the second phase (2027–2029) split the market. S&P Global began separate assessments for second-phase units on 2 November 2026, so the two phases should not be compared directly. If you want to know why one unit costs more than another, see our guide to what drives the [CORSIA carbon credit price](https://corsiacarboncredit.in/blog/corsia-carbon-credits-price-costs-and-pricing-factors/). Prices for an individual deal depend on the programme, project, vintage, authorisation status, delivery date and contract terms. More guides are on [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
 
 If you are ready to purchase, our step-by-step guide on [how to buy CORSIA eligible carbon credits](https://corsiacarboncredit.in/blog/how-to-buy-corsia-eligible-carbon-credits/) walks through the full process.
 

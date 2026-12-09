@@ -2,6 +2,7 @@
 title: "Current Price of Carbon Credits UK: Latest Rates and Market Trends"
 excerpt: "The latest dated UK carbon prices in November 2026: UK ETS allowances, Woodland Carbon Code and Peatland Code units, how UKAs differ from carbon credits, price history, worked costs and international comparisons."
 date: "2026-11-24"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["UK carbon credit price", "UK ETS allowance price", "Woodland Carbon Code price", "Peatland Code price", "carbon price per tonne UK"]
 image: "/media/current-price-of-carbon-credits-uk.jpg"
@@ -9,15 +10,15 @@ metaTitle: "Current Price of Carbon Credits UK: UKA, Woodland, Peatland"
 metaDescription: "Current price of carbon credits UK: dated UK ETS allowance prices, Woodland and Peatland Code unit prices, how they differ, costs per tonne and price drivers."
 ---
 
-**What is the current price of carbon credits in the UK?** There is **no single UK carbon price**. The latest dated figures are:
+The UK has **no single carbon price**. Carbon is priced in three separate places: the **UK Emissions Trading Scheme (UK ETS)**, the **Woodland Carbon Code** and the **Peatland Code**. The latest dated UK figures are:
 
 - **UK ETS allowances (UKAs):** about **£64.40 per tonne** on **16 November 2026**, an approximate settlement reported by the Energy Insider newsletter, down from £66.94 on 12 November.
 - **Woodland Carbon Code Pending Issuance Units (PIUs):** an average of **£28.32 per unit in 2025** (UK Carbon Price Index).
 - **Peatland Code PIUs:** an average of **£39.57 per unit in 2025** (UK Carbon Price Index).
 
-**UKAs are not carbon credits.** A UKA is a government permit to emit one tonne of CO₂e under the UK Emissions Trading Scheme. A carbon credit represents one tonne of CO₂e reduced or removed by a project. For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**UKAs are not carbon credits.** A UKA is a government permit to emit one tonne of CO₂e under the UK ETS. Woodland and Peatland Code units come from UK projects that remove or reduce CO₂e, and PIUs are promises of future units, not verified ones. For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
 
-This guide explains each price, how the UK carbon market works, recent trends, worked costs, and how UK prices compare with other markets.
+This guide explains each UK price, how the UK ETS and the two codes work, recent trends and worked costs in pounds. For prices outside the UK, our guide to [carbon credit price per ton](https://corsiacarboncredit.in/blog/carbon-credit-price-per-ton/) compares voluntary, compliance and CORSIA markets in US dollars.
 
 ## Introduction to Carbon Credit Prices in the UK
 

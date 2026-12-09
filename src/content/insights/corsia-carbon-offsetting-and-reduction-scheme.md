@@ -1,17 +1,18 @@
 ---
-title: "CORSIA Explained: A Complete Guide to Aviation Carbon Offsetting"
+title: "CORSIA Scheme Timeline: Pilot, First and Second Phases Explained"
 excerpt: "CORSIA explained from basics to rules: its full form, why ICAO created it, how it works, who implements it, the three phases, airline requirements, eligible carbon credits, benefits, limitations and what comes next."
 date: "2026-11-13"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA", "ICAO", "international aviation emissions", "CORSIA eligible emissions units", "airline compliance"]
 image: "/media/corsia-carbon-offsetting-and-reduction-scheme.png"
-metaTitle: "CORSIA Explained: A Complete Guide to Aviation Offsetting"
-metaDescription: "CORSIA explained: its full form, how ICAO's aviation offsetting scheme works, the three phases, airline requirements, eligible carbon credits and limits."
+metaTitle: "CORSIA Scheme Timeline: Pilot, First and Second Phase"
+metaDescription: "CORSIA timeline explained: the pilot phase (2021–2023), first phase (2024–2026) and second phase (2027–2035), and which States are covered in each."
 ---
 
-Air travel connects more people and more trade every year, and most of the sector's fuel is burned on flights between countries. Those flights produce carbon dioxide that is hard to cut quickly, because aircraft last for decades and cleaner fuels are still scarce. The **CORSIA Carbon Offsetting and Reduction Scheme** is the global framework that the International Civil Aviation Organization (ICAO) created to deal with this. Airlines measure and report the CO₂ from their international flights. Where the rules apply, they offset emissions growth using approved emissions units. For more on those units, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+CORSIA, the Carbon Offsetting and Reduction Scheme for International Aviation, runs from 2021 to 2035 in three stages: a **pilot phase (2021–2023)**, a **first phase (2024–2026)** and a **second phase (2027–2035)**. State participation was voluntary in the first two stages, with 126 States taking part in 2024 and 130 in 2026. From 1 January 2027, participation becomes required for most large aviation States, and 134 States are listed for 2027. Least developed countries, small island developing States and landlocked developing countries stay exempt unless they volunteer.
 
-The scheme now affects route planning, budgets and carbon-credit purchasing. From 1 January 2027, it also becomes required for most large aviation States. Airline teams, sustainability consultants and carbon market participants need to know which obligations apply, when they apply and which units actually count.
+The phase decides which routes an airline must offset on, which baseline applies and which units count. A [CORSIA carbon credit](https://corsiacarboncredit.in/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) bought for the first phase has to meet that phase's rules, not the pilot phase's. This guide sets out the dates, which States and airlines are covered when, and what changed between phases, for airline teams, consultants and carbon credit buyers and sellers. For more on the units themselves, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
 
 **In short:** CORSIA is ICAO's global scheme that requires covered airlines to monitor, report and verify CO₂ from international flights, and to offset growth above a baseline of 85% of 2019 emissions on routes between participating States, by cancelling CORSIA Eligible Emissions Units. It does not cover domestic flights and does not require airlines to offset all their emissions.
 

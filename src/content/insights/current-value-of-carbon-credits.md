@@ -1,23 +1,26 @@
 ---
-title: "What Is the Current Price of One Carbon Credit in 2026?"
+title: "Voluntary Carbon Credit Prices by Project Type in 2026"
 excerpt: "A dated November 2026 snapshot of what one carbon credit costs: voluntary averages, prices by project type, removals, CORSIA units, EU ETS allowances, India's market and how to check a quote."
 date: "2026-11-20"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["current carbon credit price", "carbon credit value 2026", "carbon credit price per tonne", "CORSIA carbon credit price", "carbon credit price in India"]
 image: "/media/current-value-of-carbon-credits.jpg"
-metaTitle: "Current Price of One Carbon Credit in 2026: Prices Explained"
-metaDescription: "What is the current price of one carbon credit? Dated 2026 prices by project type, voluntary vs compliance prices, CORSIA units, India and checking quotes."
+metaTitle: "Voluntary Carbon Credit Prices by Project Type"
+metaDescription: "Voluntary carbon credit prices by project type: renewable energy, cookstoves, REDD+, reforestation, biochar and other removals, each with date and source."
 ---
 
-**What is the current price of one carbon credit?** There is **no single market price**. One carbon credit generally represents one tonne of CO₂ equivalent (tCO₂e), but in 2026 its price ranges widely:
+In the voluntary carbon market, the biggest clue to a credit's price is the **type of project** behind it. Each credit generally represents one tonne of CO₂ equivalent (tCO₂e), but dated averages by project type look like this:
 
-- **about USD 7** for the average voluntary credit retired in Q3 2026 (Sylvera)
-- **about USD 13–19** for CORSIA-eligible units during 2026
-- **well over USD 100** for some durable carbon removals
+- **Renewable energy:** about **USD 2.67 per tCO₂e** in 2024 (Ecosystem Marketplace)
+- **Household devices, including cookstoves:** about **USD 7.30** in 2024 (Ecosystem Marketplace)
+- **Forest protection (REDD+):** **USD 3.56 to 7.75** in Q3 2026, depending on rating (Sylvera)
+- **Reforestation:** **USD 12.80 to 23.47** in Q3 2026, depending on rating (Sylvera)
+- **All removal credits:** about **USD 19.50** in 2024, with **biochar over USD 160** (Ecosystem Marketplace)
 
-The price depends on project type, quality, verification, vintage, registry, eligibility and demand. For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Across all types, the average voluntary credit retired in Q3 2026 sold for about **USD 6.92** (Sylvera). These are averages, not quotes. For a single per-tonne view that also covers compliance and CORSIA prices, see our guide to [carbon credit price per ton](https://corsiacarboncredit.in/blog/carbon-credit-price-per-ton/). For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
 
-This article is a **dated price snapshot for November 2026** (last checked 21 November 2026), with the source and type of figure stated for every number. For the drivers of value in more depth, see our guide to [the value of carbon credits](/blog/value-of-carbon-credits/).
+This article was last checked on 21 November 2026, with the source and type of figure stated for every number. For what makes one credit worth more than another, see our guide to [the value of carbon credits](/blog/value-of-carbon-credits/).
 
 ## What Is a Carbon Credit and How Is Its Value Determined?
 

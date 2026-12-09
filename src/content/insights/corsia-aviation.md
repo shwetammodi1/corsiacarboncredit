@@ -1,17 +1,18 @@
 ---
-title: "CORSIA Aviation: How the Global Aviation Industry Is Addressing Carbon Emissions"
+title: "CORSIA and Aviation's Basket of Measures: From SAF to Offsets"
 excerpt: "CORSIA from the aviation industry's side: where airline emissions come from, how the scheme works for operators, who is covered, how emissions are measured, eligible carbon credits, the phases, and how CORSIA compares with SAF, efficiency and new aircraft."
 date: "2026-11-25"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA aviation", "aviation carbon emissions", "aviation decarbonization", "CORSIA airline requirements", "international aviation emissions"]
 image: "/media/corsia-aviation.jpg"
-metaTitle: "CORSIA Aviation: How Airlines Address Aviation Emissions"
-metaDescription: "CORSIA aviation explained: where airline emissions come from, how CORSIA works for operators, eligible carbon credits, phases, and how it compares with SAF."
+metaTitle: "CORSIA and Aviation's Basket of Measures: SAF to Offsets"
+metaDescription: "Where CORSIA fits in ICAO's basket of measures for aviation emissions: new aircraft technology, better operations, sustainable aviation fuel and offsets."
 ---
 
-**What is CORSIA in aviation?** **CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is the global scheme through which ICAO Member States address CO₂ from **international flights**. Covered airlines monitor, report and verify their international emissions every year, and offset growth above a baseline of 85% of 2019 levels on routes between participating States, by cancelling **CORSIA Eligible Emissions Units**. It sits alongside cleaner fuels, more efficient aircraft and better operations, which are the measures that actually cut aviation's emissions. For more on the units involved, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**Where does CORSIA fit among the ways aviation cuts its emissions?** ICAO's basket of measures has four parts: new aircraft technology, better operations, sustainable aviation fuel (SAF) and, last, offsetting through **CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation. The first three cut CO₂ at the source. CORSIA covers the growth they have not yet removed: covered airlines offset growth above a baseline of 85% of 2019 levels on routes between participating States, by cancelling **CORSIA Eligible Emissions Units**.
 
-This guide explains **CORSIA aviation** from the industry's side: where airline emissions come from, how the scheme works for operators, who is covered, and how CORSIA fits with the other ways the sector is trying to decarbonise. It reflects ICAO rules and market data available in **November 2026**.
+Below, those options are compared from the airline's side: what each one does, how CORSIA eligible fuels also lower an offsetting requirement, and why a [CORSIA carbon credit](https://corsiacarboncredit.in/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) complements, rather than replaces, cutting fuel burn. It also covers where airline emissions come from, who is covered and the phases. It reflects ICAO rules and market data available in **November 2026**. For more on the units involved, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
 
 ## What Is CORSIA in Aviation?
 

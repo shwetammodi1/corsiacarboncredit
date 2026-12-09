@@ -1,18 +1,18 @@
 ---
-title: "How to Buy CORSIA Eligible Carbon Credits in 2026: A Complete Step-by-Step Guide"
+title: "How to Buy CORSIA Eligible Carbon Credits: Buying Channels and Steps"
 excerpt: "A practical buyer's guide to CORSIA eligible carbon credits in 2026: confirming your requirement, checking eligibility, choosing a buying channel, due diligence, contracts, registry transfer, cancellation and reporting."
 date: "2026-11-27"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["how to buy CORSIA eligible carbon credits", "buy CORSIA carbon credits", "CORSIA eligible emissions units", "CORSIA procurement", "CORSIA carbon credits 2026"]
 image: "/media/how-to-buy-corsia-eligible-carbon-credits-1600x900.jpg"
-metaTitle: "How to Buy CORSIA Eligible Carbon Credits in 2026: Guide"
-metaDescription: "How to buy CORSIA eligible carbon credits in 2026, step by step: check eligibility, pick a buying channel, run due diligence, sign contracts and cancel units."
+metaTitle: "How to Buy CORSIA Eligible Credits: Channels and Steps"
+metaDescription: "Buy CORSIA eligible credits direct from a developer, via a broker, exchange or marketplace, or forward. Steps to follow and what to put in the contract."
 ---
 
-**How do you buy CORSIA eligible carbon credits in 2026?** You confirm how many units you need, check that each unit meets ICAO's rules for the compliance period, buy from a project developer, trader or exchange, transfer the units into an account you control, then cancel them for CORSIA and report the cancellation to your State.
+**Which channel should you use to buy CORSIA eligible carbon credits?** You can buy directly from a project developer, through a trader or broker, on an exchange or trading platform, or through a forward agreement for units that are not yet issued. The steps are the same for every channel: confirm how many units you need, check each unit against ICAO's rules for the compliance period, sign a contract that protects you, transfer the units into an account you control, then cancel them for CORSIA and report the cancellation to your State.
 
-If you first need to understand what makes a unit eligible, read our guide to [what CORSIA eligible emissions units are](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/). This article focuses on the buying process itself.
+This article compares the buying channels and sets out what to put in the purchase contract, such as the eligibility warranty, delivery terms and replacement of units that lose eligibility. If you first need to understand what makes a unit eligible, read our guide to [what CORSIA eligible emissions units are](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/). If you want to [buy CORSIA carbon credits in India](https://corsiacarboncredit.in/blog/corsia-carbon-credit-india-eligibility-sourcing-guide/), or from Indian projects, our India eligibility and sourcing guide covers that side.
 
 ## Who Needs to Buy CORSIA Eligible Carbon Credits?
 

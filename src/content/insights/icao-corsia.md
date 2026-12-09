@@ -1,17 +1,18 @@
 ---
-title: "ICAO CORSIA: Understanding the Global Aviation Carbon Offsetting Framework"
+title: "ICAO's Role in CORSIA: Annex 16, the TAB and Eligible Units"
 excerpt: "How ICAO built and runs CORSIA: the organisation behind the scheme, how its Assembly, Council, CAEP and TAB make the rules, the implementation documents, how the scheme works, eligible units, phases and what ICAO does and does not do."
 date: "2026-11-25"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: ["ICAO CORSIA", "International Civil Aviation Organization CORSIA", "ICAO eligible emissions units", "CORSIA implementation", "ICAO Technical Advisory Body"]
 image: "/media/icao-corsia.jpg"
-metaTitle: "ICAO CORSIA: How ICAO Runs the Aviation Offsetting Scheme"
-metaDescription: "ICAO CORSIA explained: how ICAO's Assembly, Council and TAB make the rules, how the scheme works, eligible emissions units, phases and what airlines must do."
+metaTitle: "ICAO's Role in CORSIA: Annex 16, TAB and Eligible Units"
+metaDescription: "What ICAO does in CORSIA: the Annex 16 Volume IV rules, how the TAB and Council decide eligible emissions units, and what States must do for airlines."
 ---
 
-**What is ICAO CORSIA?** **ICAO** is the **International Civil Aviation Organization**, the UN agency for civil aviation. **CORSIA**, the **Carbon Offsetting and Reduction Scheme for International Aviation**, is the global scheme that ICAO's Member States adopted in 2016 to address growth in CO₂ from international flights. ICAO **sets the rules**: monitoring and reporting standards, the offsetting baseline, and which carbon credits count. **States apply those rules** to their airlines, and **airlines comply** by reporting verified emissions and cancelling eligible emissions units. For more on those units, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+ICAO writes CORSIA's rules, but it does not regulate airlines directly. The **International Civil Aviation Organization**, the UN agency for civil aviation, set out the scheme's Standards and Recommended Practices in **Annex 16, Volume IV** to the Chicago Convention. Its **Technical Advisory Body (TAB)** assesses carbon-crediting programmes, and the **ICAO Council** decides which ones supply eligible emissions units. Each State then turns the rules into national law and oversees the airlines attributed to it.
 
-This guide looks at CORSIA through ICAO's eyes: how the organisation makes and updates the rules, which bodies do what, and what that means for airlines and carbon market participants. It reflects ICAO documents and decisions available in **November 2026**.
+Those Council decisions shape what counts as a [CORSIA carbon credit](https://corsiacarboncredit.in/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) in each compliance period, so they matter to anyone buying or selling units. This guide explains which ICAO bodies do what, the implementation documents, the TAB cycle and the tasks left to States and airlines. It reflects ICAO documents and decisions available in **November 2026**. For more on the units, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
 
 ## What Is ICAO CORSIA?
 

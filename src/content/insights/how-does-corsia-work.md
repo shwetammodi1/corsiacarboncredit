@@ -1,18 +1,18 @@
 ---
-title: "How Do CORSIA Carbon Offsets Work for International Airlines?"
+title: "How CORSIA Offsetting Requirements Are Calculated for Airlines"
 excerpt: "How CORSIA carbon offsets work for international airlines: covered routes, the three phases, how offsetting requirements are calculated, eligible emissions units, buying and cancelling units, eligible fuels and compliance."
 date: "2026-11-28"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: ["how do CORSIA carbon offsets work", "CORSIA carbon offsets", "how CORSIA works", "CORSIA airline offsetting requirements", "CORSIA eligible emissions units"]
 image: "/media/how-corsia-carbon-offsets-work-for-airlines-1600x900.jpg"
-metaTitle: "How CORSIA Carbon Offsets Work for International Airlines"
-metaDescription: "How do CORSIA carbon offsets work for international airlines? Covered routes, phases, how offsetting is calculated, eligible units, cancellation and fuels."
+metaTitle: "How CORSIA Offsetting Requirements Are Calculated"
+metaDescription: "How an airline's CORSIA offsetting requirement is calculated: the 85% of 2019 baseline, ICAO's growth factor, MRV, fuel deductions and unit cancellation."
 ---
 
-**How do CORSIA carbon offsets work for international airlines?** Covered airlines monitor the CO₂ from their international flights, report it each year to their administering State and have it independently verified. For flights between two States that both take part in offsetting, the State calculates the airline's share of the sector's emissions growth above a baseline of **85% of 2019 emissions**. The airline meets that requirement by buying and **cancelling CORSIA eligible emissions units**, after deducting any reductions from CORSIA eligible fuels. Coverage, phases, the offset calculation, buying and cancelling units, and the role of sustainable aviation fuels are each explained for international airlines.
+An airline's CORSIA offsetting requirement starts with one number: its verified CO₂ emissions on routes between two States that both take part in offsetting. The administering State multiplies those covered emissions by ICAO's growth factor for the year, which reflects the sector's growth above a baseline of **85% of 2019 emissions**. The annual figures are added up over the compliance period, reductions from CORSIA eligible fuels are deducted, and the airline settles the total by buying and **cancelling CORSIA eligible emissions units**.
 
-For the units themselves, see our guide to [CORSIA eligible credits and carbon offset units](https://corsiacarboncredit.in/blog/corsia-eligible-carbon-credits/).
+Monitoring, reporting and verification (MRV) feeds every step, so a reporting error flows straight into the number of units owed. Each unit cancelled is a [CORSIA carbon credit](https://corsiacarboncredit.in/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) that meets ICAO's rules for the period. The sections below cover the baseline, the Sector's Growth Factor, the individual factor used from 2033, MRV and the cancellation cycle, with a simple example. For the units themselves, see our guide to [CORSIA eligible credits and carbon offset units](https://corsiacarboncredit.in/blog/corsia-eligible-carbon-credits/).
 
 ## What Is CORSIA and Why Does It Matter to International Airlines?
 

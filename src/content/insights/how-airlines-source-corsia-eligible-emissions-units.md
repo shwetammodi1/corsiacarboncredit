@@ -1,16 +1,18 @@
 ---
-title: "How Can Airlines Source High-Quality CORSIA Eligible Emissions Units?"
+title: "How Airlines Plan CORSIA Procurement: Timing, Deadlines and Contracts"
 excerpt: "How airlines can source high-quality CORSIA eligible emissions units: sourcing channels, quality checks, supplier due diligence, documents to request, a 12-step procurement process, comparing offers, risks and long-term access to supply."
 date: "2026-12-03"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["CORSIA emissions unit sourcing", "CORSIA carbon credit procurement", "CORSIA eligible carbon credit suppliers", "CORSIA carbon credit due diligence", "CORSIA eligible emissions units"]
 image: "/media/how-airlines-source-corsia-eligible-emissions-units-1600x900.jpg"
-metaTitle: "How Airlines Can Source High-Quality CORSIA Eligible Units"
-metaDescription: "How airlines source high-quality CORSIA eligible emissions units: sourcing channels, supplier due diligence, documents to request and comparing offers safely."
+metaTitle: "How Airlines Plan CORSIA Procurement: Timing and Contracts"
+metaDescription: "How airlines plan CORSIA procurement: when to buy, the cancellation deadline, tenders, spot purchases and forward contracts, and how to secure supply."
 ---
 
-**How can airlines source high-quality CORSIA eligible emissions units?** Start from ICAO's latest list of approved programmes for the compliance period you need. Then source units through programme registries, specialist suppliers, project developers or trading platforms, but treat every channel the same way: ask for **unit-level evidence**, such as serial numbers, vintage, methodology, the CORSIA label and the host-country Letter of Authorisation. Check it independently in the registry, protect the purchase with a contract, and cancel the units for CORSIA before the deadline.
+For an airline, the hardest part of CORSIA procurement is timing. Units must be bought, delivered and cancelled before the deadline, and for the First Phase (2024–2026) the cancellation report is due to the State by **31 January 2028**. Supply is also tight: in August 2026, IATA reported about 72 million units covered by compatible host-country authorisations, against estimated First Phase demand of 200–250 million units. So airlines plan early, often buying before the State notifies the final requirement, and combine spot purchases of issued units with forward and offtake agreements for future issuances.
+
+A written procurement strategy sets out when to buy, whether to run a tender or negotiate directly, and which contract terms protect delivery. Whatever the route, ask for **unit-level evidence**, such as serial numbers, vintage, methodology, the CORSIA label and the host-country Letter of Authorisation, and check it in the registry. For Indian airlines, or buyers sourcing from Indian projects, our guide on how to [buy CORSIA carbon credits in India](https://corsiacarboncredit.in/blog/corsia-carbon-credit-india-eligibility-sourcing-guide/) covers the India-specific side.
 
 ## Introduction
 

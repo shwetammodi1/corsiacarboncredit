@@ -1,17 +1,18 @@
 ---
-title: "Carbon Credit Costs of CORSIA ICAO: Pricing, Compliance Expenses and Factors Affecting Airline Costs"
+title: "CORSIA Carbon Credit Prices by Programme and Project Type"
 excerpt: "What CORSIA carbon credits cost, why ICAO sets no fixed price, how airlines estimate offsetting budgets, and the extra compliance expenses beyond the unit price."
 date: "2026-11-16"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["CORSIA carbon credit cost", "CORSIA compliance costs", "CORSIA eligible emissions units", "carbon credit prices", "ICAO"]
 image: "/media/carbon-credit-costs-of-corsia-icao.jpg"
-metaTitle: "Carbon Credit Costs of CORSIA ICAO: Prices and Compliance"
-metaDescription: "Carbon credit costs of CORSIA ICAO explained: how eligible unit prices form, how airlines estimate offsetting costs, and other airline compliance expenses."
+metaTitle: "CORSIA Credit Prices by Programme and Project Type"
+metaDescription: "How CORSIA eligible credit prices differ by crediting programme and project type, avoidance versus removal, and what buyers should compare in each quote."
 ---
 
-The **carbon credit costs of CORSIA ICAO** are what an airline pays to buy and cancel CORSIA eligible emissions units to meet its offsetting requirement. They also include the wider expenses of complying with the scheme. ICAO does **not** set a fixed price. Each unit's price is agreed in the market and depends on supply, demand, vintage, eligibility and timing. An airline's total cost is the number of units it must cancel multiplied by the price it pays, plus monitoring, verification and administration costs. For background on the units themselves, see our guides on [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+**Why does one CORSIA eligible unit cost more than another?** A large part of the answer is where the unit comes from: the carbon-crediting programme that issued it and the type of project behind it. ICAO does **not** set a fixed price. The ICAO Council decides which programmes, within their approved scope, can supply eligible units, and each unit's price is then agreed in the market. Units differ in programme, methodology, project type, vintage and authorisation status, so they do not all trade at one price. For background on the units themselves, see our guides on [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
 
-This guide separates three ideas that are often confused: the **price of one unit**, the **total cost of buying units**, and the **wider cost of compliance**. It covers what drives each, how to estimate them and what may affect them in future. Time-sensitive figures reflect information available in November 2026.
+This page looks at how prices differ by programme and by project type, including projects that reduce emissions and projects that remove CO₂. Market-wide figures give a reference point: Fastmarkets assessed first-phase spot units at **USD 13.00 per tCO₂e on 18 November 2026**. That figure is not broken down by programme or project type, so buyers still need to compare quotes for specific units. For the full list of price drivers, see our guide to the [CORSIA carbon credit price](https://corsiacarboncredit.in/blog/corsia-carbon-credits-price-costs-and-pricing-factors/). Time-sensitive figures reflect information available in November 2026.
 
 ## What Are Carbon Credit Costs Under ICAO CORSIA?
 
