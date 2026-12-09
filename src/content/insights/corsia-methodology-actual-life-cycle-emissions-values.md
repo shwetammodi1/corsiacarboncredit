@@ -2,7 +2,7 @@
 title: "CORSIA Methodology for Calculating Actual Life Cycle Emissions Values"
 excerpt: "How CORSIA measures the full life cycle emissions of sustainable aviation fuel, how actual values are calculated and verified, and how they differ from ICAO default values."
 date: "2026-11-13"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Airline Compliance"
 tags: ["CORSIA", "sustainable aviation fuel", "life cycle assessment", "CORSIA eligible fuels", "carbon intensity"]
 image: "/media/corsia-actual-life-cycle-emissions-values.png"
@@ -10,7 +10,7 @@ metaTitle: "CORSIA Actual Life Cycle Emissions Values: SAF Methodology"
 metaDescription: "How the CORSIA methodology calculates actual life cycle emissions values for SAF: stages, ILUC, credits, actual vs default values and how they are verified."
 ---
 
-The **CORSIA Methodology for Calculating Actual Life Cycle Emissions Values** is the ICAO document that explains how a fuel producer can work out the real, measured greenhouse gas intensity of a sustainable aviation fuel (SAF). The calculation covers every stage of the fuel's life, from feedstock to combustion in an aircraft engine, instead of using ICAO's standard default figure. For more guides on CORSIA and aviation emissions, explore [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+The **CORSIA Methodology for Calculating Actual Life Cycle Emissions Values** is the ICAO document that explains how a fuel producer can work out the real, measured greenhouse gas intensity of a sustainable aviation fuel (SAF). The calculation covers every stage of the fuel's life, from feedstock to combustion in an aircraft engine, instead of using ICAO's standard default figure.
 
 The result is expressed in grams of CO₂ equivalent per megajoule of fuel (gCO₂e/MJ). It decides whether a fuel qualifies as a CORSIA eligible fuel and how much it can reduce an airline's offsetting requirement.
 
@@ -129,18 +129,22 @@ Accurate calculations affect both eligibility and value:
 
 For most airlines, SAF reduces the offsetting requirement but does not remove it. Any remaining requirement is met with [CORSIA-eligible emissions units](/knowledge-base/corsia-eligible-units-checklist/). Our explainer on [CORSIA compliance for airlines](/knowledge-base/corsia-explained-for-airlines/) shows how fuel claims and unit cancellations fit together. The [compliance calendar in our knowledge base](/knowledge-base/corsia-compliance-calendar/) shows where each task falls in the year.
 
-## Frequently Asked Questions
+## Quick checklist
 
-::: accordion What are actual life cycle emissions values under CORSIA?
-They are life cycle greenhouse gas intensities, in gCO₂e/MJ, calculated from a fuel producer's own supply chain data using ICAO's methodology, instead of ICAO's published default values.
-:::
+Before an actual value goes to the certification body, a producer should be able to tick each item:
+
+- [ ] Feedstock category (main product, by-product, residue or waste) and conversion pathway confirmed, with proof of origin
+- [ ] Measured primary data collected for every stage, including energy, hydrogen and process inputs
+- [ ] Transport distances, modes and loads recorded for both feedstock and finished fuel
+- [ ] Every emission factor documented with its source
+- [ ] Emissions shared between co-products by energy content (LHV)
+- [ ] Applicable ILUC or DLUC value added, and any approved MSW credits subtracted, to reach LSf
+- [ ] LSf at least 10% below the 89 gCO₂e/MJ jet fuel baseline, with the technical report ready for audit
+
+## Frequently Asked Questions
 
 ::: accordion How does CORSIA calculate life cycle emissions for Sustainable Aviation Fuel?
 It adds a core LCA value covering seven stages from feedstock production to combustion, plus an induced land use change (ILUC) value. For municipal solid waste fuels, approved landfill or recycling credits are then subtracted. The result, LSf, is compared with the 89 gCO₂e/MJ jet fuel baseline.
-:::
-
-::: accordion What is the difference between actual and default life cycle emissions values?
-Default values are standard figures that ICAO publishes for each pathway. Actual values are calculated from the producer's own data and can be used when they show lower core emissions or when no default exists. ILUC always comes from ICAO's values, or is zero where the rules allow.
 :::
 
 ::: accordion Which emissions are included in the CORSIA life cycle assessment?
@@ -154,12 +158,6 @@ The feedstock's classification decides whether production-stage emissions and IL
 ::: accordion How do actual life cycle emissions values affect CORSIA SAF eligibility?
 A fuel must show at least 10% lower life cycle emissions than the fossil baseline and meet the other CORSIA sustainability criteria. A lower verified LSf also increases the emissions reduction an airline can claim.
 :::
-
-## Key Takeaways
-
-The CORSIA Methodology for Calculating Actual Life Cycle Emissions Values lets SAF producers prove the real carbon performance of their supply chains instead of relying on conservative defaults. The method is precise: seven life cycle stages, energy-based allocation, ICAO-set land use change values and strict rules on credits. Every figure has to be supported by traceable, audited data.
-
-For airlines, that evidence turns fuel purchases into recognised CORSIA reductions. For producers, it rewards cleaner operations. To learn more about how fuel claims and emissions units work together, explore the CORSIA compliance and carbon credit resources at [CORSIA Carbon Credit](/).
 
 ### Sources
 

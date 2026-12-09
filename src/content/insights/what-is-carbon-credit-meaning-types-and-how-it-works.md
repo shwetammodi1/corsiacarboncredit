@@ -2,7 +2,7 @@
 title: "What Is Carbon Credit? Meaning, Types and How It Works"
 excerpt: "What is a carbon credit? Learn the meaning, how credits are created, verified and retired, key project types, and how to judge quality, including for CORSIA."
 date: "2026-10-20"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/dc7e5d3e94232273789283a611a95a78a55ab34d-1536x1024.png?w=1200&auto=format"
@@ -18,7 +18,14 @@ A [carbon credit](https://corsiacarboncredit.in/blog/carbon-credit-near-me-how-t
 
 The exact meaning of a carbon credit depends on the programme or regulation that issues it. Each framework sets its own rules on eligible activities, accounting methods and issuance conditions. A credit is also different from a general environmental claim or a company’s own estimate of savings, because it is issued only after the framework’s checks are met.
 
-#### Cutting emissions versus compensating for them
+### Key takeaways
+
+- A carbon credit commonly represents one tonne of CO₂e reduced, avoided or removed, and it is issued only after the framework’s checks are met.
+- Each credit goes through a baseline, additionality tests, monitoring, verification and issuance into a registry, and it is retired when used so it cannot be claimed again.
+- Credits either avoid or reduce emissions, as with methane capture or efficient cookstoves, or remove CO₂, as with afforestation, biochar or direct air capture.
+- Credits do not erase the buyer’s own emissions, and a credit accepted in one programme is not automatically eligible for CORSIA.
+
+### Cutting emissions versus compensating for them
 
 Reducing emissions at the source means a business or household emits less in the first place, for example by switching to efficient equipment or cleaner energy. Using a carbon credit means funding a reduction or removal somewhere else to compensate for emissions that still occur.
 
@@ -131,21 +138,14 @@ CORSIA Carbon Credit is an independent marketplace and advisory desk run by DSTe
 
 For aviation use, a unit must come from an ICAO-approved programme, fall within the permitted vintage window and carry host-country authorisation with a corresponding adjustment. The CORSIA eligible units checklist walks through these tests. Marketplace listings are indicative and subject to confirmation of availability, eligibility and registry status. Not every credit listed is CORSIA-eligible, and a purchase alone does not guarantee compliance or carbon neutrality.
 
-If you are comparing options, you can browse the carbon credit marketplace or get in touch to talk through your requirements.
+### What this means for you
 
-#### Frequently Asked Questions
+If you are thinking of buying credits, cut your direct emissions wherever feasible first and use credits only for what remains, described accurately in any claim. Before paying, check the programme, methodology, verification and registry records, vintage and, for aviation use, host-country authorisation. Our [carbon credit marketplace](/marketplace/) lists credits you can compare, though each listing still needs its eligibility and registry status confirmed.
+
+### Frequently Asked Questions
 
 **1. What is a carbon credit in simple words?**
 A carbon credit is a tradable unit that represents one tonne of CO₂e reduced, avoided or removed under a specific crediting framework. It is issued only after the relevant rules and checks are met.
 
-**2. How does a carbon credit work?**
-A project cuts or removes emissions, and independent bodies verify the result. A registry then issues credits, which buyers can purchase. When used, the credit is retired so it cannot be claimed again.
-
-**3. How much CO₂ does one carbon credit represent?**
+**2. How much CO₂ does one carbon credit represent?**
 One credit commonly represents one metric tonne of CO₂e. Some programmes and units are defined differently, so check the rules of the scheme that issued it.
-
-**4. What is the difference between a carbon credit and a carbon offset?**
-The terms overlap. “Carbon credit” usually refers to the issued unit, while “carbon offset” usually describes using that credit to compensate for emissions. Usage varies by context.
-
-**5. Are all carbon credits eligible for CORSIA?**
-No. CORSIA units must come from an ICAO-approved programme, fall within eligible vintages and meet host-country authorisation and corresponding adjustment conditions. Most voluntary credits do not meet all of these.

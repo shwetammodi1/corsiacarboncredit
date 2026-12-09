@@ -2,6 +2,7 @@
 title: "How Do You Calculate Carbon Credits from Solar? Guide"
 excerpt: "How solar carbon credits are calculated: MWh generated × grid emission factor, India's official CEA factors, worked 1,000 MWh and 1 MW examples, rooftop solar, programme eligibility rules and CORSIA."
 date: "2026-11-23"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["solar carbon credit calculation", "carbon credits from solar energy", "grid emission factor", "renewable energy carbon credits", "solar plant carbon credits"]
 image: "/media/how-do-you-calculate-carbon-credits-from-solar.jpg"
@@ -9,7 +10,7 @@ metaTitle: "How Do You Calculate Carbon Credits from Solar? Full Guide"
 metaDescription: "How do you calculate carbon credits from solar? Learn the MWh × grid emission factor formula, India's CEA factors, 1 MW examples and eligibility rules."
 ---
 
-**How do you calculate carbon credits from solar?** Multiply the solar electricity delivered (in MWh) by the applicable **grid emission factor** (in tCO₂e/MWh). That gives the emissions avoided by displacing grid power. Then subtract any project emissions and methodology deductions. If the project is eligible, registered and independently verified, the programme may issue roughly **one credit per tonne of CO₂e**. For how credits are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**How do you calculate carbon credits from solar?** Multiply the solar electricity delivered (in MWh) by the applicable **grid emission factor** (in tCO₂e/MWh). That gives the emissions avoided by displacing grid power. Then subtract any project emissions and methodology deductions. If the project is eligible, registered and independently verified, the programme may issue roughly **one credit per tonne of CO₂e**.
 
 This guide walks through the calculation step by step, gives India's official grid emission factors, shows worked examples for 1,000 MWh and a 1 MW plant, and explains why **many solar projects no longer qualify** for credits.
 
@@ -214,13 +215,13 @@ The credits are transferred or retired through the registry. Transaction costs a
 
 ## Are Solar Carbon Credits Eligible Under CORSIA?
 
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is ICAO's global market-based measure for international aviation. Airlines with offsetting requirements must cancel **CORSIA eligible emissions units**.
+Under **CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation), airlines meet their offsetting requirements by cancelling **CORSIA eligible emissions units**.
 
 - **ICAO** decides which programmes are eligible for each compliance period, and under which conditions.
 - An ordinary solar carbon credit is **not automatically** a CORSIA eligible unit.
 - The credit must come from an **eligible programme and methodology**, have an **eligible vintage**, and meet **unit-level requirements**. For the first phase (2024–2026), these include host-country authorisation with a corresponding adjustment.
 
-In India, the government's list of activities for international transfers under **Article 6.2** of the Paris Agreement covers renewable energy **with storage** (the stored component only) and **solar thermal power**, not ordinary standalone solar PV. **Not every solar project credit qualifies under CORSIA.** Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains the checks.
+In India, the government's list of activities for international transfers under **Article 6.2** of the Paris Agreement covers renewable energy **with storage** (the stored component only) and **solar thermal power**, not ordinary standalone solar PV. **Not every solar project credit qualifies under CORSIA**, as our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) shows check by check.
 
 ## Common Mistakes in Solar Carbon Credit Calculations
 
@@ -233,22 +234,21 @@ In India, the government's list of activities for international transfers under 
 - **Treating estimated reductions as issued credits**
 - **Assuming every solar installation qualifies**
 
+## Quick checklist
+
+- [ ] Check that your programme still accepts solar in your country, and choose an approved methodology.
+- [ ] Measure net electricity exported to the grid with calibrated meters, and keep the units straight (1 MWh = 1,000 kWh).
+- [ ] Use the current grid emission factor for the right country, grid region, period and methodology.
+- [ ] Multiply MWh by that factor, then subtract project emissions, leakage and any other deductions.
+- [ ] Demonstrate additionality and your rights to the reductions and electricity attributes, so the same MWh is not also claimed through a REC.
+- [ ] Complete validation, registration, monitoring and independent verification before you count any credits.
+
+When the credits are issued in the programme's registry, you can [put your solar credits in front of buyers](https://carboncredit.dstechnoverse.com/sell).
+
 ## Frequently Asked Questions
-
-::: accordion How many carbon credits does 1 MW of solar generate?
-There is no fixed number. As an illustration, a 1 MW plant at a 19% capacity factor generates about 1,664 MWh a year, which at 0.70 tCO₂e/MWh is about 1,165 tCO₂e before deductions. Actual credits depend on eligibility and verification.
-:::
-
-::: accordion How do you calculate carbon credits from solar electricity?
-Multiply net solar electricity delivered (MWh) by the applicable grid emission factor (tCO₂e/MWh), then subtract project emissions and methodology deductions. Verified tonnes can then be issued as credits.
-:::
 
 ::: accordion What is the grid emission factor in solar carbon credit calculations?
 It is the CO₂ emitted per MWh of grid electricity that solar displaces. In India, CEA's Version 22.0 database gives a FY 2025-26 combined margin of 0.705 tCO₂/MWh (50:50 weighting) and a weighted average of 0.675.
-:::
-
-::: accordion Can rooftop solar generate carbon credits?
-Sometimes, but usually only when many systems are bundled into a programme of activities by a developer. Single systems are too small to cover certification costs, and eligibility rules apply.
 :::
 
 ::: accordion How much money can a solar carbon credit generate?
@@ -258,18 +258,6 @@ Prices are not fixed. Renewable energy credits averaged about USD 2.67 per tonne
 ::: accordion Do solar projects automatically qualify for carbon credits?
 No. They must meet a programme's eligibility and additionality rules, which now restrict many grid-connected solar projects, and be registered, monitored and verified.
 :::
-
-::: accordion Are solar energy carbon credits eligible under CORSIA?
-Not automatically. They must come from an ICAO-approved programme and meet unit-level conditions such as vintage and host-country authorisation. India's Article 6.2 list does not include standalone solar PV.
-:::
-
-## Conclusion
-
-So, how do you calculate carbon credits from solar? Multiply the **eligible solar electricity generated** by the **applicable baseline grid emission factor**, then apply **methodology-specific adjustments** such as project emissions.
-
-But calculation is only the start. **Formal carbon credit issuance requires project eligibility, monitoring, independent verification and registry approval**, and programme rules for solar have become much stricter.
-
-To learn more about carbon credits, CORSIA and carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

@@ -2,6 +2,7 @@
 title: "How Do You Measure Carbon Credits? A Complete Guide to Carbon Emission Measurement and Calculation"
 excerpt: "How carbon credits are measured: CO₂e, baselines, project emissions, leakage, removals, MRV and verification, with worked examples showing how reductions become credits."
 date: "2026-11-17"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["carbon credit measurement", "CO2e", "baseline emissions", "MRV", "carbon removal measurement"]
 image: "/media/how-to-measure-carbon-credits.webp"
@@ -9,7 +10,7 @@ metaTitle: "How Do You Measure Carbon Credits? Full Calculation Guide"
 metaDescription: "How do you measure carbon credits? Learn CO₂e, baseline and project emissions, leakage, removals and MRV, with worked examples of carbon credit calculation."
 ---
 
-**How do you measure carbon credits?** You compare what a project actually emits with a **baseline**, meaning what would have been emitted without the project. Then you subtract **leakage** and any deductions the methodology requires, and express the result in **tonnes of CO₂ equivalent (tCO₂e)**. Removal projects instead measure how much CO₂ they take out of the air and store. After independent verification, a programme issues credits, with **one carbon credit generally equal to 1 tCO₂e**. For more on how credits are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**How do you measure carbon credits?** You compare what a project actually emits with a **baseline**, meaning what would have been emitted without the project. Then you subtract **leakage** and any deductions the methodology requires, and express the result in **tonnes of CO₂ equivalent (tCO₂e)**. Removal projects instead measure how much CO₂ they take out of the air and store. After independent verification, a programme issues credits, with **one carbon credit generally equal to 1 tCO₂e**.
 
 This guide explains each step in simple terms, with worked examples, and shows how measurement quality affects whether a credit can be trusted.
 
@@ -177,7 +178,7 @@ Poor practice in any of these areas leads to **overestimated reductions**. That 
 
 ## How Does Carbon Credit Measurement Relate to CORSIA?
 
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is ICAO's global market-based measure for international flights. Airlines meet their offsetting requirements by cancelling **CORSIA eligible emissions units**.
+Under **CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation), airlines on international flights meet their offsetting requirements by cancelling **CORSIA eligible emissions units**.
 
 Reliable measurement is part of ICAO's criteria. Units must be quantified, monitored, reported and verified, based on realistic baselines, additional, permanent and adjusted for leakage. CORSIA eligibility, however, adds further conditions:
 
@@ -187,19 +188,19 @@ Reliable measurement is part of ICAO's criteria. Units must be quantified, monit
 
 **Accurate measurement or certification alone does not make a credit CORSIA eligible.** Our guide to [CORSIA eligible carbon credits](https://corsiacarboncredit.in/blog/corsia-eligible-carbon-credits/) explains how to check eligibility. CORSIA also measures emissions on the fuel side. Our article on the [CORSIA methodology for actual life cycle emissions values](/blog/corsia-methodology-actual-life-cycle-emissions-values/) shows how sustainable aviation fuel emissions are calculated.
 
+## Quick checklist
+
+Each monitoring period, a project team should confirm:
+
+- [ ] The approved methodology, its project boundary and the GWP values it specifies are identified
+- [ ] The baseline rests on historical data or a reference scenario, with every assumption documented
+- [ ] Activity data, such as meter readings, fuel records, survey plots and lab samples, is time-stamped and quality checked
+- [ ] Project emissions, leakage and required adjustments are subtracted from baseline emissions and expressed in tCO₂e
+- [ ] For removals, stored carbon is re-measured over time, with buffer and uncertainty deductions applied
+- [ ] The monitoring report sets out the methods, parameters and supporting evidence
+- [ ] An accredited VVB has verified the results before the programme reviews them for issuance
+
 ## Frequently Asked Questions
-
-::: accordion How do you measure carbon credits?
-By comparing a project's actual emissions with its baseline. You subtract project emissions, leakage and required adjustments, and express the result in tCO₂e. For removals, you measure the CO₂ taken up and stored. Results are verified before credits are issued.
-:::
-
-::: accordion How many tonnes of CO₂ does one carbon credit represent?
-Generally one metric tonne of CO₂ equivalent (tCO₂e), under the issuing programme's rules.
-:::
-
-::: accordion What is the formula for calculating carbon credits?
-A simplified version is: net emission reductions = baseline emissions − project emissions − leakage − applicable adjustments. Each methodology has its own detailed equations.
-:::
 
 ::: accordion What is the difference between carbon reduction and carbon removal?
 A reduction prevents emissions that would otherwise happen, such as methane captured at a landfill. A removal takes CO₂ out of the atmosphere and stores it, for example in trees, soil, biochar or underground.
@@ -212,24 +213,6 @@ Credits equal the difference between the baseline and the project's actual emiss
 ::: accordion How are carbon credits verified?
 An accredited independent verification body reviews the monitoring report, checks the data and calculations against the methodology, and often visits the site. The programme then reviews the verification report before issuing credits.
 :::
-
-::: accordion Are all measured carbon reductions eligible for CORSIA?
-No. Only units from ICAO-approved programmes that meet the scope, vintage, authorisation and labelling conditions for the relevant compliance period are eligible.
-:::
-
-## Key Takeaways
-
-So, how do you measure carbon credits? You quantify emissions in CO₂e using activity data and emission factors, set a realistic baseline, and subtract project emissions, leakage and required adjustments. Removals are measured over time with conservative accounting.
-
-The results are only as good as:
-
-- accurate data
-- the right methodology
-- transparent monitoring
-- independent verification
-- a reliable programme and registry
-
-To learn more about carbon credits and CORSIA requirements, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

@@ -28,7 +28,7 @@ The focus here is the arithmetic: the formula, the inputs it needs and worked nu
 
 ## What a Carbon Credit Represents
 
-A **carbon credit** is a certificate issued by a carbon-crediting programme. It represents a quantified, verified reduction or removal of greenhouse gases.
+What you are counting is the **carbon credit**, a certificate from a carbon-crediting programme that represents a quantified, verified reduction or removal of greenhouse gases.
 
 - **One credit generally equals one metric tonne of CO₂e**, subject to the issuing programme's rules and verification.
 - **Reduction credits** come from preventing emissions, such as replacing coal power with wind or capturing landfill methane.

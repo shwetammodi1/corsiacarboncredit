@@ -2,6 +2,7 @@
 title: "Carbon Credit Use Cases: How Businesses, Industries and Airlines Use Carbon Credits in Practice"
 excerpt: "Practical carbon credit use cases by sector: residual emissions, supply chains, manufacturing, energy, logistics, forestry, tech and airlines under CORSIA, with worked examples and a responsible-use checklist."
 date: "2026-11-18"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["how are carbon credits used", "carbon credit use cases", "carbon credits for businesses", "carbon credits in aviation", "carbon credit retirement"]
 image: "/media/carbon-credit-use-cases-by-industry.jpg"
@@ -15,7 +16,7 @@ metaDescription: "How are carbon credits used in practice? Real use cases across
 - to support voluntary climate goals
 - to meet legal obligations in compliance schemes, such as airlines under **CORSIA**
 
-Each credit generally represents one tonne of CO₂ equivalent reduced or removed by a project elsewhere. The most credible uses come **after** direct emission cuts, not instead of them. For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Each credit generally represents one tonne of CO₂ equivalent reduced or removed by a project elsewhere. The most credible uses come **after** direct emission cuts, not instead of them.
 
 This guide focuses on **real-world use cases by sector**, with worked examples. For a broader introduction, see our beginner's guide to [what a carbon credit is](/blog/what-is-carbon-credit-meaning-types-and-how-it-works/).
 
@@ -75,7 +76,7 @@ These must be reported **separately**. Mixing them up overstates progress.
 
 ### 1. Aviation
 
-International airlines with obligations under **CORSIA** must acquire and cancel **eligible emissions units** to cover emissions growth on routes between participating States. Credits sit alongside sustainable aviation fuel, newer aircraft and operational efficiency.
+International airlines with obligations under **CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation) must acquire and cancel **eligible emissions units** to cover emissions growth on routes between participating States. Credits sit alongside sustainable aviation fuel, newer aircraft and operational efficiency.
 
 ### 2. Manufacturing
 
@@ -149,7 +150,7 @@ Not every credit is available on every platform or eligible for every scheme. Cr
 
 ## How Are Carbon Credits Used Under CORSIA in the Aviation Industry?
 
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is ICAO's global market-based measure for international aviation's CO₂.
+CORSIA covers CO₂ from international flights:
 
 - **Monitoring and reporting** apply to operators emitting more than 10,000 tonnes of CO₂ a year from international flights with aeroplanes above 5,700 kg.
 - **Offsetting** applies only to flights between participating States, with growth measured against a baseline of 85% of 2019 emissions from 2024.
@@ -208,43 +209,23 @@ Credit quality, transparency and appropriate use are what make carbon credits a 
 
 Organisations using credits for **CORSIA** must also check ICAO's latest eligibility conditions for the relevant compliance period. Our article on [carbon market policy in India](https://corsiacarboncredit.in/blog/carbon-market-policy-in-india/) explains how India's domestic scheme uses its own certificates, which follow separate rules.
 
-## Frequently Asked Questions
+## Bottom line
 
-::: accordion How are carbon credits used?
-Organisations retire verified carbon credits to compensate for residual emissions, support voluntary climate goals or meet compliance obligations, such as airlines under CORSIA. Each credit generally represents one tonne of CO₂e.
-:::
+Companies buying for their own climate goals should measure, cut what they can and retire verified credits only for residual emissions, reporting reductions and offsets separately. Airlines with CORSIA obligations need units that meet ICAO's conditions for the compliance period, because ordinary voluntary credits do not qualify automatically. Forestry and agriculture projects usually sit on the other side, generating credits for others to retire.
+
+## Frequently Asked Questions
 
 ::: accordion What are carbon credits mainly used for?
 Mainly for voluntary corporate offsetting of residual emissions, and for compliance in regulated schemes. Their purchase also channels finance to reduction and removal projects.
-:::
-
-::: accordion How do businesses use carbon credits?
-They measure emissions, reduce what they can, buy verified credits for some residual emissions, retire them in a registry, and report reductions and offsets separately.
-:::
-
-::: accordion How are carbon credits used for carbon offsetting?
-A buyer retires credits equal to the tonnes it wants to compensate for. Retirement permanently removes the credits, and the buyer keeps the retirement record as evidence.
 :::
 
 ::: accordion Which industries use carbon credits?
 Aviation, manufacturing, energy, transport and logistics, technology and services all use credits. Agriculture and forestry often generate them.
 :::
 
-::: accordion How do airlines use carbon credits under CORSIA?
-Airlines with offsetting requirements buy CORSIA eligible emissions units that meet ICAO's conditions. They cancel them in the registry for CORSIA and report the cancellation to their State.
-:::
-
 ::: accordion What happens when a carbon credit is retired?
 It is permanently removed from circulation in the registry, with the beneficiary and purpose recorded. It can never be sold or used again.
 :::
-
-## Key Takeaways
-
-So, how are carbon credits used? Businesses retire them for residual emissions and climate goals. Industries from manufacturing to logistics use them alongside decarbonisation, and forestry and agriculture generate them. Compliance schemes accept only units that meet their rules, and airlines cancel eligible units under CORSIA.
-
-Credits support climate action only when they represent credible, verified reductions or removals and are used transparently. Direct emissions reduction should always come first.
-
-To learn more about carbon credits and aviation compliance, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

@@ -2,6 +2,7 @@
 title: "Carbon Credit Price History: Historical Trends and Market Evolution"
 excerpt: "How carbon credit prices have changed since Kyoto: CDM credits, EU ETS phases, voluntary market averages from 2008 to 2026, CORSIA assessments and India's PAT and CCTS, each with sourced, dated figures."
 date: "2026-11-23"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["carbon credit price history", "historical carbon credit prices", "carbon credit price trends", "EU ETS price history", "CORSIA carbon credit price history"]
 image: "/media/carbon-credit-price-history.jpg"
@@ -16,9 +17,16 @@ metaDescription: "Carbon credit price history from Kyoto to 2026: CDM credits, E
 - **EU allowances** went from near zero in 2007 to **over €100 in February 2023**.
 - **CORSIA units** have only been priced since 2024.
 
-Prices rose and fell with **supply, demand, regulation and buyer confidence**. For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Prices rose and fell with **supply, demand, regulation and buyer confidence**.
 
 *All prices in this article are nominal, not adjusted for inflation, unless stated.*
+
+## At a glance
+
+- **Voluntary credits:** USD 6.34 per tonne on average in 2024 (Ecosystem Marketplace) and USD 6.92 per tonne in Q3 2026 (Sylvera).
+- **CORSIA Phase 1 units:** USD 13.00 per tCO₂e on 18 November 2026 (Fastmarkets), after a record low of USD 9.45 on 1 July 2026 (S&P Global Platts).
+- **EU allowances:** about €74 on average in 2025 (ESMA).
+- **India's Carbon Credit Certificates:** no official price history as of November 2026.
 
 ## Understanding the History of Carbon Credit Pricing
 
@@ -74,7 +82,7 @@ Trading volumes were small, and reliable public price series are limited. **We h
 ### 2016–2020: Reform and low voluntary prices
 
 - The EU agreed the **Market Stability Reserve (MSR)** in 2015, which began operating in 2019. Reforms between 2015 and 2018 helped restore confidence, and **allowance prices began recovering in 2018**.
-- **CORSIA** was adopted by ICAO in 2016, but its pilot phase only began in 2021.
+- **CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation) was adopted by ICAO in 2016, but its pilot phase only began in 2021.
 - **Voluntary prices stayed low**, at **USD 3.07 in 2019** and **USD 2.51 in 2020**, as abundant older renewable energy credits dominated supply.
 
 ### 2021–2023: The net-zero boom and integrity concerns
@@ -134,7 +142,7 @@ Today's voluntary credits are **not directly comparable** with Kyoto-era CERs. T
 
 ### CORSIA Carbon Credit Price History
 
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is **ICAO's** global market-based measure for international aviation. It has three implementation periods:
+**CORSIA** is run by **ICAO** for international flights and has three implementation periods:
 
 - **Pilot phase (2021–2023)**
 - **First phase (2024–2026)**
@@ -329,34 +337,18 @@ Historical performance does **not** guarantee future returns. Our guide to [carb
 - **Assuming past increases will continue**
 - **Treating historical prices as guaranteed future values**
 
+## What this means for buyers and sellers
+
+Past prices are useful context, not a quote for today. Voluntary credits, compliance allowances, Kyoto-era CERs and CORSIA units each have their own price history, so compare only like with like and rely on dated, sourced, current figures. Past trends do not guarantee future prices or returns.
+
 ## Frequently Asked Questions About Carbon Credit Price History
-
-::: accordion What is the historical price of carbon credits?
-It depends on the market. Voluntary credits averaged about USD 7.3 in 2008 and USD 6.34 in 2024 (Ecosystem Marketplace). Kyoto-era CERs fell below €1 in 2012, and EU allowances exceeded €100 in 2023.
-:::
-
-::: accordion How have carbon credit prices changed over the years?
-Voluntary prices fell from a 2008 peak to lows around 2014–2020, rose to a USD 7.37 record in 2022 and eased to the mid-USD 6 range. Compliance and CORSIA prices followed their own paths.
-:::
-
-::: accordion What was the carbon credit price in 2020?
-The average voluntary credit price was USD 2.51 per tonne in 2020, according to Ecosystem Marketplace.
-:::
 
 ::: accordion What was the average carbon credit price in 2025?
 We have not found a verified full-year 2025 Ecosystem Marketplace average. Sylvera's average for voluntary credits retired in Q1–Q3 2025 was USD 5.40 per tonne. EU allowances averaged about €74 in 2025 (ESMA).
 :::
 
-::: accordion Why did carbon credit prices fluctuate historically?
-Because of changes in supply, demand, regulation and confidence: Kyoto-era oversupply, the financial crisis, net-zero pledges, integrity concerns and CORSIA demand all moved prices.
-:::
-
 ::: accordion How can I find historical carbon credit price charts?
 Use Ecosystem Marketplace reports for voluntary averages, the European Environment Agency and ESMA for EU allowances, World Bank reports for compliance prices, and price reporting agencies for CORSIA assessments.
-:::
-
-::: accordion What is the difference between voluntary and compliance carbon price history?
-Voluntary prices track project-based credits bought by choice, mostly in USD. Compliance prices, such as EU allowances, track government permits under a cap, in euros. They are different instruments.
 :::
 
 ::: accordion How has the CORSIA carbon credit market developed?
@@ -366,20 +358,6 @@ CORSIA was adopted in 2016, with a pilot from 2021 and its first phase from 2024
 ::: accordion What is the historical carbon credit price in India?
 India's Carbon Credit Certificates have no price history yet, because trading had not started by November 2026. Earlier instruments, such as CDM credits, ESCerts and RECs, are different products.
 :::
-
-::: accordion Can historical carbon credit prices predict future prices?
-No. They show how prices responded to past events, but policy, supply and demand can change. Use history to understand risks, not to predict returns.
-:::
-
-## Conclusion
-
-Carbon credit prices have moved through clear phases: the **Kyoto-era boom and collapse**, **low voluntary prices** through the 2010s, a **net-zero boom in 2021–2022**, an **integrity correction**, and today's **two-tier market** with separate CORSIA demand.
-
-Prices changed because **supply, demand, regulation, project quality and buyer confidence** changed. Voluntary credits, compliance allowances, Kyoto-era CERs and CORSIA units all have **separate price histories** that should not be mixed.
-
-Historical data is valuable, but only when it is **dated, sourced and compared like with like**. Buyers and sellers should rely on credible, current market information.
-
-To learn more about CORSIA carbon credits and international carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

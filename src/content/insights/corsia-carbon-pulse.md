@@ -25,9 +25,16 @@ What each indicator tends to signal (analysis, not a forecast):
 
 None of these is an official ICAO index or certification. Track each one separately, with its source and date, and keep confirmed rules apart from market commentary and analysis.
 
+### At a glance
+
+- **International aviation, 2023:** about 545 MtCO₂, roughly 1.5% of global greenhouse gas emissions (IEA data compiled by Climate Action Tracker).
+- **Global aviation CO₂, 2025:** 960 million tonnes, 2.7% above 2019 (IBA analysis, reported by Aviation International News on 19 May 2026).
+- **Flights departing Europe, 2025:** 195 million tonnes, 2% above 2019 (Transport & Environment, 8 May 2026).
+- **First-phase offsetting requirement:** 213 MtCO₂ in IATA's central scenario (June 2026), an industry scenario, not an ICAO figure.
+
 ### Why Market Signals Matter for CORSIA Buyers
 
-CORSIA, the [Carbon Offsetting and Reduction Scheme](https://corsiacarboncredit.in/blog/how-to-offset-carbon-emissions-methods-and-best-practices/) for International Aviation, is a global measure developed by the International Civil Aviation Organization (ICAO). It requires operators to monitor and report CO₂ from international flights, and, where offsetting applies, to cancel eligible emissions units or use eligible fuels. CORSIA is a compliance framework, not a carbon trading exchange. Units are bought and sold between private parties through brokers, suppliers, and trading venues.
+The International Civil Aviation Organization (ICAO) developed CORSIA (the [Carbon Offsetting and Reduction Scheme](https://corsiacarboncredit.in/blog/how-to-offset-carbon-emissions-methods-and-best-practices/) for International Aviation). It requires operators to monitor and report CO₂ from international flights, and, where offsetting applies, to cancel eligible emissions units or use eligible fuels. CORSIA is a compliance framework, not a carbon trading exchange. Units are bought and sold between private parties through brokers, suppliers, and trading venues.
 
 CORSIA market signals link four areas: aviation emissions trends, climate policy decisions, airline compliance planning, and carbon credit developments. A change in one, such as a new ICAO eligibility decision, can affect the others.
 
@@ -51,7 +58,7 @@ Airlines respond through sustainability commitments, efficiency improvements, su
 - **Programme and vintage restrictions:** ICAO documents specify eligible vintages (2021–2026 for the first phase) and project conditions.
 - **Host-country authorisation:** Letters of authorization are needed for units to be eligible, which can slow supply.
 - **Carbon credit quality:** Buyers weigh integrity and methodology alongside eligibility.
-- **Procurement strategy and price conditions:** Timing, volume, and delivery terms affect transactions. Prices should only be cited with a source and date, such as the Fastmarkets assessment above, and are not a universal market rate.
+- **Procurement strategy and price conditions:** Timing, volume, and delivery terms affect transactions. Prices should only be cited with a source and date, and no single figure is a universal market rate.
 
 General voluntary credit supply cannot automatically be treated as CORSIA-eligible. ICAO states that only units from approved programmes, issued and labelled as eligible, can be used. For readers exploring how [CORSIA Carbon Credits](https://corsiacarboncredit.in/) fit into aviation’s carbon market, the practical rule is to verify each unit against ICAO’s current “CORSIA Eligible Emissions Units” document and the registry record.
 
@@ -87,19 +94,20 @@ None of these points is a price or demand forecast, and readers should rely on d
 - **Airline tenders and buying activity:** follow airlines’ own public notices and our [CORSIA carbon credits news](/blog/corsia-carbon-credits-news/) roundup. Review monthly.
 - **Your own deadlines:** confirm reporting and cancellation dates with your State’s CORSIA authority and ICAO. Review at least once a quarter, and more often as a cancellation deadline nears.
 
+### What this means for buyers and sellers
+
+Market signals tell a buyer where to look, but none of them replaces checking each unit against ICAO's current "CORSIA Eligible Emissions Units" document and its registry record. For sellers, new LoAs, labelled units and ICAO decisions decide which units airlines can actually cancel. Once a dated quote and your registry checks line up, compare the units currently on offer in our [marketplace](/marketplace/).
+
 #### Frequently Asked Questions
 
-**1. What are CORSIA market signals?**
-They are an informational way of tracking developments in the CORSIA ecosystem: aviation emissions, ICAO decisions, airline compliance, and eligible emissions unit supply. They are not an official ICAO programme or certification.
-
-**2. How does CORSIA influence the aviation carbon market?**
+**1. How does CORSIA influence the aviation carbon market?**
 CORSIA sets compliance obligations for international aviation, which creates demand for eligible emissions units. It is not an exchange and does not set prices. Units are traded between market participants.
 
-**3. What factors affect demand for CORSIA-eligible carbon credits?**
+**2. What factors affect demand for CORSIA-eligible carbon credits?**
 Airline offsetting requirements, emissions growth, covered routes, the compliance period, SAF use, and procurement timing. IATA’s June 2026 central scenario estimated a first-phase requirement of 213 MtCO₂, but that is an industry scenario, not an ICAO figure.
 
-**4. How do airlines monitor their CORSIA compliance requirements?**
+**3. How do airlines monitor their CORSIA compliance requirements?**
 They use an approved emissions monitoring plan, monitor fuel use, prepare annual emissions reports, obtain independent verification, and submit verified reports to their State. Where offsetting applies, they also track eligible unit procurement and cancellation.
 
-**5. What developments could influence the future of CORSIA carbon credits?**
+**4. What developments could influence the future of CORSIA carbon credits?**
 Possible influences include ICAO eligibility decisions, host-country authorisations, regulatory proposals such as the European Commission’s, SAF availability, and traffic growth. These are areas to watch rather than confirmed outcomes.

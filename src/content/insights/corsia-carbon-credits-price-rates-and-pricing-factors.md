@@ -20,9 +20,15 @@ The price of the credits is only part of what CORSIA costs an airline. A simple 
 
 The sections below explain each input: why unit prices differ, how to build the estimate, where to check prices and what to confirm before buying.
 
+### At a glance
+
+- **Fastmarkets Phase 1 spot assessment:** USD 11.60 per tCO2e, as of 15 July 2026.
+- **Fastmarkets reported record low:** USD 9.50 per tCO2e on 24 June 2026, after a peak of USD 23.20 in October 2025.
+- **Reported auction (Carbon Pulse):** eligible units from a Cambodian cookstove project cleared above USD 12 per tonne, as reported on 29 July 2026.
+
 ### What Is the Price of CORSIA Carbon Credits?
 
-CORSIA, the Carbon Offsetting and Reduction Scheme for International Aviation, was developed by the International Civil Aviation Organization (ICAO). Airlines use it to offset emissions above an agreed baseline by cancelling “CORSIA Eligible Emissions Units” (EEUs). The first compliance phase covers 2024–2026, and ICAO’s programme documentation defines which units qualify.
+CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation) was developed by the International Civil Aviation Organization (ICAO). Airlines use it to offset emissions above an agreed baseline by cancelling “CORSIA Eligible Emissions Units” (EEUs). The first compliance phase covers 2024–2026, and ICAO’s programme documentation defines which units qualify.
 
 There is no single standard price, because “CORSIA-eligible” describes a compliance status, not one uniform product. Units differ by programme, project type, vintage, and the supply available at a given time. Price sources also differ in nature:
 
@@ -88,6 +94,10 @@ Buyers should verify eligibility unit by unit. A programme name or a supplier’
 
 A low price alone does not show that a credit is suitable for CORSIA compliance. A cheap unit that is later found ineligible can cost more than a higher-priced eligible one.
 
+### What this means for buyers and sellers
+
+An airline's real cost is its offsetting requirement multiplied by the unit price, plus registry, Letter of Authorization and brokerage fees, so itemised quotes matter more than a headline price. For buyers and sellers alike, the dated figures above are snapshots, and a low price says nothing about whether a unit suits CORSIA until it is checked against ICAO's documentation and the registry record. Airlines ready to price a specific volume can [ask us for itemised quotes](/contact/).
+
 ### Frequently Asked Questions
 
 **1. What is the current price of CORSIA carbon credits?**
@@ -96,11 +106,6 @@ There is no single current price. Fastmarkets assessed Phase 1 spot units at USD
 **2. Why do CORSIA carbon credit prices vary?**
 Prices vary with eligibility status, programme, project type, vintage, supply and demand, policy news, and delivery terms. Sources also differ: an assessment, a futures price, and a completed trade are not the same thing.
 
-**3. Are CORSIA carbon credits more expensive than voluntary carbon credits?**
-Not necessarily. Eligible units can trade at a premium or a discount depending on the credit type and market conditions. Fastmarkets has reported cases where CCP-tagged cookstove credits traded above CORSIA Phase 1 units.
-
-**4. How do airlines calculate the cost of CORSIA carbon credits?**
+**3. How do airlines calculate the cost of CORSIA carbon credits?**
 They multiply the number of eligible units required by the price per unit, then add costs such as brokerage, due diligence, registry fees, and delivery or retirement arrangements.
 
-**5. Where can buyers check CORSIA carbon credit prices?**
-Buyers can use carbon market research (for example, Fastmarkets assessments), exchange data such as ICE, broker and supplier quotations, and registry and ICAO documentation. Public prices may not represent completed transactions, so direct quotations and due diligence are important.

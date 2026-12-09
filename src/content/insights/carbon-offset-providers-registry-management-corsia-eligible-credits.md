@@ -2,6 +2,7 @@
 title: "Carbon Offset Providers and Registry Management for CORSIA-Eligible Credits: Everything Buyers Need to Know"
 excerpt: "How carbon offset providers, crediting programmes and registries differ, how CORSIA eligible credits are issued, transferred and cancelled, and how buyers check them."
 date: "2026-11-16"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["carbon offset providers", "carbon credit registry", "CORSIA eligible credits", "carbon credit traceability", "CORSIA compliance"]
 image: "/media/carbon-offset-providers-registry-management-corsia-cover.jpg"
@@ -15,7 +16,7 @@ metaDescription: "How carbon offset providers and registry management work for C
 - **Registries** record each credit's serial number, owner and status, from issuance to cancellation.
 - **CORSIA eligible credits** are the units that meet ICAO's rules for a compliance period.
 
-A provider can source units, but only ICAO's rules and the unit's own registry record show whether it counts for CORSIA. For broader background, see our guides on [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+A provider can source units, but only ICAO's rules and the unit's own registry record show whether it counts for CORSIA.
 
 This guide explains who does what, how a unit moves through a registry, how to verify eligibility and how to choose a provider carefully.
 
@@ -228,15 +229,19 @@ Several trends are shaping this area:
 
 The details will depend on future ICAO decisions and how markets develop, and they cannot be predicted precisely. Our article on the [CORSIA carbon credit market](/blog/corsia-carbon-credit-market/) covers the wider supply and demand picture.
 
+## Quick checklist
+
+- [ ] Get your State's confirmation of the offsetting requirement for the compliance period.
+- [ ] Check the programme, methodology and vintage against the latest ICAO *CORSIA Eligible Emissions Units* document.
+- [ ] Obtain the Letter of Authorization and confirm corresponding-adjustment arrangements where required.
+- [ ] Look up the serial numbers in the registry and confirm the CORSIA eligible label and that the units are still active.
+- [ ] Sign a contract that covers delivery failure, replacement and any change in eligibility.
+- [ ] Cancel the units for CORSIA, with the correct operator and compliance period recorded.
+- [ ] Keep registry extracts, contracts and cancellation confirmations for your Emissions Unit Cancellation Report.
+
+Want a second opinion on a provider's offer before you pay? [Send it to our team](/contact/).
+
 ## Frequently Asked Questions
-
-::: accordion What are carbon offset providers?
-They are organisations that help buyers source, check and acquire carbon credits, and coordinate the related transactions and documentation. Their services vary, and most do not issue credits or run registries.
-:::
-
-::: accordion What is carbon credit registry management?
-It means operating and using the official record of carbon credits: issuance, serial numbers, account holdings, transfers, labels and final retirement or cancellation.
-:::
 
 ::: accordion How are CORSIA-eligible credits tracked?
 Each unit has a serial number in its programme's registry, along with its vintage, project and CORSIA eligible label. When used, it is cancelled for CORSIA with the operator and compliance period recorded.
@@ -246,14 +251,6 @@ Each unit has a serial number in its programme's registry, along with its vintag
 A provider can only supply units that already meet ICAO's conditions. Eligibility depends on the programme, scope, vintage, authorisation and label, not on the provider.
 :::
 
-::: accordion How can buyers verify CORSIA eligibility?
-Check the latest ICAO document, then confirm the programme, methodology, vintage, authorisation and CORSIA label for the specific serial numbers in the registry. Also confirm the units are still active.
-:::
-
-::: accordion What is the role of a registry in carbon credit transactions?
-The registry is the official record. It issues units with serial numbers, records which account holds them, moves them between accounts when they are sold, and marks them as retired or cancelled when they are used.
-:::
-
 ::: accordion What is the difference between carbon credit cancellation and retirement?
 Both permanently remove a unit so it cannot be used again. Retirement is the general term, usually for a voluntary claim. Cancellation for CORSIA records CORSIA as the purpose, along with the aeroplane operator and compliance period.
 :::
@@ -261,24 +258,6 @@ Both permanently remove a unit so it cannot be used again. Retirement is the gen
 ::: accordion Why is registry transparency important for CORSIA compliance?
 Transparent registry records let airlines, States and auditors confirm that reported units are genuine, eligible and cancelled only once, for the correct operator and compliance period.
 :::
-
-## Key Takeaways
-
-Carbon offset providers, registry management and CORSIA eligible credits work together, but they are not the same thing. Providers help with sourcing and transactions. Programmes set the rules. Registries record each unit from issuance to cancellation.
-
-Good practice depends on:
-
-- reliable sourcing
-- current ICAO eligibility checks
-- unit-level documentation
-- transparent registry records
-- secure transfers
-- correct cancellation for CORSIA
-- complete compliance records
-
-Effective registry management and careful due diligence let buyers manage eligible emissions units transparently and with confidence.
-
-To learn more about eligible units and airline compliance, explore the CORSIA resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

@@ -10,11 +10,17 @@ metaTitle: "What Is an ACCU Worth? Value by Project Method"
 metaDescription: "Why one ACCU can be worth more than another: generic versus method-specific units, co-benefits, vintage, buyer needs and what sellers can do to add value."
 ---
 
-Not every **Australian Carbon Credit Unit (ACCU)** is worth the same. Each ACCU represents **one tonne of CO₂ equivalent (tCO₂e)**, but its value also depends on the **project method** behind it, such as human-induced regeneration, savanna fire management or landfill gas. The widely quoted market price is for a **generic ACCU**. A parcel from a particular method, with **co-benefits** a buyer wants, can be valued differently. Vintage, eligibility for the buyer's purpose, perceived quality and buyer requirements also play a part. For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Not every **Australian Carbon Credit Unit (ACCU)** is worth the same. Each ACCU represents **one tonne of CO₂ equivalent (tCO₂e)**, but its value also depends on the **project method** behind it, such as human-induced regeneration, savanna fire management or landfill gas. The widely quoted market price is for a **generic ACCU**. A parcel from a particular method, with **co-benefits** a buyer wants, can be valued differently. Vintage, eligibility for the buyer's purpose, perceived quality and buyer requirements also play a part.
 
 For a seller, this means value is not set by the market price alone. The method chosen, the project's integrity and its co-benefits can all affect what a buyer will pay, while concerns about a method can lower demand for its ACCUs. Fees, contract terms and taxes then decide how much the seller keeps. For dated spot prices and the full price history, see our [carbon credit price Australia](https://corsiacarboncredit.in/blog/carbon-credit-price-australia-chart/) chart.
 
 The sections below cover the current market price, worked values for 1 to 1,000 ACCUs, how value differs by method and instrument, and what a seller actually receives.
+
+## At a glance
+
+- **Generic ACCU spot price:** A$37.95 per ACCU at the close of 20 November 2026 (CORE Markets).
+- **All-time high:** A$57.50 per ACCU in late January 2022 (Clean Energy Regulator).
+- **Large-scale Generation Certificates:** A$7.25 at the 20 November 2026 close (CORE Markets), per megawatt-hour, so not a carbon credit price.
 
 ## Why ACCUs Have Value in the First Place
 
@@ -227,22 +233,14 @@ Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credi
 
 Prices could rise or fall. **No price increase or investment return is guaranteed.**
 
+## What this means for buyers and sellers
+
+A parcel's price starts from the generic spot close, A$37.95 on 20 November 2026, but its method, vintage, co-benefits and fit with the buyer's purpose can lift or lower it, and fees, contract terms and taxes decide what the seller keeps. Buyers should not price ACCUs against voluntary credits, CORSIA units, EU allowances or LGCs, because each is a separate instrument. If you hold ACCUs and want offers on them, [post your parcel here](https://carboncredit.dstechnoverse.com/sell).
+
 ## Frequently Asked Questions
-
-::: accordion How much is one carbon credit worth in Australia?
-One generic ACCU closed at A$37.95 on 20 November 2026, according to CORE Markets. That is a spot price; actual deals vary by project type and contract.
-:::
-
-::: accordion What is the current ACCU price in Australia?
-The latest verifiable generic ACCU spot close was A$37.95 on 20 November 2026 (CORE Markets), down 0.30% from A$38.05 the previous day.
-:::
 
 ::: accordion How much is 1 tonne of carbon credit worth?
 In Australia, one ACCU represents one tonne of CO₂-e, so a tonne was worth about A$37.95 at the 20 November 2026 close. International voluntary credits averaged about US$6.92 in Q3 2026.
-:::
-
-::: accordion Why do Australian carbon credit prices change?
-Because of supply from new issuance, Safeguard compliance demand, policy announcements, method reviews, integrity concerns and market confidence.
 :::
 
 ::: accordion Are ACCUs worth more than voluntary carbon credits?
@@ -253,29 +251,9 @@ At current prices, generic ACCUs trade well above the average international volu
 The market does, through trades between buyers and sellers. The Clean Energy Regulator issues ACCUs and publishes data but does not set the spot price.
 :::
 
-::: accordion Can individuals sell carbon credits in Australia?
-Yes, if they own ACCUs from a registered project or bought them in the market. Creating new ACCUs requires an eligible project registered with the Clean Energy Regulator.
-:::
-
-::: accordion How much are 1,000 ACCUs worth?
-At the 20 November 2026 close of A$37.95, about A$37,950 before fees and taxes. The amount a seller receives depends on contract terms and costs.
-:::
-
-::: accordion Where can I check Australian carbon credit prices?
-Check the Clean Energy Regulator's Quarterly Carbon Market Reports, broker price pages such as CORE Markets, and analyst commentary from firms such as RepuTex.
-:::
-
 ::: accordion Can international buyers purchase Australian carbon credits?
 They may be able to, through brokers and an account in Australia's national registry, subject to the Clean Energy Regulator's requirements. ACCUs are not automatically eligible for schemes such as CORSIA.
 :::
-
-## Conclusion
-
-So, how much is a carbon credit worth in Australia? On **20 November 2026**, one generic ACCU closed at **A$37.95**, so 1,000 ACCUs were worth about **A$37,950** before costs. That price has been fairly stable in 2026, well below the **A$57.50** record of January 2022.
-
-The **market price**, a seller's **estimated value** and the **amount actually received** are different numbers. Fees, contract terms, project type and taxes all matter. ACCUs are also a distinct instrument, so their price should not be confused with voluntary credits, CORSIA units, EU allowances or LGCs.
-
-To learn more about CORSIA carbon credits and international carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

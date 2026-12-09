@@ -2,6 +2,7 @@
 title: "How Are Carbon Credits Created? A Step-by-Step Guide"
 excerpt: "How carbon credits are created, from choosing a project and methodology to baselines, additionality, validation, monitoring, verification and registry issuance, plus who does what and how CORSIA units differ."
 date: "2026-11-21"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["how are carbon credits created", "carbon credit creation process", "carbon credit issuance", "carbon credit verification", "carbon offset projects"]
 image: "/media/how-are-carbon-credits-created.jpg"
@@ -9,7 +10,7 @@ metaTitle: "How Are Carbon Credits Created? Step-by-Step Process Guide"
 metaDescription: "How are carbon credits created? Follow every step, from project design, baselines and additionality to validation, verification and registry issuance."
 ---
 
-**How are carbon credits created?** A project that reduces or removes greenhouse gases follows an **approved methodology** to measure its results against a baseline. It is **validated and registered** with a carbon-crediting programme, **monitors** its performance, and has its results **independently verified**. The programme then **issues** credits into a registry, generally one credit for each verified tonne of CO₂ equivalent. For how credits are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**How are carbon credits created?** A project that reduces or removes greenhouse gases follows an **approved methodology** to measure its results against a baseline. It is **validated and registered** with a carbon-crediting programme, **monitors** its performance, and has its results **independently verified**. The programme then **issues** credits into a registry, generally one credit for each verified tonne of CO₂ equivalent.
 
 This guide walks through each stage, explains who is responsible for what, and shows how CORSIA-eligible units have extra requirements on top of the general process.
 
@@ -20,7 +21,7 @@ A **carbon credit** is a tradable certificate issued by a carbon-crediting progr
 - **Reduction credits** come from preventing emissions, such as capturing landfill methane.
 - **Removal credits** come from taking CO₂ out of the air and storing it, such as growing forests or producing biochar.
 
-Credits are used by companies for voluntary climate targets, by airlines under CORSIA, and in some regulated schemes. Our guide to [how carbon credits are used](/blog/how-are-carbon-credits-used-applications-and-benefits/) looks at these applications in more detail. They channel finance to projects that would not otherwise happen. That only works if each credit represents a real, additional, measured tonne, which is why the creation process is so detailed.
+Credits are used by companies for voluntary climate targets, by airlines under CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation), and in some regulated schemes. Our guide to [how carbon credits are used](/blog/how-are-carbon-credits-used-applications-and-benefits/) looks at these applications in more detail. They channel finance to projects that would not otherwise happen. That only works if each credit represents a real, additional, measured tonne, which is why the creation process is so detailed.
 
 ## How Are Carbon Credits Created?
 
@@ -128,7 +129,7 @@ The programme reviews the verification report. When all requirements are met, in
 - **Sale:** the commercial deal between buyer and seller, which usually results in a transfer.
 - **Retirement or cancellation:** the credit is permanently used to make a claim or meet an obligation, and can never be resold.
 
-Credits are bought by companies, airlines, governments and intermediaries. Our guide on [how to get paid for carbon credits](/blog/how-do-you-get-paid-for-carbon-credits/) explains the sales side.
+Credits are bought by companies, airlines, governments and intermediaries. Our guide on [how to get paid for carbon credits](/blog/how-do-you-get-paid-for-carbon-credits/) explains the sales side, and our guide to the [carbon credit price per ton](/blog/carbon-credit-price-per-ton/) shows what credits sell for once they are created.
 
 ## How Are Carbon Credits Calculated?
 
@@ -201,7 +202,7 @@ Participants need clear **ownership rights**, **land documentation**, ongoing **
 
 ## How Are CORSIA Carbon Credits Created?
 
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is ICAO's global market-based measure for international aviation. Airlines with offsetting requirements must cancel **CORSIA eligible emissions units**.
+Under **CORSIA**, an airline that has an offsetting requirement meets it by cancelling **CORSIA eligible emissions units**.
 
 ICAO does not create credits itself. Instead:
 
@@ -209,7 +210,7 @@ ICAO does not create credits itself. Instead:
 - Projects are still created under those programmes' **methodologies**, following the same general process as above.
 - Units must also meet **unit-level conditions** for the relevant compliance period. For the **first phase (2024–2026)**, that generally means activities that started on or after 1 January 2016 and vintages from 2021 to 2026. First-phase units also need **host-country authorisation** with a **corresponding adjustment**, and must be identified as CORSIA eligible in the programme's registry.
 
-**Ordinary voluntary carbon credits are not automatically eligible for CORSIA**, even when they come from an approved programme. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains these checks.
+**Ordinary voluntary carbon credits are not automatically eligible for CORSIA**, even when they come from an approved programme, so each unit has to pass the checks for [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/).
 
 ## Common Challenges in Carbon Credit Creation
 
@@ -222,43 +223,31 @@ ICAO does not create credits itself. Instead:
 - **Leakage and double counting:** emissions shifted elsewhere, or the same tonne claimed twice.
 - **Regulatory and methodology changes:** programmes revise methodologies, and countries change rules on authorisation and exports.
 
+## Quick checklist
+
+A developer heading for first issuance should have:
+
+- [ ] An eligible reduction or removal project with a clear owner, a defined location and the carbon rights
+- [ ] A programme and methodology that match the activity, location and available data
+- [ ] A conservative baseline and evidence of additionality
+- [ ] A complete Project Design Document, including the monitoring plan and safeguards
+- [ ] Validation by an accredited VVB, followed by registration with the programme
+- [ ] A monitoring report for each period, verified by a VVB
+- [ ] For CORSIA use: host-country authorisation and the CORSIA eligible label in the registry
+
 ## Frequently Asked Questions
-
-::: accordion How are carbon credits generated?
-A project reduces or removes emissions under an approved methodology, is validated and registered, monitors its results and has them independently verified. The programme then issues credits into a registry.
-:::
-
-::: accordion How much CO₂ reduction is required to create one carbon credit?
-Generally one metric tonne of CO₂ equivalent (tCO₂e), reduced or removed and verified under the programme's rules. Deductions such as buffer contributions may apply before issuance.
-:::
 
 ::: accordion Can farmers generate carbon credits?
 Yes, through eligible practices such as soil carbon, agroforestry or rice methane reduction, usually by joining an aggregated project. Eligibility and income are not guaranteed.
-:::
-
-::: accordion Who verifies carbon credits?
-Accredited independent validation and verification bodies verify results against the methodology. The carbon-crediting programme then reviews the verification and issues the credits.
-:::
-
-::: accordion How long does it take to generate carbon credits?
-There is no fixed timeline. It depends on project development, validation, registration, monitoring periods, verification and issuance reviews. Nature-based projects often take longer.
 :::
 
 ::: accordion Can renewable energy projects generate carbon credits?
 Yes, where an applicable methodology covers them and they pass additionality tests. Many programmes now restrict credits for grid-connected renewables in countries where they are already commercially viable.
 :::
 
-::: accordion Are all generated carbon credits eligible under CORSIA?
-No. Only units from ICAO-approved programmes that meet the compliance period's conditions, including vintage and, for the first phase, host-country authorisation, are CORSIA eligible.
+::: accordion Who verifies carbon credits?
+Accredited independent validation and verification bodies verify results against the methodology. The carbon-crediting programme then reviews the verification and issues the credits.
 :::
-
-## Conclusion
-
-So, how are carbon credits created? Through a structured process: an eligible project uses an **approved methodology**, sets a conservative baseline, proves additionality, is **validated and registered**, **monitors** its results and has them **independently verified**. Only then does the programme **issue** credits into a **registry**, ready to be transferred, sold and retired.
-
-Each step exists so that a credit represents a real tonne of CO₂e. CORSIA units must meet further eligibility conditions on top of this process.
-
-Our guide to the [carbon credit price per ton](/blog/carbon-credit-price-per-ton/) shows what credits sell for once they are created. To learn more about CORSIA carbon credits and carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

@@ -2,7 +2,7 @@
 title: "Singapore Carbon Credit Eligibility Criteria: A Complete Guide"
 excerpt: "How Singapore decides which international carbon credits can offset its carbon tax: the ICC Framework, the seven eligibility principles, host-country authorisation, how projects are assessed and the 5% limit."
 date: "2026-11-20"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["Singapore eligibility criteria carbon credits", "International Carbon Credit Framework", "Singapore carbon tax", "Article 6", "Implementation Agreements"]
 image: "/media/singapore-eligibility-criteria-carbon-credits.jpg"
@@ -20,11 +20,9 @@ metaDescription: "Which international carbon credits can Singapore companies use
 - no net harm
 - no leakage
 
-Its reductions must also have occurred **between 1 January 2021 and 31 December 2030**, and the host country must have **authorised it for a corresponding adjustment**. In practice, eligible credits come from countries that have signed an **Implementation Agreement** with Singapore, and from programmes and methodologies on the relevant **Eligibility List**. For international aviation's separate scheme, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Its reductions must also have occurred **between 1 January 2021 and 31 December 2030**, and the host country must have **authorised it for a corresponding adjustment**. In practice, eligible credits come from countries that have signed an **Implementation Agreement** with Singapore, and from programmes and methodologies on the relevant **Eligibility List**.
 
 This guide explains how the framework works, what each principle means, how Singapore assesses projects, how to check a credit, and how Singapore's rules differ from CORSIA. It is based on official Singapore government sources, **last checked on 20 November 2026**. It is general information, not legal advice. This website is not affiliated with or endorsed by the Government of Singapore or ICAO.
-
-## Introduction to Singapore's Carbon Credit Eligibility Framework
 
 Singapore taxes greenhouse gas emissions from large facilities. According to the National Environment Agency (NEA), the **carbon tax** applies to facilities with annual direct emissions of **at least 25,000 tCO₂e**. Rates are:
 
@@ -36,6 +34,17 @@ Singapore taxes greenhouse gas emissions from large facilities. According to the
 Singapore also wants to **support climate finance** in other countries and build a **high-integrity international carbon market**. The ICC Framework connects these goals. Taxable companies can use a limited share of carefully screened international credits instead of paying tax on those tonnes. Every credit must deliver real, additional reductions and must not be double-counted against another country's climate target.
 
 That is why Singapore sets **strict eligibility criteria**. A credit that is cheap but weak, or that is also counted by the host country, would undermine both the tax and Singapore's climate commitments.
+
+## At a glance
+
+| Rule | Body | What it requires |
+|---|---|---|
+| Carbon tax | NEA administers it; MSE sets policy | Facilities with annual direct emissions of at least 25,000 tCO₂e pay tax, at S$45 per tonne for 2026 and 2027 |
+| ICC offset limit under the Carbon Pricing Act | NEA | From 1 January 2024, eligible ICCs can offset up to 5% of a facility's taxable emissions each year |
+| Seven eligibility principles | MSE (published October 2023) | Every ICC must meet all seven, with reductions between 1 January 2021 and 31 December 2030 |
+| Implementation Agreements and Eligibility Lists | Singapore and each host country | The project must be in a partner country and use a programme and methodology on that country's list |
+| Article 6.2 authorisation | Host-country government | Authorisation and a corresponding adjustment, plus a 5% share of proceeds and cancellation of 2% of authorised credits at issuance |
+| 2025 quota rollover | MSE (announced 11 May 2026) | Unused 2025 quota may roll into 2026 once, adjusted by a credit conversion factor of 25/45 |
 
 ## What Is Singapore's International Carbon Credit (ICC) Framework?
 
@@ -324,15 +333,13 @@ In every case, **check current eligibility before making commercial commitments*
 
 None of these future developments is guaranteed.
 
+## What to do next
+
+- **Taxable facilities:** before signing any contract, check the specific project and credits against the host country's Implementation Agreement and current Eligibility List, not just the name of a standard, and plan purchases within the 5% limit and the 2026 rollover rules.
+- **Project developers:** work in partner countries with agreements in force, use listed methodologies, apply through official calls for projects and plan for authorisation and corresponding adjustments from the start.
+- **Suppliers and intermediaries:** confirm each credit's authorisation status, 2021–2030 vintage and registry record before offering it as "Singapore-eligible", and recheck the official lists before every commercial commitment, because lists and agreements change.
+
 ## Frequently Asked Questions
-
-::: accordion What are Singapore's carbon credit eligibility criteria?
-International credits must meet all seven principles: not double-counted, additional, real, quantified and verified, permanent, no net harm and no leakage. The reductions must have occurred between 2021 and 2030, and the host country must authorise them for corresponding adjustment.
-:::
-
-::: accordion What are the seven principles of Singapore's ICC Framework?
-Not double-counted, additional, real, quantified and verified, permanent, no net harm, and no leakage. Eligible ICCs must fulfil all seven.
-:::
 
 ::: accordion What is the 5% carbon credit offset limit in Singapore?
 Since 1 January 2024, carbon tax-liable facilities can use eligible ICCs to offset up to 5% of their taxable emissions each year. It is a cap on use, not permission to use any credit, and a one-year rollover of unused 2025 quota into 2026 was allowed.
@@ -345,22 +352,6 @@ So the same reduction is not counted twice. The host country authorises the tran
 ::: accordion Are all Verra and Gold Standard credits eligible in Singapore?
 No. NEA has MOUs with both programmes, but a credit also needs a host country with an Implementation Agreement, a methodology on that country's Eligibility List, host-country authorisation and a 2021–2030 vintage.
 :::
-
-::: accordion How can businesses verify whether a carbon credit meets Singapore's eligibility criteria?
-Check the host country's Implementation Agreement and Eligibility List on carbonmarkets-cooperation.gov.sg. Then confirm the methodology, project authorisation, vintage, corresponding adjustment, verification reports and registry serial numbers.
-:::
-
-::: accordion What is the difference between Singapore and CORSIA carbon credit eligibility?
-Singapore-eligible ICCs offset part of Singapore's carbon tax under bilateral agreements. CORSIA-eligible units meet airline obligations under ICAO's rules. Eligibility under one does not mean eligibility under the other.
-:::
-
-## Conclusion
-
-Singapore's approach to international carbon credits is built on high integrity. Credits must meet all seven eligibility principles, fall within the 2021–2030 window, and come from a partner country with a signed Implementation Agreement. They must also use a methodology on that country's Eligibility List and carry host-country authorisation with a corresponding adjustment. Even then, they can cover only up to 5% of a facility's taxable emissions.
-
-For buyers and developers, the lesson is to check the specific project and credits against current official lists, not just the name of a standard.
-
-For more on CORSIA carbon credits and international carbon market developments, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

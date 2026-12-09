@@ -2,7 +2,7 @@
 title: "What Is the Difference Between CORSIA Eligible Credits and Regular Carbon Credits?"
 excerpt: "The difference between CORSIA eligible credits and regular carbon credits: purpose, ICAO approval, unit conditions, vintage, host-country authorisation, corresponding adjustments, price factors and how to check eligibility."
 date: "2026-11-28"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["difference between CORSIA eligible credits and regular carbon credits", "CORSIA eligible credits", "regular carbon credits", "voluntary carbon credits", "CORSIA credit requirements"]
 image: "/media/corsia-eligible-credits-vs-regular-carbon-credits-1600x900.jpg"
@@ -16,9 +16,8 @@ For how airlines use these units in practice, see our guide on [how CORSIA carbo
 
 ## What Are CORSIA Eligible Credits?
 
-**CORSIA eligible credits are carbon credits that ICAO's rules allow airlines to cancel to meet their offsetting requirements under CORSIA.** ICAO's official term is **CORSIA Eligible Emissions Units**.
+**CORSIA eligible credits are carbon credits that ICAO's rules allow airlines to cancel to meet their offsetting requirements under CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation).** ICAO's official term is **CORSIA Eligible Emissions Units**.
 
-- **What CORSIA stands for:** the Carbon Offsetting and Reduction Scheme for International Aviation.
 - **Why ICAO set it up:** to address growth in CO₂ emissions from international flights, which fall outside countries' national targets. ICAO adopted the scheme in 2016.
 - **How the credits are used:** airlines with offsetting requirements on routes between participating States cancel eligible units, each generally representing one tonne of CO₂ equivalent.
 - **Why ICAO decides eligibility:** a compliance scheme needs consistent rules. The ICAO Council approves programmes and sets the conditions their units must meet.
@@ -128,7 +127,7 @@ The differences in detail:
 - **Double-counting risks** have not been addressed.
 - **The unit lacks the CORSIA label** for the period in the registry.
 
-**Programme approval does not make every credit eligible.** A Verra or Gold Standard credit can be certified and still fail one of these conditions.
+A Verra or Gold Standard credit can be certified and still fail one of these conditions.
 
 ### Example (hypothetical)
 
@@ -238,7 +237,7 @@ Our guide to the [CORSIA price trend](https://corsiacarboncredit.in/blog/corsia-
 
 - The **Second Phase starts on 1 January 2027**, with more participating States and new approvals for 2027–2029.
 - In October 2026, ICAO joined an IATA-backed alliance aiming to help make **225–250 million eligible units** available by spring 2027.
-- IATA estimated First Phase demand at **200–250 million units**, against about **72 million** covered by compatible authorisations as of August 2026.
+- Demand is well ahead of supply: IATA put First Phase demand at **200–250 million units**, while compatible authorisations covered only about **72 million** as of August 2026.
 
 **Possible developments:**
 
@@ -250,64 +249,23 @@ Our guide to the [CORSIA price trend](https://corsiacarboncredit.in/blog/corsia-
 
 How these trends affect prices cannot be predicted with certainty.
 
-## Conclusion
+## Bottom line
 
-The difference between CORSIA eligible credits and regular carbon credits comes down to **purpose and conditions**. CORSIA eligible credits meet ICAO's specific requirements for use under the aviation scheme, including programme approval, scope, vintage, host-country authorisation and labelling for a compliance period. Regular carbon credits serve voluntary and other purposes, and can be high quality, but they do not automatically qualify for CORSIA.
-
-Before buying, verify the programme, the unit, its vintage, scope and compliance period, and the registry record. For more guides on CORSIA carbon credits and eligible emissions units, explore the resources at [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+For CORSIA compliance, only units labelled for the right compliance period will do, so airlines should verify the programme, vintage, scope and registry record of every unit before paying. Businesses making voluntary claims can use regular credits that meet their quality standards, and CORSIA eligible units are an option for them but not a requirement. If you need labelled units for the current period, [see what our marketplace lists](/marketplace/).
 
 ## Frequently Asked Questions
 
-::: accordion What is the difference between CORSIA eligible credits and regular carbon credits?
-CORSIA eligible credits meet ICAO's specific conditions for a compliance period, so airlines can cancel them for CORSIA. Regular carbon credits meet their programme's rules and are mainly used for voluntary claims, but do not automatically qualify for CORSIA.
-:::
-
 ::: accordion Are all voluntary carbon credits eligible under CORSIA?
 No. A voluntary credit qualifies only if its programme is approved for the period and the unit meets every condition, including scope, vintage, authorisation and the CORSIA label.
-:::
-
-::: accordion What makes a carbon credit CORSIA eligible?
-It must come from an ICAO-approved programme, fall within the approved scope, have an eligible vintage, meet authorisation and corresponding adjustment requirements where they apply, and carry a CORSIA label for the period.
-:::
-
-::: accordion Who approves CORSIA eligible emissions units?
-The ICAO Council approves programmes, based on recommendations from the Technical Advisory Body. Programmes then label the individual units that meet the conditions.
 :::
 
 ::: accordion Can a Gold Standard or Verra credit automatically qualify for CORSIA?
 No. Both programmes are approved for the First Phase, but each credit must also meet the scope, methodology, vintage, authorisation and labelling conditions.
 :::
 
-::: accordion Are CORSIA eligible credits considered voluntary carbon credits?
-Many are issued by programmes that also serve the voluntary market, such as Verra and Gold Standard. When cancelled for CORSIA, they are used for compliance, not a voluntary claim.
-:::
-
-::: accordion Do CORSIA eligible credits cost more than regular carbon credits?
-Not always. In late 2026, First Phase assessments of about US$13 per tonne were above the average voluntary price, but some voluntary credits, such as removals, cost far more.
-:::
-
-::: accordion How can I verify whether a carbon credit is eligible for CORSIA?
-Check ICAO's latest document, the programme's conditions, the methodology, vintage and Letter of Authorisation, and the registry record and CORSIA label for each serial number.
-:::
-
 ::: accordion Can businesses use CORSIA eligible credits for voluntary climate claims?
 Yes, a business can retire a CORSIA eligible credit for a voluntary claim where the programme allows it. Once retired, it cannot also be cancelled for CORSIA.
 :::
-
-::: accordion Why are vintage and compliance-period restrictions important for CORSIA credits?
-Each compliance period accepts only certain vintages and approved programmes. A unit outside these limits cannot be used for that period, however good its quality.
-:::
-
-## Key Takeaways
-
-- CORSIA eligible credits meet ICAO's conditions for a compliance period. Regular carbon credits meet their programme's rules.
-- Programme approval does not make every credit eligible.
-- First Phase units need 2021–2026 vintages, host-country authorisation, a corresponding adjustment and a CORSIA label.
-- Regular voluntary credits are not necessarily lower quality, but they cannot replace CORSIA units for compliance.
-- CORSIA eligibility does not guarantee a price premium.
-- Check every unit yourself before buying.
-
-**Note:** ICAO's eligibility decisions can change between editions, so check its latest *CORSIA Eligible Emissions Units* document for any credit you compare.
 
 ### Sources
 

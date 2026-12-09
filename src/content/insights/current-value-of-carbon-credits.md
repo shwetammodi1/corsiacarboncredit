@@ -31,7 +31,7 @@ This article was last checked on 21 November 2026, with the source and type of f
 
 ## What Is a Carbon Credit and How Is Its Value Determined?
 
-A **carbon credit** is a certificate issued by a carbon-crediting programme. It confirms that a project reduced or removed one tonne of CO₂e, measured against a baseline and checked by an independent auditor. Credits come from activities such as wind farms, methane capture, forest protection, reforestation and biochar.
+Each **carbon credit** comes from a carbon-crediting programme, and it confirms that a project reduced or removed one tonne of CO₂e, measured against a baseline and checked by an independent auditor. Credits come from activities such as wind farms, methane capture, forest protection, reforestation and biochar.
 
 Credits have financial value because buyers want them:
 

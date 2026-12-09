@@ -31,7 +31,7 @@ This guide explains each factor, so buyers in India and the Gulf can judge wheth
 
 ## What Is a Carbon Credit?
 
-A **carbon credit** is a certificate issued by a carbon-crediting programme. It shows that a project **reduced or removed one metric tonne of CO₂e**, under the programme's rules.
+The thing being valued is a **carbon credit**, a programme-issued certificate showing that a project **reduced or removed one metric tonne of CO₂e**, under the programme's rules.
 
 Credits are created in stages:
 

@@ -2,6 +2,7 @@
 title: "Carbon Credits Regulations: Global Rules, Compliance Requirements and Carbon Market Policies Explained"
 excerpt: "How carbon credits are regulated: the Paris Agreement and Article 6, voluntary vs compliance markets, programme rules, India's CCTS, double counting and CORSIA."
 date: "2026-11-17"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["carbon credits regulations", "Article 6", "compliance carbon market", "Carbon Credit Trading Scheme", "CORSIA regulations"]
 image: "/media/carbon-credits-regulations.webp"
@@ -15,9 +16,19 @@ metaDescription: "Carbon credits regulations explained: Paris Agreement Article 
 - **national laws**, such as India's Carbon Credit Trading Scheme
 - **independent crediting programmes**, such as Verra or Gold Standard, whose rulebooks govern the voluntary market
 
-Which rules apply depends on the country, the market and how the credit will be used. For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Which rules apply depends on the country, the market and how the credit will be used.
 
 This guide explains each layer, how they fit together and why the differences matter for project developers, buyers and businesses. Time-sensitive information reflects official sources available in November 2026.
+
+## At a glance
+
+| Rule | Body | What it requires |
+|---|---|---|
+| Paris Agreement Article 6.2 | Participating countries, under UN reporting and accounting guidance | Bilateral transfers of ITMOs, with host-country authorisation and corresponding adjustments |
+| Paris Agreement Article 6.4 (PACM) | UN Supervisory Body | Approved methodologies and registered projects; credits issued centrally |
+| CORSIA | ICAO | Operators emitting more than 10,000 tonnes of CO₂ a year from international flights must monitor, report and verify; offsetting applies on flights between participating States |
+| Carbon Credit Trading Scheme, 2023 | Ministry of Power, administered by BEE | Emission intensity targets for obligated entities in energy-intensive sectors; one Carbon Credit Certificate per tCO₂e |
+| Voluntary programme standards | Verra, Gold Standard and other programmes | Approved methodology, independent validation and verification, and registry serial numbers |
 
 ## What Are Carbon Credits Regulations?
 
@@ -85,7 +96,7 @@ The **United Nations Framework Convention on Climate Change (UNFCCC)** is the tr
 
 ### 4. ICAO and CORSIA
 
-The **International Civil Aviation Organization (ICAO)** created **CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, as the global market-based measure for international aviation's CO₂. Its main features are:
+The **International Civil Aviation Organization (ICAO)** created **CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation) to address CO₂ from international flights. Its main features are:
 
 - **MRV:** operators emitting more than 10,000 tonnes of CO₂ a year from international flights must monitor, report and verify their emissions.
 - **Offsetting:** applies to flights between participating States, settled in three-year compliance periods.
@@ -208,50 +219,21 @@ If Country A **authorises** the transfer and applies a **corresponding adjustmen
 
 How fast these develop depends on future government and ICAO decisions.
 
-## Frequently Asked Questions
+## What to do next
 
-::: accordion What are carbon credit regulations?
-They are the rules governing how carbon credits are created, verified, issued, traded and used. They come from international agreements, national laws and independent programme standards.
-:::
+- **Developers:** follow an approved methodology, have a VVB validate the design and verify the results, and only then expect credits to be issued into a registry.
+- **Buyers:** know which layer of rules applies to your use, retire credits correctly and make accurate claims. For CORSIA, check that both the programme and the unit meet ICAO's conditions for the compliance period.
+- **Obligated entities in India:** meet the emission intensity targets notified in October 2025, and check BEE for the current status of trading on power exchanges.
+
+## Frequently Asked Questions
 
 ::: accordion Who regulates carbon credits internationally?
 No single global regulator exists. The UNFCCC oversees Paris Agreement mechanisms such as Article 6.4. ICAO governs CORSIA for international aviation. National governments regulate their own markets, and independent programmes set voluntary market rules.
 :::
 
-::: accordion What is the difference between voluntary and compliance carbon markets?
-In voluntary markets, buyers choose to buy credits under programme rules. In compliance markets, laws require covered entities to hold allowances or eligible units, with mandatory reporting and penalties.
-:::
-
 ::: accordion What is Article 6 of the Paris Agreement?
 It allows countries to cooperate on climate action. Article 6.2 covers bilateral transfers of mitigation outcomes (ITMOs), Article 6.4 creates a UN-supervised crediting mechanism, and Article 6.8 covers non-market cooperation.
 :::
-
-::: accordion What are the carbon credit regulations in India?
-India's Carbon Credit Trading Scheme, under the Energy Conservation Act and administered by the Bureau of Energy Efficiency, sets emission intensity targets for obligated sectors and runs a voluntary offset mechanism. Both issue Carbon Credit Certificates.
-:::
-
-::: accordion How do carbon market regulations prevent double counting?
-Through registries with unique serial numbers, retirement or cancellation of used credits, and, for international transfers, host-country authorisation with corresponding adjustments.
-:::
-
-::: accordion Are all certified carbon credits eligible for CORSIA?
-No. Only units from ICAO-approved programmes that meet the scope, vintage, authorisation and labelling conditions for the relevant compliance period are eligible.
-:::
-
-## Key Takeaways
-
-Carbon credits regulations keep carbon markets transparent, accountable and credible. They work in layers:
-
-- **International agreements**, such as the Paris Agreement and Article 6
-- **National governments and regulators**, such as India's BEE under the CCTS
-- **Independent programmes**, such as Verra and Gold Standard
-- **Validation and verification bodies**, which check projects
-- **Registries**, which track every unit
-- **ICAO**, which sets CORSIA's specific eligibility rules for aviation
-
-Anyone buying, selling or developing credits should know which layer applies to their use.
-
-To learn more about carbon credits and CORSIA requirements, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

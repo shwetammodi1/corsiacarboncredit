@@ -2,6 +2,7 @@
 title: "What Is the Difference Between Carbon Credit and Carbon Offset? Meaning, Uses and Key Differences Explained"
 excerpt: "A carbon credit is a verified, tradable unit for one tonne of CO₂e. A carbon offset is the use of that unit to compensate for emissions. Here is how the two connect."
 date: "2026-11-14"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["carbon credit vs carbon offset", "carbon offsetting", "carbon credit retirement", "voluntary carbon market", "CORSIA carbon credits"]
 image: "/media/carbon-credit-vs-carbon-offset.png"
@@ -9,7 +10,7 @@ metaTitle: "Carbon Credit vs Carbon Offset: Key Differences Explained"
 metaDescription: "What is the difference between a carbon credit and a carbon offset? Learn their meanings, how credits become offsets through retirement, and how CORSIA fits."
 ---
 
-**What is the difference between carbon credit and carbon offset?** A **carbon credit** is a measured, verified and tradable unit, generally representing one tonne of CO₂ equivalent (tCO₂e) reduced or removed by a project. A **carbon offset** is the act of using such credits to compensate for emissions released somewhere else. In short, the credit is the **unit**, and offsetting is the **use**. A credit becomes an offset only when it is retired against a stated emissions claim. For more guides on carbon credits, explore [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+**What is the difference between carbon credit and carbon offset?** A **carbon credit** is a measured, verified and tradable unit, generally representing one tonne of CO₂ equivalent (tCO₂e) reduced or removed by a project. A **carbon offset** is the act of using such credits to compensate for emissions released somewhere else. In short, the credit is the **unit**, and offsetting is the **use**. A credit becomes an offset only when it is retired against a stated emissions claim.
 
 People often use the two terms interchangeably, but the difference matters for buyers, sustainability reporting and compliance schemes such as CORSIA. This guide explains both terms, shows how they connect and sets out the rules that make an offsetting claim credible.
 
@@ -78,7 +79,7 @@ Carbon markets create, verify and trade credits. Offsetting is one of the main w
 | Retirement | May be transferred or retired | Credits used to offset must be retired or cancelled |
 | Example | One issued credit from a wind farm | Retiring that credit to offset one tonne of a company's emissions |
 
-Context and the market framework matter. In everyday speech, "buying offsets" usually means buying credits that will be retired. Some organisations use "offset" for the credit itself. Under regulated schemes, precise terms apply: CORSIA, for example, speaks of **emissions units** that are **cancelled**. When terms are used loosely, ask one question: **has a specific credit been retired, and for whose claim?**
+Context and the market framework matter. In everyday speech, "buying offsets" usually means buying credits that will be retired. Some organisations use "offset" for the credit itself. Under regulated schemes, precise terms apply: CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation), for example, speaks of **emissions units** that are **cancelled**. When terms are used loosely, ask one question: **has a specific credit been retired, and for whose claim?**
 
 ## How Do Carbon Credits and Carbon Offsets Work Together?
 
@@ -175,7 +176,7 @@ Our guide to [retirement certificates](/knowledge-base/retirement-certificates-e
 
 ## Carbon Credits and Carbon Offsets Under CORSIA
 
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is ICAO's global market-based measure for international flights. Aeroplane operators must compensate for emissions growth on routes between participating States. Their **offsetting requirement** is met by cancelling **CORSIA eligible emissions units**.
+Under **CORSIA**, ICAO's scheme for international flights, aeroplane operators must compensate for emissions growth on routes between participating States. Their **offsetting requirement** is met by cancelling **CORSIA eligible emissions units**.
 
 Here the general rule applies with extra conditions:
 
@@ -185,50 +186,23 @@ Here the general rule applies with extra conditions:
 
 **Not every carbon credit or voluntary offset is eligible for CORSIA.** Eligibility must be checked against ICAO's current requirements for the relevant compliance period. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains these rules. Our article on [how CORSIA credits trade](/blog/corsia-carbon-market/) covers how airlines obtain eligible units.
 
+## Bottom line
+
+The credit is what you buy, and the offset is the claim you make once that credit is retired in your name. Companies making voluntary claims should cut what they can first, then retire verified credits for a defined share of what remains and cite the serial numbers. Airlines meeting CORSIA need more than that: units that meet ICAO's extra conditions for the compliance period, cancelled and reported to their State.
+
 ## Frequently Asked Questions
 
 ::: accordion What is the difference between carbon credit and carbon offset?
 A carbon credit is a verified, tradable unit, generally equal to one tonne of CO₂e reduced or removed. A carbon offset is the use of retired credits to compensate for emissions.
 :::
 
-::: accordion Are carbon credits and carbon offsets the same thing?
-Not exactly. They are closely linked and often used interchangeably, but the credit is the unit and offsetting is the claim or action. A credit only supports an offset claim once it has been retired.
-:::
-
 ::: accordion How does a carbon credit become a carbon offset?
 When its holder retires or cancels it in the registry for a stated purpose and beneficiary. It can then never be sold or used again.
-:::
-
-::: accordion Does one carbon credit equal one tonne of CO₂?
-Generally, one credit represents one metric tonne of CO₂ equivalent (tCO₂e), which can include other greenhouse gases converted to CO₂ terms, under the issuing programme's rules.
-:::
-
-::: accordion How do businesses use carbon credits to offset emissions?
-They measure their emissions, reduce what they can, buy verified credits for a defined portion of what remains, retire them in their own name and report the claim with the serial numbers.
 :::
 
 ::: accordion What is the difference between carbon reduction and carbon offsetting?
 Reduction lowers an organisation's own emissions, for example through efficiency or clean energy. Offsetting compensates for remaining emissions by retiring credits from reductions or removals made elsewhere.
 :::
-
-::: accordion Are all carbon offsets eligible under CORSIA?
-No. Only units from ICAO-approved programmes that meet the scope, vintage, authorisation and labelling conditions for the relevant compliance period can be used for CORSIA.
-:::
-
-## Key Takeaways
-
-So, what is the difference between carbon credit and carbon offset? A **carbon credit** is a quantified, verified unit representing an emission reduction or removal. **Carbon offsetting** is using eligible credits, retired in your name, to compensate for emissions.
-
-The two are connected, but a credit supports an offset claim only after retirement. A credible claim depends on:
-
-- high-integrity projects
-- reliable measurement and independent verification
-- transparent registries
-- proper retirement
-- accurate wording of the claim
-- the rules of the market you operate in, which are stricter still for compliance schemes such as CORSIA
-
-To learn more about carbon credits and CORSIA requirements, explore the resources at [CORSIA Carbon Credit](/).
 
 ### Sources
 
