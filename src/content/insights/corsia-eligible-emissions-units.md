@@ -112,7 +112,7 @@ Some programmes' units must be cancelled in a specific associated registry to re
 
 ![Infographic titled What Are CORSIA Eligible Emissions Units, showing a globe, a CO₂ symbol and wooden blocks labelled carbon credits, emission reductions, avoided emissions and sustainable aviation](/media/what-are-corsia-eligible-emissions-units-1200x675.jpg)
 
-ICAO has also approved programmes for the **2027–2029 compliance period** and continues to assess more applicants. The Council has conditionally approved the Paris Agreement Crediting Mechanism (PACM). ICAO reported in its August–September 2026 newsletter that about 44 million units were labelled CORSIA eligible for the first phase.
+ICAO has also approved programmes for the **2027–2029 compliance period** and continues to assess more applicants. The Council has conditionally approved the Paris Agreement Crediting Mechanism (PACM). ICAO reported in its August–September 2026 newsletter that about 44 million units were labelled CORSIA eligible for the first phase. Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) sets out the approved list and the rules attached to it.
 
 Lists change after every Council decision. A programme's reputation or popularity in the voluntary market does not make it CORSIA eligible. **Always check the latest ICAO document** for the compliance period you are buying for.
 

@@ -209,7 +209,7 @@ ICAO's Technical Advisory Body (TAB) assesses carbon-crediting programmes, and t
 - for first-phase units, a **host-country Letter of Authorization** and a **corresponding adjustment** to prevent double counting
 - a **CORSIA eligible label** in the registry
 
-**A carbon credit certified under a recognised voluntary programme is not automatically eligible for CORSIA.** Always check the latest ICAO document and the specific unit's conditions. Our guide to [CORSIA eligible emissions units](/blog/corsia-eligible-emissions-units/) explains these rules. Our article on the [CORSIA carbon market](/blog/corsia-carbon-market/) explains how eligible units reach airlines.
+**A carbon credit certified under a recognised voluntary programme is not automatically eligible for CORSIA.** Always check the latest ICAO document and the specific unit's conditions. Our guide to [ICAO's eligible emissions units list](/blog/corsia-eligible-emissions-units/) explains these rules. Our article on [how CORSIA credits trade](/blog/corsia-carbon-market/) explains how eligible units reach airlines.
 
 ## Hypothetical Example: A Solar Project's Certification Journey
 

@@ -127,7 +127,7 @@ Accurate calculations affect both eligibility and value:
 - **Audit risk.** A claim based on weak data can be rejected, leaving the airline short on compliance.
 - **Market trust.** Transparent methods and records protect against double claiming and keep SAF claims credible.
 
-For most airlines, SAF reduces the offsetting requirement but does not remove it. Any remaining requirement is met with [CORSIA-eligible emissions units](/knowledge-base/corsia-eligible-units-checklist/). Our explainer on [CORSIA compliance for airlines](/knowledge-base/corsia-explained-for-airlines/) shows how fuel claims and unit cancellations fit together. The [CORSIA compliance calendar](/knowledge-base/corsia-compliance-calendar/) shows where each task falls in the year.
+For most airlines, SAF reduces the offsetting requirement but does not remove it. Any remaining requirement is met with [CORSIA-eligible emissions units](/knowledge-base/corsia-eligible-units-checklist/). Our explainer on [CORSIA compliance for airlines](/knowledge-base/corsia-explained-for-airlines/) shows how fuel claims and unit cancellations fit together. The [compliance calendar in our knowledge base](/knowledge-base/corsia-compliance-calendar/) shows where each task falls in the year.
 
 ## Frequently Asked Questions
 

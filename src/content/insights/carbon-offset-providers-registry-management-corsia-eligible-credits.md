@@ -80,7 +80,7 @@ A buyer acquires units through a contract. The units then **transfer** to the bu
 
 ### 6. Cancellation for CORSIA
 
-The units are **cancelled** in the programme's registry, recording CORSIA as the purpose and identifying the aeroplane operator and compliance period. Cancellation is permanent. Some programmes require cancellation in a specific associated registry, so check ICAO's document for each programme.
+The units are **cancelled** in the programme's registry, recording CORSIA as the purpose and identifying the aeroplane operator and compliance period. Cancellation is permanent. Some programmes require cancellation in a specific associated registry, so check ICAO's document for each programme. Our guide to [opening a registry account and cancelling units](/blog/corsia-carbon-credit-registries/) walks through these steps.
 
 ### 7. Documentation and reporting
 
@@ -126,7 +126,7 @@ Use this checklist before you buy:
 9. **Confirm the units are still active**, not already retired or cancelled.
 10. **Keep evidence**, such as registry extracts, contracts and cancellation confirmations.
 
-**Programme eligibility is not the same as unit eligibility.** A programme can be approved while many of its units still fail on vintage, scope, authorisation or labelling. Our guide to [CORSIA eligible emissions units](/blog/corsia-eligible-emissions-units/) explains these conditions in detail.
+**Programme eligibility is not the same as unit eligibility.** A programme can be approved while many of its units still fail on vintage, scope, authorisation or labelling. Our guide to [ICAO's eligible emissions units list](/blog/corsia-eligible-emissions-units/) explains these conditions in detail.
 
 ## Important Carbon Registry Systems and Carbon Credit Programmes
 
@@ -197,7 +197,7 @@ To reduce these risks:
 - confirm the cancellation purpose and compliance period in writing
 - keep a complete evidence file
 
-Our article on [CORSIA carbon credit costs](https://corsiacarboncredit.in/blog/carbon-credit-costs-of-corsia-icao/) explains how these checks and transaction costs fit into an airline's overall compliance budget.
+Our article on [CORSIA carbon credit costs](/blog/corsia-carbon-credits-price-costs-and-pricing-factors/) explains how these checks and transaction costs fit into an airline's overall compliance budget.
 
 ## Illustrative Example: An Airline Buys Eligible Units Through a Provider
 
@@ -226,7 +226,7 @@ Several trends are shaping this area:
 - **ICAO eligibility decisions continue to change** for each compliance period.
 - **Procurement processes are becoming more structured** and documented.
 
-The details will depend on future ICAO decisions and how markets develop, and they cannot be predicted precisely. Our article on the [CORSIA carbon market](/blog/corsia-carbon-market/) covers the wider supply and demand picture.
+The details will depend on future ICAO decisions and how markets develop, and they cannot be predicted precisely. Our article on the [CORSIA carbon credit market](/blog/corsia-carbon-credit-market/) covers the wider supply and demand picture.
 
 ## Frequently Asked Questions
 

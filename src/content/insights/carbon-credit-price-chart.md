@@ -133,7 +133,7 @@ India's **Carbon Credit Trading Scheme (CCTS)**, administered by the **Bureau of
 
 Both issue **Carbon Credit Certificates (CCCs)**, which will trade on CERC-approved power exchanges.
 
-**As of November 2026, no official CCC trading price had been published.** Exchange trading had not yet started at scale, and a November 2026 report quoted BEE as saying trading would begin for most sectors by the end of 2027. CCCs are domestic instruments, separate from the international voluntary credits that many Indian projects sell. International voluntary prices should **not** be treated as the price of CCCs. Our guide to [carbon credits regulations in India](/blog/carbon-credits-regulations-in-india/) explains the scheme.
+**As of November 2026, no official CCC trading price had been published.** Exchange trading had not yet started at scale, and a November 2026 report quoted BEE as saying trading would begin for most sectors by the end of 2027. CCCs are domestic instruments, separate from the international voluntary credits that many Indian projects sell. International voluntary prices should **not** be treated as the price of CCCs. Our guide to [the CCTS compliance mechanism](/blog/carbon-credits-regulations-in-india/) explains the scheme.
 
 ## CORSIA Carbon Credit Prices and Eligible Emissions Units
 
@@ -152,7 +152,7 @@ Eligibility limits supply, so these units have traded above the average voluntar
 | Mid-Oct 2026 | USD 13.15 per tCO₂e | Assessment, Dec 2026 delivery | green.earth |
 | 18 Nov 2026 | USD 13.00 per tCO₂e | Spot price assessment | [Fastmarkets](https://www.fastmarkets.com/insights/corsia-prices-tick-higher-on-increased-buyer-inquiries-despite-overall-airline-buying-remaining-measured/) |
 
-Prices fell as more labelled units reached the market. Ordinary voluntary credit prices **cannot be treated as CORSIA prices**, and not every eligible unit sells for the same amount. Our guides to the [CORSIA carbon credit price in 2026](/blog/corsia-carbon-credit-price-2026/) and [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) go into more detail.
+Prices fell as more labelled units reached the market. Ordinary voluntary credit prices **cannot be treated as CORSIA prices**, and not every eligible unit sells for the same amount. Our guides to the [CORSIA carbon credit price](/blog/corsia-carbon-credits-price-costs-and-pricing-factors/) and [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) go into more detail.
 
 ## Factors That Influence Carbon Credit Prices
 
@@ -248,7 +248,7 @@ A carbon credit price chart is only as good as its data. The figures here show:
 
 Prices depend on project type, integrity, market rules, eligibility, supply, demand and deal terms. Before comparing any two figures, check the source, the reporting date, the unit and the market segment.
 
-Our article on [what carbon trading and carbon credits are](https://corsiacarboncredit.in/blog/what-is-carbon-trading-and-carbon-credit/) explains the basics behind these markets. For CORSIA pricing and eligibility, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
+Our article on [carbon trading vs carbon credits](https://corsiacarboncredit.in/blog/what-is-carbon-trading-and-carbon-credit/) explains the basics behind these markets. For CORSIA pricing and eligibility, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

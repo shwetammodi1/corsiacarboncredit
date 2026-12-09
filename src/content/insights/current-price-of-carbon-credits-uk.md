@@ -211,7 +211,7 @@ Additional costs may include brokerage, registry fees, retirement fees and VAT w
 - **Trading:** UKAs and EUAs trade on exchanges. Voluntary credits trade mostly over the counter.
 - **Price formation:** compliance demand generally supports higher prices.
 
-Allowances and project credits are **not interchangeable**. Our guide to the [carbon credit price now](/blog/carbon-credit-price-now/) gives more dated international prices, and our guide on [how much a carbon credit is worth in Australia](/blog/how-much-is-a-carbon-credit-worth-in-australia/) covers ACCUs in detail.
+Allowances and project credits are **not interchangeable**. Our guide to [compliance carbon prices today](/blog/carbon-credit-price-now/) gives more dated international prices, and our guide on [ACCU value by project method](/blog/how-much-is-a-carbon-credit-worth-in-australia/) covers ACCUs in detail.
 
 ## How Can Businesses Buy Carbon Credits in the UK?
 

@@ -233,7 +233,7 @@ Any CEF sold or transferred to a third party must be deducted. Exact requirement
 
 **Hypothetical example.** Airline X has an offsetting requirement of 40,000 tCO₂. It claims a verified 5,000 tCO₂ reduction from certified CORSIA SAF, leaving 35,000 tCO₂. It then cancels 35,000 eligible emissions units. Airline Y bought the same volume of SAF from an uncertified producer. It cannot claim it and must cancel the full 40,000 units.
 
-Learn more about [CORSIA eligible emissions units](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/).
+Learn more about [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/).
 
 ## What Are the Benefits of SAF for Airlines?
 

@@ -42,6 +42,8 @@ CORSIA stands for **Carbon Offsetting and Reduction Scheme for International Avi
 - **Scheme:** it is a formal set of rules, not a fund or a marketplace.
 - **for International Aviation:** it applies only to flights between countries, because domestic flights are already covered by national climate targets under the Paris Agreement.
 
+For a closer look at the name and what it means in practice, see our page on the [CORSIA full form](/blog/corsia-full-form-meaning-purpose-and-working-in-aviation/).
+
 ## Why Was CORSIA Introduced in the Aviation Industry?
 
 According to the [International Energy Agency](https://www.iea.org/energy-system/transport/aviation), aviation accounts for roughly 2–3% of global energy-related CO₂ emissions, and demand for flying keeps growing. Cutting those emissions directly is difficult:
@@ -120,7 +122,7 @@ An aeroplane operator's duties under CORSIA usually include:
 - **Offsetting obligations** for routes between participating States, calculated by the State for each compliance period.
 - **Cancellation of eligible emissions units**, followed by an Emissions Unit Cancellation Report.
 
-Actual obligations depend on the operator's emissions, fleet, routes, attributed State and the compliance period. ICAO's rules and the national authority set the submission deadlines, and ICAO can adjust them. Our [CORSIA compliance calendar](/knowledge-base/corsia-compliance-calendar/) shows how these tasks fit into one year and across a three-year period.
+Actual obligations depend on the operator's emissions, fleet, routes, attributed State and the compliance period. ICAO's rules and the national authority set the submission deadlines, and ICAO can adjust them. Our [CORSIA deadline calendar](/knowledge-base/corsia-compliance-calendar/) shows how these tasks fit into one year and across a three-year period.
 
 ## What Are CORSIA Eligible Carbon Credits?
 

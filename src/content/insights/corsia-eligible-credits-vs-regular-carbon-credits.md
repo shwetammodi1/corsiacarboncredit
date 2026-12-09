@@ -141,7 +141,7 @@ Both come from the same programme and project type. Only Credit A can be used fo
 
 ## What Standards and Programmes Can Supply CORSIA Eligible Credits?
 
-**Only programmes approved by the ICAO Council for a compliance period can supply CORSIA eligible credits, and only within their approved scope.**
+**Only programmes approved by the ICAO Council for a compliance period can supply CORSIA eligible credits, and only within their approved scope.** Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) lists them with their rules.
 
 - **Programme-level assessment:** ICAO assesses each programme as a whole.
 - **Emissions Unit Eligibility Criteria:** the standard against which programmes are assessed.
@@ -157,7 +157,7 @@ For the First Phase (2024–2026), ICAO's April 2026 document lists ten programm
 - **An emissions unit programme** is the organisation that applies the standard and issues units. In practice, "standard" and "programme" are often used for the same organisation, such as Gold Standard.
 - **A registry** is the database that records units, ownership, transfers and cancellations.
 
-Our guide to [CORSIA approved carbon credit programs and registries](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) profiles each programme and its registry.
+Our guide to [how ICAO approves carbon programmes](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) profiles each programme and its registry.
 
 ## How Does ICAO Determine Whether Carbon Credits Are CORSIA Eligible?
 
@@ -202,7 +202,7 @@ Factors that influence prices:
 - **Integrity and due diligence:** stronger documentation can support higher prices.
 - **Contract terms and transaction costs:** fees, delivery dates and replacement terms change the final cost.
 
-Our guide to [CORSIA carbon credit prices](https://corsiacarboncredit.in/blog/corsia-carbon-credit-price-2026/) tracks dated assessments in more detail.
+Our guide to the [CORSIA price trend](https://corsiacarboncredit.in/blog/corsia-carbon-credit-price-2026/) tracks dated assessments in more detail.
 
 ## How Can Buyers Check Whether a Carbon Credit Is CORSIA Eligible?
 

@@ -111,7 +111,7 @@ For readers who want background on how [CORSIA Carbon Credits](https://corsiacar
 6. Plan eligible unit procurement ahead of cancellation deadlines.
 7. Store registry and ownership documents centrally.
 
-Strong [CORSIA compliance](https://corsiacarboncredit.in/blog/corsia-carbon-credits-price-rates-and-pricing-factors/) comes down to accurate data, clear ownership of tasks, and early planning for offsetting.
+Strong CORSIA compliance comes down to accurate data, clear ownership of tasks, and early planning for offsetting, starting with [estimating CORSIA compliance cost](https://corsiacarboncredit.in/blog/corsia-carbon-credits-price-rates-and-pricing-factors/).
 
 #### Frequently Asked Questions
 

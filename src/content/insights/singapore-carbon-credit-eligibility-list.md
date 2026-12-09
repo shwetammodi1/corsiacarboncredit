@@ -221,7 +221,7 @@ Never rely only on a programme name or project type. For each credit, check:
 - **corresponding adjustment status**
 - **transfer and retirement records**, to confirm the credits have not been used elsewhere
 
-Our guide to the [carbon credit certification process](/blog/carbon-credit-certification-process/) explains how to read verification and registry documents.
+Our guide to [carbon credit certification audits](/blog/carbon-credit-certification-process/) explains how to read verification and registry documents.
 
 ## Singapore Carbon Credit Eligibility List vs CORSIA Eligibility List
 

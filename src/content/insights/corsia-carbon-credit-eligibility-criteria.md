@@ -45,13 +45,13 @@ The [Technical Advisory Body](https://www.icao.int/CORSIA/ICAO-corsia-tab) is a 
 
 ### ICAO Council
 
-The **ICAO Council** makes the final decision. It considers TAB's recommendations and publishes approved programmes, their eligibility timeframes and any conditions in the *CORSIA Eligible Emissions Units* document. For example, the Council accepted TAB recommendations from the 2025 cycle in April 2026 and amended the document accordingly.
+The **ICAO Council** makes the final decision. It considers TAB's recommendations and publishes approved programmes, their eligibility timeframes and any conditions in the *CORSIA Eligible Emissions Units* document. For example, the Council accepted TAB recommendations from the 2025 cycle in April 2026 and amended the document accordingly. Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) covers the current list and its rules.
 
 **No one else can declare eligibility.** Airlines, brokers, project developers and credit suppliers cannot independently declare a programme or unit CORSIA eligible. A seller's "CORSIA-ready" label means nothing unless it matches ICAO's decision and the programme's registry record.
 
 ## Main CORSIA Emissions Unit Eligibility Criteria
 
-The EUC are written at programme level. How each criterion applies can depend on the programme's design and the type of activity, for example a forestry project faces permanence questions that an industrial gas project does not. **They are not an identical project-level checklist.** The main elements are below. For a wider look at quality criteria outside CORSIA, see our guide to [carbon credit criteria](https://corsiacarboncredit.in/blog/carbon-credits-criteria/).
+The EUC are written at programme level. How each criterion applies can depend on the programme's design and the type of activity, for example a forestry project faces permanence questions that an industrial gas project does not. **They are not an identical project-level checklist.** The main elements are below. For a wider look at quality criteria outside CORSIA, see our guide to [carbon credit quality criteria](https://corsiacarboncredit.in/blog/carbon-credits-criteria/).
 
 ### 1. Clear Methodologies and Protocols
 
@@ -182,7 +182,7 @@ Our explainer on [corresponding adjustments made simple](https://corsiacarboncre
 10. **Confirm the units have not been cancelled, retired or used.**
 11. **Keep all supporting documents** for your State's review.
 
-For a buyer's view of these checks, read [how to choose the right CORSIA eligible carbon credits for airlines](https://corsiacarboncredit.in/blog/how-to-choose-corsia-eligible-carbon-credits/), or use our [CORSIA eligible units checklist](https://corsiacarboncredit.in/knowledge-base/corsia-eligible-units-checklist/).
+For a buyer's view of these checks, read [how airlines choose between CORSIA eligible credits](https://corsiacarboncredit.in/blog/how-to-choose-corsia-eligible-carbon-credits/), or use our [CORSIA eligible units checklist](https://corsiacarboncredit.in/knowledge-base/corsia-eligible-units-checklist/).
 
 ## Common Reasons Why Carbon Credits May Not Qualify for CORSIA
 

@@ -90,7 +90,7 @@ The **CCTS**, notified in **June 2023** under the Energy Conservation Act, creat
 
 - **Ministry of Power:** the lead ministry.
 - **Bureau of Energy Efficiency (BEE):** the scheme administrator.
-- **Central Electricity Regulatory Commission (CERC):** regulates CCC trading. Its trading regulations were notified on **27 February 2026**.
+- **Central Electricity Regulatory Commission (CERC):** regulates CCC trading. Its trading regulations were notified on **27 February 2026**. Our guide to [carbon trading regulations in India](/blog/carbon-trading-regulations-in-india/) covers these rules in more detail.
 - **Grid-India:** the registry.
 - **Ministry of Environment, Forest and Climate Change:** sets overall climate policy and oversees international authorisations under Article 6.
 
@@ -172,7 +172,7 @@ The amount received may be lower because of:
 - **taxes**, where applicable, so take professional advice
 - **revenue-sharing arrangements**, for example with farmers or landowners in aggregated projects
 
-**Hypothetical example:** a project sells 1,000 credits at ₹600, for gross revenue of ₹6,00,000. It pays an assumed ₹30,000 in brokerage and ₹1,00,000 in verification and registry costs. That leaves **₹4,70,000** before tax and any revenue sharing.
+**Hypothetical example:** a project sells 1,000 credits at ₹600, for gross revenue of ₹6,00,000. It pays an assumed ₹30,000 in brokerage and ₹1,00,000 in verification and registry costs. That leaves **₹4,70,000** before tax and any revenue sharing. Our guide to [how you get paid for carbon credits](/blog/how-do-you-get-paid-for-carbon-credits/) explains how payments reach sellers.
 
 ## Historical Carbon Credit Price Trends in India
 
@@ -202,7 +202,7 @@ The amount received may be lower because of:
 - **Currency:** INR, US$, A$ and €.
 - **Credit quality and demand:** compliance demand tends to support higher prices than voluntary demand.
 
-These are **not identical products**, so their prices should not be compared directly. Our guide on [how much a carbon credit is worth in Australia](/blog/how-much-is-a-carbon-credit-worth-in-australia/) shows how another national compliance market works.
+These are **not identical products**, so their prices should not be compared directly. Our guide to the [carbon credit price in Australia](/blog/carbon-credit-price-australia-chart/) shows how another national compliance market works.
 
 ## Can Individuals and Businesses Earn Money from Carbon Credits in India?
 

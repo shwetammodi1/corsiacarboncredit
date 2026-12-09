@@ -16,7 +16,7 @@ Below, those options are compared from the airline's side: what each one does, h
 
 ## What Is CORSIA in Aviation?
 
-CORSIA stands for the **Carbon Offsetting and Reduction Scheme for International Aviation**. It was adopted by the **International Civil Aviation Organization (ICAO)** at its 39th Assembly in 2016, and its detailed rules are set out in **Annex 16, Volume IV** to the Chicago Convention.
+CORSIA stands for the **Carbon Offsetting and Reduction Scheme for International Aviation**. It was adopted by the **International Civil Aviation Organization (ICAO)** at its 39th Assembly in 2016, and its detailed rules are set out in **Annex 16, Volume IV** to the Chicago Convention. See our page on the [CORSIA full form](/blog/corsia-full-form-meaning-purpose-and-working-in-aviation/) for what each part of the name means.
 
 It was introduced because:
 
@@ -101,7 +101,7 @@ During the **voluntary phases (2021–2026)**, each State chose whether to parti
 - **eligible emissions units**, cancelled to meet those obligations
 - **compliance documentation**, including an Emissions Unit Cancellation Report
 
-**CORSIA compliance for airlines** affects more than the sustainability team. It touches fuel data systems, finance, procurement and network planning. Our guide to [CORSIA requirements](/blog/corsia-requirements/) covers each obligation in detail.
+**CORSIA compliance for airlines** affects more than the sustainability team. It touches fuel data systems, finance, procurement and network planning. Our guide to [CORSIA requirements](/blog/corsia-requirements/) covers each obligation in detail, and our [CORSIA compliance calendar](/blog/corsia-compliance-requirements-and-airline-obligations/) sets out when each step is due.
 
 ## How Does CORSIA Measure Aviation Carbon Emissions?
 
@@ -136,7 +136,7 @@ Official CORSIA reporting follows the airline's approved monitoring method and I
 - **Programme level:** the ICAO Council, advised by its **Technical Advisory Body (TAB)**, approves carbon-crediting programmes for specific compliance periods.
 - **Unit level:** each credit must meet that period's conditions. For the **first phase (2024–2026)**, these generally include activities started on or after 1 January 2016, vintages from 2021 to 2026, **host-country authorisation** with a **corresponding adjustment** under Article 6 of the Paris Agreement, and a **CORSIA label** in the registry.
 
-**Ordinary voluntary carbon credits are not automatically eligible.** Approved programmes listed in ICAO's April 2026 document include the American Carbon Registry, the Climate Action Reserve, the Global Carbon Council, Gold Standard and Verra, among others, each with conditions. Our guide to [CORSIA eligible emissions units](/blog/corsia-eligible-emissions-units/) explains the full list and checks.
+**Ordinary voluntary carbon credits are not automatically eligible.** Approved programmes listed in ICAO's April 2026 document include the American Carbon Registry, the Climate Action Reserve, the Global Carbon Council, Gold Standard and Verra, among others, each with conditions. Our guide to [ICAO's eligible emissions units list](/blog/corsia-eligible-emissions-units/) explains each entry and its checks.
 
 ## CORSIA Phases and Their Impact on Aviation
 
@@ -179,7 +179,7 @@ These strategies are **not interchangeable**. They work in different ways and co
 - **Climate accountability:** a measurable obligation for emissions growth.
 - **Long-term sustainability:** a bridge while cleaner fuels and aircraft scale up.
 
-**Carbon offsetting alone does not eliminate aviation emissions.** It compensates for growth while the sector works on direct reductions.
+**Carbon offsetting alone does not eliminate aviation emissions.** It compensates for growth while the sector works on direct reductions. Our guide to [CORSIA and aviation sustainability](/blog/corsia-carbon-credits-aviation-sustainability/) looks at where carbon credits fit alongside those reductions.
 
 ## Challenges of Implementing CORSIA in Aviation
 
@@ -192,7 +192,7 @@ These strategies are **not interchangeable**. They work in different ways and co
 - **International coordination:** States implement CORSIA through different national rules.
 - **Double-counting risks:** managed through host-country authorisation and corresponding adjustments.
 
-Our guide to the [CORSIA carbon market](/blog/corsia-carbon-market/) explains how supply, demand and prices interact.
+Our guide to the [CORSIA carbon credit market](/blog/corsia-carbon-credit-market/) explains how supply, demand and prices interact.
 
 ## Future of CORSIA and Sustainable Aviation
 

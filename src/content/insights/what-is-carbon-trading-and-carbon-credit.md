@@ -53,7 +53,7 @@ A credit is created in these steps:
 5. **Transfer and purchase:** credits move between registry accounts as they are sold.
 6. **Retirement:** the final user permanently retires the credit, so it can never be used again.
 
-Not every renewable energy or forestry project earns credits. Each must show **additionality**, meaning it would not have happened anyway, and meet its methodology's rules. Our guide to the [carbon credit certification process](/blog/carbon-credit-certification-process/) explains each step.
+Not every renewable energy or forestry project earns credits. Each must show **additionality**, meaning it would not have happened anyway, and meet its methodology's rules. Our guide to the [carbon credit certification process](/blog/how-are-carbon-credits-created/) explains each step.
 
 ## How Does Carbon Trading Work? Step-by-Step Process
 
@@ -125,7 +125,7 @@ India's **Carbon Credit Trading Scheme (CCTS), 2023**, made under the Energy Con
 - **Compliance mechanism:** obligated entities in notified sectors must meet **greenhouse gas emission intensity targets**.
 - **Offset mechanism:** non-obligated entities can register eligible reduction projects and earn CCCs after verification.
 
-*Illustrative scenario.* A plant named as an obligated entity monitors its emissions intensity each year. If it does better than its target, it can be issued CCCs to sell. If it falls short, it must buy and surrender CCCs to cover the gap. A textile unit that is not obligated could instead register an efficiency project under the offset mechanism and sell the CCCs it earns.
+*Illustrative scenario.* A plant named as an obligated entity monitors its emissions intensity each year. If it does better than its target, it can be issued CCCs to sell. If it falls short, it must buy and surrender CCCs to cover the gap. A textile unit that is not obligated could instead register an efficiency project under the offset mechanism and sell the CCCs it earns. For the rules behind the scheme, see our guide to [carbon trading regulations in India](/blog/carbon-trading-regulations-in-india/).
 
 ## What Is the Difference Between Carbon Trading and Carbon Credits?
 
@@ -207,7 +207,7 @@ Airlines meet their offsetting requirements with **CORSIA eligible emissions uni
 
 Airlines acquire units through bilateral deals, brokers or exchanges. ICAO does not sell credits. The airline then **cancels** the units in the registry for CORSIA and **reports** the cancellation to its State.
 
-**Ordinary voluntary credits are not automatically eligible**, and programme approval does not make every unit qualify. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains the conditions. Our article on the [CORSIA carbon market](/blog/corsia-carbon-market/) shows how the market works.
+**Ordinary voluntary credits are not automatically eligible**, and programme approval does not make every unit qualify. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains the conditions. Our article on the [CORSIA carbon credit market](/blog/corsia-carbon-credit-market/) shows how the market works.
 
 ## Frequently Asked Questions
 

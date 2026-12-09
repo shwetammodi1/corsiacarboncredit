@@ -126,7 +126,7 @@ Units must come from a **programme approved by the ICAO Council** and meet **uni
 
 Because labelled supply is limited, CORSIA units have been assessed **above** the average voluntary price. Fastmarkets reported that more than **55 million tCO₂e** had been tagged as Phase 1 eligible by November 2026. IATA estimated demand at **200–250 million units** for the first phase.
 
-**There is no guaranteed universal CORSIA price**, and ICAO does not set one. Our guide to the [CORSIA carbon credit price in 2026](/blog/corsia-carbon-credit-price-2026/) covers this market in more detail.
+**There is no guaranteed universal CORSIA price**, and ICAO does not set one. Our guide to the [CORSIA carbon credit price](/blog/corsia-carbon-credits-price-costs-and-pricing-factors/) covers this market in more detail.
 
 ### Carbon Credit Price in India
 
@@ -263,7 +263,7 @@ Quality and certification can **improve** buyer interest, but they **do not guar
 
 **Current data:** voluntary averages rose year on year in Q3 2026, while CORSIA units fell from USD 19.00 to about USD 13.00 during 2026.
 
-**Historical trends:** Ecosystem Marketplace's annual voluntary averages rose from about **USD 2.51 (2020)** to **USD 7.37 (2022)**, then eased to about **USD 6.34 (2024)**.
+**Historical trends:** Ecosystem Marketplace's annual voluntary averages rose from about **USD 2.51 (2020)** to **USD 7.37 (2022)**, then eased to about **USD 6.34 (2024)**. Our guide to [carbon credit price history](/blog/carbon-credit-price-history/) covers these trends in more detail.
 
 **Forecasts:** Sylvera has modelled CORSIA Phase 1 prices in a range of **USD 15–53 per unit by January 2028**. That is a **single forecaster's scenario range**, not a consensus.
 

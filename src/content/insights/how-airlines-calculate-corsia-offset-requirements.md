@@ -136,7 +136,7 @@ Each year's requirement is calculated separately and then added together:
 
 **Total Compliance Period Requirement = Annual Requirement for Year 1 + Annual Requirement for Year 2 + Annual Requirement for Year 3**
 
-Eligible fuel reductions claimed for the period are then deducted. The method used for each year depends on which compliance period it falls in.
+Eligible fuel reductions claimed for the period are then deducted. The method used for each year depends on which compliance period it falls in. The [CORSIA compliance calendar](/blog/corsia-compliance-requirements-and-airline-obligations/) shows when reports are due and when units must be cancelled.
 
 ## Example of How an Airline Calculates Its CORSIA Offset Requirements
 
@@ -174,7 +174,7 @@ Actual SGF values must come from ICAO's publications, and actual operator figure
 
 ## How Do CORSIA Eligible Fuels Reduce Offset Requirements?
 
-**CORSIA eligible fuels** are aviation fuels that meet CORSIA's sustainability criteria and are certified by an ICAO-approved sustainability certification scheme. Airlines can claim the emissions reductions from using them.
+**CORSIA eligible fuels** are aviation fuels that meet CORSIA's sustainability criteria and are certified by an ICAO-approved sustainability certification scheme. Airlines can claim the emissions reductions from using them. Our guide to [CORSIA eligible fuels and SAF](/blog/corsia-eligible-fuels-sustainable-aviation-fuel/) covers the criteria and how claims are made.
 
 - **Sustainable Aviation Fuel (SAF):** renewable or waste-derived fuel, such as fuel made from used cooking oil or agricultural residues. It counts only if it qualifies as a CORSIA eligible fuel.
 - **Lower Carbon Aviation Fuel (LCAF):** fossil-based jet fuel produced with lower life cycle emissions, where it meets CORSIA's criteria.
@@ -228,7 +228,7 @@ The conceptual relationship is:
 8. **Obtain cancellation evidence,** including serial numbers.
 9. **Submit the Emissions Unit Cancellation Report,** verified, to the State. For 2024–2026, the deadline is **31 January 2028**.
 
-**Buying credits is not the same as cancelling them for CORSIA.** Only cancelled units, reported to the State, count. Eligible fuel claims are the other recognised way to reduce the obligation. For guidance on buying units, read [how to choose the right CORSIA eligible carbon credits for airlines](https://corsiacarboncredit.in/blog/how-to-choose-corsia-eligible-carbon-credits/).
+**Buying credits is not the same as cancelling them for CORSIA.** Only cancelled units, reported to the State, count. Eligible fuel claims are the other recognised way to reduce the obligation. For guidance on buying units, read [how airlines choose between CORSIA eligible credits](https://corsiacarboncredit.in/blog/how-to-choose-corsia-eligible-carbon-credits/).
 
 ## Common Mistakes Airlines Should Avoid When Calculating CORSIA Obligations
 

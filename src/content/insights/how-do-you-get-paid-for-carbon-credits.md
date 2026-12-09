@@ -72,7 +72,7 @@ Landfill gas capture, waste treatment and methane destruction projects can gener
 
 Developers and aggregators design projects, combine many small activities into one project, manage certification and sell the credits. They then distribute revenue to participants under agreed contracts.
 
-**Eligibility always depends on** the carbon standard, methodology, additionality, project circumstances and legal rights.
+**Eligibility always depends on** the carbon standard, methodology, additionality, project circumstances and legal rights. Our guide on [who can earn carbon credits](/blog/how-are-carbon-credits-earned/) looks at each group in more detail.
 
 ## How Do You Get Paid for Carbon Credits? Step-by-Step Process
 
@@ -96,7 +96,7 @@ Developers and aggregators design projects, combine many small activities into o
 - Collect data using meters, sampling, records or remote sensing.
 - Prepare **monitoring reports** and keep supporting evidence, such as invoices, logs and photos.
 
-Our guide on [how to calculate carbon credits](https://corsiacarboncredit.in/blog/how-do-you-calculate-carbon-credits/) shows the formulas behind this step.
+Our guide on the [carbon credit calculation formula](https://corsiacarboncredit.in/blog/how-do-you-calculate-carbon-credits/) shows the formulas behind this step.
 
 ### Step 4: Get the Project Independently Verified
 
@@ -104,7 +104,7 @@ A VVB reviews the monitoring report, data and calculations, often with a site vi
 
 ### Step 5: Receive Carbon Credit Issuance
 
-After the programme approves the verification, it **issues** credits into the project owner's registry account. Each credit has a **unique serial number**, so its ownership and history can be traced. **Only issued credits can be sold as carbon credits**, not calculated or estimated reductions. Our guide to the [carbon credit certification process](/blog/carbon-credit-certification-process/) covers Steps 2 to 5 in detail.
+After the programme approves the verification, it **issues** credits into the project owner's registry account. Each credit has a **unique serial number**, so its ownership and history can be traced. **Only issued credits can be sold as carbon credits**, not calculated or estimated reductions. Our guide to [how carbon credits are created](/blog/how-are-carbon-credits-created/) covers Steps 2 to 5 in detail.
 
 ### Step 6: Find Carbon Credit Buyers
 
@@ -162,7 +162,7 @@ Here is dated market data. These are **reported averages and assessments, not of
 
 Methane reduction and industrial credits vary too widely by gas, methodology and buyer to give one reliable figure. Our guide to the [current value of carbon credits](/blog/current-value-of-carbon-credits/) covers prices in more detail.
 
-**What a project developer receives can be lower than these averages**, because brokers, traders and fees sit between the project and the final buyer.
+**What a project developer receives can be lower than these averages**, because brokers, traders and fees sit between the project and the final buyer. For worked figures, see our [carbon credit earnings examples](/blog/how-much-can-you-earn-from-carbon-credits/).
 
 ## How Are Carbon Credit Payments Calculated?
 

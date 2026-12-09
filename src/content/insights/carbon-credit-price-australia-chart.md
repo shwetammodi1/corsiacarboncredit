@@ -164,7 +164,7 @@ Prices change daily, so check a current source before buying or selling.
 - **Energy efficiency:** projects that reduce energy use in industry or buildings.
 - **Other eligible activities:** including other methods approved under the scheme.
 
-**Methodology, delivery risk and credit characteristics** affect value. Some buyers pay more for projects with co-benefits or lower perceived integrity risk, and brokers report separate prices for some types, such as HIR and savanna ACCUs. However, **no project type always commands a particular price**. Spreads change with market conditions.
+**Methodology, delivery risk and credit characteristics** affect value. Some buyers pay more for projects with co-benefits or lower perceived integrity risk, and brokers report separate prices for some types, such as HIR and savanna ACCUs. However, **no project type always commands a particular price**. Spreads change with market conditions. Our guide to [ACCU value by project method](/blog/how-much-is-a-carbon-credit-worth-in-australia/) looks at these differences in more detail.
 
 ## Australian Carbon Credit Market vs International Carbon Markets
 

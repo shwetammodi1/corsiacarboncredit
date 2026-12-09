@@ -39,7 +39,7 @@ The central point is simple: **not every carbon credit available in the market c
 
 **Who decides eligibility?** The **ICAO Council** decides which emissions unit programmes are eligible, and under what conditions, based on recommendations from its **Technical Advisory Body (TAB)**. TAB assesses programmes against the eligibility criteria. ICAO does not sell carbon credits, issue them or run a carbon exchange.
 
-For a fuller explanation, read our guide to [what CORSIA eligible emissions units are](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/).
+For a fuller explanation, read our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/).
 
 ## Why Choosing the Right Carbon Credits Matters for Airlines
 
@@ -127,7 +127,7 @@ Price matters, but it is only one part of the decision. Compare:
 - **Payment terms,** such as payment on delivery or advance payments.
 - **Contract conditions,** such as what happens if units are not delivered, lose eligibility or are not authorised in time.
 
-There is **no single standard price** for CORSIA eligible units. Prices vary with programme, project type, vintage, delivery date and contract terms. As one dated reference point, Fastmarkets assessed First Phase units at **$13.00 per tonne on 18 November 2026**, but individual deals differ. A higher price does not prove better quality, and a low price is not by itself a sign of a problem. Our [CORSIA carbon credit price 2026](https://corsiacarboncredit.in/blog/corsia-carbon-credit-price-2026/) guide tracks recent movements.
+There is **no single standard price** for CORSIA eligible units. Prices vary with programme, project type, vintage, delivery date and contract terms. As one dated reference point, Fastmarkets assessed First Phase units at **$13.00 per tonne on 18 November 2026**, but individual deals differ. A higher price does not prove better quality, and a low price is not by itself a sign of a problem. Our [CORSIA price trend](https://corsiacarboncredit.in/blog/corsia-carbon-credit-price-2026/) guide tracks recent movements.
 
 ## How to Evaluate the Quality and Integrity of CORSIA Eligible Credits
 
@@ -156,7 +156,7 @@ Units can be bought from project developers, traders and brokers, or on exchange
 - **Delivery and settlement:** how and when units move into your registry account, and when payment is due.
 - **Compliance support:** help with LoAs, labels, cancellation and the records your State will ask for.
 
-Supplier claims are a starting point, not evidence. **Check every claim independently** against the registry, the ICAO document and the programme's own records. Our guide to [how to buy CORSIA eligible carbon credits](https://corsiacarboncredit.in/blog/how-to-buy-corsia-eligible-carbon-credits/) covers the buying channels and contracts in more detail.
+Supplier claims are a starting point, not evidence. **Check every claim independently** against the registry, the ICAO document and the programme's own records. Our guide to the [channels to buy CORSIA eligible credits](https://corsiacarboncredit.in/blog/how-to-buy-corsia-eligible-carbon-credits/) covers the buying channels and contracts in more detail.
 
 ## Step-by-Step Process for Selecting CORSIA Eligible Carbon Credits
 

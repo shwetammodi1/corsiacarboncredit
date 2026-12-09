@@ -170,7 +170,7 @@ Carbon credit eligibility determines whether an airline's cancellations count. T
 - **Corresponding adjustments:** under Article 6 of the Paris Agreement, so the host country does not also count the same tonnes.
 - **Registry tracking and cancellation:** units must be labelled, traceable and cancelled for CORSIA.
 
-Always use the latest ICAO document, not older programme lists. Our guide to [CORSIA carbon credit eligibility criteria](https://corsiacarboncredit.in/blog/corsia-carbon-credit-eligibility-criteria/) explains how programmes and units are assessed.
+Always use the latest ICAO document, not older programme lists. Our guide to the [ICAO Emissions Unit Criteria](https://corsiacarboncredit.in/blog/corsia-carbon-credit-eligibility-criteria/) explains how programmes and units are assessed.
 
 ## What Are the Three-Year CORSIA Compliance Periods?
 
@@ -182,7 +182,7 @@ CORSIA calculates and enforces offsetting requirements over **three-year complia
 - **Compliance Period 4:** 2030–2032.
 - **Compliance Period 5:** 2033–2035.
 
-An **implementation phase** sets the participation rules. A **compliance period** is the unit of account for offsetting and unit eligibility. The First Phase is a single compliance period, while the Second Phase contains three. ICAO also reviews CORSIA every three years, so later periods could see rule changes. Our [CORSIA compliance calendar](https://corsiacarboncredit.in/knowledge-base/corsia-compliance-calendar/) lists the key dates.
+An **implementation phase** sets the participation rules. A **compliance period** is the unit of account for offsetting and unit eligibility. The First Phase is a single compliance period, while the Second Phase contains three. ICAO also reviews CORSIA every three years, so later periods could see rule changes. Our [calendar of CORSIA compliance dates](https://corsiacarboncredit.in/knowledge-base/corsia-compliance-calendar/) lists the key dates.
 
 ## How Airlines Can Prepare for CORSIA Phase 2
 
@@ -191,14 +191,14 @@ An **implementation phase** sets the participation rules. A **compliance period*
 3. **Review MRV arrangements,** including the Emissions Monitoring Plan and verification body.
 4. **Understand the participation rules** for the States you fly to.
 5. **Estimate potential offsetting obligations** using official guidance and published growth factors.
-6. **Monitor ICAO updates** and annual State lists.
+6. **Monitor ICAO updates** and annual State lists. Our [CORSIA news](/blog/corsia-carbon-credits-news/) roundup collects recent developments.
 7. **Review approved programmes** for 2027–2029.
 8. **Check eligible unit dates, vintages and restrictions** for that period.
 9. **Evaluate host-country authorisation** and corresponding adjustment requirements.
 10. **Develop a procurement and registry strategy,** including registry accounts and record-keeping.
 11. **Coordinate with your State authority** and compliance specialists.
 
-For practical advice on buying units, read [how to choose the right CORSIA eligible carbon credits for airlines](https://corsiacarboncredit.in/blog/how-to-choose-corsia-eligible-carbon-credits/).
+For practical advice on buying units, read our guide to [choosing between CORSIA eligible credits](https://corsiacarboncredit.in/blog/how-to-choose-corsia-eligible-carbon-credits/).
 
 ## Challenges Airlines May Face During CORSIA Phase 2
 

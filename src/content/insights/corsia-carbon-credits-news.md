@@ -91,7 +91,7 @@ These policies can stand in where a host country's corresponding adjustment is n
 
 ### Why programme approval is not enough
 
-**Programme approval does not make every credit eligible.** A credit from an approved programme can still fail on vintage, methodology, authorisation or labelling. Our guide to [CORSIA eligible emissions units](/blog/corsia-eligible-emissions-units/) explains the checks.
+**Programme approval does not make every credit eligible.** A credit from an approved programme can still fail on vintage, methodology, authorisation or labelling. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains the checks.
 
 ## CORSIA Carbon Credit Market Trends
 
@@ -116,11 +116,11 @@ Airlines and traders prefer units that are already **labelled**, from **well-kno
 - **7 October 2026:** US$12.75 (S&P Global Platts)
 - **18 November 2026:** US$13.00 (Fastmarkets)
 
-Prices fell sharply in the first half of 2026 as labelled supply grew, then partly recovered. Our guide to the [CORSIA carbon credit price in 2026](/blog/corsia-carbon-credit-price-2026/) explains what drives these movements.
+Prices fell sharply in the first half of 2026 as labelled supply grew, then partly recovered. Our guide to the [CORSIA carbon credit price](/blog/corsia-carbon-credits-price-costs-and-pricing-factors/) explains what drives these movements.
 
 ### Transparency and quality
 
-Registry labels, published Letters of Authorisation, ICAO's eligible units document and price assessments have made the market more transparent. Quality concerns about some project types remain, which is why authorisation and programme conditions matter.
+Registry labels, published Letters of Authorisation, ICAO's eligible units document and price assessments have made the market more transparent. Our guide to [CORSIA market indicators](/blog/corsia-carbon-pulse/) explains how to follow these signals. Quality concerns about some project types remain, which is why authorisation and programme conditions matter.
 
 ## How CORSIA News Affects Airlines
 

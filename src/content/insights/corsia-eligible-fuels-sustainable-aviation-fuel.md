@@ -242,7 +242,7 @@ Eligible fuel claims **reduce** the offsetting requirement. Eligible emissions u
 
 **Hypothetical example.** Airline A buys SAF from a producer without CORSIA certification. It cannot claim it, so its 30,000-tonne requirement stays the same. Airline B buys certified CORSIA SAF and claims a 3,000-tonne reduction. It then cancels 27,000 eligible units to meet the rest. Both may use "SAF", but only Airline B's fuel counts under CORSIA.
 
-Learn more about [CORSIA eligible emissions units](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/).
+Learn more about [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/).
 
 ## What Is the Future of SAF Under CORSIA?
 

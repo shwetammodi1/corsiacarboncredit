@@ -154,7 +154,7 @@ An **airline buys for compliance** and cancels the units. A **trader or intermed
 9. **Agree commercial and contractual terms**, including price, delivery, replacement guarantees and payment.
 10. **Complete the registry transfer and cancellation** as permitted by the programme.
 
-**Verify eligibility before paying.** A credit that later turns out to be ineligible cannot be used for compliance.
+**Verify eligibility before paying.** A credit that later turns out to be ineligible cannot be used for compliance. Our guide to [buying CORSIA carbon credits in India](/blog/corsia-carbon-credit-india-eligibility-sourcing-guide/) covers eligibility checks and supplier selection in more detail.
 
 ## How to Sell CORSIA Carbon Credits from India
 
@@ -276,7 +276,7 @@ CORSIA carbon credits trading in India is **not an open exchange**. It is a regu
 
 India's role is growing, as a **supplier**, a **host country** and, from **2027**, a market whose airlines must offset. But opportunities depend on eligibility, authorisation and demand, and India's domestic **CCCs remain separate** from CORSIA units.
 
-For comparison with another national compliance market, see our guide to [how much a carbon credit is worth in Australia](https://corsiacarboncredit.in/blog/how-much-is-a-carbon-credit-worth-in-australia/). To learn more about CORSIA carbon credits and international carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
+For comparison with another national compliance market, see our guide to the [carbon credit price in Australia](/blog/carbon-credit-price-australia-chart/). To learn more about CORSIA carbon credits and international carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

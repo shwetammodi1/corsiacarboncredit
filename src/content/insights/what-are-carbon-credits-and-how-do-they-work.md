@@ -28,11 +28,11 @@ Credits exist to channel finance into projects that cut or remove emissions. Dev
 
 **A simple example:** A rice-growing cooperative adopts a new water management method that lowers methane emissions compared with its usual practice. Specialists measure the difference using an approved methodology, an independent auditor checks the results, and the programme issues credits equal to the verified reduction. A company then buys and retires some of those credits.
 
-Two clarifications help avoid confusion. Carbon credits are not the same as **carbon allowances**, which are regulator-issued permits to emit within a cap-and-trade system. They are also not **Renewable Energy Certificates (RECs)**, which represent the attributes of one megawatt-hour of renewable electricity. Finally, buying a credit does not automatically remove emissions from the atmosphere. The climate benefit depends on the quality of the underlying project.
+Two clarifications help avoid confusion. Carbon credits are not the same as **carbon allowances**, which are regulator-issued permits to emit within a cap-and-trade system. They are also not **Renewable Energy Certificates (RECs)**, which represent the attributes of one megawatt-hour of renewable electricity. Finally, buying a credit does not automatically remove emissions from the atmosphere. The [climate benefit](https://corsiacarboncredit.in/blog/what-are-carbon-credits-meaning-types-and-benefits/) depends on the quality of the underlying project.
 
 ### How Do Carbon Credits Work Step by Step?
 
-The [carbon credit](https://corsiacarboncredit.in/blog/what-are-carbon-credits-meaning-types-and-benefits/) system follows a lifecycle. Details differ between programmes, but most credits pass through these eight stages.
+The carbon credit system follows a lifecycle. Details differ between programmes, but most credits pass through these eight stages.
 
 **Stage 1: Project identification**
 
@@ -136,6 +136,8 @@ Voluntary and compliance markets work differently. Here is how they compare.
 
 - Voluntary: Retired to support a claim or address residual emissions.
 - Compliance: Surrendered or cancelled to meet a specific requirement.
+
+Our guide to [how carbon credits are used](/blog/how-are-carbon-credits-used-applications-and-benefits/) covers these applications in more detail.
 
 **Eligibility**
 

@@ -42,7 +42,7 @@ How they fit into CORSIA:
 
 **Not every carbon credit can be used for CORSIA.** For the first phase (2024–2026), units must come from an approved programme, fall within the approved scope and methodologies, have a vintage from 2021 to 2026, come from activities that started on or after 1 January 2016, and carry host-country authorisation with a corresponding adjustment, or an approved compensation arrangement. Ordinary voluntary credits that miss any of these conditions cannot be used, however low their price.
 
-Our guide to [CORSIA eligible emissions units](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/) explains the eligibility rules and approved programmes in detail.
+Our guide to [ICAO's eligible emissions units list](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/) explains the eligibility rules and approved programmes in detail.
 
 ## How Much Do CORSIA Carbon Credits Cost?
 
@@ -282,7 +282,7 @@ Several trends will shape prices from 2027:
 - **Regulatory changes:** ICAO Council decisions on programmes for 2027–2029 will shape which units can be used.
 - **Market transparency:** separate assessments for first- and second-phase units and more exchange contracts should make prices easier to follow.
 
-Prices could rise if demand outpaces supply, or stay lower if authorised supply grows quickly. This article does not predict future prices or returns.
+Prices could rise if demand outpaces supply, or stay lower if authorised supply grows quickly. This article does not predict future prices or returns. Our page on [CORSIA market indicators](/blog/corsia-carbon-pulse/) explains which signals buyers can follow.
 
 ## Frequently Asked Questions
 

@@ -102,7 +102,7 @@ Units must meet ICAO's conditions, not just a programme's: our guide to the [dif
 - Keep all records, from fuel data to cancellation statements.
 - Respond to any questions from your State.
 
-Our [CORSIA compliance calendar](https://corsiacarboncredit.in/knowledge-base/corsia-compliance-calendar/) shows how these dates fit together.
+The [compliance calendar in our knowledge base](https://corsiacarboncredit.in/knowledge-base/corsia-compliance-calendar/) shows how these dates fit together.
 
 ## How Are CORSIA Carbon Offset Obligations Calculated?
 
@@ -217,7 +217,7 @@ Prices change quickly: Fastmarkets assessed First Phase units at **US$13.00 per 
 - **Baseline:** remains 85% of 2019 emissions.
 - **Units:** programmes and conditions approved separately for 2027–2029.
 
-**Units bought for one period may not be usable in another**, so match every purchase to its compliance period.
+**Units bought for one period may not be usable in another**, so match every purchase to its compliance period. The [CORSIA compliance calendar](/blog/corsia-compliance-requirements-and-airline-obligations/) sets out the key dates for each period.
 
 ## Common Challenges Airlines Face When Meeting CORSIA Obligations
 
@@ -245,6 +245,8 @@ Prices change quickly: Fastmarkets assessed First Phase units at **US$13.00 per 
 - **Complete** registry transfers.
 - **Cancel** units before the deadline.
 - **Keep** compliance records and submit the cancellation report.
+
+For a fuller version, see our [CORSIA requirements checklist](/blog/corsia-requirements/).
 
 ## How Can Airlines Prepare for Future CORSIA Requirements?
 

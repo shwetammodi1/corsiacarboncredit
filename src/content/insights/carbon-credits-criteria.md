@@ -21,7 +21,7 @@ A buyer in the voluntary carbon market rarely sees the project behind a credit, 
 - delivered with **environmental and social safeguards**
 - tracked in a **transparent registry**
 
-These tests sit on top of the [carbon credit standards](https://corsiacarboncredit.in/blog/carbon-credits-standards/), such as Verra and Gold Standard, that write the project rules and issue the credits. Quality frameworks such as the ICVCM's Core Carbon Principles, and independent ratings where available, can help a buyer, but they do not replace reading the project documents and spotting red flags yourself. For how these criteria apply to aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. ICAO's own rules are covered separately in our guide to [CORSIA carbon credit eligibility criteria](https://corsiacarboncredit.in/blog/corsia-carbon-credit-eligibility-criteria/).
+These tests sit on top of the [carbon credit standards](https://corsiacarboncredit.in/blog/carbon-credits-standards/), such as Verra and Gold Standard, that write the project rules and issue the credits. Quality frameworks such as the ICVCM's Core Carbon Principles, and independent ratings where available, can help a buyer, but they do not replace reading the project documents and spotting red flags yourself. For how these criteria apply to aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. ICAO's own rules are covered separately in our guide to [ICAO's Emissions Unit Criteria](https://corsiacarboncredit.in/blog/corsia-carbon-credit-eligibility-criteria/).
 
 A credit is only a promise that a tonne of CO₂ equivalent was kept out of, or taken out of, the atmosphere. Below, each criterion is explained with how programmes test it, followed by a buyer's checklist and the common mistakes and red flags to watch for.
 
@@ -203,7 +203,7 @@ Their criteria are **not identical**. Methodology choices, additionality tests a
 | No double counting | Verification |
 | Environmental integrity and safeguards | Registry issuance and tracking |
 
-**Quality criteria** are the principles that make a credit trustworthy. **Certification requirements** are the procedures a programme uses to check and enforce those principles. A strong programme turns the principles into enforceable rules. Even so, the quality of individual projects can vary within one programme. Our guide to the [carbon credit certification process](/blog/carbon-credit-certification-process/) explains the procedures.
+**Quality criteria** are the principles that make a credit trustworthy. **Certification requirements** are the procedures a programme uses to check and enforce those principles. A strong programme turns the principles into enforceable rules. Even so, the quality of individual projects can vary within one programme. Our guide to [carbon credit certification audits](/blog/carbon-credit-certification-process/) explains the procedures.
 
 ## What Are the CORSIA Eligibility Criteria for Carbon Credits?
 

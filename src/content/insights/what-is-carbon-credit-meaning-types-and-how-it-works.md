@@ -22,7 +22,7 @@ The exact meaning of a carbon credit depends on the programme or regulation that
 
 Reducing emissions at the source means a business or household emits less in the first place, for example by switching to efficient equipment or cleaner energy. Using a carbon credit means funding a reduction or removal somewhere else to compensate for emissions that still occur.
 
-Credits can support climate action by directing finance to eligible projects. They do not erase the buyer’s own emissions, and buying them does not by itself make an organisation carbon neutral.
+Credits can support climate action by directing finance to eligible projects. They do not erase the buyer’s own emissions, and buying them does not by itself make an organisation carbon neutral. We cover this and other [carbon credit questions and myths](/blog/carbon-credit-explained/) in a separate guide.
 
 ### How Do Carbon Credits Work?
 
@@ -35,6 +35,8 @@ The details vary by programme, and not every project qualifies. The typical life
 5. **Validation and verification.** Independent, accredited bodies check the project design and the reported results where the programme requires it.
 6. **Issuance.** The programme issues credits with unique serial numbers into a registry.
 7. **Transfer and retirement.** Credits are bought and moved between registry accounts. When a buyer uses one, it is retired so it cannot be used or claimed again.
+
+Our guide on [how carbon credits work, step by step](/blog/what-are-carbon-credits-and-how-do-they-work/) covers each stage in more detail.
 
 #### An illustrative example
 
@@ -86,7 +88,7 @@ A project’s integrity depends on additionality, accurate measurement, monitori
 
 ### What Is the Difference Between Carbon Credits, Carbon Offsets and Carbon Allowances?
 
-These terms are often mixed up, and usage varies by context.
+These terms are often mixed up, and usage varies by context. For how trading fits in, see our guide to [carbon trading vs carbon credits](/blog/what-is-carbon-trading-and-carbon-credit/).
 
 - **Carbon credits** are units issued under a crediting programme for eligible reductions or removals.
 - **Carbon offsets** is a common term for credits used to compensate for emissions. Many people use it interchangeably with “carbon credits.”
@@ -105,7 +107,7 @@ A credit accepted in one programme is not automatically eligible for another. CO
 
 ### Why Are Carbon Credits Important and How Can Buyers Evaluate Them?
 
-Credits can channel finance to eligible climate projects that might not otherwise go ahead. They work best as one part of a wider strategy in which a buyer first reduces its direct emissions wherever feasible. Credits then address what remains, and they should be described accurately in any public claim.
+Credits can channel finance to eligible climate projects that might not otherwise go ahead. They work best as one part of a wider strategy in which a buyer first reduces its direct emissions wherever feasible. Credits then address what remains, and they should be described accurately in any public claim. Our guide to the [benefits of carbon credits](/blog/what-are-carbon-credits-meaning-types-and-benefits/) looks at this in more detail.
 
 #### How to assess quality
 

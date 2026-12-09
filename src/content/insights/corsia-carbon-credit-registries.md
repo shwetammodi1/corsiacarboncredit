@@ -123,7 +123,7 @@ Correct designation matters. A unit retired for a voluntary claim, or cancelled 
 - **Part of programme approval:** registry provisions are assessed **as part of the programme**, not separately. ICAO approves programmes, including their registry arrangements. It does not approve registries on their own.
 - **Programme-specific requirements:** registries differ in how they label CORSIA units, record cancellations and publish information, so airlines must follow the procedures of each programme they use.
 
-ICAO also asks approved programmes for an **emissions unit programme registry attestation**, setting out how their registries meet CORSIA's needs, such as identifying CORSIA cancellations. Our guide to [CORSIA approved carbon credit programmes and registries](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) describes the approved programmes and their registries.
+ICAO also asks approved programmes for an **emissions unit programme registry attestation**, setting out how their registries meet CORSIA's needs, such as identifying CORSIA cancellations. Our guide to [how ICAO approves carbon programmes](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) describes the approved programmes and their registries.
 
 ## What Is the Difference Between a Programme Registry and the ICAO CORSIA Central Registry?
 

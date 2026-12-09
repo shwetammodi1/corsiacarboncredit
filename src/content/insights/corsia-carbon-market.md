@@ -22,7 +22,7 @@ International aviation needed its own mechanism because its emissions cross bord
 
 That requirement creates the CORSIA carbon market. Airlines need units, and projects around the world can supply them, provided the units are **CORSIA eligible emissions units (EEUs)**. Eligibility is what separates this compliance market from the much broader voluntary carbon market. In the voluntary market, companies buy credits for their own climate claims under rules they largely choose themselves.
 
-Not every airline or flight is affected in the same way. Monitoring, reporting and verification apply to operators emitting more than 10,000 tonnes of CO₂ a year from international flights with aeroplanes above 5,700 kg. Offsetting applies only to flights between participating States. Our guide to the [CORSIA Carbon Offsetting and Reduction Scheme](/blog/corsia-carbon-offsetting-and-reduction-scheme/) explains these rules in more detail.
+Not every airline or flight is affected in the same way. Monitoring, reporting and verification apply to operators emitting more than 10,000 tonnes of CO₂ a year from international flights with aeroplanes above 5,700 kg. Offsetting applies only to flights between participating States. Our guide to the [CORSIA Carbon Offsetting and Reduction Scheme](/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) explains these rules in more detail.
 
 ## How Does the CORSIA Carbon Market Work?
 
@@ -66,7 +66,7 @@ Developers design and run reduction or removal activities, apply programme metho
 
 ### 4. Carbon-crediting programmes
 
-Programmes such as Verra's VCS, Gold Standard, ACR, ART and the Global Carbon Council set crediting rules and methodologies. They oversee validation, verification and issuance, and they run registries. ICAO's April 2026 list showed ten programmes approved for the first phase (2024–2026), each with its own conditions. Our article on [CORSIA eligible emissions units](/blog/corsia-eligible-emissions-units/) lists them and explains what they mean.
+Programmes such as Verra's VCS, Gold Standard, ACR, ART and the Global Carbon Council set crediting rules and methodologies. They oversee validation, verification and issuance, and they run registries. ICAO's April 2026 list showed ten programmes approved for the first phase (2024–2026), each with its own conditions. Our article on [ICAO's eligible emissions units](/blog/corsia-eligible-emissions-units/) lists them and explains what they mean.
 
 ### 5. Governments and host countries
 
@@ -119,7 +119,7 @@ There is **no single CORSIA carbon market price**. Each transaction depends on t
 - **Liquidity.** Thin trading makes prices harder to discover.
 - **Procurement timing.** Buying forward, buying on the spot market and buying close to a deadline carry different risks.
 
-Readers should also distinguish **indicative prices** (published assessments), **offers** (asking prices) and **completed transactions** (agreed deals). These can differ substantially. This article does not quote prices, because they change quickly and depend on the specific units. Our guide to [how carbon credit prices are quoted](/knowledge-base/how-carbon-credit-prices-are-quoted/) explains how to read a price.
+Readers should also distinguish **indicative prices** (published assessments), **offers** (asking prices) and **completed transactions** (agreed deals). These can differ substantially. This article does not quote prices, because they change quickly and depend on the specific units. Our guide to [how carbon credit prices are quoted](/knowledge-base/how-carbon-credit-prices-are-quoted/) explains how to read a price. For the signals worth tracking alongside prices, see our page on [CORSIA market indicators](/blog/corsia-carbon-pulse/).
 
 | Market Factor | Potential Influence on Price |
 |---|---|

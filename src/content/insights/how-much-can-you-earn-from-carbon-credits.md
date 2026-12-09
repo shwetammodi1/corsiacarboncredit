@@ -245,7 +245,7 @@ Costs that reduce earnings include:
 - **revenue-sharing payments**
 - **legal and administrative expenses**
 
-Many of these costs are **fixed regardless of project size**. Validation and verification cost about the same for a small project as for a large one, which is why **small projects often need aggregation** to be viable. Our guide to the [carbon credit certification process](/blog/carbon-credit-certification-process/) explains each stage that generates these costs.
+Many of these costs are **fixed regardless of project size**. Validation and verification cost about the same for a small project as for a large one, which is why **small projects often need aggregation** to be viable. Our guide to [carbon credit certification audits](/blog/carbon-credit-certification-process/) explains each stage that generates these costs.
 
 ## How Much Can You Earn from Carbon Credits in India?
 

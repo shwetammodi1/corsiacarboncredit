@@ -226,7 +226,7 @@ Once the State has notified the final requirement:
 - **Cancellation:** the operator cancels eligible units.
 - **By 31 January of the second year after the period:** the verified Emissions Unit Cancellation Report is due. For 2024–2026, that is **31 January 2028**.
 
-Annual emissions reporting and cancellation reporting are **separate deadlines**. National regulators can set earlier internal dates, and those apply only in that State. Our [CORSIA compliance calendar](https://corsiacarboncredit.in/knowledge-base/corsia-compliance-calendar/) shows the dates together.
+Annual emissions reporting and cancellation reporting are **separate deadlines**. National regulators can set earlier internal dates, and those apply only in that State. The [compliance calendar in our knowledge base](https://corsiacarboncredit.in/knowledge-base/corsia-compliance-calendar/) shows the dates together.
 
 ## Documentation and Recordkeeping Requirements Under CORSIA
 

@@ -44,7 +44,7 @@ The simplified calculation is:
 - **Project emissions and deductions:** methodology-specific items, such as fossil fuel used on site or backup generators.
 - **Leakage, uncertainty and adjustments:** usually small for solar, but required where the methodology says so.
 
-**This is a simplified illustration, not an approved methodology.** The exact rules depend on the methodology, project location, grid boundary and monitoring requirements. Our general guide on [how to calculate carbon credits](https://corsiacarboncredit.in/blog/how-do-you-calculate-carbon-credits/) explains the wider formula with leakage and deductions.
+**This is a simplified illustration, not an approved methodology.** The exact rules depend on the methodology, project location, grid boundary and monitoring requirements. Our general guide to the [carbon credit calculation formula](https://corsiacarboncredit.in/blog/how-do-you-calculate-carbon-credits/) explains the wider method with leakage and deductions.
 
 ## Step-by-Step Solar Carbon Credit Calculation
 
@@ -208,7 +208,7 @@ Yes, once issued. Sales usually go through:
 - **voluntary carbon markets** and **marketplaces**
 - **project developers and intermediaries**, such as brokers and traders
 
-The credits are transferred or retired through the registry. Transaction costs and any revenue-sharing arrangements reduce what the project receives. Our guide to the [carbon credit marketplace](https://corsiacarboncredit.in/blog/what-is-a-carbon-credit-marketplace/) explains how these platforms work.
+The credits are transferred or retired through the registry. Transaction costs and any revenue-sharing arrangements reduce what the project receives. Our guide to [how you get paid for carbon credits](/blog/how-do-you-get-paid-for-carbon-credits/) explains the payment side in more detail. Our guide to the [carbon credit marketplace](https://corsiacarboncredit.in/blog/what-is-a-carbon-credit-marketplace/) explains how these platforms work.
 
 **Solar credit prices are not fixed.** Renewable energy credits have generally been among the **lowest-priced** voluntary credits, averaging about **USD 2.67 per tCO₂e in 2024** (Ecosystem Marketplace). Newer, more clearly additional projects may achieve more.
 

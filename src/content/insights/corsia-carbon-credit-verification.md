@@ -84,7 +84,7 @@ The **Clean Development Mechanism (CDM)** under the UN pioneered this model of i
 - **Methodology compliance:** confirms the project followed the approved methodology and monitoring plan.
 - **Findings:** the auditor issues a verification report stating the verified amount.
 
-Validation leads to **registration**. Each successful verification leads to **issuance** of credits for that period. Our guide to the [carbon credit certification process](https://corsiacarboncredit.in/blog/carbon-credit-certification-process/) explains these stages in more detail.
+Validation leads to **registration**. Each successful verification leads to **issuance** of credits for that period. Our guide to [carbon credit certification audits](https://corsiacarboncredit.in/blog/carbon-credit-certification-process/) explains these stages in more detail.
 
 ## Who Verifies CORSIA Carbon Credits?
 
@@ -201,7 +201,7 @@ Requirements vary because methodologies differ. For example, a forestry project 
 - **Publication:** ICAO publishes approved programmes and their conditions in its *CORSIA Eligible Emissions Units* document.
 - **Scopes and exclusions:** each approval lists what is covered. For example, Verra's VMR0006 and AMS-II.G methodologies are excluded for the First Phase.
 
-**Programme approval does not make every credit eligible.** Each unit must meet the approved scope, vintage, authorisation and labelling conditions. Our guide to [CORSIA approved carbon credit programs and registries](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) profiles each programme.
+**Programme approval does not make every credit eligible.** Each unit must meet the approved scope, vintage, authorisation and labelling conditions. Our guide to [how ICAO approves carbon programmes](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) profiles each programme.
 
 ## How Can Airlines Verify Whether a Carbon Credit Is Eligible for CORSIA?
 

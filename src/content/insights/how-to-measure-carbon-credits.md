@@ -80,7 +80,7 @@ A simplified version of the calculation is:
 - **Leakage:** emissions that increase elsewhere because of the project, such as logging moving to a neighbouring forest
 - **Applicable adjustments:** deductions the methodology requires, such as uncertainty discounts
 
-Results are calculated for a defined **monitoring period**, often one year, and expressed in tCO₂e. This is a general illustration, **not a universal formula**. Each approved methodology has its own equations, parameters and deductions.
+Results are calculated for a defined **monitoring period**, often one year, and expressed in tCO₂e. This is a general illustration, **not a universal formula**. Each approved methodology has its own equations, parameters and deductions. Our guide to the [carbon credit calculation formula](/blog/how-do-you-calculate-carbon-credits/) walks through each term step by step.
 
 ### Worked example (hypothetical)
 
@@ -157,7 +157,7 @@ MRV makes measurement transparent and repeatable. It also means the numbers do n
 9. **Carbon credit issuance**
 10. **Registry recording and tracking**, with a unique serial number for each credit
 
-Measured reductions **do not automatically become credits**. The project must meet all programme requirements and pass verification and the programme's review. Our guide to the [carbon credit certification process](/blog/carbon-credit-certification-process/) explains each stage in detail.
+Measured reductions **do not automatically become credits**. The project must meet all programme requirements and pass verification and the programme's review. Our guide on [how carbon credits are created](/blog/how-are-carbon-credits-created/) explains each stage in detail.
 
 ## What Factors Affect the Accuracy of Carbon Credit Measurement?
 

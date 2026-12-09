@@ -148,7 +148,7 @@ The main participants are:
 - **programme administrators**, who set rules and approve projects and issuance
 - **registry operators**, who keep records
 
-Our guide to the [carbon credit certification process](/blog/carbon-credit-certification-process/) covers each step.
+Our guide to [carbon credit certification audits](/blog/carbon-credit-certification-process/) covers each step.
 
 ## What Is the Difference Between a Carbon Standard and a Carbon Registry?
 
@@ -178,7 +178,7 @@ The two are **related but not identical**. Many programmes run their own registr
 - **Environmental and social safeguards:** protecting communities and ecosystems
 - **Public documentation and registry traceability**
 
-Even under a strong standard, quality varies between projects and methodologies. Buyers should assess **the actual project and the issued credit**, not just the programme name.
+Even under a strong standard, quality varies between projects and methodologies. Buyers should assess **the actual project and the issued credit**, not just the programme name. Our guide to [carbon credit quality criteria](/blog/carbon-credits-criteria/) explains how to check each one.
 
 ## What Is ICVCM and How Does It Relate to Carbon Credit Standards?
 

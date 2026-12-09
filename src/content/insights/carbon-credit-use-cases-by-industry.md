@@ -17,7 +17,7 @@ metaDescription: "How are carbon credits used in practice? Real use cases across
 
 Each credit generally represents one tonne of CO₂ equivalent reduced or removed by a project elsewhere. The most credible uses come **after** direct emission cuts, not instead of them. For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
 
-This guide focuses on **real-world use cases by sector**, with worked examples. For a broader introduction, see our beginner's guide to [carbon credits explained](/blog/carbon-credit-explained/).
+This guide focuses on **real-world use cases by sector**, with worked examples. For a broader introduction, see our beginner's guide to [what a carbon credit is](/blog/what-is-carbon-credit-meaning-types-and-how-it-works/).
 
 ## What Are Carbon Credits and How Do They Work?
 

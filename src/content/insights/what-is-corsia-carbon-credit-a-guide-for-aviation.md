@@ -20,18 +20,18 @@ If you work in aviation or carbon markets, you will meet the question “what is
 
 #### The basic definition
 
-CORSIA is a global market-based measure for international aviation, developed under ICAO. It does not ask airlines to stop growing. It asks operators covered by the scheme to offset a portion of their CO₂ emissions above an agreed baseline by using eligible emissions units. Each unit represents one tonne of CO₂ equivalent that was reduced or avoided elsewhere.
+CORSIA is a global market-based measure for international aviation, developed under ICAO. It does not ask airlines to stop growing. It asks operators covered by the scheme to offset a portion of their CO₂ emissions above an agreed baseline by using eligible emissions units. Each unit represents one tonne of CO₂ equivalent that was reduced or avoided elsewhere. Our guide to [ICAO's role in CORSIA](/blog/icao-corsia/) explains the organization's part in more detail.
 
 #### Why offsetting is part of the picture
 
-International aviation emissions are difficult to address through technology alone in the short term. Operational improvements, better aircraft and sustainable aviation fuels (SAF) all matter, but they take time to scale. CORSIA is meant to sit alongside those measures and cover emissions growth that other measures have not yet removed. Offsetting does not replace the need to cut emissions at source.
+International aviation emissions are difficult to address through technology alone in the short term. Operational improvements, better aircraft and sustainable aviation fuels (SAF) all matter, but they take time to scale. CORSIA is meant to sit alongside those measures and cover emissions growth that other measures have not yet removed. Offsetting does not replace the need to cut emissions at source. Our guide to [aviation's basket of measures](/blog/corsia-aviation/) looks at how these pieces fit together.
 
 #### The compliance cycle in practice
 
 The process rests on three connected parts:
 
 - **Monitoring, reporting and verification (MRV):** Operators monitor fuel use and emissions on covered flights, report them, and have the data verified.
-- **Offsetting requirements:** Where the rules apply, the operator’s requirement is calculated from verified emissions and the relevant growth factors for that period.
+- **Offsetting requirements:** Where the rules apply, the operator’s requirement is calculated from verified emissions and the relevant growth factors for that period. See [how CORSIA offsetting requirements are calculated](/blog/how-does-corsia-work/) for a closer look.
 - **Cancellation of eligible units:** The operator acquires eligible emissions units and has them cancelled in the registry system, so they cannot be used twice.
 
 MRV and offsetting are separate obligations. An operator can have reporting duties without having an offsetting requirement in a given period.
@@ -40,7 +40,7 @@ MRV and offsetting are separate obligations. An operator can have reporting duti
 
 #### Pilot, first and second phases
 
-CORSIA is rolled out in phases:
+CORSIA is rolled out in phases, covered in more detail in our guide to [CORSIA phases and timeline](/blog/corsia-carbon-offsetting-and-reduction-scheme/):
 
 - **Pilot phase (2021–2023):** Participation was voluntary for States.
 - **First phase (2024–2026):** Participation is also voluntary for States.

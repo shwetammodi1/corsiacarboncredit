@@ -148,7 +148,7 @@ Together, the two mechanisms create **demand**, from obligated entities with sho
 
 **Not every company has mandatory obligations.** Only entities named in the target rules do. Others may choose to take part through offsets, or simply monitor developments.
 
-Our article on [carbon trading regulations in India](https://corsiacarboncredit.in/blog/carbon-trading-regulations-in-india/) explains how trading works in practice. Our guide to [carbon credits law in India](/blog/carbon-credits-law-in-india/) covers the legal instruments and penalties.
+Our article on [carbon trading regulations in India](https://corsiacarboncredit.in/blog/carbon-trading-regulations-in-india/) explains how trading works in practice. Our guide to the [timeline of India's carbon credit laws](/blog/carbon-credits-law-in-india/) covers the legal instruments and penalties.
 
 ## India's Carbon Market Policy and International Climate Frameworks
 

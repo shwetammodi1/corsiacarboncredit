@@ -155,7 +155,6 @@ For example, **Ghana's list** (updated 29 July 2026) accepts:
 - Verra VCS methodologies published before 31 March 2023, excluding most land-use methodologies, with VCS projects also required to show co-benefits
 
 Methodologies can be refused if they are suspended, under review or not the latest version.
-
 **A credit issued under one of these programmes is not automatically eligible.** If the project is in a country without an Implementation Agreement, uses a methodology not on that country's list, lacks authorisation, or falls outside the 2021–2030 window, it does not qualify. Our guide to [carbon credits standards](/blog/carbon-credits-standards/) explains how these programmes work.
 
 ## Host-Country Authorisation and Corresponding Adjustments
@@ -199,7 +198,7 @@ As of **20 November 2026**, Singapore's [Article 6 cooperation page](https://www
 - Vietnam
 - Zambia
 
-The Kenya and Zambia agreements were announced on 16 and 18 November 2026. Earlier government pages, written in mid-2026, still refer to 11 agreements. Country-specific Eligibility Lists had been published for **Ghana, Bhutan, Peru, Rwanda, Thailand and Mongolia**. Our guide to the [Singapore carbon credit eligibility list](https://corsiacarboncredit.in/blog/singapore-carbon-credit-eligibility-list/) covers each country's status in detail.
+The Kenya and Zambia agreements were announced on 16 and 18 November 2026. Earlier government pages, written in mid-2026, still refer to 11 agreements. Country-specific Eligibility Lists had been published for **Ghana, Bhutan, Peru, Rwanda, Thailand and Mongolia**. Our [Singapore eligible carbon credits list](/blog/singapore-carbon-credit-eligibility-list/) covers each country's status in detail.
 
 The process has several stages, and they should not be confused:
 
@@ -240,7 +239,7 @@ A project can pass the first four checks and still fail on authorisation, additi
 8. **Review validation, verification, issuance and registry records**, including serial numbers.
 9. **Confirm that the credits meet every ICC requirement** before buying or surrendering them, using NEA's current guidance.
 
-Always check the **individual project and credits**, not just the standard's name, and do not rely only on supplier claims or marketing descriptions. Our guide to the [carbon credit certification process](/blog/carbon-credit-certification-process/) explains the validation and verification records to look for.
+Always check the **individual project and credits**, not just the standard's name, and do not rely only on supplier claims or marketing descriptions. Our guide to [carbon credit certification audits](/blog/carbon-credit-certification-process/) explains the validation and verification records to look for.
 
 ## Singapore Carbon Credit Eligibility vs CORSIA Eligibility
 

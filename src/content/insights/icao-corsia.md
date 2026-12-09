@@ -26,7 +26,7 @@ Those Council decisions shape what counts as a [CORSIA carbon credit](https://co
 
 ### CORSIA: the scheme
 
-- **Full form:** Carbon Offsetting and Reduction Scheme for International Aviation.
+- **Full form:** Carbon Offsetting and Reduction Scheme for International Aviation. Our page on the [CORSIA full form](/blog/corsia-full-form-meaning-purpose-and-working-in-aviation/) explains what each word means.
 - **Adopted:** at the **39th ICAO Assembly in 2016**.
 - **Rules:** set out in **Annex 16, Volume IV** to the Chicago Convention, adopted by the ICAO Council in 2018.
 - **Objective:** to address **growth in CO₂ emissions from international aviation** above a baseline, by requiring covered airlines to offset that growth.
@@ -142,7 +142,7 @@ The pilot phase rules are now **historical**. First-phase obligations are being 
 
 **Host-country authorisation and corresponding adjustments:** first-phase units need a **Letter of Authorisation** from the country where the project is located, and that country must apply a **corresponding adjustment** under Article 6 of the Paris Agreement, so the reduction is not counted twice. Some programmes accept approved compensation arrangements where the adjustment is still pending.
 
-**Ordinary voluntary carbon credits are not automatically eligible.** Our guide to [CORSIA eligible emissions units](/blog/corsia-eligible-emissions-units/) lists the approved programmes and their conditions.
+**Ordinary voluntary carbon credits are not automatically eligible.** Our guide to [ICAO's eligible emissions units list](/blog/corsia-eligible-emissions-units/) sets out the approved programmes and their conditions.
 
 ## What Is the ICAO Technical Advisory Body (TAB)?
 
@@ -191,7 +191,7 @@ Our guide to [CORSIA aviation](https://corsiacarboncredit.in/blog/corsia-aviatio
 - **Support for projects:** finance for eligible emission reduction and removal activities.
 - **Climate accountability:** a clear obligation tied to emissions growth.
 
-**Offsetting alone does not eliminate aviation emissions.** It addresses growth while the sector works on direct reductions.
+**Offsetting alone does not eliminate aviation emissions.** It addresses growth while the sector works on direct reductions. For how eligible credits fit into that wider picture, see our guide to [CORSIA and aviation sustainability](/blog/corsia-carbon-credits-aviation-sustainability/).
 
 ## Challenges in Implementing ICAO CORSIA
 

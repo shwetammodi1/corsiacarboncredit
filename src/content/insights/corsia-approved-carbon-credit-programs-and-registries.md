@@ -344,7 +344,7 @@ Download the latest CORSIA Eligible Emissions Units document from ICAO's website
 - Check every unit's programme, methodology, vintage, authorisation, serial number and label.
 - Never rely only on a supplier's eligibility claim.
 
-To learn how to check eligible units and buy them with confidence, read our guide to [CORSIA eligible emissions units](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/) and explore the resources at [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+To learn how to check eligible units and buy them with confidence, read our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) and explore the resources at [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
 
 **Note:** ICAO updates its list of approved programmes after Council decisions, so check the latest *CORSIA Eligible Emissions Units* document before buying.
 

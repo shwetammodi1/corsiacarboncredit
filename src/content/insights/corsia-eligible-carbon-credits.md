@@ -124,7 +124,7 @@ A voluntary credit can be high quality and still be ineligible for CORSIA, for e
 
 ## Which Carbon Credit Programmes Supply CORSIA Eligible Units?
 
-**ICAO's April 2026 CORSIA Eligible Emissions Units document lists ten programmes approved for the First Phase (2024–2026).** ICAO's November 2026 edition, which also covers 2027–2029, still lists ten First Phase programmes. Check it for each programme's current scope.
+**ICAO's April 2026 CORSIA Eligible Emissions Units document lists ten programmes approved for the First Phase (2024–2026).** ICAO's November 2026 edition, which also covers 2027–2029, still lists ten First Phase programmes. Check it for each programme's current scope. Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) explains the rules attached to each approval.
 
 | Programme | Common project types | Note |
 |---|---|---|
@@ -147,7 +147,7 @@ For all of them, First Phase units must:
 - fall within the programme's **approved scope**
 - carry the programme's **First Phase label**
 
-**Not every credit issued under these programmes is eligible.** The **Paris Agreement Crediting Mechanism (PACM)** has conditional approval. Our guide to [what CORSIA eligible emissions units are](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/) profiles each programme in more detail.
+**Not every credit issued under these programmes is eligible.** The **Paris Agreement Crediting Mechanism (PACM)** has conditional approval. Our guide to [ICAO's eligible emissions units list](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/) profiles each programme in more detail.
 
 ## CORSIA Eligible Credits for Different Compliance Periods
 
@@ -246,9 +246,11 @@ Programmes issue units, registries track them, and buyers and sellers agree pric
 - **Programme and vintage restrictions:** many existing credits do not qualify.
 - **Host-country authorisation:** issuing Letters of Authorisation takes time, and many countries are still building their Article 6 systems.
 - **Corresponding adjustments:** buyers must trust that host countries will apply them, which is why insurance is used.
-- **Price and availability uncertainty:** first phase prices ranged from US$19.00 per tonne in January 2026 to a low of US$9.45 in July, and were assessed at US$13.00 on 18 November 2026 (Fastmarkets). See our guide to [CORSIA carbon credit prices](https://corsiacarboncredit.in/blog/corsia-carbon-credit-price-2026/).
+- **Price and availability uncertainty:** first phase prices ranged from US$19.00 per tonne in January 2026 to a low of US$9.45 in July, and were assessed at US$13.00 on 18 November 2026 (Fastmarkets). See our guide to [the CORSIA price trend](https://corsiacarboncredit.in/blog/corsia-carbon-credit-price-2026/).
 - **Due diligence and double counting:** buyers must check every unit carefully.
 - **Changing decisions:** ICAO updates its list after Council decisions.
+
+Our article on the [CORSIA carbon credit market](/blog/corsia-carbon-credit-market/) explains how the market works and who takes part.
 
 ## Why Is Understanding CORSIA Eligible Credits Important?
 

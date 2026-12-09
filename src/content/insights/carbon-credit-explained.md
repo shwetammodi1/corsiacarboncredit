@@ -58,7 +58,7 @@ The participants in this journey are:
 - **Independent verification:** an accredited auditor checks the numbers and evidence.
 - **Issuance and registry tracking:** credits are issued with serial numbers and tracked until retirement.
 
-**Not every environmental activity qualifies.** A project that would have happened anyway, has no applicable methodology, or cannot be measured reliably will not earn credits. Our guide to the [carbon credit certification process](/blog/carbon-credit-certification-process/) explains each stage.
+**Not every environmental activity qualifies.** A project that would have happened anyway, has no applicable methodology, or cannot be measured reliably will not earn credits. Our guide to [how carbon credits are created](/blog/how-are-carbon-credits-created/) explains each stage.
 
 ## What Are the Different Types of Carbon Credits?
 
@@ -90,6 +90,8 @@ These **take CO₂ out of the atmosphere** and store it:
 
 - **Nature-based** credits come from forests, soils and wetlands. They are often cheaper and bring biodiversity benefits, but they carry reversal risk.
 - **Technology-based** credits come from biochar, direct air capture and similar methods. They offer durable storage but at much higher cost.
+
+Our guide to the [types of carbon credits](/blog/types-of-carbon-credit-categories-uses-and-differences/) compares these categories in more depth.
 
 ## What Is the Difference Between Carbon Credits and Carbon Offsets?
 

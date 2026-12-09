@@ -54,7 +54,7 @@ To earn credits, a project generally follows these steps:
 4. **Monitor** the results and have them **validated and verified** by an accredited independent auditor.
 5. Receive credits from the programme, which **issues** them into a registry with unique serial numbers.
 
-Programmes include Verra, Gold Standard and the Global Carbon Council, as well as government schemes such as India's Carbon Credit Trading Scheme (CCTS). Exact rules depend on the programme and methodology. Our guide to the [carbon credit certification process](/blog/carbon-credit-certification-process/) explains each step.
+Programmes include Verra, Gold Standard and the Global Carbon Council, as well as government schemes such as India's Carbon Credit Trading Scheme (CCTS). Exact rules depend on the programme and methodology. Our guide on [how carbon credits are created](/blog/how-are-carbon-credits-created/) explains each step.
 
 Buyers acquire credits to trade, to meet compliance obligations, or to **retire** them against a climate claim. Our explainer on the [difference between a carbon credit and a carbon offset](/blog/difference-between-carbon-credit-and-carbon-offset/) covers how retirement turns a credit into an offset.
 
@@ -123,7 +123,7 @@ The **Carbon Credit Trading Scheme, 2023** was notified on 28 June 2023 under th
 
 Both parts issue **Carbon Credit Certificates**, with one certificate representing one tCO₂e. Trading is planned on power exchanges under CERC regulation. Reports in 2026 indicated that trading was being prepared to start, so check BEE's portal for the current status.
 
-The CCTS is a **carbon market**. The Green Credit Programme is an **environmental incentive programme**. They have different laws, administrators, units and rules. Our article on [carbon credits regulations in India](/blog/carbon-credits-regulations-in-india/) explains the scheme in more detail.
+The CCTS is a **carbon market**. The Green Credit Programme is an **environmental incentive programme**. They have different laws, administrators, units and rules. Our article on [the CCTS compliance mechanism](/blog/carbon-credits-regulations-in-india/) explains the scheme in more detail.
 
 ## Benefits of Green Credits and Carbon Credits
 
@@ -197,7 +197,7 @@ CORSIA has strict eligibility rules:
 
 Ordinary carbon credits are not automatically eligible. **Green credits issued under India's Green Credit Programme are not CORSIA eligible emissions units.** They do not represent tonnes of CO₂e, and the Green Credit Programme is not an ICAO-approved emissions unit programme.
 
-CORSIA compliance depends on current ICAO rules and unit-level conditions, not on whether some environmental credit has been issued. Our guide to [CORSIA eligible emissions units](/blog/corsia-eligible-emissions-units/) explains these rules. Our article on the [CORSIA carbon market](/blog/corsia-carbon-market/) covers how airlines obtain eligible units.
+CORSIA compliance depends on current ICAO rules and unit-level conditions, not on whether some environmental credit has been issued. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains these rules. Our article on [how CORSIA credits trade](/blog/corsia-carbon-market/) covers how airlines obtain eligible units.
 
 ## Frequently Asked Questions
 

@@ -12,7 +12,7 @@ metaDescription: "Buy CORSIA eligible credits direct from a developer, via a bro
 
 **Which channel should you use to buy CORSIA eligible carbon credits?** You can buy directly from a project developer, through a trader or broker, on an exchange or trading platform, or through a forward agreement for units that are not yet issued. The steps are the same for every channel: confirm how many units you need, check each unit against ICAO's rules for the compliance period, sign a contract that protects you, transfer the units into an account you control, then cancel them for CORSIA and report the cancellation to your State.
 
-This article compares the buying channels and sets out what to put in the purchase contract, such as the eligibility warranty, delivery terms and replacement of units that lose eligibility. If you first need to understand what makes a unit eligible, read our guide to [what CORSIA eligible emissions units are](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/). If you want to [buy CORSIA carbon credits in India](https://corsiacarboncredit.in/blog/corsia-carbon-credit-india-eligibility-sourcing-guide/), or from Indian projects, our India eligibility and sourcing guide covers that side.
+This article compares the buying channels and sets out what to put in the purchase contract, such as the eligibility warranty, delivery terms and replacement of units that lose eligibility. If you first need to understand what makes a unit eligible, read our guide to [what CORSIA eligible carbon credits are](/blog/corsia-eligible-carbon-credits/). If you want to [buy CORSIA carbon credits in India](https://corsiacarboncredit.in/blog/corsia-carbon-credit-india-eligibility-sourcing-guide/), or from Indian projects, our India eligibility and sourcing guide covers that side.
 
 ## Who Needs to Buy CORSIA Eligible Carbon Credits?
 
@@ -79,7 +79,7 @@ ICAO's April 2026 document on CORSIA eligible emissions units lists ten programm
 - Premium T-VER (Thailand)
 - Verra's Verified Carbon Standard (VCS)
 
-The Paris Agreement Crediting Mechanism has conditional approval. ICAO's Technical Advisory Body made new recommendations in September 2026, and the ICAO Council is expected to consider them, so the list may change.
+The Paris Agreement Crediting Mechanism has conditional approval. ICAO's Technical Advisory Body made new recommendations in September 2026, and the ICAO Council is expected to consider them, so the list may change. Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) sets out the rules that come with each approval.
 
 Two points catch buyers out:
 
@@ -170,7 +170,7 @@ Prices for individual deals differ from these assessments. They depend on:
 - the size of the deal
 - the contract terms, such as replacement obligations and insurance
 
-Our [CORSIA carbon credit price 2026](https://corsiacarboncredit.in/blog/corsia-carbon-credit-price-2026/) guide tracks price movements in more detail. Treat any figure older than a few weeks as out of date.
+Our [CORSIA price trend](https://corsiacarboncredit.in/blog/corsia-carbon-credit-price-2026/) guide tracks price movements in more detail. Treat any figure older than a few weeks as out of date.
 
 ## Step 8: Agree a Purchase Contract That Protects You
 
@@ -232,6 +232,8 @@ Good records make the State's review faster and protect you if eligibility is la
 - **Set clear quality rules:** decide in advance which project types you will and will not buy.
 - **Track the rules:** follow ICAO Council decisions and your State's guidance.
 - **Work across teams:** procurement, sustainability, finance, legal and the people who report to your State all need to be involved.
+
+Our guide to [airline CORSIA procurement](/blog/how-airlines-source-corsia-eligible-emissions-units/) covers timing, tenders and forward contracts in more detail.
 
 ## How Will Buying CORSIA Credits Change After 2026?
 

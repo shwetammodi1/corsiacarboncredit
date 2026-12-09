@@ -82,14 +82,14 @@ None of the figures above is a quote for a specific credit.
 | Soil carbon and agriculture | Stores carbon in soils | Varies | Measurement uncertainty and permanence risk |
 | Biochar and engineered removals | Durable carbon storage | over USD 160 for biochar (2024, Ecosystem Marketplace) | High costs, high durability, limited supply |
 
-These figures are averages or reported ranges, not fixed prices. Individual deals for each type vary widely.
+These figures are averages or reported ranges, not fixed prices. Individual deals for each type vary widely. Our guide to [voluntary carbon prices by project type](/blog/current-value-of-carbon-credits/) tracks the current figures.
 
 ## Voluntary Carbon Market vs Compliance Carbon Market Pricing
 
 - **Voluntary carbon market:** companies buy credits from programmes such as Verra or Gold Standard for their own climate goals. Prices depend on project type, quality ratings and how many companies are buying.
-- **Compliance carbon markets:** governments or international bodies require regulated entities to hold allowances or eligible units. Legal obligations create steady demand, and supply is set by the scheme. In the EU ETS, for example, that has kept allowance prices far above average voluntary credit prices.
+- **Compliance carbon markets:** governments or international bodies require regulated entities to hold allowances or eligible units. Legal obligations create steady demand, and supply is set by the scheme. In the EU ETS, for example, that has kept allowance prices far above average voluntary credit prices. Our guide to [compliance carbon prices today](/blog/carbon-credit-price-now/) lists the latest figures.
 
-Prices across markets **cannot be compared directly**, because the instruments, rules and uses differ. A voluntary credit is **not automatically eligible** for any compliance scheme.
+Prices across markets **cannot be compared directly**, because the instruments, rules and uses differ. A voluntary credit is **not automatically eligible** for any compliance scheme. Our guide to [UK carbon credit prices](/blog/current-price-of-carbon-credits-uk/) looks at one national market in more detail.
 
 ## What Is the Price of CORSIA Carbon Credits Per Ton?
 
@@ -103,7 +103,7 @@ What affects the price of a CORSIA unit:
 - whether the **unit** meets the conditions: for the first phase, activities starting on or after 1 January 2016, vintages from 2021 to 2026, host-country authorisation and a corresponding adjustment, and a CORSIA label
 - the balance between limited eligible **supply** and airline **demand**
 
-**Ordinary voluntary credits are not automatically CORSIA eligible.** Our guide to the [CORSIA carbon credit price in 2026](/blog/corsia-carbon-credit-price-2026/) covers these figures in more depth.
+**Ordinary voluntary credits are not automatically CORSIA eligible.** Our guide to the [CORSIA carbon credit price](/blog/corsia-carbon-credits-price-costs-and-pricing-factors/) covers these figures in more depth.
 
 ## How Can Businesses Estimate the Cost of Buying Carbon Credits?
 
@@ -209,7 +209,7 @@ So, what is the price of carbon credits per ton? It depends on what you buy. In 
 
 Prices vary because credits differ in type, quality, permanence, vintage and eligibility, and because each market has its own supply and demand. Buyers should judge quality, verification, eligibility and environmental integrity, not just cost.
 
-Our article on [the value of carbon credits](https://corsiacarboncredit.in/blog/value-of-carbon-credits/) looks at their financial and environmental value in more depth. For CORSIA pricing and eligibility, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
+Our article on [what makes a carbon credit worth more](/blog/value-of-carbon-credits/) looks at financial and environmental value in more depth. For CORSIA pricing and eligibility, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

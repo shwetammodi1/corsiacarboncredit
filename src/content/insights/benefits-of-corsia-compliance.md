@@ -82,7 +82,7 @@ Our guide to [CORSIA requirements](https://corsiacarboncredit.in/blog/corsia-req
 
 ### 5. Opportunities to Use Sustainable Aviation Fuels
 
-- **CORSIA eligible fuels** are sustainable aviation fuels (SAF) or lower carbon aviation fuels that meet CORSIA's sustainability criteria and are certified by an approved scheme.
+- **CORSIA eligible fuels** are sustainable aviation fuels (SAF) or lower carbon aviation fuels that meet CORSIA's sustainability criteria and are certified by an approved scheme. See our guide to [CORSIA eligible fuels](/blog/corsia-eligible-fuels-sustainable-aviation-fuel/).
 - Their **life cycle emissions reductions**, compared with a baseline of 89 gCO₂e/MJ for jet fuel, can be claimed to **reduce the final offsetting requirement**.
 - Claims must follow ICAO's methodologies and be supported by certification and purchase records.
 - Ordinary fuel alternatives that do not meet these criteria cannot be claimed.
@@ -244,7 +244,7 @@ Airlines should check their own State's implementing legislation for the consequ
 
 So, what are the benefits of CORSIA compliance for airlines and the aviation industry? It brings **reliable emissions data**, **regulatory preparedness**, **incentives for efficiency and eligible fuels**, **structured access to the carbon market** and a **single global framework** for international aviation emissions. These benefits come with costs and limits: CORSIA compensates for emissions growth but does not make flights carbon-neutral. Airlines must keep investing in direct emissions reductions, fuel efficiency, sustainable aviation fuels and, where offsetting applies, credible eligible units.
 
-To learn more about CORSIA compliance and eligible carbon credits, explore the guides at [CORSIA Carbon Credits](https://corsiacarboncredit.in/), including our overview of [CORSIA eligible emissions units](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/).
+To learn more about CORSIA compliance and eligible carbon credits, explore the guides at [CORSIA Carbon Credits](https://corsiacarboncredit.in/), including our overview of [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/).
 
 ## Frequently Asked Questions
 

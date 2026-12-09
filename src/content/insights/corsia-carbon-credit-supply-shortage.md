@@ -124,7 +124,7 @@ A shortage could lead to:
 - **greater need for supply-chain transparency**, such as tracing LoAs and labels
 - **compliance and reputational risk** if an airline cannot cancel enough units on time
 
-Larger airline groups may have more capacity to sign forward deals or fund projects directly. Smaller carriers may rely more on the spot market and intermediaries. However, scarcity will not affect every airline in the same way. Requirements, timing and procurement strategies differ widely.
+Larger airline groups may have more capacity to sign forward deals or fund projects directly. Smaller carriers may rely more on the spot market and intermediaries. However, scarcity will not affect every airline in the same way. Requirements, timing and procurement strategies differ widely. Our guide to [airline CORSIA procurement](/blog/how-airlines-source-corsia-eligible-emissions-units/) explains how airlines time purchases and use forward contracts.
 
 ## Could CORSIA Carbon Credit Prices Increase Due to Limited Supply?
 
@@ -142,7 +142,7 @@ Basic economics suggests that scarce supply against fixed deadlines adds **upwar
 - buyers waiting until closer to the deadline
 - expectations of more LoAs and programme approvals
 
-Prices also differ by authorisation status, vintage, project type and delivery date. There is **no single CORSIA price**, and future prices cannot be forecast with confidence. Our guide to the [CORSIA carbon credit price in 2026](/blog/corsia-carbon-credit-price-2026/) covers these figures in more depth.
+Prices also differ by authorisation status, vintage, project type and delivery date. There is **no single CORSIA price**, and future prices cannot be forecast with confidence. Our guide to the [CORSIA price trend](/blog/corsia-carbon-credit-price-2026/) covers these figures in more depth.
 
 ## What Role Do Governments Play in Solving the CORSIA Supply Problem?
 
@@ -201,7 +201,7 @@ Offsetting is only **one part** of aviation's decarbonisation strategy. It canno
 
 **What matters throughout:** environmental integrity. Closing the gap with weak credits would undermine the scheme.
 
-The evidence supports a **significant risk of a first-phase shortfall**. It does not make a crisis inevitable. More LoAs, faster labelling and new programme approvals could still narrow the gap. Our article on the [CORSIA carbon market](/blog/corsia-carbon-market/) explains how supply reaches airlines.
+The evidence supports a **significant risk of a first-phase shortfall**. It does not make a crisis inevitable. More LoAs, faster labelling and new programme approvals could still narrow the gap. Our article on [how CORSIA credits trade](/blog/corsia-carbon-market/) explains how supply reaches airlines.
 
 ## Frequently Asked Questions About the CORSIA Carbon Credit Supply Crunch
 
@@ -243,7 +243,7 @@ The CORSIA carbon credit supply challenge is not about the total number of carbo
 
 With demand estimated at 200–250 million units and authorised supply around 72 million in August 2026, the first-phase gap is large. However, supply is growing, and government and industry action could still narrow it.
 
-Our guide on [how to calculate carbon credits](https://corsiacarboncredit.in/blog/how-do-you-calculate-carbon-credits/) explains how the supply side's credits are quantified. For more on CORSIA carbon credits, eligibility requirements and the global carbon market, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
+Our guide on [how to measure carbon credits](/blog/how-to-measure-carbon-credits/) explains how the supply side's credits are quantified. For more on CORSIA carbon credits, eligibility requirements and the global carbon market, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

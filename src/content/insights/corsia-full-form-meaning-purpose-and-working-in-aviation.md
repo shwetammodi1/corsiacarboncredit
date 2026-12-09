@@ -14,7 +14,7 @@ sanityOverride: true
 
 ## CORSIA Full Form: Meaning, Purpose and Working in Aviation
 
-The [**CORSIA full form**](https://corsiacarboncredit.in/) is **Carbon Offsetting and Reduction Scheme for International Aviation**. It is a global climate measure developed by the International Civil Aviation Organization (ICAO) to address CO₂ emissions from international flights. Airlines monitor, report and verify these emissions and, where the rules require, offset part of them using eligible emissions units.
+The **CORSIA full form** is [**Carbon Offsetting and Reduction Scheme for International Aviation**](https://corsiacarboncredit.in/). It is a global climate measure developed by the International Civil Aviation Organization (ICAO) to address CO₂ emissions from international flights. Airlines monitor, report and verify these emissions and, where the rules require, offset part of them using eligible emissions units.
 
 This guide explains what CORSIA stands for, why it exists, how it works and what makes a carbon credit usable under the scheme.
 

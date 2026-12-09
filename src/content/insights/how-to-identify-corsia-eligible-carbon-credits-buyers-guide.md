@@ -86,7 +86,7 @@ A sensible process might look like this:
 5. **Document everything.** Keep a dated record of what you checked and when, since rules and listings can change.
 6. **Seek professional advice where needed.** Legal and compliance interpretations may depend on your State’s implementation of CORSIA, so internal teams or advisers should confirm how the rules apply to your operations.
 
-For readers who want a CORSIA-focused starting point when researching and comparing suppliers, resources covering [CORSIA eligible carbon credits](https://corsiacarboncredit.in/blog/corsia-carbon-credit-market/) can help with initial market orientation. Any information found there, as with any third-party source, should be cross-checked against ICAO’s current documents and the relevant programme’s registry before a purchase decision is made.
+For readers who want a CORSIA-focused starting point when researching and comparing suppliers, resources covering [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) can help with initial market orientation. Any information found there, as with any third-party source, should be cross-checked against ICAO’s current documents and the relevant programme’s registry before a purchase decision is made.
 
 ### CORSIA Eligibility and the Wider Voluntary Carbon Market
 

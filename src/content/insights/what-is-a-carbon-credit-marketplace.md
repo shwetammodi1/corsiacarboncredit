@@ -96,7 +96,7 @@ Many large deals are negotiated **directly** between developers and buyers, some
 8. **Review delivery, transfer and retirement conditions:** who retires the credits, when, and in whose name.
 9. **Complete the purchase and keep documentation:** invoices, transfer records and retirement certificates.
 
-Our guide to [carbon trading and carbon credits](/blog/what-is-carbon-trading-and-carbon-credit/) explains the wider trading system behind these steps.
+Our guide to [carbon trading vs carbon credits](/blog/what-is-carbon-trading-and-carbon-credit/) explains the wider trading system behind these steps.
 
 ## How Are Carbon Credit Prices Determined in Marketplaces?
 
@@ -113,7 +113,7 @@ Our guide to [carbon trading and carbon credits](/blog/what-is-carbon-trading-an
 - **buyer requirements**, such as CORSIA eligibility
 - **transaction and intermediary costs**
 
-That is why two listings on the same platform can be priced very differently. As a reference point, the average voluntary credit retired in **Q3 2026** sold for about **USD 6.92 per tonne** (Sylvera data). Some durable removal credits sell for **well over USD 100**. Our guide to the [current price of one carbon credit](/blog/current-value-of-carbon-credits/) gives dated prices by project type.
+That is why two listings on the same platform can be priced very differently. As a reference point, the average voluntary credit retired in **Q3 2026** sold for about **USD 6.92 per tonne** (Sylvera data). Some durable removal credits sell for **well over USD 100**. Our guide to [voluntary carbon credit prices](/blog/current-value-of-carbon-credits/) gives dated prices by project type.
 
 ## What Should Buyers Check Before Choosing a Carbon Credit Marketplace?
 
@@ -129,7 +129,7 @@ That is why two listings on the same platform can be priced very differently. As
 - **Fees and commercial terms:** all charges stated upfront.
 - **Eligibility for your intended use**, such as CORSIA or a national scheme.
 
-**Listing on a marketplace does not guarantee a credit's quality or eligibility.** Buyers remain responsible for their own due diligence.
+**Listing on a marketplace does not guarantee a credit's quality or eligibility.** Buyers remain responsible for their own due diligence. Our guide on [how to vet a carbon credit provider](/blog/carbon-credit-near-me-how-to-find-and-evaluate-providers/) covers the same checks for sellers and brokers.
 
 ## What Is the Difference Between a Carbon Credit Marketplace and a Carbon Registry?
 
@@ -224,7 +224,7 @@ So, what is a carbon credit marketplace? It is a platform that **connects buyers
 
 Buyers must still independently assess **credit quality, registry records and eligibility** for their intended purpose, whether that is a voluntary claim or CORSIA compliance.
 
-Our guide on [how carbon credits are earned](https://corsiacarboncredit.in/blog/how-are-carbon-credits-earned/) explains where marketplace credits come from. To learn more about CORSIA carbon credits and carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
+Our guide on [how carbon credits are created](/blog/how-are-carbon-credits-created/) explains where marketplace credits come from. To learn more about CORSIA carbon credits and carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

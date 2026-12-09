@@ -12,7 +12,7 @@ metaDescription: "CORSIA Phase 1 requirements for 2024–2026: who is covered, M
 
 **What are the CORSIA Phase 1 requirements?** During CORSIA's First Phase, from **2024 to 2026**, covered airlines must monitor their CO₂ emissions from international flights, report them each year to their administering State, have the reports independently verified, and cancel **CORSIA eligible emissions units** to cover their offsetting requirements on routes between participating States. Units for the whole 2024–2026 period must be cancelled by **31 January 2028**. Who is covered, how the baseline and offsets are calculated, which units qualify and the key deadlines are set out next, along with preparation steps and common mistakes.
 
-Units for Phase 1 must be bought before they can be cancelled. Our guide to [CORSIA carbon credit prices](https://corsiacarboncredit.in/blog/corsia-carbon-credit-price-2026/) explains what eligible units cost in 2026.
+Units for Phase 1 must be bought before they can be cancelled. Our guide to [CORSIA carbon credit prices](/blog/corsia-carbon-credits-price-costs-and-pricing-factors/) explains what eligible units cost in 2026.
 
 ## Introduction to CORSIA Phase 1
 
@@ -171,7 +171,7 @@ The real growth factors are published by ICAO, and the administering State calcu
 - **31 December 2026:** the last year of monitoring for the First Phase ends.
 - **Ongoing:** ICAO's Technical Advisory Body made recommendations in September 2026, and the Council is expected to consider further eligible unit decisions.
 
-Our [CORSIA compliance calendar](https://corsiacarboncredit.in/knowledge-base/corsia-compliance-calendar/) shows how the annual and period dates fit together. Check ICAO's latest implementation calendar and your State's dates before relying on them.
+Our [calendar of CORSIA compliance dates](https://corsiacarboncredit.in/knowledge-base/corsia-compliance-calendar/) shows how the annual and period dates fit together. Check ICAO's latest implementation calendar and your State's dates before relying on them.
 
 ## CORSIA Eligible Emissions Units for Phase 1
 
@@ -211,7 +211,7 @@ The Paris Agreement Crediting Mechanism has conditional approval.
 
 **Not every credit from an approved programme is eligible.** Some methodologies are excluded. For example, Verra methodologies VMR0006 and AMS-II.G are excluded for the First Phase. Units must also meet the vintage, authorisation and labelling conditions.
 
-Our guide to [CORSIA eligible emissions units](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/) explains the programmes and conditions in more detail.
+Our guide to [ICAO's eligible emissions units list](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/) explains the programmes and conditions in more detail.
 
 ## Difference Between CORSIA Pilot Phase and First Phase
 
@@ -252,7 +252,7 @@ Check your administering State's CORSIA regulations to understand the actual con
 - **Source eligible emissions units** where required, checking each unit's eligibility.
 - **Cancel units and keep documentation**, including registry records and the cancellation report.
 
-If you need units, our guide on [how to buy CORSIA eligible carbon credits](https://corsiacarboncredit.in/blog/how-to-buy-corsia-eligible-carbon-credits/) walks through the buying process step by step.
+If you need units, our guide to the [channels to buy CORSIA eligible credits](https://corsiacarboncredit.in/blog/how-to-buy-corsia-eligible-carbon-credits/) walks through the buying process step by step.
 
 ## Common CORSIA Phase 1 Compliance Mistakes
 

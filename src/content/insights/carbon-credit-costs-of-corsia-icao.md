@@ -117,7 +117,7 @@ First-phase units generally need vintages from 2021 to 2026, from activities tha
 
 ### 5. Programme and methodology eligibility
 
-Only approved programmes, within their approved scope, can supply eligible units. Our guide to [CORSIA eligible emissions units](/blog/corsia-eligible-emissions-units/) explains these conditions.
+Only approved programmes, within their approved scope, can supply eligible units. Our guide to [ICAO's eligible emissions units list](/blog/corsia-eligible-emissions-units/) explains these conditions.
 
 ### 6. Host-country authorisation and corresponding adjustments
 
@@ -201,7 +201,7 @@ Practical steps include:
 - **Keep records** of verification, purchases, registry transfers and cancellations.
 - **Avoid last-minute buying** close to cancellation deadlines.
 
-No supplier can guarantee compliance on its own. Compliance depends on the units being eligible, correctly cancelled and reported. Our articles on the [carbon credit certification process](https://corsiacarboncredit.in/blog/carbon-credit-certification-process/) and the [CORSIA carbon market](/blog/corsia-carbon-market/) cover how credits are created and how eligible units reach airlines.
+No supplier can guarantee compliance on its own. Compliance depends on the units being eligible, correctly cancelled and reported. Our articles on the [carbon credit certification process](/blog/how-are-carbon-credits-created/) and [how CORSIA credits trade](/blog/corsia-carbon-market/) cover how credits are created and how eligible units reach airlines.
 
 ## Future Outlook of CORSIA Carbon Credit Prices and Compliance Costs
 

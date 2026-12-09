@@ -83,7 +83,7 @@ None of these points is a price or demand forecast, and readers should rely on d
 - **Eligible programmes and scope:** watch ICAO’s “CORSIA Eligible Emissions Units” document and ICAO Council decisions on the ICAO website. Check after each Council decision and again before every purchase.
 - **TAB recommendations:** read the Technical Advisory Body reports published on ICAO’s CORSIA pages. Check whenever a new report appears, because Council approvals follow them.
 - **LoAs and labelled units:** check the registries of ICAO-approved programmes for each unit’s CORSIA eligible label, authorisation status and vintage, and read ICAO’s CORSIA newsletter for overall totals. Review monthly, and for every unit before you buy.
-- **Prices:** ask for the source, date, delivery period and currency of any quote, and compare it with the dated figures in our [CORSIA carbon credit price in 2026](/blog/corsia-carbon-credit-price-2026/) guide. Review monthly and whenever you receive a quote.
+- **Prices:** ask for the source, date, delivery period and currency of any quote, and compare it with the dated figures in our [CORSIA price trend](/blog/corsia-carbon-credit-price-2026/) guide. Review monthly and whenever you receive a quote.
 - **Airline tenders and buying activity:** follow airlines’ own public notices and our [CORSIA carbon credits news](/blog/corsia-carbon-credits-news/) roundup. Review monthly.
 - **Your own deadlines:** confirm reporting and cancellation dates with your State’s CORSIA authority and ICAO. Review at least once a quarter, and more often as a cancellation deadline nears.
 

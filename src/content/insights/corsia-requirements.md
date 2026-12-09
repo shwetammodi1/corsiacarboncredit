@@ -171,7 +171,7 @@ Each year, the operator submits a verified **Emissions Report** covering:
 
 ### Deadlines
 
-Operators generally submit the verified Emissions Report to their national authority by **30 April** of the following year. National authorities may set their own detailed timelines within ICAO's framework, so airlines should follow their State's published dates. Our [CORSIA compliance calendar](/knowledge-base/corsia-compliance-calendar/) shows how the annual dates fit together.
+Operators generally submit the verified Emissions Report to their national authority by **30 April** of the following year. National authorities may set their own detailed timelines within ICAO's framework, so airlines should follow their State's published dates. Our [CORSIA deadline calendar](/knowledge-base/corsia-compliance-calendar/) shows how the annual dates fit together.
 
 ### Formats and documentation
 
@@ -236,7 +236,7 @@ For the **first phase (2024–2026)**, these generally include:
 
 Units are **transferred** into the airline's registry account, or cancelled on its behalf, and then **cancelled** with a record that they are used for CORSIA, by which operator and for which compliance period. The operator then submits an **Emissions Unit Cancellation Report** to its national authority.
 
-**Ordinary voluntary carbon credits are not automatically eligible for CORSIA compliance.** Our guide to [CORSIA eligible emissions units](/blog/corsia-eligible-emissions-units/) lists the approved programmes and their conditions.
+**Ordinary voluntary carbon credits are not automatically eligible for CORSIA compliance.** Our guide to [ICAO's eligible emissions units](/blog/corsia-eligible-emissions-units/) lists the approved programmes and their conditions.
 
 ## CORSIA Requirements for Different Compliance Phases
 

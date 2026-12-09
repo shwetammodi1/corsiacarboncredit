@@ -132,7 +132,7 @@ Not every project uses the same deductions. A wind farm has no reversal risk, so
 - **Supporting documentation:** a Project Design Document and monitoring reports set out the boundary, methodology, data and calculations.
 - **Independent verification:** a VVB checks the data and calculations, often with a site visit, and raises findings that must be fixed.
 
-Our guide to the [carbon credit certification process](/blog/carbon-credit-certification-process/) explains each stage.
+Our guide to [carbon credit certification audits](/blog/carbon-credit-certification-process/) explains each stage.
 
 ### Step 7: Carbon Credit Issuance
 

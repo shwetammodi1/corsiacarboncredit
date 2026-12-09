@@ -196,7 +196,7 @@ The State checks the cancellation report and passes the information to ICAO.
 - **CORSIA eligible emissions units:** carbon credits from projects outside aviation, cancelled to meet the offsetting requirement.
 - **Sustainable Aviation Fuels (SAF):** renewable or waste-based jet fuels, such as those made from used cooking oil, that have lower life-cycle emissions than fossil jet fuel.
 - **Lower Carbon Aviation Fuels (LCAF):** fossil-based jet fuels produced with lower life-cycle emissions.
-- **CORSIA Eligible Fuels (CEF):** SAF or LCAF that meet CORSIA's sustainability criteria and are certified by an approved sustainability certification scheme.
+- **CORSIA Eligible Fuels (CEF):** SAF or LCAF that meet CORSIA's sustainability criteria and are certified by an approved sustainability certification scheme. Our guide to [CORSIA eligible fuels and SAF](/blog/corsia-eligible-fuels-sustainable-aviation-fuel/) explains how they are certified and claimed.
 
 How eligible fuels reduce requirements:
 

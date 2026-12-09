@@ -128,7 +128,7 @@ These units only qualify if they meet both levels of eligibility:
 
 Because eligible supply is limited, first-phase units were **assessed above the average voluntary credit price** during 2026, but there is no fixed premium and not every unit sells at the same price. IATA's October 2026 figures put first-phase demand at 200–250 million units, while authorised supply covered about 72 million units in August 2026. Yet assessments **fell during 2026**, from USD 19.00 in January to USD 13.15 by mid-October, as new labelled supply reached the market.
 
-**ICAO does not set a price**, and ordinary voluntary credits do not automatically qualify. Our guide to the [CORSIA carbon credit price in 2026](/blog/corsia-carbon-credit-price-2026/) covers these prices in more detail.
+**ICAO does not set a price**, and ordinary voluntary credits do not automatically qualify. Our guide to the [CORSIA price trend in 2026](/blog/corsia-carbon-credit-price-2026/) covers these prices in more detail.
 
 ## What Is the Price of Carbon Credits in India?
 

@@ -36,7 +36,7 @@ Several factors interact, and none works the same way for every credit.
 
 **Host-country authorisation and corresponding adjustment.** Where the framework requires it, the host country must authorise the unit and apply a corresponding adjustment so the tonne is not counted twice. Units with this authorisation are often scarcer, and this can influence price.
 
-**Supply, demand and timing.** One analysis reported about 36.6–41 million eligible units issued and labelled as of 9 October 2026, against demand estimates ranging from 100–150 million tonnes (ICAO range via EDF) to 200–250 million units (IATA). A gap like this can put upward pressure on prices, though it does not guarantee any specific outcome. Airlines must cancel units for the 2024–2026 period by 31 January 2028. greenfueljournal[sylvera](https://www.sylvera.com/blog/corsia-phase-1-pricing-what-airlines-need-to-know-about-costs)
+**Supply, demand and timing.** One analysis reported about 36.6–41 million eligible units issued and labelled as of 9 October 2026, against demand estimates ranging from 100–150 million tonnes (ICAO range via EDF) to 200–250 million units (IATA). A gap like this can put upward pressure on prices, though it does not guarantee any specific outcome. Our guide to the [CORSIA price trend](/blog/corsia-carbon-credit-price-2026/) follows how prices have moved. Airlines must cancel units for the 2024–2026 period by 31 January 2028. greenfueljournal[sylvera](https://www.sylvera.com/blog/corsia-phase-1-pricing-what-airlines-need-to-know-about-costs)
 
 **Project characteristics.** Methodology, documentation quality, project type and perceived integrity all shape what buyers will pay.
 
@@ -64,7 +64,7 @@ Airlines can estimate cost with a simple formula:
 
 The number of units must be determined under the applicable CORSIA rules. These cover the operator’s verified emissions on covered international routes, the sectoral growth factor, any operator-specific provisions, and the compliance period. Eligible fuels may also reduce the requirement where applicable.
 
-Keep three figures separate: the number of units needed, the price per unit, and the total procurement budget. Each has its own uncertainty.
+Keep three figures separate: the number of units needed, the price per unit, and the total procurement budget. Each has its own uncertainty. Our guide to [estimating CORSIA compliance cost](/blog/corsia-carbon-credits-price-rates-and-pricing-factors/) works through each step.
 
 #### An Illustrative Example
 
@@ -97,7 +97,7 @@ A lower quote is not always the better offer. Compare offers on a like-for-like 
 - **Documentation capacity:** Check that the supplier can supply what your verifier will need.
 - **Offer type:** Establish whether it is a firm quote, an indicative price or a conditional proposal.
 
-The lowest advertised price may exclude fees, depend on authorisation that has not been issued yet, or cover units that do not fit your needs. Total procurement cost and compliance suitability matter more than the headline figure. No marketplace listing should be assumed CORSIA-eligible until you have checked it against ICAO’s current documents.
+The lowest advertised price may exclude fees, depend on authorisation that has not been issued yet, or cover units that do not fit your needs. Total procurement cost and compliance suitability matter more than the headline figure. No marketplace listing should be assumed CORSIA-eligible until you have checked it against ICAO’s current documents. Our guide to [CORSIA prices by programme](/blog/carbon-credit-costs-of-corsia-icao/) shows how quotes compare across programmes.
 
 ### Where to Source CORSIA Carbon Credits and How CORSIA Carbon Credit Can Help
 

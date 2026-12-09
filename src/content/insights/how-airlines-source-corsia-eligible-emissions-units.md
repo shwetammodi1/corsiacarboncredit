@@ -26,7 +26,7 @@ Sourcing high-quality units therefore has three layers:
 - **Unit-level eligibility:** the specific unit must meet every condition of that approval.
 - **Procurement due diligence:** the supplier, documents, contract and delivery must be reliable.
 
-This guide covers where to source units, how to judge their quality, how to evaluate suppliers, which documents to request, how to compare offers and how to secure supply over time. For the mechanics of contracts, registry transfers and cancellation, see our step-by-step guide to [how to buy CORSIA eligible carbon credits](https://corsiacarboncredit.in/blog/how-to-buy-corsia-eligible-carbon-credits/).
+This guide covers where to source units, how to judge their quality, how to evaluate suppliers, which documents to request, how to compare offers and how to secure supply over time. For the mechanics of contracts, registry transfers and cancellation, see our step-by-step guide to the [channels to buy CORSIA eligible credits](https://corsiacarboncredit.in/blog/how-to-buy-corsia-eligible-carbon-credits/).
 
 ## What Are CORSIA Eligible Emissions Units?
 
@@ -37,7 +37,7 @@ This guide covers where to source units, how to judge their quality, how to eval
 - **Voluntary credits vs EEUs:** a voluntary credit meets its programme's rules. An EEU must also meet ICAO's programme approval and period-specific conditions, such as vintage, scope and host-country authorisation.
 - **Eligibility depends on ICAO:** the ICAO Council decides which programmes qualify, for which periods and on what conditions.
 
-Our guide to [CORSIA eligible emissions units](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/) explains the definition in more detail.
+Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains the definition in more detail.
 
 ## Why Is Sourcing High-Quality Emissions Units Important for Airlines?
 
@@ -123,7 +123,7 @@ ICAO assesses these at **programme** level, under its Emissions Unit Eligibility
 
 Beyond ICAO's requirements, some airlines apply **their own** procurement criteria, such as preferring removals, recent vintages, particular regions, documented co-benefits or projects rated by independent rating agencies. These are commercial and reputational choices, not CORSIA requirements, and they usually affect price.
 
-Our guide on [what makes a carbon credit eligible under ICAO CORSIA standards](https://corsiacarboncredit.in/blog/what-makes-a-carbon-credit-corsia-eligible/) explains each formal requirement.
+Our guide on [CORSIA eligibility requirements](/blog/corsia-carbon-credit-requirements-eligibility-guide/) explains each formal requirement.
 
 ## How Should Airlines Evaluate Carbon Credit Suppliers?
 
@@ -206,7 +206,7 @@ Compare offers on:
 
 **The cheapest offer is not always the best.** A low price can reflect delivery risk, missing authorisation or weaker documentation. A higher price does not guarantee quality either.
 
-For reference, Fastmarkets assessed First Phase CORSIA eligible units at **US$13.00 per tonne of CO₂e on 18 November 2026**, as a spot price assessment, with bids at US$12.50–12.95. Individual deals differ, and prices change quickly. Our [CORSIA carbon credit price 2026](https://corsiacarboncredit.in/blog/corsia-carbon-credit-price-2026/) guide tracks recent movements.
+For reference, Fastmarkets assessed First Phase CORSIA eligible units at **US$13.00 per tonne of CO₂e on 18 November 2026**, as a spot price assessment, with bids at US$12.50–12.95. Individual deals differ, and prices change quickly. Our [CORSIA price trend](https://corsiacarboncredit.in/blog/corsia-carbon-credit-price-2026/) guide tracks recent movements.
 
 ## What Are the Risks of Sourcing Low-Quality or Ineligible Carbon Credits?
 

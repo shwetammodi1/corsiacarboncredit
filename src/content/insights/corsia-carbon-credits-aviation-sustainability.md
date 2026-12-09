@@ -209,6 +209,8 @@ These are potential benefits. They are not guaranteed for every project or trans
 - **Supporting climate mitigation** beyond their own operations.
 - **Integrating carbon procurement** into sustainability and financial planning.
 
+Our guide to the [business case for CORSIA compliance](/blog/benefits-of-corsia-compliance/) looks at these airline benefits in more detail.
+
 ### Carbon project developers
 
 - **Access to aviation demand**, a large and growing compliance market.

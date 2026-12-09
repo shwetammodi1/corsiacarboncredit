@@ -53,11 +53,11 @@ This list has changed several times, so treat it as a dated snapshot. For each p
 - the programme has verified that the corresponding adjustment has been applied, and/or the units are covered by a programme-approved guarantee
 - the unit is issued and cancelled on the programme’s designated registry
 
-Exclusions also apply and differ by programme. Examples include certain large REDD+ project-level activities, grid-connected renewable projects above 15 MW (for some programmes), some carbon-storage activities without suitable regulation, and units from projects that have not reported sustainable development co-benefits where the programme entry requires it. These are illustrations only. The programme’s own entry is what counts.
+Exclusions also apply and differ by programme. Examples include certain large REDD+ project-level activities, grid-connected renewable projects above 15 MW (for some programmes), some carbon-storage activities without suitable regulation, and units from projects that have not reported sustainable development co-benefits where the programme entry requires it. These are illustrations only. The programme’s own entry is what counts. Project developers can read our guide to [making project credits CORSIA eligible](/blog/what-makes-a-carbon-credit-corsia-eligible/).
 
 ### What Are the Main Eligibility Criteria for CORSIA Carbon Credits?
 
-ICAO requires programmes to meet its Program Design Elements Criteria and Carbon Offset Credit Integrity Assessment Criteria. In plain terms, ICAO assesses concepts such as:
+ICAO requires programmes to meet its Program Design Elements Criteria and Carbon Offset Credit Integrity Assessment Criteria. Our guide to the [ICAO Emissions Unit Criteria](/blog/corsia-carbon-credit-eligibility-criteria/) covers them in more depth. In plain terms, ICAO assesses concepts such as:
 
 - **Robust quantification:** reductions or removals are quantified, monitored and reported against credible baselines.
 - **Independent validation and verification:** a third party reviews the claims.

@@ -51,7 +51,7 @@ Registry records and transparent documentation matter because they show who owns
 
 ### What Are the Different Types of Carbon Credits?
 
-[Carbon credits](https://corsiacarboncredit.in/blog/carbon-credit-vs-rec-differences-uses-and-benefits/) are usually grouped by project category. These categories describe the kind of activity involved, while the applicable methodology determines how credits are actually quantified and issued.
+[Carbon credits](https://corsiacarboncredit.in/blog/carbon-credit-vs-rec-differences-uses-and-benefits/) are usually grouped by project category. These categories describe the kind of activity involved (our guide to the [types of carbon credits](/blog/types-of-carbon-credit-categories-uses-and-differences/) compares them in more depth), while the applicable methodology determines how credits are actually quantified and issued.
 
 - **Renewable energy projects:** Solar, wind, and hydro projects that displace more carbon-intensive electricity, where the methodology allows.
 - **Afforestation and reforestation:** Planting trees on land that was not recently forested, or restoring forest cover, so that carbon is stored as the trees grow.

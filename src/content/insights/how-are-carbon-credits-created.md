@@ -20,7 +20,7 @@ A **carbon credit** is a tradable certificate issued by a carbon-crediting progr
 - **Reduction credits** come from preventing emissions, such as capturing landfill methane.
 - **Removal credits** come from taking CO₂ out of the air and storing it, such as growing forests or producing biochar.
 
-Credits are used by companies for voluntary climate targets, by airlines under CORSIA, and in some regulated schemes. They channel finance to projects that would not otherwise happen. That only works if each credit represents a real, additional, measured tonne, which is why the creation process is so detailed.
+Credits are used by companies for voluntary climate targets, by airlines under CORSIA, and in some regulated schemes. Our guide to [how carbon credits are used](/blog/how-are-carbon-credits-used-applications-and-benefits/) looks at these applications in more detail. They channel finance to projects that would not otherwise happen. That only works if each credit represents a real, additional, measured tonne, which is why the creation process is so detailed.
 
 ## How Are Carbon Credits Created?
 
@@ -132,7 +132,7 @@ Credits are bought by companies, airlines, governments and intermediaries. Our g
 
 ## How Are Carbon Credits Calculated?
 
-The general concept is:
+Our guide to [how to measure carbon credits](/blog/how-to-measure-carbon-credits/) covers this step in more depth. The general concept is:
 
 > **Net emission reductions = Baseline emissions − Project emissions − Leakage − Applicable deductions**
 
@@ -176,7 +176,7 @@ Each participant has a different role:
 - **Carbon registries** record each credit's issuance, transfers and retirement. They are usually run by or for the programme.
 - **Buyers and intermediaries** purchase, trade and retire credits. They do not certify them.
 
-Our guide to the [carbon credit certification process](/blog/carbon-credit-certification-process/) explains validation, verification and issuance in more detail.
+Our guide to [carbon credit certification audits](/blog/carbon-credit-certification-process/) explains validation, verification and issuance in more detail.
 
 ## How Long Does It Take to Create Carbon Credits?
 
@@ -258,7 +258,7 @@ So, how are carbon credits created? Through a structured process: an eligible pr
 
 Each step exists so that a credit represents a real tonne of CO₂e. CORSIA units must meet further eligibility conditions on top of this process.
 
-Our guide to the [current price of one carbon credit](https://corsiacarboncredit.in/blog/current-value-of-carbon-credits/) shows what credits sell for once they are created. To learn more about CORSIA carbon credits and carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
+Our guide to the [carbon credit price per ton](/blog/carbon-credit-price-per-ton/) shows what credits sell for once they are created. To learn more about CORSIA carbon credits and carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

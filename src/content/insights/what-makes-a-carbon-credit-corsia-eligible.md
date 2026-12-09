@@ -36,7 +36,7 @@ Our guide on [how airlines meet their CORSIA carbon offset obligations](https://
 - **Market presence is not eligibility:** a credit being traded, even under a well-known standard, says nothing on its own about CORSIA eligibility.
 - **The compliance period matters:** eligibility is granted for a period, such as the First Phase (2024–2026) or 2027–2029. A unit eligible for one period may not be eligible for another.
 
-For a fuller definition, see our guide to [CORSIA eligible emissions units](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/).
+For a fuller definition, see our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/).
 
 ## What Are the ICAO CORSIA Emissions Unit Eligibility Criteria?
 
@@ -74,7 +74,7 @@ These test whether the credits themselves have integrity. The key principles are
 - **Registry transparency:** units must be uniquely identified and traceable.
 - **Do no net harm:** programmes must address environmental and social risks and support sustainable development.
 
-How each criterion applies depends on the programme and the activity type. For example, permanence is central for forestry, but less relevant for methane destruction. Our guide to [CORSIA carbon credit eligibility criteria](https://corsiacarboncredit.in/blog/corsia-carbon-credit-eligibility-criteria/) covers each criterion in more depth.
+How each criterion applies depends on the programme and the activity type. For example, permanence is central for forestry, but less relevant for methane destruction. Our guide to the [ICAO Emissions Unit Criteria](https://corsiacarboncredit.in/blog/corsia-carbon-credit-eligibility-criteria/) covers each criterion in more depth.
 
 ## How Does ICAO Assess Carbon Credit Programmes?
 
@@ -102,7 +102,7 @@ Buyers should always check the exact unit against the latest ICAO document.
 
 ### Conditional approvals
 
-ICAO sometimes approves a programme **conditionally**. The programme becomes eligible only once it has met specific requirements set by the Council, such as changes to its rules or procedures. For example, ICAO's April 2026 document lists the Paris Agreement Crediting Mechanism as conditionally approved. Until the conditions are confirmed as met, its units should not be treated as eligible. Buyers considering units from a conditionally approved programme should check the current status in the ICAO document and with the programme, and should make any contract depend on eligibility being confirmed.
+ICAO sometimes approves a programme **conditionally**. The programme becomes eligible only once it has met specific requirements set by the Council, such as changes to its rules or procedures. For example, ICAO's April 2026 document lists the Paris Agreement Crediting Mechanism as conditionally approved. Until the conditions are confirmed as met, its units should not be treated as eligible. Buyers considering units from a conditionally approved programme should check the current status in the ICAO document and with the programme, and should make any contract depend on eligibility being confirmed. Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) explains how approvals and their conditions work.
 
 ### Illustrative example (hypothetical)
 

@@ -32,7 +32,7 @@ A credit is not created simply because a project exists. Under a programme such 
 4. **Monitor** its results and have them **verified** by an accredited independent auditor.
 5. Receive credits from the programme, which **issues** them into a public **registry** with unique serial numbers.
 
-Exact rules differ by programme and methodology. Our guide to the [carbon credit certification process](/blog/carbon-credit-certification-process/) walks through each step.
+Exact rules differ by programme and methodology. Our guide on [how carbon credits are created](/blog/how-are-carbon-credits-created/) walks through each step.
 
 Once issued, credits can be held, transferred between registry accounts or sold. Buyers acquire them directly from developers, through brokers or through marketplaces.
 
@@ -66,7 +66,7 @@ The simplest way to separate them:
 - A **carbon credit** is a **thing**: a quantified, issued unit with a serial number.
 - A **carbon offset** is an **outcome or claim**: using that unit to compensate for emissions.
 
-Carbon markets create, verify and trade credits. Offsetting is one of the main ways credits are **used**. Credits can also be bought and held, traded, or used for compliance in regulated systems.
+Carbon markets create, verify and trade credits. Offsetting is one of the main ways credits are **used**, and our guide to [how carbon credits are used](/blog/how-are-carbon-credits-used-applications-and-benefits/) covers the others. Credits can also be bought and held, traded, or used for compliance in regulated systems.
 
 | Comparison factor | Carbon credit | Carbon offset |
 |---|---|---|
@@ -131,7 +131,7 @@ Industrial efficiency, efficient equipment and qualifying **clean cooking** proj
 
 Direct air capture, biochar and other carbon dioxide removal methods that store carbon for long periods.
 
-A project category does not guarantee eligibility or quality. Every project must follow its programme's methodology and rules, and integrity varies within each category.
+For a fuller comparison of credit categories, see our guide to the [types of carbon credits](/blog/types-of-carbon-credit-categories-uses-and-differences/). A project category does not guarantee eligibility or quality. Every project must follow its programme's methodology and rules, and integrity varies within each category.
 
 ## Voluntary vs Compliance Carbon Credits and Offsets
 
@@ -183,7 +183,7 @@ Here the general rule applies with extra conditions:
 - **Unit level:** each unit must fall within the approved scope and meet date and vintage windows. For the 2024–2026 first phase, that generally means activities starting on or after 1 January 2016 and vintages from 2021 to 2026. First-phase units also need host-country authorisation and corresponding adjustments, and must be labelled CORSIA eligible in the registry.
 - **Cancellation:** the operator cancels the units for CORSIA and reports them to its State.
 
-**Not every carbon credit or voluntary offset is eligible for CORSIA.** Eligibility must be checked against ICAO's current requirements for the relevant compliance period. Our guide to [CORSIA eligible emissions units](/blog/corsia-eligible-emissions-units/) explains these rules. Our article on the [CORSIA carbon market](/blog/corsia-carbon-market/) covers how airlines obtain eligible units.
+**Not every carbon credit or voluntary offset is eligible for CORSIA.** Eligibility must be checked against ICAO's current requirements for the relevant compliance period. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains these rules. Our article on [how CORSIA credits trade](/blog/corsia-carbon-market/) covers how airlines obtain eligible units.
 
 ## Frequently Asked Questions
 

@@ -148,7 +148,7 @@ If your entity is obligated, the key requirements are:
 
 **Not every company in India must buy carbon credits.** First check whether your sector and plant are notified. Your regulatory status determines whether you need to plan for compliance, look for offset opportunities or simply monitor developments.
 
-Our article on [carbon credits law in India](https://corsiacarboncredit.in/blog/carbon-credits-law-in-india/) explains the legal instruments and penalties in more detail. Our guide to [carbon credits regulations in India](/blog/carbon-credits-regulations-in-india/) covers the market's institutions and timeline.
+Our article on the [timeline of India's carbon credit laws](/blog/carbon-credits-law-in-india/) explains the legal instruments and penalties in more detail. Our guide to the [CCTS compliance mechanism](/blog/carbon-credits-regulations-in-india/) covers the market's institutions in more depth.
 
 ## Difference Between Carbon Trading, Carbon Credits and Carbon Offsets
 
@@ -187,7 +187,7 @@ Our article on [carbon credits law in India](https://corsiacarboncredit.in/blog/
 - more offset methodologies and eligible projects
 - possible links with Article 6 for authorised international transfers
 
-For eligible reduction projects, a functioning domestic market could provide a new source of revenue, but the details will depend on future notifications. Our guide to [carbon market policy in India](/blog/carbon-market-policy-in-india/) gives a further overview.
+For eligible reduction projects, a functioning domestic market could provide a new source of revenue, but the details will depend on future notifications. Our guide to [India's carbon market policy for sellers](/blog/carbon-market-policy-in-india/) gives a further overview.
 
 ## Frequently Asked Questions
 

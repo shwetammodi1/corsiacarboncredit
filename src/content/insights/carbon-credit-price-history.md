@@ -153,7 +153,7 @@ The CORSIA price history is **short**, and comes from **price reporting agency a
 | 7 Oct 2026 | 12.75 | S&P Global Platts |
 | 18 Nov 2026 | 13.00 | Fastmarkets |
 
-*Different agencies use different methodologies.* **We did not find a reliable public series for 2025.** ICAO's own modelling for the 2025 periodic review estimated that average first-phase prices could range from **USD 5.70 to 17.20 per tCO₂**. Our guide to the [CORSIA carbon credit price in 2026](/blog/corsia-carbon-credit-price-2026/) covers this market in more detail.
+*Different agencies use different methodologies.* **We did not find a reliable public series for 2025.** ICAO's own modelling for the 2025 periodic review estimated that average first-phase prices could range from **USD 5.70 to 17.20 per tCO₂**. Our guide to the [CORSIA price trend](/blog/corsia-carbon-credit-price-2026/) covers this market in more detail.
 
 ### India's Carbon Market Price History
 
@@ -269,7 +269,7 @@ The difference reflects:
 - **Nominal versus inflation-adjusted:** a USD 7 price in 2008 was worth more than USD 7 today.
 - **Data gaps:** missing years should be left blank, not filled in.
 
-**Use separate charts** for voluntary credits, EU allowances, Kyoto-era CERs, CORSIA assessments and Indian instruments. Our [carbon credit price chart](/blog/carbon-credit-price-chart/) shows voluntary averages and 2026 prices by category.
+**Use separate charts** for voluntary credits, EU allowances, Kyoto-era CERs, CORSIA assessments and Indian instruments. Our [12-month carbon price chart](/blog/carbon-credit-price-chart/) shows voluntary averages and 2026 prices by category.
 
 **Suggested visuals for this topic:**
 
