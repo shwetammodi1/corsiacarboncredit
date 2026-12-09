@@ -12,7 +12,18 @@ metaDescription: "What ICAO does in CORSIA: the Annex 16 Volume IV rules, how th
 
 ICAO writes CORSIA's rules, but it does not regulate airlines directly. The **International Civil Aviation Organization**, the UN agency for civil aviation, set out the scheme's Standards and Recommended Practices in **Annex 16, Volume IV** to the Chicago Convention. Its **Technical Advisory Body (TAB)** assesses carbon-crediting programmes, and the **ICAO Council** decides which ones supply eligible emissions units. Each State then turns the rules into national law and oversees the airlines attributed to it.
 
-Those Council decisions shape what counts as a [CORSIA carbon credit](https://corsiacarboncredit.in/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) in each compliance period, so they matter to anyone buying or selling units. This guide explains which ICAO bodies do what, the implementation documents, the TAB cycle and the tasks left to States and airlines. It reflects ICAO documents and decisions available in **November 2026**. For more on the units, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Those Council decisions shape what counts as a [CORSIA carbon credit](https://corsiacarboncredit.in/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) in each compliance period, so they matter to anyone buying or selling units. This guide explains which ICAO bodies do what, the implementation documents, the TAB cycle and the tasks left to States and airlines. It reflects ICAO documents and decisions available in **November 2026**.
+
+## At a glance
+
+| Rule | Body | What it requires |
+|---|---|---|
+| Annex 16, Volume IV (CORSIA SARPs) | ICAO Council, adopted in 2018 | Monitoring, reporting, verification and offsetting rules, which each State turns into national law |
+| Baseline | ICAO Assembly (41st Assembly, 2022) | Offsetting of growth above 85% of 2019 emissions from 2024 |
+| Scope threshold | ICAO, applied by national authorities | Operators emitting more than 10,000 tonnes of CO₂ a year from international flights with aeroplanes above 5,700 kg must monitor, verify and report each year, generally by 30 April |
+| Emissions Unit Eligibility Criteria | TAB assesses programmes; ICAO Council approves them | Only units from approved programmes that meet the compliance period's conditions count |
+| First-phase unit conditions (2024–2026) | ICAO, with host countries under Article 6 | Vintages from 2021 to 2026, a Letter of Authorisation and a corresponding adjustment |
+| Offsetting and cancellation | States and airlines | States calculate obligations on covered routes; airlines cancel units for 2024–2026 by January 2028 |
 
 ## What Is ICAO CORSIA?
 
@@ -26,7 +37,7 @@ Those Council decisions shape what counts as a [CORSIA carbon credit](https://co
 
 ### CORSIA: the scheme
 
-- **Full form:** Carbon Offsetting and Reduction Scheme for International Aviation. Our page on the [CORSIA full form](/blog/corsia-full-form-meaning-purpose-and-working-in-aviation/) explains what each word means.
+- **Name:** CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation). Our page on the [CORSIA full form](/blog/corsia-full-form-meaning-purpose-and-working-in-aviation/) explains what each word means.
 - **Adopted:** at the **39th ICAO Assembly in 2016**.
 - **Rules:** set out in **Annex 16, Volume IV** to the Chicago Convention, adopted by the ICAO Council in 2018.
 - **Objective:** to address **growth in CO₂ emissions from international aviation** above a baseline, by requiring covered airlines to offset that growth.
@@ -176,7 +187,7 @@ The pilot phase rules are now **historical**. First-phase obligations are being 
 - **Reporting:** annual verified reports, by State pair.
 - **Verification:** engagement with accredited verifiers each year.
 - **Offsetting:** obligations on routes between participating States, growing as more States join from 2027.
-- **Carbon credit procurement:** buying eligible units in a market where authorised supply is limited. IATA estimated first-phase demand at 200–250 million units, against about 72 million covered by compatible authorisations in August 2026.
+- **Carbon credit procurement:** buying eligible units in a market where authorised supply is limited. IATA put airlines' first-phase need at 200–250 million units, while compatible authorisations covered only about 72 million units in August 2026.
 - **Costs and planning:** first-phase unit assessments moved from about US$19 in January 2026 to about US$13 in November 2026 (Fastmarkets).
 - **Long-term strategy:** using sustainable aviation fuel and efficiency measures reduces offsetting obligations over time.
 
@@ -221,38 +232,18 @@ Our guide to [CORSIA aviation](https://corsiacarboncredit.in/blog/corsia-aviatio
 - stricter integrity expectations in international carbon markets
 - future ICAO decisions on what happens after 2035
 
+## What to do next
+
+- **Airlines in scope:** monitor, verify and report international emissions every year by 30 April, and cancel eligible units for 2024–2026 by January 2028, with a verified cancellation report.
+- **Buyers of units:** check the latest ICAO *CORSIA Eligible Emissions Units* document after each TAB cycle and Council decision, before buying, since eligibility can change.
+- **States above the second-phase thresholds:** be ready for mandatory participation when the second phase begins on 1 January 2027, with the rules in national law.
+
+New to the scheme? Our guide to [CORSIA explained](/blog/corsia-carbon-offsetting-and-reduction-scheme/) covers the basics for beginners.
+
 ## Frequently Asked Questions
-
-::: accordion What is ICAO CORSIA?
-CORSIA is the Carbon Offsetting and Reduction Scheme for International Aviation, a global scheme adopted by ICAO's Member States in 2016 to address growth in CO₂ emissions from international flights.
-:::
-
-::: accordion What does CORSIA stand for in ICAO?
-Carbon Offsetting and Reduction Scheme for International Aviation. ICAO itself stands for the International Civil Aviation Organization.
-:::
-
-::: accordion Why did ICAO introduce CORSIA?
-Because international aviation emissions are growing, fall outside national climate targets and needed one global framework instead of conflicting national measures.
-:::
-
-::: accordion How does ICAO CORSIA work?
-Covered airlines monitor, report and verify CO₂ from international flights each year. On routes between participating States, they offset growth above the baseline by cancelling eligible emissions units.
-:::
-
-::: accordion What are the main ICAO CORSIA requirements?
-An approved monitoring plan, fuel monitoring, annual verified emissions reports and, for covered routes, cancellation of eligible units with a verified cancellation report.
-:::
 
 ::: accordion What is the role of ICAO in CORSIA compliance?
 ICAO sets the rules, approves eligible programmes and publishes the implementation documents. States enforce the rules on their airlines, and airlines carry out compliance.
-:::
-
-::: accordion What are CORSIA eligible emissions units?
-Carbon credits from ICAO-approved programmes that meet the compliance period's conditions, including vintage, host-country authorisation and a CORSIA label in the registry.
-:::
-
-::: accordion What is the ICAO Technical Advisory Body?
-A group of experts that assesses carbon-crediting programmes against ICAO's eligibility criteria and recommends to the ICAO Council which should be approved for CORSIA.
 :::
 
 ::: accordion Does ICAO CORSIA apply to all international airlines?
@@ -262,14 +253,6 @@ No. Monitoring and reporting apply to operators above the 10,000-tonne threshold
 ::: accordion How does ICAO CORSIA support sustainable aviation?
 It addresses emissions growth while cleaner fuels and aircraft develop, and reduces airlines' offsetting obligations when they use CORSIA eligible fuels.
 :::
-
-## Conclusion
-
-**ICAO CORSIA** combines a global organisation and a global scheme. **ICAO** provides the machinery: the Assembly sets policy, the Council adopts the standards and approves eligible programmes, CAEP supplies the technical methods, and the TAB assesses carbon-crediting programmes. **CORSIA** is the rulebook that machinery produces for international aviation emissions.
-
-States put those rules into national law, and airlines carry them out by monitoring, reporting and verifying their international emissions and, on routes between participating States, cancelling **CORSIA Eligible Emissions Units**. Because ICAO updates its documents and eligible unit lists regularly, the most important habit for airlines and buyers is simple: always work from the latest official ICAO information.
-
-Our guide to [CORSIA explained](/blog/corsia-carbon-offsetting-and-reduction-scheme/) covers the scheme's basics for beginners. To learn more about CORSIA carbon credits and airline compliance, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

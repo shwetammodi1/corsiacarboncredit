@@ -16,9 +16,19 @@ Below you will find each step of the process, the principles the TAB looks for, 
 
 Programme approval is one of the core requirements of CORSIA's First Phase. Our guide to [CORSIA Phase 1 requirements](https://corsiacarboncredit.in/blog/corsia-phase-1-requirements/) explains how it fits with monitoring, reporting and offsetting.
 
+## At a glance
+
+| Rule | Body | What it requires |
+|---|---|---|
+| Programme approval | TAB assesses; ICAO Council decides | The programme meets the Emissions Unit Eligibility Criteria; approval covers one compliance period, with conditions and exclusions |
+| First Phase vintage and start date | ICAO (April 2026 Eligible Emissions Units document) | Vintage from 2021 to 2026; activity started on or after 1 January 2016 |
+| Host-country authorisation | Host-country government | A Letter of Authorisation with a corresponding adjustment, or an approved compensation arrangement |
+| CORSIA label | Approved programme and its registry | Each unit carries the programme's CORSIA First Phase label |
+| Cancellation | Airline, reporting to its State | Units are cancelled in the registry and serial numbers are listed in the Emissions Unit Cancellation Report |
+
 ## Why Programme Approval and Registries Both Matter
 
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is ICAO's scheme for addressing growth in CO₂ emissions from international flights. Airlines with offsetting requirements meet them by cancelling **CORSIA eligible emissions units**, carbon credits that represent one tonne of CO₂ equivalent reduced or removed elsewhere.
+**CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation) addresses growth in CO₂ emissions from international flights. Airlines with offsetting requirements meet them by cancelling **CORSIA eligible emissions units**, carbon credits that represent one tonne of CO₂ equivalent reduced or removed elsewhere.
 
 Carbon credits are used because the aviation sector cannot yet cut all its emissions growth through new aircraft, operations and sustainable fuels. Offsetting fills the gap while those measures develop.
 
@@ -293,30 +303,16 @@ Our knowledge-base page on [corresponding adjustments made simple](https://corsi
 
 These trends are expectations, not ICAO decisions.
 
-## Frequently Asked Questions
+## What to do next
 
-::: accordion What are CORSIA approved carbon credit programs?
-They are carbon-crediting programmes that the ICAO Council has approved to supply eligible emissions units for a CORSIA compliance period, within a scope and conditions set by ICAO.
-:::
+- **Before every purchase, airlines and traders** should download ICAO's latest *CORSIA Eligible Emissions Units* document, because the list changes after Council decisions.
+- **Before paying**, buyers should confirm the unit's serial number, Letter of Authorisation and CORSIA label in the registry, using our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/), rather than relying on the supplier's claim.
+- **For each compliance period**, airlines with offsetting requirements cancel their units in the programme registry and report the serial numbers to their State.
+
+## Frequently Asked Questions
 
 ::: accordion Which carbon credit programmes are approved by ICAO for CORSIA?
 For the First Phase (2024–2026), ICAO's April 2026 document lists ten: ACR, ART, ISFL, CAR, FCPF, the Global Carbon Council, Gold Standard, Isometric, Premium T-VER and Verra's VCS. PACM has conditional approval.
-:::
-
-::: accordion What is the difference between a carbon credit programme and a registry?
-A programme sets the rules, approves projects and issues credits. A registry records those credits, their serial numbers, owners, transfers and cancellations.
-:::
-
-::: accordion What is the ICAO CORSIA Central Registry?
-It is an ICAO system that publishes CORSIA information reported by States, such as operator attributions, emissions and cancellation information. It does not issue, trade or cancel carbon credits.
-:::
-
-::: accordion Are all credits from ICAO-approved programmes eligible under CORSIA?
-No. Units must also fall within the approved scope, avoid excluded methodologies, have an eligible vintage, meet authorisation requirements and carry the CORSIA label.
-:::
-
-::: accordion How can I verify whether a carbon credit is CORSIA eligible?
-Check ICAO's latest document, the programme's conditions, the methodology and vintage, the Letter of Authorisation, and the registry record and CORSIA label for the unit's serial number.
 :::
 
 ::: accordion What role do registries play in CORSIA compliance?
@@ -334,19 +330,6 @@ For the First Phase, yes. Units need a Letter of Authorisation and a correspondi
 ::: accordion How can airlines check the latest list of approved CORSIA programmes?
 Download the latest CORSIA Eligible Emissions Units document from ICAO's website, and check the programme's own CORSIA pages for its conditions and labelled units.
 :::
-
-## Key Takeaways
-
-- Ten programmes are approved for CORSIA's First Phase, according to ICAO's April 2026 document. PACM has conditional approval.
-- Approval is period-specific and comes with conditions and exclusions.
-- Programmes set rules and issue credits; registries record and track them.
-- The ICAO CORSIA Central Registry publishes State-reported information. It is not a carbon credit registry or marketplace.
-- Check every unit's programme, methodology, vintage, authorisation, serial number and label.
-- Never rely only on a supplier's eligibility claim.
-
-To learn how to check eligible units and buy them with confidence, read our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) and explore the resources at [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
-
-**Note:** ICAO updates its list of approved programmes after Council decisions, so check the latest *CORSIA Eligible Emissions Units* document before buying.
 
 ### Sources
 

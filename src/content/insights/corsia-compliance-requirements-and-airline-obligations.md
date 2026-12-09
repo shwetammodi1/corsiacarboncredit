@@ -27,7 +27,7 @@ Not every airline has every step. What applies depends on the operator’s emiss
 
 ### What Is CORSIA Compliance and Why Is It Important?
 
-CORSIA is the [Carbon Offsetting and Reduction Scheme](https://corsiacarboncredit.in/blog/how-to-offset-carbon-emissions-methods-and-best-practices/) for International Aviation, developed by the International Civil Aviation Organization (ICAO). Its purpose is to address CO₂ emissions from international aviation that exceed an agreed baseline. The rules are set out in ICAO Annex 16, Volume IV, supported by ICAO implementation documents.
+CORSIA ([Carbon Offsetting and Reduction Scheme](https://corsiacarboncredit.in/blog/how-to-offset-carbon-emissions-methods-and-best-practices/) for International Aviation) was developed by the International Civil Aviation Organization (ICAO). Its purpose is to address CO₂ emissions from international aviation that exceed an agreed baseline. The rules are set out in ICAO Annex 16, Volume IV, supported by ICAO implementation documents.
 
 Compliance matters for several groups:
 
@@ -89,7 +89,7 @@ Eligible emissions units are how operators meet offsetting requirements where th
 
 **Documentation and due diligence.** Keep serial numbers, registry records, ownership evidence, and cancellation confirmations. Ordinary voluntary carbon credits are not automatically eligible under CORSIA.
 
-For readers who want background on how [CORSIA Carbon Credits](https://corsiacarboncredit.in/) are sourced for aviation procurement, it is best to compare several independent sources and always verify eligibility against ICAO documentation before buying.
+When sourcing units, compare several independent sources and always verify eligibility against ICAO documentation before buying.
 
 ### What Challenges Do Airlines Face in Maintaining CORSIA Compliance?
 
@@ -101,31 +101,23 @@ For readers who want background on how [CORSIA Carbon Credits](https://corsiacar
 - **Eligible unit sourcing and procurement:** Supply, eligibility conditions, and market prices can shift.
 - **Documentation and compliance planning:** Obligations span several years, so planning needs to start early.
 
-**Practical steps:**
+### Quick checklist
 
-1. Confirm which flights and States are covered for your operations.
-2. Keep an up-to-date, approved emissions monitoring plan.
-3. Build a clean, auditable fuel-use data trail.
-4. Book verification early and consider pre-verification.
-5. Track ICAO and State updates.
-6. Plan eligible unit procurement ahead of cancellation deadlines.
-7. Store registry and ownership documents centrally.
-
-Strong CORSIA compliance comes down to accurate data, clear ownership of tasks, and early planning for offsetting, starting with [estimating CORSIA compliance cost](https://corsiacarboncredit.in/blog/corsia-carbon-credits-price-rates-and-pricing-factors/).
+- [ ] Confirm which flights, routes and States are covered for your operations.
+- [ ] Get your Emissions Monitoring Plan approved by your State, and update it when material changes occur.
+- [ ] Monitor fuel use on every international flight and keep a clean, auditable data trail.
+- [ ] Book an accredited verification body early, and consider pre-verification.
+- [ ] Submit the Emissions Report and the verification report by your State's deadline.
+- [ ] Plan eligible unit procurement well ahead of the cancellation deadline, starting with [estimating CORSIA compliance cost](https://corsiacarboncredit.in/blog/corsia-carbon-credits-price-rates-and-pricing-factors/).
+- [ ] Store serial numbers, registry records and cancellation confirmations centrally, and track ICAO and State updates.
 
 #### Frequently Asked Questions
 
-**1. What does CORSIA compliance mean?**
-It means meeting the obligations that apply to an aeroplane operator under ICAO’s CORSIA framework: monitoring CO₂ emissions, reporting them annually, having them verified, and, where offsetting applies, cancelling eligible emissions units or using eligible fuels.
-
-**2. Which airlines need to comply with CORSIA?**
+**1. Which airlines need to comply with CORSIA?**
 Aeroplane operators conducting qualifying international flights, subject to ICAO rules, State participation, and exemptions. Obligations are not identical for every airline, so operators should check ICAO documents and their State’s regulations.
 
-**3. What are the main CORSIA reporting requirements?**
-Operators need an approved emissions monitoring plan, annual CO₂ emissions monitoring, an annual emissions report, independent verification by an accredited body, and submission of the verified reports to their State.
-
-**4. Are carbon credits mandatory for every airline under CORSIA?**
+**2. Are carbon credits mandatory for every airline under CORSIA?**
 No. Offsetting requirements apply only where CORSIA’s rules say so for the operator, routes, and compliance period. Reporting obligations are separate from offsetting, and eligible fuels can also reduce offsetting requirements where applicable.
 
-**5. What happens if an airline does not meet its CORSIA obligations?**
+**3. What happens if an airline does not meet its CORSIA obligations?**
 ICAO’s framework is implemented through national regulations, so consequences are set by each State’s laws and aviation authority. Operators should check their State’s rules rather than assume a standard penalty.

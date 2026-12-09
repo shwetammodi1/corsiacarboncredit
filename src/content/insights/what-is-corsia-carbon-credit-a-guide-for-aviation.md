@@ -2,7 +2,7 @@
 title: "What Is CORSIA Carbon Credit? A Guide for Aviation"
 excerpt: "Learn what CORSIA carbon credits are, how ICAO’s offsetting scheme works, which emissions units may qualify, and what airlines should check before sourcing."
 date: "2026-10-13"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/5eff724a162af99a87a82db55410821c38427d1c-1672x940.png?w=1200&auto=format"
@@ -15,6 +15,13 @@ sanityOverride: true
 ## What Is CORSIA Carbon Credit? A Guide for Aviation
 
 If you work in aviation or carbon markets, you will meet the question “what is CORSIA carbon credit?” sooner or later. A [CORSIA carbon credit](https://corsiacarboncredit.in/) is an eligible emissions unit that an aircraft operator can use to meet offsetting requirements under CORSIA, the Carbon Offsetting and Reduction Scheme for International Aviation. The scheme was established by the International Civil Aviation Organization (ICAO) to address growth in CO₂ emissions from covered international flights. Not every carbon credit qualifies. A unit must meet ICAO’s eligibility rules for the relevant compliance period.
+
+### Key takeaways
+
+- Each CORSIA unit represents one tonne of CO₂ equivalent reduced or avoided elsewhere, and it is cancelled in the registry so it cannot be used twice.
+- Covered operators offset only a portion of their CO₂ above an agreed baseline, and reporting duties (MRV) apply even when there is no offsetting requirement.
+- Eligibility depends on ICAO programme approval, the unit's vintage and scope, and, for first-phase use, host-country authorization with a corresponding adjustment.
+- A credit that is well regarded in the voluntary market is not automatically CORSIA eligible, so check registry records and provider documents before buying.
 
 ### What Is CORSIA Carbon Credit and How Does ICAO CORSIA Work?
 
@@ -127,27 +134,14 @@ When comparing providers, ask for eligibility documentation, registry records, e
 
 Without India's authorization, the developer can still sell the credits in the voluntary market, but not as first-phase CORSIA units.
 
-### Why Choose CORSIA Carbon Credit
+### What this means for you
 
-Before sourcing any units, a buyer should be clear about the intended use, the quantity required, the applicable compliance period and the eligibility criteria that apply. Reviewing supporting documentation and confirming that units meet the relevant ICAO requirements is just as important.
-
-If you are exploring options, [CORSIA carbon credit solutions](https://corsiacarboncredit.in/) can be a starting point for understanding what is available and what questions to ask. Availability and eligibility depend on the specific units, and no unit should be assumed eligible without checking it against current ICAO requirements. Final compliance decisions should always be made with reference to official ICAO guidance and your State’s rules.
-
-To discuss your carbon credit requirements and confirm the availability and eligibility of relevant options, visit [https://corsiacarboncredit.in/](https://corsiacarboncredit.in/).
+Pin down the intended use, the quantity, the compliance period and the eligibility criteria that apply, then check every unit's documents against current ICAO requirements and your State's rules before you commit. Our [CORSIA carbon credit solutions](https://corsiacarboncredit.in/) page is a starting point for seeing what is available and which questions to ask. When your requirement is clear, [tell us what you need](/contact/) and we will confirm availability and eligibility.
 
 ### FAQs
 
-**1. What is a CORSIA carbon credit?**
-It is an eligible emissions unit that an aircraft operator can use to meet offsetting requirements under CORSIA, ICAO’s scheme for international aviation. The unit must meet ICAO’s eligibility criteria for the relevant compliance period.
-
-**2. How does CORSIA carbon offsetting work?**
+**1. How does CORSIA carbon offsetting work?**
 Operators monitor, report and verify their emissions on covered flights. Where an offsetting requirement applies, they acquire eligible emissions units and have them cancelled in the registry system. The requirement depends on the phase, the operator and the applicable rules.
 
-**3. Are all carbon credits eligible for CORSIA?**
-No. Eligibility depends on ICAO-approved programs, unit vintage, scope, authorization requirements and the compliance period. A credit accepted in the voluntary market is not automatically eligible.
-
-**4. How much do CORSIA carbon credits cost?**
-There is no single price. Costs vary with the eligible unit type, vintage, supply, demand and transaction terms, so prices should be confirmed directly with a supplier.
-
-**5. Who needs to comply with CORSIA requirements?**
+**2. Who needs to comply with CORSIA requirements?**
 It depends on ICAO rules, the compliance phase, the States involved on a route, and the operator’s circumstances. Certain operators and flight types are exempt. Operators should check current ICAO guidance and their State’s implementation.

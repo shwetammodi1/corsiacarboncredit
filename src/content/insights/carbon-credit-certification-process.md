@@ -10,8 +10,7 @@ metaTitle: "Carbon Credit Certification: How Audits Work"
 metaDescription: "What a VVB checks at validation and verification, the documents a carbon project needs, common audit mistakes and how developers can prepare for the audit."
 ---
 
-Independent auditors check a carbon project twice before any credit is issued. At **validation**, an accredited validation and verification body (**VVB**) reviews the Project Design Document: the baseline, the additionality argument, the methodology applied and the monitoring plan, usually with a site visit. At **verification**, a VVB reviews the monitoring report, checks the evidence and recalculates the reductions or removals claimed. In both audits the VVB raises findings, and the developer must resolve them before the programme registers the project or issues credits. **Carbon credit certification** is this audit stage, together with the programme's own review. It is one part of the longer journey covered in our guide on [how are carbon credits created](https://corsiacarboncredit.in/blog/how-are-carbon-credits-created/). For more guides on credits and the CORSIA market, explore [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
-
+Independent auditors check a carbon project twice before any credit is issued. At **validation**, an accredited validation and verification body (**VVB**) reviews the Project Design Document: the baseline, the additionality argument, the methodology applied and the monitoring plan, usually with a site visit. At **verification**, a VVB reviews the monitoring report, checks the evidence and recalculates the reductions or removals claimed. In both audits the VVB raises findings, and the developer must resolve them before the programme registers the project or issues credits. **Carbon credit certification** is this audit stage, together with the programme's own review. It is one part of the longer journey covered in our guide on [how are carbon credits created](https://corsiacarboncredit.in/blog/how-are-carbon-credits-created/).
 Many audit delays are within the developer's control. Missing documents, numbers in the calculation spreadsheet that do not match meter readings or invoices, uncalibrated equipment and weak evidence of ownership all lead to more findings and more rounds of questions. A developer prepares best by keeping the PDD, monitoring plan, calculation records and implementation evidence complete and consistent before the VVB arrives. The sections below cover what each audit checks, the documents required, what affects time and cost, and whether certified credits can be used for CORSIA.
 
 ## What Is Carbon Credit Certification?
@@ -200,7 +199,7 @@ Timelines and costs can differ widely between projects and programmes. Check cur
 
 ## Can Certified Carbon Credits Be Used for CORSIA Compliance?
 
-CORSIA is ICAO's carbon offsetting scheme for international aviation. Airlines meet their offsetting requirements by cancelling **CORSIA eligible emissions units**.
+CORSIA is ICAO's carbon offsetting scheme for international aviation. To meet their offsetting requirements, airlines cancel units that ICAO lists as **CORSIA eligible emissions units**.
 
 ICAO's Technical Advisory Body (TAB) assesses carbon-crediting programmes, and the ICAO Council approves them for specific compliance periods. Within an approved programme, individual units must also meet ICAO's conditions:
 
@@ -227,11 +226,19 @@ ICAO's Technical Advisory Body (TAB) assesses carbon-crediting programmes, and t
 
 Whether such a project would actually qualify, and how many credits it would receive, depends on the real data and the programme's rules.
 
-## Frequently Asked Questions
+## Quick checklist
 
-::: accordion What is the carbon credit certification process?
-It is the sequence of steps a project follows to earn credits: choose a standard and methodology, prepare a PDD, pass validation, register, monitor results, pass verification, and receive issued credits in a registry.
-:::
+Before booking a VVB, a developer should be able to tick every line below:
+
+- [ ] Programme chosen, with an approved methodology that fits the project type and location
+- [ ] Baseline and additionality case written up in the PDD
+- [ ] Monitoring plan set, with calibrated meters and equipment
+- [ ] Calculation spreadsheet matches meter readings, invoices and logbooks
+- [ ] Proof of ownership of the emission reductions and legal permissions on file
+- [ ] Validation findings resolved before applying for registration
+- [ ] If the credits are meant for CORSIA: ICAO scope, vintage, Letter of Authorization and registry label checked
+
+## Frequently Asked Questions
 
 ::: accordion How do I get a carbon project certified?
 Choose a suitable programme and approved methodology, prepare the PDD, hire an accredited VVB for validation, apply for registration, then monitor the project and have each monitoring period verified before requesting issuance.
@@ -241,10 +248,6 @@ Choose a suitable programme and approved methodology, prepare the PDD, hire an a
 Validation checks the proposed project design before crediting. Verification checks the reductions or removals actually achieved during a monitoring period.
 :::
 
-::: accordion Which standards are used for carbon credit certification?
-Widely used programmes include Verra's VCS, Gold Standard, the American Carbon Registry, the Climate Action Reserve and the Global Carbon Council. Each has its own methodologies, procedures and registry.
-:::
-
 ::: accordion How long does carbon credit certification take?
 It varies widely with project type, complexity, methodology, data quality and programme review times. There is no fixed timeline.
 :::
@@ -252,26 +255,6 @@ It varies widely with project type, complexity, methodology, data quality and pr
 ::: accordion How much does carbon credit certification cost?
 Costs include VVB audit fees, programme registration and issuance fees, registry fees and monitoring expenses. They vary by project and programme, so check current fee schedules and auditor quotes.
 :::
-
-::: accordion Are all certified carbon credits eligible for CORSIA?
-No. Only units from ICAO-approved programmes that meet the scope, vintage, authorisation and labelling conditions for the relevant compliance period are eligible.
-:::
-
-## Key Takeaways
-
-The carbon credit certification process turns a climate project into traceable, tradable credits. It runs from project identification, standard and methodology selection, the PDD, validation and registration through monitoring, verification and issuance.
-
-Each step depends on a few essentials:
-
-- the right programme and an approved methodology
-- reliable monitoring data
-- independent validation and verification
-- transparent registry records
-- full compliance with the programme's requirements
-
-For compliance uses such as CORSIA, a further layer of ICAO eligibility rules applies on top.
-
-To learn more about carbon credits, registries and CORSIA requirements, explore the resources at [CORSIA Carbon Credit](/).
 
 ### Sources
 

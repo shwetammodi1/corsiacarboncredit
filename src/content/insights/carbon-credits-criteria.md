@@ -21,9 +21,19 @@ A buyer in the voluntary carbon market rarely sees the project behind a credit, 
 - delivered with **environmental and social safeguards**
 - tracked in a **transparent registry**
 
-These tests sit on top of the [carbon credit standards](https://corsiacarboncredit.in/blog/carbon-credits-standards/), such as Verra and Gold Standard, that write the project rules and issue the credits. Quality frameworks such as the ICVCM's Core Carbon Principles, and independent ratings where available, can help a buyer, but they do not replace reading the project documents and spotting red flags yourself. For how these criteria apply to aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. ICAO's own rules are covered separately in our guide to [ICAO's Emissions Unit Criteria](https://corsiacarboncredit.in/blog/corsia-carbon-credit-eligibility-criteria/).
+These tests sit on top of the [carbon credit standards](https://corsiacarboncredit.in/blog/carbon-credits-standards/), such as Verra and Gold Standard, that write the project rules and issue the credits. Quality frameworks such as the ICVCM's Core Carbon Principles, and independent ratings where available, can help a buyer, but they do not replace reading the project documents and spotting red flags yourself. ICAO's own rules are covered separately in our guide to [ICAO's Emissions Unit Criteria](https://corsiacarboncredit.in/blog/corsia-carbon-credit-eligibility-criteria/).
 
 A credit is only a promise that a tonne of CO₂ equivalent was kept out of, or taken out of, the atmosphere. Below, each criterion is explained with how programmes test it, followed by a buyer's checklist and the common mistakes and red flags to watch for.
+
+## At a glance
+
+| Rule | Body | What it requires |
+|---|---|---|
+| Programme rules and methodologies | Crediting programmes such as Verra, Gold Standard, ACR, CAR and GCC | Validation of the design and verification of results by accredited VVBs before credits are issued |
+| Emissions Unit Eligibility Criteria | ICAO, with programmes assessed by the Technical Advisory Body (TAB) | Units that are additional, based on a realistic baseline, verified, permanent, adjusted for leakage, counted only once and free of net harm |
+| Programme approval | ICAO Council | Approval of each programme for specific CORSIA compliance periods |
+| First-phase vintage (2024–2026) | ICAO | Activities starting on or after 1 January 2016 and vintages from 2021 to 2026 |
+| Authorisation and corresponding adjustment | Host country, under Article 6 of the Paris Agreement | Required for first-phase CORSIA units to prevent double claiming |
 
 ## What Are Carbon Credit Quality Criteria?
 
@@ -207,7 +217,7 @@ Their criteria are **not identical**. Methodology choices, additionality tests a
 
 ## What Are the CORSIA Eligibility Criteria for Carbon Credits?
 
-**CORSIA**, ICAO's Carbon Offsetting and Reduction Scheme for International Aviation, applies its **own eligibility layer** on top of general quality.
+**CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation), run by ICAO, applies its **own eligibility layer** on top of general quality.
 
 - **ICAO's Emissions Unit Eligibility Criteria** cover programme design elements and credit integrity criteria. Units must be:
   - additional
@@ -225,7 +235,7 @@ Their criteria are **not identical**. Methodology choices, additionality tests a
 - **Host-country authorisation and corresponding adjustments** are required for first-phase units.
 - **Registry and cancellation:** units must carry a CORSIA label and be cancelled for CORSIA, recording the airline and compliance period.
 
-**A credit certified under a recognised voluntary standard is therefore not automatically CORSIA eligible.** Always check ICAO's latest *CORSIA Eligible Emissions Units* document. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains these checks.
+**A credit certified under a recognised voluntary standard is therefore not automatically CORSIA eligible.** Always check ICAO's latest *CORSIA Eligible Emissions Units* document, and see our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) for the unit-level checks.
 
 ## How Can Businesses Check Whether a Carbon Credit Meets Quality Criteria?
 
@@ -261,11 +271,15 @@ To avoid these mistakes:
 - check registry records yourself
 - confirm eligibility for your intended use in writing
 
-## Frequently Asked Questions About Carbon Credits Criteria
+## What to do next
 
-::: accordion What are the main criteria for carbon credits?
-Additionality, a realistic baseline, accurate measurement, independent validation and verification, permanence, leakage prevention, no double counting, robust monitoring, environmental and social safeguards, and registry traceability.
-:::
+- **Buyers, before signing:** read the project design document, the latest verification report and the registry record, and confirm the serial numbers have not been retired.
+- **Airlines buying for 2024–2026:** check each unit against ICAO's latest *CORSIA Eligible Emissions Units* document, including the host-country authorisation, corresponding adjustment and CORSIA label, before cancelling it.
+- **Project developers, at the design stage:** pick an approved methodology and document additionality and the baseline before the validation audit.
+
+Credits that clear these checks can be sourced through our [marketplace](/marketplace/).
+
+## Frequently Asked Questions About Carbon Credits Criteria
 
 ::: accordion What makes a carbon credit high quality?
 A high-quality credit represents a real, additional, conservatively measured and independently verified tonne of CO₂e. It is permanent, adjusted for leakage, counted only once and traceable in a transparent registry.
@@ -282,30 +296,6 @@ An accredited independent verification body checks the project's monitoring data
 ::: accordion What is the difference between carbon credit eligibility and certification?
 Eligibility is whether a project or credit meets the required criteria for a programme or use. Certification is the process of registration, validation, verification and issuance that confirms those criteria are met.
 :::
-
-::: accordion Are all certified carbon credits eligible for CORSIA?
-No. Only units from ICAO-approved programmes that meet the scope, vintage, host-country authorisation and labelling conditions for the relevant compliance period are eligible.
-:::
-
-::: accordion How can buyers check whether a carbon credit is reliable?
-Review the programme, methodology, additionality evidence, baseline, verification reports, permanence and leakage arrangements, and registry records. Check eligibility separately for compliance uses such as CORSIA.
-:::
-
-## Key Takeaways
-
-Carbon credits criteria ensure that emission reductions and removals are:
-
-- measurable
-- additional
-- independently verified
-- permanent
-- adjusted for leakage
-- counted only once
-- delivered without social or environmental harm
-
-Buyers and developers need to understand both these general quality principles and the specific requirements of their chosen programme. For aviation compliance, they also need ICAO's separate CORSIA eligibility conditions.
-
-To learn more about CORSIA, carbon credits, certification and eligibility requirements, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

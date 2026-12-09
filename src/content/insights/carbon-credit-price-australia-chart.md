@@ -2,7 +2,7 @@
 title: "Carbon Credit Price Australia Chart: Historical Trends and Market Analysis"
 excerpt: "A sourced ACCU price chart and history, from early Emissions Reduction Fund auctions to the 2022 record and the latest 2026 spot prices, with price drivers, project types and comparisons with CORSIA and the EU ETS."
 date: "2026-11-23"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["ACCU price chart", "Australian carbon credit unit price", "carbon credit price Australia", "Australian carbon market", "ACCU historical prices"]
 image: "/media/carbon-credit-price-australia-chart.jpg"
@@ -10,11 +10,9 @@ metaTitle: "Carbon Credit Price Australia: ACCU Price Chart 2021–2026"
 metaDescription: "ACCU price chart from 2021 to 2026 with sourced spot prices, the 2022 record high, the latest 2026 spot price and what moves Australian carbon credit prices."
 ---
 
-**What does the Australia carbon credit price chart show?** Australian Carbon Credit Units (ACCUs) are Australia's government-issued carbon credits, each representing **one tonne of CO₂ equivalent**. The generic ACCU spot price rose from about **A$16.50 in January 2021** to a record **A$57.50 in late January 2022**, then fell to around **A$30** by March 2022. Since then it has traded mostly between **A$30 and A$43**, and closed at **A$38.05 on 19 November 2026** (CORE Markets). For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**What does the Australia carbon credit price chart show?** Australian Carbon Credit Units (ACCUs) are Australia's government-issued carbon credits, each representing **one tonne of CO₂ equivalent**. The generic ACCU spot price rose from about **A$16.50 in January 2021** to a record **A$57.50 in late January 2022**, then fell to around **A$30** by March 2022. Since then it has traded mostly between **A$30 and A$43**, and closed at **A$38.05 on 19 November 2026** (CORE Markets).
 
 This article explains what ACCUs are, walks through the price history behind the chart, and covers what drives prices and how ACCUs compare with other carbon markets. Every price is in **Australian dollars per ACCU**, with its date and source.
-
-## Introduction to Carbon Credit Prices in Australia
 
 A **carbon credit** represents a tonne of greenhouse gas emissions reduced or removed. In Australia, the main credit is the **ACCU**, issued by the federal government's **Clean Energy Regulator (CER)**.
 
@@ -25,6 +23,13 @@ Australia's carbon market works like this:
 - **Trading** happens mainly over the counter through brokers, and ACCUs are held in the **Australian National Registry of Emissions Units (ANREU)**.
 
 Prices matter because they affect project investment, the cost of compliance for heavy industry and the pace of emissions cuts. A **price chart** shows how prices responded to policy changes, supply and demand.
+
+## At a glance
+
+- **Record high:** A$57.50 per ACCU in late January 2022 (CER).
+- **Latest spot price:** A$38.05 per ACCU at the close of 19 November 2026 (CORE Markets).
+- **Starting point of the chart:** about A$16.50 in January 2021 (RepuTex via RenewEconomy).
+- **Supply:** a record 5.5 million ACCUs issued in Q1 2026 (CER).
 
 ## Understanding Australian Carbon Credit Units (ACCUs)
 
@@ -182,7 +187,7 @@ These prices **cannot be compared as interchangeable products**:
 - **EU allowances** are permits to emit under the EU's cap, not project credits.
 - **CORSIA eligible emissions units** must come from programmes approved by ICAO, with host-country authorisation and corresponding adjustments.
 
-**ACCUs are not automatically CORSIA eligible.** For a unit to qualify, its programme must be on ICAO's approved list for the compliance period and the unit must meet unit-level conditions. Check ICAO's latest list of eligible emissions units. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains these checks, and our [carbon credit price now](/blog/carbon-credit-price-now/) guide gives dated international prices.
+**ACCUs are not automatically CORSIA eligible.** For a unit to qualify, its programme must be on ICAO's approved list for the compliance period and the unit must meet unit-level conditions. Check ICAO's latest list of eligible emissions units and the unit-level checks set out in our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/). Our [carbon credit price now](/blog/carbon-credit-price-now/) guide gives dated international prices.
 
 ### India example: reading the ACCU price in rupees (illustrative)
 
@@ -239,34 +244,18 @@ Prices could rise or fall. **This article does not forecast or guarantee future 
 
 Our guide to the [carbon credit marketplace](/blog/what-is-a-carbon-credit-marketplace/) explains how brokers and platforms differ from registries.
 
-## Frequently Asked Questions
+## What this means for buyers and sellers
 
-::: accordion What is the current carbon credit price in Australia?
-The generic ACCU spot price closed at A$38.05 on 19 November 2026, according to CORE Markets. Prices had traded in a narrow range around A$38 since October 2026.
-:::
+ACCU buyers should check the date, unit and price type of any quote: a spot price, a forward price and an auction result are not the same thing, and prices change daily. Sellers should note that record issuance in 2026 has kept prices steady even as Safeguard demand grew, so supply now matters as much as compliance demand. ACCUs are a distinct, government-issued instrument, so compare them with voluntary credits, EU allowances or CORSIA units only with care; our guide to [carbon credit price history](https://corsiacarboncredit.in/blog/carbon-credit-price-history/) shows how international markets moved over the same period.
+
+## Frequently Asked Questions
 
 ::: accordion How much is one Australian Carbon Credit Unit worth?
 About A$38 in November 2026 for a generic ACCU. Prices vary by project type and contract terms, and change daily.
 :::
 
-::: accordion What is an ACCU price chart?
-A chart showing how the price of Australian Carbon Credit Units has changed over time, usually in A$ per ACCU, based on spot trades, auctions or forward prices.
-:::
-
-::: accordion Where can I check historical ACCU prices?
-The Clean Energy Regulator's Quarterly Carbon Market Reports give official historical spot prices. Brokers such as CORE Markets and analysts such as RepuTex also publish price data.
-:::
-
-::: accordion Why do Australian carbon credit prices fluctuate?
-Because of policy announcements, supply from new issuance, compliance demand from Safeguard facilities, integrity concerns and changes in market confidence.
-:::
-
 ::: accordion Are ACCUs the same as voluntary carbon credits?
 No. ACCUs are issued by Australia's Clean Energy Regulator and can be used for Australian compliance. Voluntary credits are issued by independent programmes such as Verra and Gold Standard.
-:::
-
-::: accordion What factors influence ACCU market prices?
-Supply and demand, the Safeguard Mechanism, ACCU Scheme rules, project type and integrity, corporate demand, regulatory reviews and market confidence.
 :::
 
 ::: accordion Can international companies buy Australian carbon credits?
@@ -276,18 +265,6 @@ They may be able to, through brokers and an account in Australia's national regi
 ::: accordion Is the Australian carbon credit market regulated?
 Yes. The Clean Energy Regulator issues ACCUs, registers projects, runs the registry and administers the Safeguard Mechanism. Most trading happens over the counter through brokers.
 :::
-
-::: accordion How can businesses track Australian carbon credit prices?
-Follow the CER's quarterly reports, broker price pages and market reports, and analyst commentary. Always note the date, unit and whether a price is spot, forward or auction.
-:::
-
-## Conclusion
-
-The Australia carbon credit price chart tells a clear story: ACCUs rose from the mid-teens to a **record A$57.50 in January 2022**, fell to about A$30 after a policy change, and have since traded mostly in the **A$30–43 range**, closing at **A$38.05 on 19 November 2026**.
-
-Prices respond to **Safeguard demand, issuance, scheme rules and confidence**. ACCUs are a distinct, government-issued instrument, so their prices should not be compared directly with voluntary credits, EU allowances or CORSIA units.
-
-Our guide to [carbon credit price history](https://corsiacarboncredit.in/blog/carbon-credit-price-history/) shows how international markets evolved over the same period. To learn more about CORSIA carbon credits and international carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

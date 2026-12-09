@@ -2,7 +2,7 @@
 title: "How Does Carbon Offset Monitoring and Reporting Work Under CORSIA?"
 excerpt: "How CORSIA monitoring, reporting and verification work: Emissions Monitoring Plans, fuel use methods, ICAO CORSIA CERT, the 30 April Emissions Report, third-party verification, State review, offsetting calculations and unit cancellation reports."
 date: "2026-12-01"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Airline Compliance"
 tags: ["CORSIA monitoring and reporting", "CORSIA MRV system", "CORSIA emissions monitoring plan", "ICAO CORSIA CERT", "CORSIA emissions unit cancellation"]
 image: "/media/corsia-monitoring-and-reporting-1600x900.jpg"
@@ -12,9 +12,7 @@ metaDescription: "How CORSIA monitoring and reporting work: monitoring plans, fu
 
 **How does carbon offset monitoring and reporting work under CORSIA?** Each year, a covered aeroplane operator **monitors** the fuel used on its international flights under a State-approved Emissions Monitoring Plan and converts it to CO₂. It then has an independent, accredited body **verify** the figures and **reports** them to its State in an annual Emissions Report, generally by **30 April** of the following year. The State reviews the report and passes data to ICAO. These verified figures feed into the State's calculation of any **offsetting requirement**, which the operator later meets by **cancelling eligible emissions units** and filing a verified cancellation report. Monitoring plans, annual reports, verification, cancellation reports, deadlines and recordkeeping are each explained in the order an airline meets them.
 
-## Introduction
-
-The **Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA)** is ICAO's global scheme for addressing growth in CO₂ emissions from international flights. Before anything can be offset, emissions have to be measured in a consistent, credible way across hundreds of airlines and more than a hundred States.
+Before anything can be offset under CORSIA (**Carbon Offsetting and Reduction Scheme for International Aviation**), emissions have to be measured in a consistent, credible way across hundreds of airlines and more than a hundred States.
 
 CORSIA does this through a structured **Monitoring, Reporting and Verification (MRV)** framework, which has three parts:
 
@@ -29,7 +27,7 @@ The resulting data is used to calculate any offsetting obligation. **MRV is not 
 **The CORSIA MRV system is the set of ICAO rules that operators and States follow to measure, report and independently check CO₂ emissions from international flights.**
 
 - **Why ICAO set it up:** offsetting obligations are calculated from emissions data, so the data must be comparable and reliable across all operators and States. MRV under CORSIA has applied since **1 January 2019**.
-- **Who it applies to:** aeroplane operators that emit more than **10,000 tonnes of CO₂** a year from international flights using aeroplanes with a maximum take-off mass above **5,700 kg**. Humanitarian, medical and firefighting flights are excluded.
+- **Who it applies to:** aeroplane operators that emit more than **10,000 tonnes of CO₂** a year from international flights using aeroplanes with a maximum take-off mass above **5,700 kg**, leaving out humanitarian, medical and firefighting flights.
 - **Monitoring:** operators record fuel use and calculate CO₂ for their international flights.
 - **Reporting:** each operator reports to the State it is attributed to, usually the State that issued its air operator certificate.
 - **Independent verification:** an accredited verification body checks the report before it is submitted.
@@ -268,28 +266,22 @@ ICAO's rules require operators to keep records relevant to demonstrating complia
 9. **Organise registry and cancellation records.**
 10. **Prepare reports well before deadlines.**
 
-## Conclusion
+## Quick checklist
 
-So, how does carbon offset monitoring and reporting work under CORSIA? **Monitoring** produces reliable emissions data under an approved plan. **Reporting** communicates it to the State each year by 30 April. **Independent verification** confirms its credibility, and the State then reviews it. Offsetting and the cancellation of eligible units are connected compliance steps, based on that verified data, but they are separate from the annual MRV cycle and have their own deadlines.
+A compliance team can track the yearly MRV cycle and the later offsetting steps with the list below. These follow ICAO's general rules in Annex 16, Volume IV; your national authority can set more detailed procedures, so check your State's requirements.
 
-For more on CORSIA carbon credits, eligible emissions units and aviation carbon market developments, explore [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+- [ ] Emissions Monitoring Plan approved by the attributed State and updated after any material change
+- [ ] Approved fuel use method, or the correct CERT version where eligible, applied to every international flight, including flights to non-participating States
+- [ ] Fuel and flight records complete, with any data gaps documented
+- [ ] Internal pre-verification done and an accredited verifier engaged early
+- [ ] Verified Emissions Report and Verification Report submitted to the State by 30 April
+- [ ] After the State's notification, eligible units cancelled and the verified Emissions Unit Cancellation Report filed (31 January 2028 for 2024–2026)
+- [ ] Compliance records kept for 10 years
 
 ## Frequently Asked Questions
 
-::: accordion What does MRV mean under CORSIA?
-Monitoring, Reporting and Verification: the annual process in which operators measure CO₂ from international flights, report it to their State and have it checked by an independent, accredited verification body.
-:::
-
 ::: accordion How do airlines monitor CO₂ emissions under CORSIA?
 They record fuel used on each international flight with an approved fuel use method, or use ICAO CERT where eligible, and multiply fuel by ICAO's conversion factor, such as 3.16 for Jet-A1.
-:::
-
-::: accordion What is a CORSIA Emissions Monitoring Plan?
-A document, approved by the operator's State, that sets out how the operator will monitor and report emissions, including its method, data sources, calculations, controls and records.
-:::
-
-::: accordion What is the ICAO CORSIA CERT tool?
-ICAO's free CO₂ Estimation and Reporting Tool. It estimates emissions from flight information. Operators below 500,000 tonnes of international CO₂ a year may use it for monitoring, and others can use it in limited cases, such as for flights not subject to offsetting or to fill data gaps.
 :::
 
 ::: accordion How often must airlines submit CORSIA emissions reports?
@@ -300,32 +292,9 @@ Every year. The verified Emissions Report for the previous calendar year is gene
 An independent verification body accredited by a national accreditation body. The State then carries out its own order-of-magnitude check.
 :::
 
-::: accordion What are the three steps of CORSIA emissions verification?
-Internal pre-verification by the operator (recommended), independent third-party verification (required) and State authority review.
-:::
-
 ::: accordion What is the difference between CORSIA emissions reporting and carbon offsetting?
 Reporting tells the State how much CO₂ the operator emitted. Offsetting means cancelling eligible units to meet the requirement the State calculates from that data, which is usually only a share of covered emissions.
 :::
-
-::: accordion How are CORSIA carbon offset obligations calculated?
-The State multiplies the operator's emissions on routes between participating States by ICAO's sector growth factor, deducts eligible fuel claims and adds up the result over the compliance period.
-:::
-
-::: accordion How do airlines report the cancellation of CORSIA eligible emissions units?
-They cancel units in the programme registry, record the serial numbers, prepare an Emissions Unit Cancellation Report, have it verified and submit it to their State. For 2024–2026, the deadline is 31 January 2028.
-:::
-
-## Key Takeaways
-
-- MRV has three parts: monitoring, reporting and verification.
-- Monitoring follows a State-approved Emissions Monitoring Plan.
-- CO₂ = fuel × conversion factor, using an approved method or eligible CERT use.
-- Verified Emissions Reports are generally due by 30 April each year.
-- Verification is independent and separate from the State's review.
-- Offsetting and unit cancellation follow later, with their own deadlines.
-
-**Note:** The steps above follow ICAO's general rules in Annex 16, Volume IV. Your national authority can set more detailed procedures within that framework, so check your State's requirements.
 
 ### Sources
 

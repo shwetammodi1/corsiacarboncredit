@@ -2,6 +2,7 @@
 title: "CORSIA Carbon Credit Market: How It Works and Who Takes Part"
 excerpt: "Learn how the CORSIA carbon credit market works, who the key participants are, what makes units eligible, and the opportunities and challenges ahead."
 date: "2026-10-29"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/be43b61e8c524f5e4936edff772ef127f55a73d6-1672x940.png?w=1200&auto=format"
@@ -15,9 +16,15 @@ Aviation is one of the harder sectors to decarbonise. Sustainable fuels, better 
 
 This article explains how that market works, who participates, what eligibility means in practice, and where the opportunities and challenges lie.
 
+### At a glance
+
+- **Phases (ICAO):** pilot phase 2021–2023, first phase 2024–2026 and second phase 2027–2035, when participation becomes mandatory for most States.
+- **Participation (ICAO):** well over 100 States have signed up for the first phase (2024–2026), as reported by ICAO; the page gives no exact date for this count.
+- **Baseline and deadline (ICAO):** for the first phase the baseline is set relative to 2019 emissions, and cancellation for the 2024–2026 period is due in early 2028.
+
 ### What Is the CORSIA Carbon Credit Market?
 
-CORSIA stands for the Carbon Offsetting and Reduction Scheme for International Aviation. It was developed by the International Civil Aviation Organization (ICAO) and is the first global market-based measure for any single sector. It applies only to international flights. Domestic aviation is covered by national policies.
+CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation) was developed by the International Civil Aviation Organization (ICAO) and is the first global market-based measure for any single sector. It applies only to international flights. Domestic aviation is covered by national policies.
 
 CORSIA does not set a cap on any individual airline. Instead, it asks airlines to offset the portion of their international CO₂ emissions that exceeds an agreed baseline. They can do this by cancelling eligible emissions units or by using eligible fuels, depending on the rules in force.
 
@@ -100,17 +107,11 @@ Readers who want a CORSIA-focused starting point for exploring suppliers and mar
 
 The market will keep evolving as the first phase progresses and the second phase approaches. More States are expected to participate, programme approvals and eligible supply may change, and registries and standardised contracts are likely to continue maturing. Carbon credits will most likely sit alongside sustainable aviation fuels, fleet renewal and operational improvements as one part of a wider toolkit, not a replacement for direct emissions reductions.
 
-### Conclusion
+### What this means for buyers and sellers
 
-The CORSIA carbon credit market links a regulatory obligation to a specialised set of eligible emissions units. For airlines, understanding eligibility and compliance timelines is essential. For suppliers and developers, success depends on meeting rigorous programme and host-country requirements. For everyone, the safest approach is to rely on official ICAO information and treat eligibility as something to confirm, never to assume.
+Airline buyers should estimate their likely obligation early and confirm each unit's programme approval, vintage, label and host-country authorisation against ICAO's latest document before paying; eligibility is something to confirm, never to assume. Suppliers and developers only reach this demand by meeting the programme and host-country requirements, and nothing guarantees volumes or prices. If you develop projects and already hold CORSIA-labelled units, [offer them to airline buyers here](https://carboncredit.dstechnoverse.com/sell).
 
 ### Frequently Asked Questions
 
-**1. Are all carbon credits eligible for CORSIA?**
-No. Only units issued under programmes approved by the ICAO Council for the relevant compliance period, and meeting the CORSIA criteria and labelling requirements, are eligible.
-
-**2. Who has to comply with CORSIA?**
+**1. Who has to comply with CORSIA?**
 Airlines and aircraft operators with international flights between participating States have offsetting obligations. State participation is voluntary in the first phase (2024–2026) and mandatory for most States from 2027, with certain exemptions.
-
-**3. How is CORSIA different from the voluntary carbon market?**
-CORSIA demand comes from an international regulatory scheme and only accepts a restricted set of eligible units. The voluntary market is driven by voluntary climate commitments and accepts a much wider range of credits.

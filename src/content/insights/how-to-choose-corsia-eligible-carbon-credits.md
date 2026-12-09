@@ -14,9 +14,7 @@ Once several units have passed the eligibility checks, an airline still has to c
 
 This article covers that comparison, from integrity checks and supplier strength to prices and commercial terms, with a step-by-step process and a selection checklist at the end. If your question is where to buy rather than which unit to pick, for example if you want to [buy CORSIA carbon credits in India](https://corsiacarboncredit.in/blog/corsia-carbon-credit-india-eligibility-sourcing-guide/), see our India eligibility and sourcing guide.
 
-## Introduction
-
-For an airline with CORSIA offsetting requirements, buying carbon credits is a compliance decision. The units it cancels have to stand up to review by its State authority, and any unit that turns out to be ineligible does not count towards the obligation.
+For an airline with CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation) offsetting requirements, buying carbon credits is a compliance decision. The units it cancels have to stand up to review by its State authority, and any unit that turns out to be ineligible does not count towards the obligation.
 
 That makes careful procurement important for four reasons:
 
@@ -31,7 +29,7 @@ The central point is simple: **not every carbon credit available in the market c
 
 **CORSIA eligible carbon credits, formally called CORSIA Eligible Emissions Units (EEUs), are carbon credits that meet ICAO's conditions for a specific compliance period, so airlines can cancel them to meet their offsetting requirements.**
 
-- **What CORSIA is:** the Carbon Offsetting and Reduction Scheme for International Aviation, adopted by ICAO in 2016. It requires covered aeroplane operators to offset growth in CO₂ from international flights between participating States above a baseline. For 2024–2035, that baseline is 85% of 2019 emissions.
+- **What CORSIA is:** a scheme adopted by ICAO in 2016. It requires covered aeroplane operators to offset growth in CO₂ from international flights between participating States above a baseline. For 2024–2035, that baseline is 85% of 2019 emissions.
 - **What an EEU is:** a unit, usually representing one tonne of CO₂ equivalent reduced or removed, that is issued by an approved programme and meets every condition ICAO has set for the period.
 - **Why ICAO sets eligibility criteria:** a global compliance scheme needs units of consistent quality. ICAO's *CORSIA Emissions Unit Eligibility Criteria* set out the standards that programmes and their credits must meet.
 - **How EEUs support offsetting:** an airline calculates its offsetting requirement, buys eligible units and cancels them in the programme's registry. Cancellation, not purchase, is what counts.
@@ -58,7 +56,7 @@ The first check is whether the credit was issued by a programme that ICAO has ap
 
 As of 1 December 2026, the latest edition we could confirm was published in **April 2026**. It lists **ten programmes** approved for the First Phase (2024–2026), with the Paris Agreement Crediting Mechanism approved conditionally. ICAO material from October 2026 states that **four** of those programmes were also approved for the 2027–2029 compliance period. Check the current document for the names and conditions, because the list changes.
 
-**Programme approval alone does not make a credit eligible.** An approved programme can still issue credits that fall outside the approved scope, for example under an excluded methodology or with the wrong vintage. Our guide to [CORSIA approved carbon credit programmes and registries](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) explains how the programme list works.
+An approved programme can still issue credits that fall outside the approved scope, for example under an excluded methodology or with the wrong vintage. Our guide to [CORSIA approved carbon credit programmes and registries](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) explains how the programme list works.
 
 ### 2. Check the Applicable Compliance Period
 
@@ -197,23 +195,6 @@ Offer A fails on vintage and authorisation, so it cannot be used for the First P
 - **Choosing credits only because they are cheaper.**
 - **Treating purchase as compliance.** Buying units does not meet the obligation until they are transferred, cancelled for CORSIA and reported.
 
-## CORSIA Carbon Credit Selection Checklist for Airlines
-
-- ICAO programme approval verified in the latest document
-- Correct compliance period confirmed
-- Unit type and vintage checked
-- Applicable programme and methodology exclusions reviewed
-- Host-country authorisation requirements assessed
-- Corresponding adjustment conditions reviewed
-- Project methodology and verification documents examined
-- Registry serial numbers and ownership confirmed
-- Units available and not previously cancelled or retired
-- CORSIA label for the period shown in the registry
-- Supplier credibility and contract terms evaluated
-- Transfer and cancellation arrangements documented
-
-A longer version is available as our [CORSIA eligible units checklist](https://corsiacarboncredit.in/knowledge-base/corsia-eligible-units-checklist/).
-
 ## The Future of CORSIA Carbon Credit Procurement
 
 Several developments are likely to shape how airlines choose credits:
@@ -224,46 +205,28 @@ Several developments are likely to shape how airlines choose credits:
 - **Market availability:** supply of authorised units has been well below expected First Phase demand. Industry and ICAO initiatives aim to increase it, but outcomes are uncertain.
 - **Second Phase obligations:** from 2027, more States participate, including India, so more airlines will need eligible units.
 
-For airlines, this means buying against current, dated ICAO information and reviewing procurement plans as decisions are published.
+For airlines, this means buying against current, dated ICAO information and reviewing procurement plans as decisions are published. Download the latest *CORSIA Eligible Emissions Units* document from the [ICAO website](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) before relying on any unit. Nothing here is legal advice or a guarantee of compliance.
 
-## Conclusion
+## Quick checklist
 
-Learning how to choose the right CORSIA eligible carbon credits for airlines means going beyond price. The right units come from a programme approved for the relevant **compliance period**, fall within the permitted **vintage** and scope, carry the required **host-country authorisation**, meet **environmental integrity** standards and can be traced through **registry records** to a supplier who can prove ownership. Checking each of these, and documenting the checks, reduces compliance risk and supports credible offsetting.
+- [ ] Name the compliance period, and confirm in ICAO's latest *CORSIA Eligible Emissions Units* document that the programme is approved for it.
+- [ ] Check the vintage and any methodology exclusions against that period's conditions.
+- [ ] Get the host-country Letter of Authorisation and confirm how the corresponding adjustment is handled.
+- [ ] Read the project design document and the validation and verification reports.
+- [ ] Match serial numbers, ownership, status and the CORSIA label in the registry.
+- [ ] Compare suppliers, full costs and contract protections, not just price.
+- [ ] Document the transfer and cancellation, and file the Emissions Unit Cancellation Report by your State's deadline.
 
-For more guides on CORSIA carbon credits, eligible emissions units and the carbon market, explore [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+A longer version is available as our [CORSIA eligible units checklist](https://corsiacarboncredit.in/knowledge-base/corsia-eligible-units-checklist/). Once a unit clears every box, [request a quote through our marketplace](/marketplace/).
 
 ## Frequently Asked Questions
-
-::: accordion How do airlines choose the right CORSIA eligible carbon credits?
-They confirm the compliance period, then check that each unit comes from an ICAO-approved programme for that period, meets the vintage, scope and authorisation conditions, carries a CORSIA label and is available in the registry. After that, they compare project quality, suppliers, price and contract terms.
-:::
-
-::: accordion What makes a carbon credit eligible under CORSIA?
-It must be issued by a programme the ICAO Council has approved for the compliance period and meet every condition attached to that approval. For the First Phase (2024–2026), these include a 2021–2026 vintage, an activity start date on or after 1 January 2016, host-country authorisation with corresponding adjustment arrangements and the programme's CORSIA label.
-:::
-
-::: accordion Are all voluntary carbon credits accepted under CORSIA?
-No. A voluntary credit can be used only if its programme is approved and the specific unit meets all ICAO conditions for the period. Many voluntary credits fail on vintage, methodology or authorisation.
-:::
 
 ::: accordion How can airlines verify whether a carbon credit is ICAO-approved?
 ICAO approves programmes, not individual credits. Check the latest *CORSIA Eligible Emissions Units* document on the ICAO website for the programme and its conditions, then check the unit's registry record for vintage, methodology, status and CORSIA label.
 :::
 
-::: accordion Why does carbon credit vintage matter under CORSIA?
-Each compliance period accepts only certain vintages. For the First Phase, only 2021–2026 vintages are eligible, so an older credit cannot be used even if it came from an approved programme.
-:::
-
 ::: accordion What is the difference between an eligible programme and an eligible emissions unit?
 An eligible programme is one the ICAO Council has approved, after TAB assessment, for a compliance period. An eligible emissions unit is a specific credit from that programme that also meets the period's conditions on scope, vintage, authorisation and labelling.
-:::
-
-::: accordion Do CORSIA carbon credits require host-country authorisation?
-For the First Phase and later periods, yes: units need host-country authorisation and arrangements for corresponding adjustments, as set out in ICAO's conditions. The Pilot Phase did not require this. Check the current requirements for the period and programme you are buying for.
-:::
-
-::: accordion How should airlines compare CORSIA carbon credit prices?
-Compare the full cost, including fees and charges, alongside delivery timing, contract protections and project quality. Use recent, dated price assessments as a reference. There is no single market price, and a higher price does not guarantee higher quality.
 :::
 
 ::: accordion What documents should airlines check before purchasing CORSIA eligible credits?
@@ -273,17 +236,6 @@ The current ICAO eligible units document, the project design document, validatio
 ::: accordion Can airlines purchase CORSIA eligible emissions units before their compliance obligations are finalized?
 Yes. Many airlines buy using their own estimates before their State notifies the final requirement, which for 2024–2026 is due by 30 November 2027. Buying early can secure supply but carries volume risk, so airlines often add a margin and can buy more later. The units still have to be cancelled and reported by the applicable deadline.
 :::
-
-## Key Takeaways
-
-- Start with the compliance period. Eligibility is granted per period.
-- Programme approval is not unit approval. Check every unit's conditions.
-- Vintage, methodology scope, host-country authorisation and the CORSIA label all matter.
-- Registry records are the evidence. Check serial numbers, ownership and status.
-- Compare suppliers and contract terms, not just price.
-- Compliance comes from cancellation and reporting, not purchase.
-
-**Note:** ICAO updates its eligibility decisions during the year, so download the latest *CORSIA Eligible Emissions Units* document from the [ICAO website](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) before relying on any unit. Nothing here is legal advice or a guarantee of compliance.
 
 ### Sources
 

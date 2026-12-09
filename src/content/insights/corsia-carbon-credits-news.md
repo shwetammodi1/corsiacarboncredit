@@ -2,6 +2,7 @@
 title: "CORSIA Carbon Credits News: Latest Updates and Developments"
 excerpt: "A dated roundup of CORSIA carbon credit news to November 2026: ICAO decisions and TAB recommendations, eligible unit programmes, the supply shortfall and IATA alliance, prices, insurance, India and what to watch next."
 date: "2026-11-26"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA carbon credits news", "latest CORSIA news", "ICAO CORSIA updates", "CORSIA carbon market news", "CORSIA eligible emissions units"]
 image: "/media/corsia-carbon-credits-news.jpg"
@@ -9,13 +10,11 @@ metaTitle: "CORSIA Carbon Credits News: Latest Updates November 2026"
 metaDescription: "CORSIA carbon credits news to November 2026: ICAO and TAB decisions, eligible unit programmes, the supply shortfall, prices and what airlines should watch."
 ---
 
-**What is the latest CORSIA carbon credits news?** As of **26 November 2026**, the main stories are a **shortfall of eligible units** for CORSIA's first phase, an **industry and ICAO alliance** formed in October 2026 to speed up supply, **prices for first-phase units around US$13 per tonne**, and ICAO's assessment of programmes for the **2027–2029 compliance period**, which begins when CORSIA's mandatory second phase starts on 1 January 2027. For background on the units themselves, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**What is the latest CORSIA carbon credits news?** As of **26 November 2026**, the main stories are a **shortfall of eligible units** for CORSIA's first phase, an **industry and ICAO alliance** formed in October 2026 to speed up supply, **prices for first-phase units around US$13 per tonne**, and ICAO's assessment of programmes for the **2027–2029 compliance period**, which begins when CORSIA's mandatory second phase starts on 1 January 2027.
 
 *Published 26 November 2026. Information checked on 26 November 2026. Every news item below includes its date and source. Developments are labelled as **confirmed**, **reported** or **expected**.*
 
-## Introduction to CORSIA Carbon Credits News
-
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is the scheme adopted by the **International Civil Aviation Organization (ICAO)** to address growth in CO₂ from international flights. Airlines meet their offsetting obligations by cancelling **CORSIA Eligible Emissions Units (EEUs)**, carbon credits that meet ICAO's conditions.
+**CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation) was adopted by the **International Civil Aviation Organization (ICAO)** to address growth in CO₂ from international flights. Airlines meet their offsetting obligations by cancelling **CORSIA Eligible Emissions Units (EEUs)**, carbon credits that meet ICAO's conditions.
 
 News matters because the rules and the market move quickly:
 
@@ -25,6 +24,13 @@ News matters because the rules and the market move quickly:
 - **Deadlines** approach: units for 2024–2026 must be cancelled by January 2028.
 
 A decision announced one month can change what an airline can buy the next.
+
+## At a glance
+
+- **Phase 1 spot price:** US$13.00 per tonne, as of 18 November 2026 (Fastmarkets).
+- **Labelled supply:** more than 55 million tonnes tagged as Phase 1 eligible, as of 18 November 2026 (Fastmarkets).
+- **Demand vs authorised supply:** IATA put first-phase needs at 200–250 million units (September 2026); about 72 million units were covered by 42 Letters of Authorisation as of August 2026 (IATA).
+- **Alliance target:** 225–250 million eligible units by spring 2027, set by the alliance ICAO joined on 13 October 2026 (IATA).
 
 ## Latest CORSIA Carbon Credit News and Updates
 
@@ -91,7 +97,7 @@ These policies can stand in where a host country's corresponding adjustment is n
 
 ### Why programme approval is not enough
 
-**Programme approval does not make every credit eligible.** A credit from an approved programme can still fail on vintage, methodology, authorisation or labelling. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains the checks.
+A credit from an approved programme can still fail on vintage, methodology, authorisation or labelling, the checks that decide which units count as [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/).
 
 ## CORSIA Carbon Credit Market Trends
 
@@ -180,34 +186,18 @@ Our guide to [CORSIA carbon credits trading in India](/blog/corsia-carbon-credit
 
 Price levels and supply outcomes **cannot be predicted with certainty**.
 
+## What this means for buyers and sellers
+
+Supply is the story to follow: airlines need far more eligible units than host countries have authorised, so buyers should check every unit's eligibility and treat each price as a dated snapshot. For sellers, host-country authorisation and a CORSIA label are what turn a credit into supply an airline can use before the January 2028 deadline. Our guide to [ICAO CORSIA](https://corsiacarboncredit.in/blog/icao-corsia/) explains how ICAO makes the decisions that move this market.
+
 ## Frequently Asked Questions
-
-::: accordion What is the latest news about CORSIA carbon credits?
-As of 26 November 2026: a shortfall of eligible first-phase units, an ICAO-backed supply alliance formed in October 2026, Phase 1 prices around US$13 per tonne, and ICAO's assessment of programmes for 2027–2029.
-:::
-
-::: accordion Where can I find official CORSIA updates?
-On ICAO's CORSIA website, including the CORSIA Eligible Emissions Units document, TAB reports, Council decisions and the CORSIA newsletter.
-:::
-
-::: accordion What are CORSIA eligible emissions units?
-Carbon credits from ICAO-approved programmes that meet the compliance period's conditions, such as vintage, host-country authorisation and a CORSIA label in the registry.
-:::
 
 ::: accordion Has ICAO updated its CORSIA requirements?
 Yes. ICAO updated its eligible units document in April 2026, and the Council was expected to consider TAB recommendations for 2027–2029 in November 2026. Check ICAO's site for the latest decision.
 :::
 
-::: accordion How do CORSIA updates affect international airlines?
-They change which units are eligible, how much supply is available and what units cost, which affects procurement plans and compliance budgets.
-:::
-
 ::: accordion Is demand for CORSIA carbon credits increasing?
-Yes. IATA estimated first-phase demand at 200–250 million units, far above the roughly 72 million covered by authorisations in August 2026, and demand will grow as more States join in 2027.
-:::
-
-::: accordion Do all voluntary carbon credits qualify under CORSIA?
-No. Only units from ICAO-approved programmes that meet every condition for the compliance period count.
+Yes. IATA put first-phase needs at 200–250 million units, while authorisations covered only about 72 million in August 2026. Demand will grow as more States join in 2027.
 :::
 
 ::: accordion Where can airlines check eligible carbon credit programmes?
@@ -217,18 +207,6 @@ In ICAO's CORSIA Eligible Emissions Units document, which lists approved program
 ::: accordion How do CORSIA developments affect carbon credit prices?
 New supply tends to lower prices, while tight supply and approaching deadlines tend to raise them. Phase 1 assessments ranged from about US$9 to US$19 during 2026.
 :::
-
-::: accordion What major CORSIA developments should stakeholders watch?
-The ICAO Council's decision on 2027–2029 programmes, new Letters of Authorisation, the start of the second phase in 2027, the January 2028 deadline and the EU ETS review.
-:::
-
-## Conclusion
-
-**CORSIA carbon credits news** in late 2026 centres on one issue: **supply**. Airlines need far more eligible units than host countries have authorised, and ICAO, IATA and market participants are working to close that gap before the January 2028 deadline. Meanwhile, ICAO is preparing the programme list for the **2027–2029** period, prices have settled around **US$13** after a volatile year, and the mandatory **second phase** begins in just over a month.
-
-For airlines and buyers, the practical lessons are to follow official ICAO decisions closely, check every unit's eligibility, and treat market reports as dated snapshots rather than permanent facts.
-
-Our guide to [ICAO CORSIA](https://corsiacarboncredit.in/blog/icao-corsia/) explains how ICAO makes these decisions. To follow CORSIA carbon credit developments and learn more about eligible units, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

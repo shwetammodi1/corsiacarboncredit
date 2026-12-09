@@ -16,11 +16,9 @@ The UK has **no single carbon price**. Carbon is priced in three separate places
 - **Woodland Carbon Code Pending Issuance Units (PIUs):** an average of **£28.32 per unit in 2025** (UK Carbon Price Index).
 - **Peatland Code PIUs:** an average of **£39.57 per unit in 2025** (UK Carbon Price Index).
 
-**UKAs are not carbon credits.** A UKA is a government permit to emit one tonne of CO₂e under the UK ETS. Woodland and Peatland Code units come from UK projects that remove or reduce CO₂e, and PIUs are promises of future units, not verified ones. For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**UKAs are not carbon credits.** A UKA is a government permit to emit one tonne of CO₂e under the UK ETS. Woodland and Peatland Code units come from UK projects that remove or reduce CO₂e, and PIUs are promises of future units, not verified ones.
 
 This guide explains each UK price, how the UK ETS and the two codes work, recent trends and worked costs in pounds. For prices outside the UK, our guide to [carbon credit price per ton](https://corsiacarboncredit.in/blog/carbon-credit-price-per-ton/) compares voluntary, compliance and CORSIA markets in US dollars.
-
-## Introduction to Carbon Credit Prices in the UK
 
 A **carbon credit** represents **one metric tonne of CO₂ equivalent (tCO₂e)** reduced or removed by a project, such as planting woodland or restoring peatland.
 
@@ -36,6 +34,13 @@ The UK carbon market has two main parts:
 2. **Voluntary:** UK **Woodland Carbon Code** and **Peatland Code** units, as well as international voluntary credits bought by UK companies.
 
 **These instruments have different prices** because they serve different purposes and buyers.
+
+## At a glance
+
+- **UK ETS allowance (UKA):** about £64.40 per tonne on 16 November 2026, an approximate settlement (Energy Insider).
+- **Civil penalty price:** £49.41, the 12-month average to November 2025 set for the 2026 reporting year (UK ETS Authority).
+- **Woodland Carbon Code PIUs:** £28.32 average per unit in 2025, up from £26.85 in 2024 (UK Carbon Price Index).
+- **Peatland Code PIUs:** £39.57 average per unit in 2025, up from £25.04 in 2024 (UK Carbon Price Index).
 
 ## What Is the Current Price of Carbon Credits in the UK?
 
@@ -262,57 +267,27 @@ The four types of figures differ:
 
 Prices could rise or fall. **No price increase or return is guaranteed.**
 
-## Frequently Asked Questions
+## What this means for buyers and sellers
 
-::: accordion What is the current price of carbon credits in the UK?
-There is no single price. UK ETS allowances were about £64.40 on 16 November 2026. Woodland Carbon Code PIUs averaged £28.32 and Peatland Code PIUs £39.57 in 2025 (UK Carbon Price Index).
-:::
+Read every UK price as a separate product with its own date: UKAs at about £64.40 on 16 November 2026 are compliance permits, while woodland and peatland PIUs, which averaged £28.32 and £39.57 in 2025, are promises rather than verified credits. Sellers of UK woodland or peatland units should expect buyers to pay more for verified units, strong permanence and co-benefits, and UKA prices may keep shifting as UK–EU linking moves ahead. Our guide to [the value of one carbon credit in India](https://corsiacarboncredit.in/blog/value-of-one-carbon-credit-in-india/) shows how another country's market is developing. If you need international or CORSIA units, [get in touch with the quantity and use you have in mind](/contact/).
+
+## Frequently Asked Questions
 
 ::: accordion How much does one carbon credit cost in the UK?
 A UK woodland PIU averaged £28.32 and a peatland PIU £39.57 in 2025. International voluntary credits bought by UK companies averaged about US$6.92 globally in Q3 2026.
-:::
-
-::: accordion What is the current UK ETS allowance price?
-About £64.40 per allowance on 16 November 2026, an approximate settlement, down from £66.94 on 12 November. Check ICE Futures Europe or a broker for the live price.
 :::
 
 ::: accordion Are UK carbon credits and UK ETS allowances the same?
 No. A UKA is a government permit to emit one tonne under the UK ETS. A carbon credit represents a tonne reduced or removed by a project. Offset credits cannot replace UKAs for compliance.
 :::
 
-::: accordion How much does one tonne of CO₂ cost in the UK?
-Under the UK ETS, about £64.40 per tonne in mid-November 2026. Voluntary UK units cost less on average, but they are a different product.
-:::
-
-::: accordion What is the average voluntary carbon credit price in the UK?
-For UK-based units, Woodland Carbon Code PIUs averaged £28.32 and Peatland Code PIUs £39.57 in 2025. There is not yet enough data to price verified WCUs or PCUs.
-:::
-
-::: accordion Where can I check UK carbon credit prices?
-GOV.UK and the UK ETS Authority for official information, ICE Futures Europe for UKA prices, and the IUCN UK Carbon Price Index for woodland and peatland unit prices.
-:::
-
 ::: accordion Why do UK carbon prices fluctuate?
 Because of the UK ETS cap, industrial demand, EU carbon prices, UK–EU linking news, energy prices and policy changes. Voluntary prices depend on project supply and corporate demand.
-:::
-
-::: accordion Can businesses buy carbon credits in the UK?
-Yes. UK ETS participants buy UKAs at auction or on the secondary market. Any business can buy voluntary credits, such as Woodland Carbon Code units, from developers, brokers or registries.
 :::
 
 ::: accordion Are UK carbon credits eligible for CORSIA?
 Not automatically. UKAs are allowances, not offset credits. UK woodland and peatland units would need to come from an ICAO-approved programme and meet unit-level rules, so check ICAO's current eligible units list.
 :::
-
-## Conclusion
-
-The current price of carbon credits in the UK depends on **what you are buying**. In November 2026, **UK ETS allowances** traded at about **£64.40** per tonne, while UK **woodland and peatland PIUs** averaged **£28.32** and **£39.57** in 2025. Verified UK units are too rare to price.
-
-UKAs are **compliance permits**. Woodland and Peatland Code units are **voluntary, project-based units**, and PIUs are promises rather than verified credits. The prices should be read separately, with dates and sources.
-
-With **UK–EU linking** on the horizon and growing interest in **nature-based projects**, UK carbon prices will keep changing. Always check the latest official and market data.
-
-Our guide to [the value of one carbon credit in India](https://corsiacarboncredit.in/blog/value-of-one-carbon-credit-in-india/) shows how another country's market is developing. To learn more about CORSIA carbon credits and international carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

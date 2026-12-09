@@ -20,6 +20,13 @@ For Indian businesses, the starting point is the same as anywhere: measure your 
 
 If you are new to the topic, start with our guide on [what is a carbon credit](https://corsiacarboncredit.in/blog/what-is-carbon-credit-meaning-types-and-how-it-works/). This page covers the benefits, the challenges that limit them, and how businesses and the aviation sector use credits.
 
+### Key takeaways
+
+- Companies can use credits to support climate commitments and address eligible residual emissions, after cutting what they can.
+- Project owners gain a revenue stream that can help emissions reduction projects go ahead, and communities near some projects can see jobs, health or biodiversity benefits.
+- The benefit depends on quality: additionality, permanence, leakage, verification and double counting all need checking.
+- In international aviation, only units that meet ICAO's criteria count; ordinary voluntary credits are not automatically eligible.
+
 ### What Are Carbon Credits and What Do They Represent?
 
 Greenhouse gases such as carbon dioxide, methane, and nitrous oxide trap heat in the atmosphere. Because each gas warms the planet to a different degree, emissions are converted into a common unit called carbon dioxide equivalent (CO₂e). This lets different gases be compared and added together.
@@ -122,23 +129,15 @@ A balanced view is that carbon credits can be useful when they are high quality 
 
 **Voluntary and regulated participation.** Some companies buy credits voluntarily to support climate commitments. Others, in regulated sectors or jurisdictions, may use eligible instruments to meet specific legal obligations.
 
-**Aviation.** Aviation is hard to decarbonise quickly, so it is one of the sectors where carbon credits play a visible role. The International Civil Aviation Organization (ICAO) created CORSIA, the Carbon Offsetting and Reduction Scheme for International Aviation, to address growth in international aviation emissions above a baseline. Airlines covered by the scheme must cancel eligible emissions units to meet their offsetting requirements. Readers who want to explore how this segment works can learn more about [CORSIA Carbon Credits](https://corsiacarboncredit.in/) and how eligible units fit into aviation offsetting.
+**Aviation.** Aviation is hard to decarbonise quickly, so it is one of the sectors where carbon credits play a visible role. The International Civil Aviation Organization (ICAO) created CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation) to address growth in international aviation emissions above a baseline. Covered airlines meet their offsetting requirements by cancelling eligible emissions units.
 
 It is important to understand that CORSIA applies its own eligibility requirements. Emissions units must meet criteria set through ICAO, and ordinary voluntary carbon credits are not automatically eligible. Anyone working on aviation offsetting should always check ICAO’s current published requirements.
 
+### What this means for you
+
+Measure your emissions first, cut what you can, and only then look at credits for what remains, checking the project, methodology and verification behind each one. If your firm runs methane capture or energy efficiency activity, ask whether it could become a project that earns credits to sell.
+
 ### Frequently Asked Questions
 
-**1. What is a carbon credit in simple words?**
-A carbon credit is a certificate that represents a measured amount of greenhouse gas emissions that was reduced, avoided, or removed. It can be bought by organisations that want to support climate projects or address emissions they cannot yet eliminate.
-
-**2. How much CO₂ does one carbon credit represent?**
-Generally, one carbon credit represents one metric tonne of CO₂ equivalent. The exact accounting depends on the rules of the programme that issues the credit.
-
-**3. Who can buy and sell carbon credits?**
+**1. Who can buy and sell carbon credits?**
 Project developers generate and sell credits, and buyers include companies, institutions, governments, and individuals. Brokers and trading platforms also take part. In compliance markets, participation is limited by the rules of the scheme.
-
-**4. What is the difference between a carbon credit and a carbon offset?**
-The terms are often used interchangeably. Strictly, a carbon credit is the tradable unit, while a carbon offset describes the act of using a credit to compensate for emissions elsewhere. Once a credit is retired for that purpose, it is typically called an offset.
-
-**5. Can all carbon credits be used under CORSIA?**
-No. CORSIA only accepts emissions units that meet ICAO’s eligibility requirements. Ordinary voluntary carbon credits are not automatically eligible, so always check the latest ICAO guidance.

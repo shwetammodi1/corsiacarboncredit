@@ -2,6 +2,7 @@
 title: "Carbon Credits Standards: A Complete Guide to Types, Certification and Verification"
 excerpt: "How carbon credit standards work and how Verra, Gold Standard, ACR, Climate Action Reserve and Global Carbon Council compare, plus registries, ICVCM's Core Carbon Principles and CORSIA eligibility."
 date: "2026-11-20"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["carbon credits standards", "Verra", "Gold Standard", "American Carbon Registry", "Climate Action Reserve"]
 image: "/media/carbon-credits-standards.jpg"
@@ -15,9 +16,19 @@ metaDescription: "Explore the major carbon credit standards, including Verra, Go
 - requires **independent validation and verification**
 - **issues credits** into a registry, generally one credit per tonne of CO₂ equivalent (tCO₂e)
 
-The best-known programmes are **Verra's Verified Carbon Standard, Gold Standard, the American Carbon Registry (ACR), the Climate Action Reserve (CAR) and the Global Carbon Council (GCC)**. For how credits are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+The best-known programmes are **Verra's Verified Carbon Standard, Gold Standard, the American Carbon Registry (ACR), the Climate Action Reserve (CAR) and the Global Carbon Council (GCC)**.
 
 Without standards, nobody could compare one tonne with another, and buyers could not trust what they were paying for. This guide explains how standards work, compares the five main programmes, and sets out how standards differ from registries, quality frameworks such as ICVCM, and CORSIA eligibility. Information reflects official sources available in November 2026.
+
+## At a glance
+
+| Rule | Body | What it requires |
+|---|---|---|
+| Programme rules and methodologies | Each standard (Verra, Gold Standard, ACR, CAR, GCC) | Approved methodologies, independent validation and verification by accredited auditors, and issuance into a registry with unique serial numbers |
+| Core Carbon Principles (CCPs) | ICVCM | Programmes and methodology categories assessed against a quality benchmark before credits can carry a CCP label |
+| Emissions Unit Eligibility Criteria | ICAO, with the Technical Advisory Body (TAB) | Programme design and credit integrity, assessed by the TAB for each applicant programme |
+| Programme approval for CORSIA | ICAO Council | Approval of programmes for specific compliance periods; programme approval is not unit approval |
+| First-phase unit conditions (2024–2026) | ICAO | Activities starting on or after 1 January 2016, vintages from 2021 to 2026, host-country authorisation with a corresponding adjustment and a CORSIA label |
 
 ## What Are Carbon Credit Standards?
 
@@ -192,7 +203,7 @@ ICVCM is a **quality assessment framework**. It is **not a carbon credit standar
 
 ## What Is the Relationship Between Carbon Credit Standards and CORSIA?
 
-**CORSIA**, ICAO's Carbon Offsetting and Reduction Scheme for International Aviation, requires airlines with offsetting obligations on routes between participating States to cancel **eligible emissions units**.
+Under **CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation), ICAO requires airlines with offsetting obligations on routes between participating States to cancel **eligible emissions units**.
 
 - ICAO's **Emissions Unit Eligibility Criteria** cover programme design and credit integrity.
 - The **Technical Advisory Body (TAB)** assesses applicant programmes against those criteria.
@@ -200,7 +211,7 @@ ICVCM is a **quality assessment framework**. It is **not a carbon credit standar
 - **Programme approval is not unit approval.** Each unit must also fall within the approved scope and vintage window. For the first phase, that generally means activities starting on or after 1 January 2016 and vintages from 2021 to 2026.
 - First-phase units also need **host-country authorisation with a corresponding adjustment**, and a **CORSIA label** in the registry.
 
-A credit certified under Verra, Gold Standard or another programme is therefore **not automatically CORSIA eligible**. Always check ICAO's latest official eligibility document. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains these checks.
+A credit certified under Verra, Gold Standard or another programme is therefore **not automatically CORSIA eligible**. Always check ICAO's latest official eligibility document, and use our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) to run the unit-level checks.
 
 Official website: [icao.int/CORSIA](https://www.icao.int/CORSIA/corsia-eligible-emissions-units)
 
@@ -244,15 +255,13 @@ Official website: [icao.int/CORSIA](https://www.icao.int/CORSIA/corsia-eligible-
 - **closer links** between voluntary standards and compliance schemes, as CORSIA and Article 6 show
 - possible **consolidation** of methodologies around integrity benchmarks
 
+## What to do next
+
+- **Project developers:** pick a programme that covers your activity and location, choose an approved methodology and complete independent validation before you register the project.
+- **Buyers:** before you buy, check the actual credit (its methodology, verification reports, registry records and vintage) rather than the programme name or the price alone. Our guide to the [current value of carbon credits](https://corsiacarboncredit.in/blog/current-value-of-carbon-credits/) shows how standards and quality affect prices.
+- **Airlines with CORSIA obligations:** before cancelling a unit, confirm against ICAO's latest eligibility document that it falls within the approved scope and vintage window, carries host-country authorisation with a corresponding adjustment and has a CORSIA label in the registry.
+
 ## Frequently Asked Questions About Carbon Credit Standards
-
-::: accordion What are carbon credit standards?
-They are programmes that set rules, methodologies and verification requirements for carbon projects, and issue credits, generally one per tonne of CO₂e, into a registry.
-:::
-
-::: accordion Which are the major carbon credit certification standards?
-The best-known are Verra's Verified Carbon Standard, Gold Standard, the American Carbon Registry, the Climate Action Reserve and the Global Carbon Council.
-:::
 
 ::: accordion What is the difference between Verra and Gold Standard?
 Verra is the largest programme, covering a broad range of project types. Gold Standard requires projects to show sustainable development benefits alongside climate impact, with detailed stakeholder consultation.
@@ -273,18 +282,6 @@ No. Both programmes are approved for the first phase with scope conditions, but 
 ::: accordion How can businesses identify a high-quality carbon credit?
 Check the methodology, additionality evidence, permanence arrangements, verification reports, registry records, vintage and any ratings or CCP labels, rather than relying only on the programme name or price.
 :::
-
-## Key Takeaways
-
-Carbon credits standards make emission reductions and removals measurable, verifiable and trustworthy:
-
-- **Verra, Gold Standard, ACR, CAR and GCC** each set their own rules and methodologies, use independent auditors and keep registries.
-- **ICVCM** benchmarks quality across programmes.
-- **ICAO** decides which programmes and units count for CORSIA.
-
-Choosing a standard means understanding the project's methodology, its environmental integrity, the verification and registry records, and how you intend to use the credits.
-
-Our guide to the [current value of carbon credits](https://corsiacarboncredit.in/blog/current-value-of-carbon-credits/) shows how standards and quality affect prices. For more on CORSIA, carbon credits, eligibility requirements and carbon market developments, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

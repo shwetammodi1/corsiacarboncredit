@@ -10,13 +10,20 @@ metaTitle: "How CORSIA Credits Trade: Primary, OTC and Exchanges"
 metaDescription: "How airlines buy CORSIA eligible units: primary deals, secondary resale, OTC brokers and exchange contracts, how a deal settles and which route fits."
 ---
 
-**CORSIA eligible emissions units** reach airlines by four main routes: bought straight from the project developer (the **primary market**), from an earlier holder who resells them (the **secondary market**), through a broker in an **over-the-counter (OTC)** deal, or as a standardised contract on a **trading platform or exchange**. Every route ends the same way. The units move into the buyer's registry account and are later cancelled for CORSIA. What changes is how the price is found, how much paperwork the buyer handles, how fast the deal closes and who carries the risk if a unit's eligibility is in doubt. For how the wider [CORSIA carbon credit market](https://corsiacarboncredit.in/blog/corsia-carbon-credit-market/) works and who takes part in it, see our main guide. For more on eligible units and airline compliance, explore [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+**CORSIA eligible emissions units** reach airlines by four main routes: bought straight from the project developer (the **primary market**), from an earlier holder who resells them (the **secondary market**), through a broker in an **over-the-counter (OTC)** deal, or as a standardised contract on a **trading platform or exchange**. Every route ends the same way. The units move into the buyer's registry account and are later cancelled for CORSIA. What changes is how the price is found, how much paperwork the buyer handles, how fast the deal closes and who carries the risk if a unit's eligibility is in doubt. For how the wider [CORSIA carbon credit market](https://corsiacarboncredit.in/blog/corsia-carbon-credit-market/) works and who takes part in it, see our main guide.
 
 A deal settles in stages. Buyer and seller agree a contract, the seller transfers the units to the buyer's account in the programme's registry, and payment follows the contract terms. Buying alone is not compliance: units count only once they are cancelled for CORSIA and reported to the airline's State. As a rough rule, a primary deal suits a buyer that wants steady supply over several years and can check the project itself. A broker or OTC deal suits a buyer that needs specific units quickly. A platform suits smaller, standard lots where a visible price matters. The sections below cover the market structure, supply, prices and outlook behind these choices. Time-sensitive figures reflect information available in November 2026.
 
+## At a glance
+
+- **Demand vs authorised supply (IATA, September 2026):** first-phase demand of 200–250 million units, against about 72 million covered by compatible host-country authorisations as of August 2026.
+- **Labelled supply (ICAO CORSIA newsletter, August–September 2026):** about 44 million units labelled CORSIA eligible for the first phase.
+- **Approved programmes (ICAO list, April 2026):** ten programmes approved for the first phase (2024–2026).
+- **Participating States (ICAO, 2026):** 130 States.
+
 ## What Is the CORSIA Carbon Market?
 
-CORSIA stands for **Carbon Offsetting and Reduction Scheme for International Aviation**. It was adopted by the International Civil Aviation Organization (ICAO), the UN agency for civil aviation, and is ICAO's **global market-based measure for international aviation**. It is limited to one sector. It does not cover power plants, factories or domestic flights.
+CORSIA (**Carbon Offsetting and Reduction Scheme for International Aviation**) was adopted by the International Civil Aviation Organization (ICAO), the UN agency for civil aviation. It is a market-based measure for one sector only, international aviation. It does not cover power plants, factories or domestic flights.
 
 International aviation needed its own mechanism because its emissions cross borders and are hard to cut quickly. Sustainable aviation fuel (SAF) is still scarce, and aircraft fleets change slowly. CORSIA asks aeroplane operators to compensate for emissions growth on covered routes above a baseline, which from 2024 is 85% of 2019 emissions. They do this with **emissions units** that represent reductions or removals achieved elsewhere.
 
@@ -98,7 +105,7 @@ Demand comes from airline offsetting requirements. These depend on emissions gro
 
 The published estimates show a large mismatch:
 
-- In September 2025, **IATA** estimated that airlines would need between **146 million and 236 million** eligible units for the first phase. By September 2026, IATA put first-phase demand at 200–250 million units, against about 72 million covered by compatible host-country authorisations as of August 2026.
+- In September 2025, **IATA** estimated that airlines would need between **146 million and 236 million** eligible units for the first phase. A year later, in September 2026, IATA raised its first-phase estimate to 200–250 million units and said compatible host-country authorisations covered only about 72 million of them as of August 2026.
 - **ICAO's** August–September 2026 CORSIA newsletter reported about **44 million** units labelled CORSIA eligible for that phase.
 
 Estimates differ by source and change frequently, but they all point the same way: demand is well ahead of authorised, labelled supply.
@@ -182,11 +189,11 @@ Offsetting and SAF play different roles. **CORSIA eligible fuels**, which includ
 
 Taken together, the outlook is a market that is becoming larger and more regulated. Its growth depends less on demand, which is already clear, and more on how quickly high-integrity, authorised units reach the registries.
 
-## Frequently Asked Questions
+## What this means for buyers and sellers
 
-::: accordion What is the CORSIA carbon market?
-It is the market in which airlines acquire ICAO-eligible carbon credits and cancel them to meet their CORSIA offsetting requirements for international flights between participating States.
-:::
+With demand well above labelled supply, reliable information on eligibility, availability and documentation matters as much as price. For sellers, only units that carry a Letter of Authorization and the CORSIA label can be used for CORSIA, so units without them carry eligibility risk. Buyers should check each unit's label and authorisation in the registry, judge offers against completed deals rather than asking prices, and allow time before the 31 January 2028 cancellation deadline. For quotes on authorised, labelled units, [reach our team here](/contact/).
+
+## Frequently Asked Questions
 
 ::: accordion How does carbon trading work under CORSIA?
 Projects generate verified reductions, and programmes issue units in their registries. Eligible units are then sold through bilateral deals, brokers or platforms. Airlines cancel them for CORSIA and report the cancellation to their State.
@@ -196,35 +203,9 @@ Projects generate verified reductions, and programmes issue units in their regis
 Mainly aeroplane operators with CORSIA offsetting requirements. Traders and intermediaries also buy units to resell them to airlines.
 :::
 
-::: accordion What types of carbon credits are eligible for CORSIA?
-Only units from ICAO-approved programmes count. They must also fall within the approved scope and vintage window, carry any required host-country authorisation and be labelled CORSIA eligible in the registry.
-:::
-
 ::: accordion What factors influence CORSIA carbon credit prices?
 The balance of eligible supply and demand, authorisation status, vintage, methodology, quality, market liquidity and the timing of purchases relative to cancellation deadlines.
 :::
-
-::: accordion What is the difference between the CORSIA market and the voluntary carbon market?
-The CORSIA market serves regulated airline obligations under ICAO rules. The voluntary market serves voluntary climate claims. Only units that meet ICAO's conditions count for CORSIA.
-:::
-
-::: accordion What is the future outlook for the CORSIA carbon market?
-Demand is set to grow with the second phase from 2027. The main uncertainty is how quickly authorised, eligible supply increases through new programme approvals and host-country authorisations.
-:::
-
-## Key Takeaways
-
-The CORSIA carbon market turns international aviation's offsetting requirements into demand for high-integrity emissions reductions and removals around the world. It works only when each link holds:
-
-- ICAO eligibility decisions
-- Approved programmes and correctly authorised units
-- Accurate registry records with unique serial numbers
-- Transparent trading
-- Correct cancellation and reporting to the State
-
-With demand now well above labelled supply, reliable information on eligibility, availability and documentation is as important as price.
-
-For more guides on eligible units, registries, pricing and airline compliance, explore the CORSIA resources at [CORSIA Carbon Credit](/).
 
 ### Sources
 

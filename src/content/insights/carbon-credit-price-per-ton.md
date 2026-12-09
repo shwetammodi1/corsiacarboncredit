@@ -2,7 +2,7 @@
 title: "What Is the Price of Carbon Credits Per Ton? A Complete Pricing Guide"
 excerpt: "What one carbon credit costs per tonne of CO₂e in 2026, with dated figures by market and project type, what drives price, CORSIA unit prices, and how to estimate a purchase budget."
 date: "2026-11-18"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["carbon credit price per ton", "cost of one carbon credit", "voluntary carbon market prices", "CORSIA carbon credit price", "carbon offset price per ton"]
 image: "/media/carbon-credit-price-per-ton.jpg"
@@ -16,9 +16,16 @@ metaDescription: "How much does one carbon credit cost per tonne in 2026? Compar
 - **CORSIA-eligible units** for international aviation were assessed at roughly **USD 13–19 per tonne**
 - some **engineered carbon removals**, such as biochar, have sold for **over USD 160 per tonne**
 
-What you pay depends on project type, quality, vintage, eligibility and market conditions. For aviation-specific pricing, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+What you pay depends on project type, quality, vintage, eligibility and market conditions.
 
 This guide explains each price driver, gives dated figures and shows how to estimate a purchase budget. All figures reflect sources available in November 2026.
+
+## At a glance
+
+- **Voluntary credits, all types:** about USD 6.92 per tonne, average of credits retired in Q3 2026 (Sylvera).
+- **Removal credits:** about USD 19.50 per tonne, average of reported deals in 2024 (Ecosystem Marketplace).
+- **CORSIA first-phase units (spot):** USD 13.00 per tonne, as of 18 November 2026 (Fastmarkets).
+- **EU ETS allowances:** about €90 per tonne, 2–4 November 2026 (GMK Center). These are permits, not carbon credits.
 
 ## What Is a Carbon Credit and What Does One Ton Represent?
 
@@ -93,7 +100,7 @@ Prices across markets **cannot be compared directly**, because the instruments, 
 
 ## What Is the Price of CORSIA Carbon Credits Per Ton?
 
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is ICAO's global market-based measure for international aviation's CO₂. Airlines with offsetting requirements on routes between participating States must cancel **CORSIA eligible emissions units**.
+Under CORSIA, airlines with offsetting requirements on routes between participating States meet them by cancelling **CORSIA eligible emissions units**.
 
 There is **no official CORSIA price**. ICAO decides which units are eligible, but it does not sell credits or run an exchange. Published assessments for first-phase (2024–2026) units fell from **USD 19.00 per tonne on 28 January 2026** (Fastmarkets spot assessment) to **USD 13.15 per tonne** for December 2026 delivery (cited in mid-October 2026), and Fastmarkets assessed spot units at **USD 13.00 per tonne on 18 November 2026**. The fall followed more labelled units reaching the market.
 
@@ -132,7 +139,7 @@ The higher cost buys more durable storage, but the organisation also weighs co-b
 
 20,000 × USD 15 = **USD 300,000**, before fees.
 
-It must also confirm that each unit is eligible and cancel the units for CORSIA. Our article on [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains the eligibility checks.
+It must also confirm that each unit meets the rules for [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) and cancel the units for CORSIA.
 
 ### India example: budgeting per tonne in rupees (illustrative)
 
@@ -154,7 +161,7 @@ If the company is also an obligated entity under India's **Carbon Credit Trading
 - **Host-country authorisation and corresponding adjustments**, where your use requires them.
 - **CORSIA eligibility** against ICAO's current document, if the credits are for aviation compliance.
 
-**The cheapest credit is not always the best value.** A low-priced credit that fails these checks, or does not qualify for your purpose, can cost more in the end through reputational or compliance risk. A high price does not guarantee quality either.
+**The cheapest credit is not always the best value.** A low-priced credit that fails these checks, or does not qualify for your purpose, can cost more in the end through reputational or compliance risk. A high price does not guarantee quality either. Our article on [what makes a carbon credit worth more](/blog/value-of-carbon-credits/) looks at financial and environmental value in more depth.
 
 ## How Could Carbon Credit Prices Change in the Future?
 
@@ -169,47 +176,23 @@ Possible influences include:
 
 These are possibilities, not predictions. Carbon credit prices have moved substantially in both directions in recent years, and future prices cannot be forecast with certainty.
 
-## Frequently Asked Questions
+## What this means for buyers and sellers
 
-::: accordion What is the price of one carbon credit per ton?
-There is no single price. Average voluntary credits retired in Q3 2026 sold for about USD 6.92 per tonne (Sylvera). CORSIA-eligible units were assessed at about USD 13–19 in 2026, and some engineered removals cost over USD 160.
-:::
+Compare like with like: the same credit type, date, currency and type of figure, then add fees to your budget. A low price means little if the credit fails the quality or eligibility checks for your purpose. Once you know your tonnage, [ask our team for offers on matching credits](/contact/).
+
+## Frequently Asked Questions
 
 ::: accordion How much does it cost to offset one ton of CO₂?
 The cost of retiring one credit depends on the credit chosen. It can range from a few dollars for some avoidance credits to well over USD 100 for durable removals, plus any fees.
-:::
-
-::: accordion Why do carbon credit prices vary so much?
-Credits differ in project type, integrity, permanence, vintage, co-benefits and eligibility, and they are sold in different markets with different supply and demand.
 :::
 
 ::: accordion Are carbon credits more expensive in compliance markets?
 Compliance instruments often cost more because laws create steady demand. EU ETS allowances were about €90 in November 2026. But allowances are not the same as voluntary credits, so prices are not directly comparable.
 :::
 
-::: accordion What is the price of CORSIA-eligible carbon credits?
-There is no official price. Published assessments for first-phase units ranged from USD 19.00 per tonne (28 January 2026, Fastmarkets) to USD 13.15 per tonne for December 2026 delivery (mid-October 2026).
-:::
-
-::: accordion Does one carbon credit always represent one ton of CO₂?
-Generally, one credit represents one metric tonne of CO₂ equivalent, which can include other greenhouse gases converted to CO₂ terms, under the issuing programme's rules.
-:::
-
 ::: accordion How can businesses find reliable carbon credit prices?
 Use dated data from price reporting agencies, market data providers, exchanges and verified supplier quotes for identified credits. Always compare the same category, date, currency and type of figure.
 :::
-
-## Key Takeaways
-
-So, what is the price of carbon credits per ton? It depends on what you buy. In 2026:
-
-- average voluntary credits sold for around **USD 7**
-- CORSIA-eligible units were assessed at **USD 13–19**
-- durable removals can cost **over USD 160**
-
-Prices vary because credits differ in type, quality, permanence, vintage and eligibility, and because each market has its own supply and demand. Buyers should judge quality, verification, eligibility and environmental integrity, not just cost.
-
-Our article on [what makes a carbon credit worth more](/blog/value-of-carbon-credits/) looks at financial and environmental value in more depth. For CORSIA pricing and eligibility, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

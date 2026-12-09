@@ -16,7 +16,7 @@ Monitoring, reporting and verification (MRV) feeds every step, so a reporting er
 
 ## What Is CORSIA and Why Does It Matter to International Airlines?
 
-**CORSIA is ICAO's global scheme for addressing growth in CO₂ emissions from international flights, and it creates legal obligations for covered airlines.** CORSIA stands for the **Carbon Offsetting and Reduction Scheme for International Aviation**. The International Civil Aviation Organization (ICAO), the UN agency for civil aviation, adopted it in **2016**, and its rules are in **Annex 16, Volume IV** to the Chicago Convention.
+**CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation) addresses growth in CO₂ emissions from international flights, and it creates legal obligations for covered airlines.** The International Civil Aviation Organization (ICAO), the UN agency for civil aviation, adopted it in **2016**, and its rules are in **Annex 16, Volume IV** to the Chicago Convention.
 
 Its main purpose:
 
@@ -66,7 +66,7 @@ Each operator is attributed to one **administering State**, usually the State th
 ### Domestic flights and exemptions
 
 - **Domestic flights** are outside CORSIA, because their emissions fall under national climate targets.
-- **Humanitarian, medical and firefighting** flights are excluded.
+- **Flights for humanitarian, medical or firefighting purposes** do not count towards coverage.
 - **State flights**, such as military, customs and police flights, are outside the scheme.
 - **New entrants** are exempt from offsetting for up to three years, subject to a size limit in the rules.
 
@@ -153,7 +153,7 @@ The airline's total emissions might be much higher, because they include routes 
 - **Authorisation:** First Phase units need a **Letter of Authorisation** from the host country and a **corresponding adjustment**, or an approved compensation arrangement such as insurance.
 - **No double counting:** the corresponding adjustment ensures the host country does not also count the reduction towards its own target.
 
-**Programme approval does not make every credit eligible.** Each unit must meet every condition and carry the programme's CORSIA label.
+**Each unit must meet every condition and carry the programme's CORSIA label.**
 
 ## How Do Airlines Purchase CORSIA Carbon Offsets?
 
@@ -227,7 +227,7 @@ Check your administering State's CORSIA regulations to understand the actual con
 
 ## What Challenges Do Airlines Face When Using CORSIA Carbon Offsets?
 
-- **Availability of eligible units:** in September 2026, IATA estimated First Phase demand at **200–250 million units**, against about **72 million** covered by compatible authorisations as of August 2026.
+- **Availability of eligible units:** IATA's First Phase demand estimate of **200–250 million units** is far above the roughly **72 million** units covered by compatible authorisations in August 2026.
 - **Price fluctuations:** First Phase assessments fell from **US$19.00** in January 2026 to a low of **US$9.45** in July (S&P Global Platts), before recovering to about **US$13**.
 - **Programme and vintage restrictions:** many existing credits do not qualify.
 - **Host-country authorisation:** Letters of Authorisation take time to issue.
@@ -246,17 +246,19 @@ Check your administering State's CORSIA regulations to understand the actual con
 
 How quickly supply grows, and how prices respond, cannot be predicted with certainty.
 
-## Conclusion
+## Quick checklist
 
-So, how do CORSIA carbon offsets work for international airlines? Every covered airline **monitors, reports and verifies** its international CO₂ emissions each year. For routes between participating States, its administering State **calculates an offsetting requirement** from the sector's growth above the 85%-of-2019 baseline, minus any eligible fuel reductions. The airline then **buys, transfers and cancels** CORSIA eligible emissions units, and **reports** the cancellation.
+- [ ] Check which of your routes link two States that both participate in offsetting.
+- [ ] Monitor CO₂ under your approved Emissions Monitoring Plan and submit a verified Emissions Report by 30 April each year.
+- [ ] Note each annual requirement your State sends by 30 November, and plan purchases against estimates for the full three-year period.
+- [ ] Claim any CORSIA eligible fuel reductions in your reporting so the State can deduct them.
+- [ ] Before buying, check each unit's programme, vintage, methodology, Letter of Authorisation and CORSIA label.
+- [ ] Transfer and cancel the units in the programme's registry (by 31 January 2028 for 2024–2026), then submit the Emissions Unit Cancellation Report.
+- [ ] Keep cancellation statements, serial numbers, contracts and Letters of Authorisation, and confirm the details with your administering State, which applies ICAO's rules through its own national law.
 
-Offsetting applies only to covered routes, accepts only units that meet ICAO's conditions, and does not replace emission reductions. With the Second Phase starting in 2027, understanding each step is becoming essential for airlines and the companies that supply them. For more guides on CORSIA carbon credits, eligible emissions units and carbon markets, explore the resources at [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+Short of units for the current period? [See what is on offer](/marketplace/).
 
 ## Frequently Asked Questions
-
-::: accordion How do CORSIA carbon offsets work for international airlines?
-Covered airlines monitor, report and verify their international CO₂ emissions each year. For routes between participating States, their State calculates an offsetting requirement from growth above the baseline, and the airline cancels CORSIA eligible emissions units to meet it.
-:::
 
 ::: accordion Which airlines are required to comply with CORSIA?
 Aeroplane operators emitting more than 10,000 tonnes of CO₂ a year from international flights, using aeroplanes above 5,700 kg, must meet MRV requirements. Offsetting applies to their flights between participating States.
@@ -266,44 +268,13 @@ Aeroplane operators emitting more than 10,000 tonnes of CO₂ a year from intern
 No. Offsetting applies only to flights between two participating States. Flights involving a non-participating or exempt State are monitored and reported but not offset, and domestic flights are outside CORSIA.
 :::
 
-::: accordion How are airline carbon offset requirements calculated under CORSIA?
-The State multiplies the airline's emissions on covered routes by ICAO's growth factor for each year, adds the years of the compliance period together, and deducts reductions from CORSIA eligible fuels.
-:::
-
-::: accordion What are CORSIA eligible emissions units?
-They are carbon credits from ICAO-approved programmes that meet the conditions for a compliance period, including scope, vintage, host-country authorisation and a CORSIA label in the registry.
-:::
-
-::: accordion Can airlines use ordinary voluntary carbon credits under CORSIA?
-Only if a credit meets every CORSIA condition. Most voluntary credits do not, for example because of their vintage, methodology or lack of host-country authorisation.
-:::
-
-::: accordion How do airlines purchase CORSIA carbon credits?
-From project developers, traders, brokers or trading platforms. After due diligence and purchase, the units are transferred through the registry and cancelled for CORSIA.
-:::
-
 ::: accordion Why must CORSIA carbon credits be cancelled?
 Cancellation permanently removes the units from use, so they count towards one airline's requirement and cannot be sold or claimed again. Only cancelled units meet the obligation.
-:::
-
-::: accordion What is the difference between CORSIA offsets and sustainable aviation fuels?
-Offsets are carbon credits from projects outside aviation. Sustainable aviation fuels that qualify as CORSIA eligible fuels reduce the airline's offsetting requirement directly, based on their lower life-cycle emissions.
 :::
 
 ::: accordion How often must airlines fulfil their CORSIA offsetting requirements?
 Airlines report emissions every year, but they cancel units once for each three-year compliance period. For 2024–2026, the deadline is 31 January 2028.
 :::
-
-## Key Takeaways
-
-- MRV applies to all covered airlines. Offsetting applies only to routes between participating States.
-- The baseline for 2024–2035 is 85% of 2019 emissions, and requirements use ICAO's growth factor.
-- Only units that meet every ICAO condition for the period can be cancelled.
-- Buying is not enough: units must be transferred, cancelled and reported.
-- Eligible fuels reduce the requirement directly, separately from offsets.
-- Penalties are set by national law, not ICAO.
-
-**Note:** Each State applies ICAO's CORSIA rules through its own national law, so check the details with your administering State.
 
 ### Sources
 

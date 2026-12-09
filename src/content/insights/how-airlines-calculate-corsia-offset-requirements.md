@@ -2,7 +2,7 @@
 title: "How Do Airlines Calculate Their CORSIA Offset Requirements?"
 excerpt: "How CORSIA offset requirements are calculated: covered emissions, the 85% of 2019 baseline, the Sector's Growth Factor, the individual growth factor from 2033, eligible fuel deductions, worked examples and how airlines meet the final requirement."
 date: "2026-12-02"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Airline Compliance"
 tags: ["CORSIA offsetting requirements", "CORSIA offsetting formula", "CORSIA Sector Growth Factor", "CORSIA Individual Growth Factor", "CORSIA eligible fuels"]
 image: "/media/how-airlines-calculate-corsia-offset-requirements-1600x900.jpg"
@@ -12,9 +12,7 @@ metaDescription: "How airlines calculate CORSIA offset requirements: covered emi
 
 **How do airlines calculate their CORSIA offset requirements?** An airline's annual requirement is its **CO₂ emissions on flights subject to offsetting** multiplied by a **growth factor** that ICAO publishes each year. From 2024 to 2032, that factor is the **Sector's Growth Factor (SGF)** alone. From 2033 to 2035, it becomes **85% sectoral and 15% individual**, so the airline's own growth starts to count. The annual figures are added up over each three-year compliance period, reductions claimed from **CORSIA eligible fuels** are deducted, and the State notifies the result. The airline then meets it by cancelling eligible emissions units. Worked examples follow the formulas for 2024–2032 and 2033–2035, alongside how annual results combine into a compliance period and how eligible fuels reduce the total.
 
-## Introduction
-
-The **Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA)** is ICAO's global scheme for addressing growth in CO₂ from international flights. It does not ask each airline to offset all its emissions. Instead, it calculates how much the **whole sector** has grown above a baseline, and shares that growth among covered operators in proportion to their emissions.
+**CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation) does not ask each airline to offset all its emissions. Instead, it calculates how much the **whole sector** has grown above a baseline, and shares that growth among covered operators in proportion to their emissions.
 
 To do this, CORSIA uses a standard methodology built on five components:
 
@@ -42,7 +40,7 @@ To do this, CORSIA uses a standard methodology built on five components:
 
 - **International flights between participating States:** a flight counts only if both the departure and arrival States participate in offsetting in that year.
 - **Route-based applicability:** ICAO publishes the *CORSIA States for Chapter 3 State Pairs* document each year, which lists the State pairs subject to offsetting.
-- **Operator and aircraft thresholds:** CORSIA applies to operators emitting more than **10,000 tonnes of CO₂** a year from international flights with aeroplanes above **5,700 kg** maximum take-off mass. Humanitarian, medical and firefighting flights are excluded, and new entrants have a limited exemption.
+- **Operator and aircraft thresholds:** CORSIA applies to operators emitting more than **10,000 tonnes of CO₂** a year from international flights with aeroplanes above **5,700 kg** maximum take-off mass. Flights for humanitarian, medical or firefighting purposes fall outside the scope, and new entrants have a limited exemption.
 - **State participation and exemptions:** in the First Phase (2024–2026), participation is voluntary. In the Second Phase (2027–2035), it is based on ICAO's 2018 activity criteria, with exemptions for least developed countries, small island developing States, landlocked developing countries and States with small shares of activity, unless they volunteer.
 - **Covered CO₂ emissions:** the result is the operator's CO₂ on flights subject to offsetting requirements in that year.
 
@@ -258,40 +256,20 @@ The conceptual relationship is:
 
 Our comparison of [CORSIA Phase 1 vs Phase 2](https://corsiacarboncredit.in/blog/corsia-phase-1-vs-phase-2/) explains how route coverage changes from 2027.
 
-## Conclusion
+## Quick checklist
 
-So, how do airlines calculate their CORSIA offset requirements? They take their **covered CO₂ emissions** and apply ICAO's **growth factor**: the **Sector's Growth Factor alone from 2024 to 2032**, then **85% sectoral and 15% individual from 2033 to 2035**, measured against a baseline of **85% of 2019 emissions**. Annual figures are added up over three years, eligible fuel reductions are deducted, and the State notifies the result. Accurate emissions reporting, properly documented fuel claims and correct cancellation of eligible units are all essential to compliance.
-
-For more on CORSIA carbon credits, eligible emissions units and aviation carbon market developments, explore [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+- [ ] List the routes subject to offsetting this year from ICAO's State pairs document, and total only the CO₂ on those routes.
+- [ ] Use the SGF that ICAO publishes for each year, not an estimate.
+- [ ] Apply the right formula: covered emissions × SGF for 2024–2032, and covered emissions × [(85% × SGF) + (15% × IGF)] for 2033–2035.
+- [ ] Add the three annual figures for the compliance period.
+- [ ] Deduct verified reductions from documented CORSIA eligible fuels.
+- [ ] Compare your estimate with the figure your State notifies (for 2024–2026, by 30 November 2027); the State's figure is the one that counts.
+- [ ] Cancel eligible units for the remainder and submit the verified Emissions Unit Cancellation Report (for 2024–2026, by 31 January 2028).
 
 ## Frequently Asked Questions
 
-::: accordion How do airlines calculate their CORSIA offset requirements?
-They multiply their CO₂ emissions on flights subject to offsetting by ICAO's growth factor for each year, add up the three years of a compliance period and deduct eligible fuel reductions. The State calculates and notifies the final figure.
-:::
-
-::: accordion What is the CORSIA offsetting calculation formula?
-From 2024 to 2032: covered emissions × Sector's Growth Factor. From 2033 to 2035: covered emissions × [(85% × SGF) + (15% × individual growth factor)].
-:::
-
-::: accordion What is the Sectoral Growth Factor under CORSIA?
-The share of the sector's covered emissions in a year that lies above the baseline. ICAO calculates and publishes it each year, and it is the same for all operators.
-:::
-
-::: accordion What is the Individual Growth Factor under CORSIA?
-The share of an operator's own covered emissions above its own baseline. ICAO's Annex 16 calls it the Operator's Growth Factor. It carries a 15% weighting from 2033 to 2035, and none before.
-:::
-
-::: accordion What is the CORSIA emissions baseline for 2024–2035?
-85% of 2019 CO₂ emissions from international aviation covered by CORSIA, set by Assembly Resolution A41-22. The Pilot Phase used 100% of 2019 emissions.
-:::
-
 ::: accordion Does CORSIA use the same calculation formula in every compliance period?
 No. From 2021 to 2032 the formula is fully sectoral. From 2033 to 2035 it adds a 15% individual component.
-:::
-
-::: accordion How are offsetting requirements calculated for 2033–2035?
-Covered emissions are multiplied by a combined factor: 85% of the Sector's Growth Factor plus 15% of the operator's own growth factor.
 :::
 
 ::: accordion Can Sustainable Aviation Fuel reduce CORSIA offsetting requirements?
@@ -301,21 +279,6 @@ Yes, if it qualifies as a CORSIA eligible fuel, meaning it meets the sustainabil
 ::: accordion Who calculates an airline's final CORSIA offsetting obligation?
 The airline's attributed State, using verified emissions and ICAO's published growth factors. For 2024–2026, it must notify operators by 30 November 2027.
 :::
-
-::: accordion How do airlines fulfil their CORSIA offsetting requirements?
-By cancelling the required number of CORSIA eligible emissions units in programme registries and submitting a verified Emissions Unit Cancellation Report to their State, after deducting any eligible fuel reductions.
-:::
-
-## Key Takeaways
-
-- Only emissions on routes between participating States count.
-- The baseline for 2024–2035 is 85% of 2019 emissions.
-- 2024–2032: covered emissions × SGF.
-- 2033–2035: covered emissions × [(85% × SGF) + (15% × IGF)].
-- Annual requirements are added up over three years, and eligible fuel reductions are deducted.
-- The State notifies the final figure, and airlines meet it by cancelling eligible units.
-
-**Note:** The method here follows ICAO Assembly Resolution A41-22 and Annex 16, Volume IV. Use the growth factors ICAO publishes; the calculation your State notifies is the one that counts.
 
 ### Sources
 
