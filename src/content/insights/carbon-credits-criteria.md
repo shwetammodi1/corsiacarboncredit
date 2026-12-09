@@ -1,15 +1,16 @@
 ---
-title: "Carbon Credits Criteria: Key Requirements for High-Quality Carbon Credits"
-excerpt: "The ten criteria behind a credible carbon credit, from additionality and baselines to permanence, leakage, double counting and safeguards, how programmes test them, and how CORSIA eligibility differs."
+title: "Carbon Credit Quality Criteria: CCPs, Ratings and Red Flags"
+excerpt: "Quality criteria for judging any voluntary carbon credit: additionality, baselines, permanence, leakage and double counting, the ICVCM CCP label, independent ratings and the red flags to watch for."
 date: "2026-11-20"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["carbon credits criteria", "carbon credit quality criteria", "additionality", "carbon project eligibility", "CORSIA carbon credit eligibility"]
 image: "/media/carbon-credits-criteria.jpg"
-metaTitle: "Carbon Credits Criteria: Complete Guide to Eligibility"
-metaDescription: "Learn the essential carbon credit criteria, including additionality, permanence, verification, leakage prevention and the CORSIA eligibility rules for airlines."
+metaTitle: "Carbon Credit Quality Criteria: CCPs and Red Flags"
+metaDescription: "How to judge any voluntary carbon credit: additionality, baselines, permanence, leakage, double counting, the ICVCM CCP label, ratings and red flags."
 ---
 
-**Carbon credits criteria** are the tests a project must pass before its emission reductions or removals can be issued as credible carbon credits. A high-quality credit must be:
+A buyer in the voluntary carbon market rarely sees the project behind a credit, so quality has to be judged from documents and records. **Carbon credit quality criteria** are the tests that separate a credible credit from a weak one, whoever issued it. A high-quality credit must be:
 
 - **additional**, meaning it would not have happened without carbon finance
 - based on a **realistic baseline**
@@ -20,11 +21,11 @@ metaDescription: "Learn the essential carbon credit criteria, including addition
 - delivered with **environmental and social safeguards**
 - tracked in a **transparent registry**
 
-For how these criteria apply to aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+These tests sit on top of the [carbon credit standards](https://corsiacarboncredit.in/blog/carbon-credits-standards/), such as Verra and Gold Standard, that write the project rules and issue the credits. Quality frameworks such as the ICVCM's Core Carbon Principles, and independent ratings where available, can help a buyer, but they do not replace reading the project documents and spotting red flags yourself. For how these criteria apply to aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. ICAO's own rules are covered separately in our guide to [CORSIA carbon credit eligibility criteria](https://corsiacarboncredit.in/blog/corsia-carbon-credit-eligibility-criteria/).
 
-These criteria exist because a credit is only a promise that a tonne of CO₂ equivalent was kept out of, or taken out of, the atmosphere. Project developers need to meet them, and buyers need to check them. This guide explains each criterion, how programmes apply them, and how they differ from the stricter eligibility rules for CORSIA.
+A credit is only a promise that a tonne of CO₂ equivalent was kept out of, or taken out of, the atmosphere. Below, each criterion is explained with how programmes test it, followed by a buyer's checklist and the common mistakes and red flags to watch for.
 
-## What Are Carbon Credit Criteria?
+## What Are Carbon Credit Quality Criteria?
 
 **Carbon credit criteria** are the requirements that determine whether a project's claimed results are real and creditable. They are written into the rules of carbon-crediting programmes, such as Verra or Gold Standard, and into the **methodologies** those programmes approve for each project type.
 
@@ -40,7 +41,7 @@ One credit generally represents **one metric tonne of CO₂e**, under the progra
 
 Programmes **differ** in their detailed requirements, the methodologies they accept and how strictly they apply each principle. The core quality principles, however, are broadly shared.
 
-## Why Are Carbon Credit Criteria Important?
+## Why Quality Criteria Matter to Buyers
 
 Robust criteria:
 

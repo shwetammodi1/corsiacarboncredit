@@ -1,32 +1,40 @@
 ---
-title: "Singapore Carbon Credit Eligibility List: A Complete Guide"
+title: "Singapore Eligible Carbon Credits List: Countries and Programmes"
 excerpt: "What Singapore's carbon credit Eligibility List covers, which host countries have Implementation Agreements and published lists, which programmes and methodologies appear, and how to verify a credit."
 date: "2026-11-20"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["Singapore carbon credit eligibility list", "Singapore ICC eligibility list", "Implementation Agreements", "Article 6", "Singapore carbon tax"]
 image: "/media/singapore-carbon-credit-eligibility-list.jpg"
-metaTitle: "Singapore Carbon Credit Eligibility List: Countries & Rules"
-metaDescription: "Singapore carbon credit eligibility list explained: host countries, Implementation Agreements, accepted programmes and methodologies, and how to verify them."
+metaTitle: "Singapore Eligible Carbon Credits List Explained"
+metaDescription: "Which countries and programmes are on Singapore's eligible carbon credits list, which country lists are published and how to check a project against it."
 ---
 
-**Singapore's carbon credit Eligibility List** sets out which international carbon credits Singapore's carbon tax-liable companies can use to offset **up to 5% of their taxable emissions**. It is **not one global list**. It is agreed **country by country** with each host country that has signed an **Implementation Agreement** with Singapore. Each country's list names:
+Singapore's list of eligible carbon credits is built **country by country**, not as one global list. Carbon tax-liable companies can use a credit to offset **up to 5% of their taxable emissions** only if it comes from a host country with an **Implementation Agreement** with Singapore, and from a **programme and methodology** named on that country's own list. As of 20 November 2026, **14 countries** had signed or concluded agreements, **six** had published country lists, and NEA had memoranda of understanding with **five programmes**: Gold Standard, Verra VCS, GCC, ACR and ART. For aviation's separate scheme, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
 
-- the accepted **carbon-crediting programmes**
-- the accepted **methodologies**
-- any **exclusions**
+To check a project against the list, find its host country in the table below, then open that country's Eligibility List and confirm the programme, methodology version and any exclusions. The credit must also come from an **authorised project**, carry a **corresponding adjustment**, date from **2021–2030** and meet the seven principles set out in our [Singapore carbon credit eligibility criteria](https://corsiacarboncredit.in/blog/singapore-eligibility-criteria-carbon-credits/) guide.
 
-On top of that, credits must:
+**All time-sensitive information was checked on 20 November 2026** against Singapore's official [Carbon Markets Cooperation website](https://www.carbonmarkets-cooperation.gov.sg/), NEA and MSE. It is general information, not legal advice. This website is not affiliated with or endorsed by the Government of Singapore or ICAO.
 
-- come from an **authorised project**
-- carry a **corresponding adjustment**
-- date from **2021–2030**
-- meet Singapore's **seven eligibility principles**
+| Country/Agreement | Status | Note |
+|---|---|---|
+| Bhutan | Entered into force | Country Eligibility List published; call for projects launched |
+| Chile | Entered into force | No country list published yet |
+| Ghana | Entered into force | Signed 27 May 2024; country list published (updated 29 July 2026); open for project applications; no projects registered (3 August 2026) |
+| Kenya | Signed or concluded | Announced 16 November 2026 at COP31 |
+| Lao PDR | Entered into force | No country list published yet |
+| Mongolia | Entered into force | Country Eligibility List published |
+| Papua New Guinea | Signed or concluded | Not marked as in force |
+| Paraguay | Signed or concluded | Not marked as in force |
+| Peru | Entered into force | Country Eligibility List published; call for projects launched |
+| the Philippines | Signed or concluded | Not marked as in force |
+| Rwanda | Entered into force | Country Eligibility List published; call for projects launched |
+| Thailand | Entered into force | Country Eligibility List published; call for projects launched |
+| Vietnam | Entered into force | No country list published yet |
+| Zambia | Entered into force | Announced 18 November 2026 at COP31 |
+| Bangladesh | MOU only | Announced 14 November 2026; an MOU is not an Implementation Agreement |
 
-For aviation's separate scheme, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
-
-This guide explains what the list contains, the current status of each country, and how to verify an individual credit. **All time-sensitive information was checked on 20 November 2026** against Singapore's official [Carbon Markets Cooperation website](https://www.carbonmarkets-cooperation.gov.sg/), NEA and MSE. It is general information, not legal advice. This website is not affiliated with or endorsed by the Government of Singapore or ICAO.
-
-## Introduction to Singapore's Carbon Credit Eligibility List
+## Why the Eligibility List Decides Which Credits Count
 
 Singapore taxes greenhouse gas emissions from large facilities, at **S$45 per tonne in 2026 and 2027** according to the National Environment Agency (NEA). From 1 January 2024, taxable facilities may surrender eligible **International Carbon Credits (ICCs)** to cover up to 5% of their taxable emissions.
 
@@ -38,7 +46,7 @@ The Eligibility List decides **which credits count**. It matters for three reaso
 
 **Buyers and suppliers should check eligibility before buying or selling.** Credits outside the list cannot be surrendered to NEA, however good they look.
 
-## What Is Singapore's International Carbon Credit (ICC) Framework?
+## The ICC Framework Behind the List
 
 An **ICC** is an international carbon credit that meets Singapore's eligibility requirements. The framework has these main features:
 

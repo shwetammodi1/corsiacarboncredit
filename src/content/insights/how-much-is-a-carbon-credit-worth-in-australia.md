@@ -1,19 +1,22 @@
 ---
-title: "How Much Is a Carbon Credit Worth in Australia? ACCU Value Explained"
+title: "What Is an ACCU Worth? How Project Method Shapes Its Value"
 excerpt: "What one Australian Carbon Credit Unit is worth today, with the latest dated ACCU price, worked values for 1 to 1,000 ACCUs, what sellers actually receive, price history, value drivers and international comparisons."
 date: "2026-11-23"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["ACCU price", "Australian carbon credit price", "carbon credit value Australia", "current ACCU price", "carbon credit trading Australia"]
 image: "/media/how-much-is-a-carbon-credit-worth-in-australia.jpg"
-metaTitle: "How Much Is a Carbon Credit Worth in Australia? ACCU Value"
-metaDescription: "How much is a carbon credit worth in Australia? See the latest dated ACCU price, values for 1 to 1,000 ACCUs, what sellers receive and what drives prices."
+metaTitle: "What Is an ACCU Worth? Value by Project Method"
+metaDescription: "Why one ACCU can be worth more than another: generic versus method-specific units, co-benefits, vintage, buyer needs and what sellers can do to add value."
 ---
 
-**How much is a carbon credit worth in Australia?** One generic **Australian Carbon Credit Unit (ACCU)** closed at **A$37.95** on **20 November 2026**, according to broker CORE Markets. That is a **spot price** for immediate delivery. One ACCU represents **one tonne of CO₂ equivalent (tCO₂e)**, so a tonne of Australian carbon credit was worth roughly **A$38**. Prices vary by project type and contract, and change daily. For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Not every **Australian Carbon Credit Unit (ACCU)** is worth the same. Each ACCU represents **one tonne of CO₂ equivalent (tCO₂e)**, but its value also depends on the **project method** behind it, such as human-induced regeneration, savanna fire management or landfill gas. The widely quoted market price is for a **generic ACCU**. A parcel from a particular method, with **co-benefits** a buyer wants, can be valued differently. Vintage, eligibility for the buyer's purpose, perceived quality and buyer requirements also play a part. For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
 
-This article explains what that price means, how much 1 to 1,000 ACCUs are worth, what a seller actually receives, and what drives ACCU values.
+For a seller, this means value is not set by the market price alone. The method chosen, the project's integrity and its co-benefits can all affect what a buyer will pay, while concerns about a method can lower demand for its ACCUs. Fees, contract terms and taxes then decide how much the seller keeps. For dated spot prices and the full price history, see our [carbon credit price Australia](https://corsiacarboncredit.in/blog/carbon-credit-price-australia-chart/) chart.
 
-## Introduction – Understanding the Value of a Carbon Credit in Australia
+The sections below cover the current market price, worked values for 1 to 1,000 ACCUs, how value differs by method and instrument, and what a seller actually receives.
+
+## Why ACCUs Have Value in the First Place
 
 A **carbon credit** represents one tonne of greenhouse gas emissions avoided or stored by an eligible project. In Australia, the main carbon credit is the **ACCU**, issued by the federal **Clean Energy Regulator (CER)**. One ACCU generally represents **1 tCO₂-e**, under the scheme's rules.
 
@@ -55,7 +58,7 @@ Three figures are often confused:
 - **Estimated value:** what a seller might expect for a particular parcel, which can be higher or lower.
 - **Amount received:** what the seller keeps after fees, costs and taxes.
 
-## What Is an Australian Carbon Credit Unit (ACCU)?
+## What an ACCU Is and Where the Project Method Comes In
 
 ### Definition
 

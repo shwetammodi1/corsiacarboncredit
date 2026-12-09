@@ -1,25 +1,26 @@
 ---
-title: "Carbon Credit Price Chart: Historical Trends, Current Prices, Market Comparison and Future Outlook"
-excerpt: "Carbon credit price charts built from sourced data: voluntary market averages 2019–2024, 2026 prices by category, CORSIA units vs EU ETS allowances, and how to read any price chart."
+title: "Carbon Credit Price Chart: Last 12 Months of Prices by Market"
+excerpt: "The last 12 months of carbon prices by market, with voluntary, CORSIA and EU ETS figures side by side, and how to read a price chart: spot or futures, compliance or voluntary, and which currency."
 date: "2026-11-19"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["carbon credit price chart", "carbon credit price history", "carbon credit prices 2026", "CORSIA carbon credit price", "voluntary carbon credit prices"]
 image: "/media/carbon-credit-price-chart.jpg"
-metaTitle: "Carbon Credit Price Chart: History, 2026 Prices and Trends"
-metaDescription: "Carbon credit price chart from sourced data: voluntary averages 2019–2024, 2026 prices by category, CORSIA vs EU ETS, and how to read price charts well."
+metaTitle: "Carbon Credit Price Chart: Last 12 Months by Market"
+metaDescription: "Carbon credit price chart for the last 12 months: 2026 voluntary, CORSIA and EU ETS prices side by side, and how to read spot, futures and currency."
 ---
 
-**A carbon credit price chart** shows what carbon credits have sold for over time, usually in US dollars per tonne of CO₂ equivalent (USD/tCO₂e). On Ecosystem Marketplace data, the **voluntary market's average price** rose from **USD 2.51 in 2020 to USD 7.37 in 2022**, then eased to **USD 6.34 in 2024**. In 2026:
+Over the past 12 months, carbon prices have moved very differently from one market to the next. This page puts the recent figures side by side and shows how to read a price chart without mixing up different products. For the long record from the Kyoto era onwards, see our [carbon credit price history](https://corsiacarboncredit.in/blog/carbon-credit-price-history/) guide.
 
-- the average retired voluntary credit sold for about **USD 6.92** (Q3, Sylvera)
-- CORSIA first-phase units were assessed at about **USD 13**
-- EU ETS allowances, a different instrument, traded near **€90**
+Recent prices by market, all from sources dated 2026, in US dollars or euros per tonne of CO₂ equivalent:
 
-For aviation-specific pricing, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+- **Voluntary credits:** the average retired credit sold for about **USD 6.92** in Q3 2026 and about **USD 6.12** across Q1–Q3 (Sylvera).
+- **CORSIA first-phase units (compliance, aviation):** assessed at **USD 19.00** on 28 January 2026, **USD 13.15** in mid-October for December 2026 delivery, and **USD 13.00** on 18 November (Fastmarkets, green.earth).
+- **EU ETS allowances (compliance, a different instrument):** near **€90** in November 2026, based on ICE December futures.
 
-Every chart below uses sourced figures, shows its source and date, and leaves out years where comparable data does not exist. Research was done in November 2026.
+Before comparing any two figures, check whether each is spot or futures, voluntary or compliance, and in USD or EUR. For aviation-specific pricing, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. Every chart below uses sourced figures and shows its source and date. Research was done in November 2026.
 
-## What Is a Carbon Credit Price Chart?
+## Before You Read a Price Chart: Credits, Allowances and Units
 
 A **carbon credit** represents one tonne of CO₂e reduced or removed by a verified project. A **price chart** plots what buyers paid, or what analysts assessed, over a period.
 
@@ -34,7 +35,7 @@ Two cautions apply to any chart:
 - **Credits are not allowances.** Allowances are government permits to emit under a cap, such as in the EU ETS. They are traded in compliance markets, often in euros, and their prices are far higher. They are not the same product.
 - **There is no single universal price.** Prices differ by project category, methodology, vintage, quality, programme, market segment and type of transaction. A chart of averages can hide a wide spread.
 
-## Global Carbon Credit Price Chart and Historical Trends
+## Voluntary Market Averages: Background to the 2026 Figures
 
 ![Line chart of voluntary carbon market average prices from 2019 to 2024 in USD per tonne: $3.07, $2.51, $4.04, $7.37, $6.53 and $6.34](/media/carbon-price-chart-history.png)
 

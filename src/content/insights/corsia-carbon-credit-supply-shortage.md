@@ -1,24 +1,27 @@
 ---
-title: "CORSIA: Is a Carbon Credit Supply Crunch Looming in the Global Aviation Sector?"
-excerpt: "Airlines need 200–250 million CORSIA-eligible units for the first phase, but only about 72 million were covered by authorisations in August 2026. What is driving the gap and what could close it."
+title: "Why CORSIA Eligible Supply Is Short: Authorisation, Vintage and Project Pipeline Limits"
+excerpt: "Why so few carbon credits qualify for CORSIA: Letters of Authorisation, corresponding adjustments, vintage and start-date limits, a slow project pipeline, and what this means for Indian project developers."
 date: "2026-11-19"
+lastUpdated: "2026-12-09"
 topic: "Airline Compliance"
 tags: ["CORSIA carbon credit supply", "CORSIA carbon credit shortage", "CORSIA eligible emissions units", "letters of authorization", "aviation carbon market"]
 image: "/media/corsia-carbon-credit-supply-shortage.jpg"
-metaTitle: "CORSIA Carbon Credit Supply Crunch in Global Aviation"
-metaDescription: "Explore the potential CORSIA carbon credit shortage, rising airline demand, eligible unit supply challenges and their impact on global aviation."
+metaTitle: "Why CORSIA Eligible Supply Is Short: The LoA Bottleneck"
+metaDescription: "Why so few carbon credits qualify for CORSIA: Letters of Authorization, corresponding adjustments, vintage rules, slow pipelines and India's opening."
 ---
 
-**Is a CORSIA carbon credit supply crunch looming?** The data points to a large, real gap:
+Plenty of carbon credits exist worldwide, yet only a small share can be used by airlines under CORSIA. This page looks at the **supply side only**: why CORSIA eligible emissions units (EEUs) are scarce, and what that scarcity means for Indian project developers. For the airline side of the market, see our page on [CORSIA carbon credits demand](https://corsiacarboncredit.in/blog/corsia-carbon-credits-demand/).
 
-- IATA estimates airlines will need **200–250 million CORSIA eligible emissions units (EEUs)** for the first compliance period (2024–2026).
-- As of **August 2026**, CORSIA-compatible host-country authorisations covered only about **72 million units** (IATA, October 2026).
+Four bottlenecks hold supply back:
 
-The shortage is not about carbon credits in general. The voluntary market holds far more. It is about credits that meet **ICAO's eligibility rules**, carry **host-country authorisation** and are available in time for airlines to cancel. For background on how CORSIA credits work, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+- **Letters of Authorization (LoAs):** first-phase units need written authorisation from the host country, and many governments are still building the process to issue them.
+- **Corresponding adjustments:** under Article 6 of the Paris Agreement, the host country must add the tonnes back to its own accounts, so it gives up those reductions for its own climate target.
+- **Vintage and start-date limits:** first-phase units must have a 2021–2026 vintage and come from activities that started on or after 1 January 2016.
+- **A slow project pipeline:** new projects take years to develop, validate, verify and issue, and even authorised units may not be labelled in time.
 
-The central question is whether the market can deliver enough eligible units before the first-phase cancellation deadline. This analysis looks at the numbers, the causes, the effects on airlines and prices, and what could close the gap. Figures reflect information available in November 2026.
+As of **August 2026**, CORSIA-compatible host-country authorisations covered only about **72 million units** (IATA, October 2026). For Indian developers who plan for ICAO's rules and host-country authorisation from the start, this scarcity is an opening, though it never guarantees eligibility. For background on how CORSIA credits work, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. Figures reflect information available in November 2026.
 
-## What Is CORSIA and Why Does It Matter to Global Aviation?
+## CORSIA Rules and Phases That Set Eligible Supply
 
 **CORSIA** stands for the **Carbon Offsetting and Reduction Scheme for International Aviation**. It was created by the **International Civil Aviation Organization (ICAO)**, the UN agency for civil aviation, as the single global market-based measure for CO₂ from international flights. It exists because international aviation emissions cross borders and are hard to cut quickly. Sustainable aviation fuel (SAF) and new aircraft take time to scale.
 
@@ -35,7 +38,7 @@ CORSIA involves two distinct duties:
 
 Offsetting is settled in **three-year compliance periods**. The first period of the second phase is **2027–2029**. Obligations differ between airlines depending on their routes, the States involved and their emissions. Not every airline or flight carries the same requirement.
 
-## Why Is the Aviation Sector Facing a Potential Carbon Credit Supply Crunch?
+## Seven Reasons Eligible CORSIA Supply Falls Short
 
 ### 1. Growing demand from airlines
 
