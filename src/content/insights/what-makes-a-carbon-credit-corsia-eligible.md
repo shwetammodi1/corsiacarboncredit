@@ -1,31 +1,20 @@
 ---
-title: "What Makes a Carbon Credit Eligible Under ICAO CORSIA Standards?"
+title: "How a Project Can Make Its Carbon Credits CORSIA Eligible"
 excerpt: "What makes a carbon credit eligible under ICAO CORSIA standards: the Emissions Unit Eligibility Criteria, TAB and Council approval, unit-level conditions, a buyer's document checklist, reasons credits fail and common misconceptions."
 date: "2026-12-02"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["ICAO CORSIA carbon credit eligibility", "CORSIA eligible carbon credits", "CORSIA emissions unit eligibility criteria", "CORSIA carbon credit requirements", "CORSIA carbon credit verification"]
 image: "/media/what-makes-a-carbon-credit-corsia-eligible-1600x900.jpg"
-metaTitle: "What Makes a Carbon Credit CORSIA Eligible? ICAO Standards"
-metaDescription: "What makes a carbon credit CORSIA eligible: ICAO's integrity criteria, programme approval, unit-level conditions, the documents to check and why credits fail."
+metaTitle: "How a Project Can Make Its Credits CORSIA Eligible"
+metaDescription: "What a project developer must do to make carbon credits CORSIA eligible: approved programme, eligible vintage, Letter of Authorisation and registry label."
 ---
 
-**What makes a carbon credit eligible under ICAO CORSIA standards?** Two things must both be true. First, the credit must come from an **emissions unit programme that the ICAO Council has approved** for the relevant compliance period, after its Technical Advisory Body found the programme meets ICAO's integrity criteria. Second, **the individual unit** must meet every condition attached to that approval, including approved activity types and methodologies, eligible dates, host-country authorisation where required, and a traceable registry record.
+Picture a biogas project in rural India that already earns carbon credits, and whose owner now wants to sell them to airlines under CORSIA (a hypothetical example). Seen from the seller's side, four things must be in place. The project must be registered with an **emissions unit programme that the ICAO Council has approved** for the relevant compliance period. Its credits must have an **eligible vintage**, which for the First Phase generally means 2021 to 2026. The Indian government, as host country, must authorise the units for CORSIA, usually through a **Letter of Authorisation**. And the programme's registry must show the units with a **CORSIA label**.
 
-## Introduction
+Programme approval is only the first gate. ICAO's Technical Advisory Body checks the programme against ICAO's integrity criteria, and the Council approves it with conditions. Each unit must then meet every one of those conditions, including approved activity types and methodologies, eligible dates, host-country authorisation and a traceable registry record. If any one is missing, the credit cannot be offered as CORSIA eligible, however good the project is. Airlines cannot use any credit they find in the voluntary carbon market, so buyers will ask for documents that prove each step, not a seller's statement.
 
-International aviation is one of the hardest sectors to decarbonise. Cleaner fuels and new aircraft will take years to scale, so carbon offsets play a role in addressing emissions growth in the meantime.
-
-ICAO's **CORSIA** scheme lets airlines meet their offsetting obligations by cancelling carbon credits. But airlines **cannot use any credit they find** in the voluntary carbon market. CORSIA is a compliance scheme, and the units used have to meet a defined standard of **environmental integrity**: they must represent real, additional, verified and permanent reductions, counted only once.
-
-That standard is applied at two levels: **programme approval** and **unit-level eligibility**. In this article you will learn:
-
-- what CORSIA is and why eligible units are needed,
-- what ICAO's eligibility criteria cover,
-- how ICAO assesses programmes,
-- why programme approval does not cover every credit,
-- which documents to check before buying,
-- what makes credits ineligible, and how to verify a unit step by step.
+The sections below explain the criteria a programme must meet, how ICAO assesses programmes, what buyers check before purchasing and the common reasons credits fail. For the full list of conditions from the buyer's side, see our guide to [CORSIA eligibility requirements](https://corsiacarboncredit.in/blog/corsia-carbon-credit-requirements-eligibility-guide/).
 
 ## What Is ICAO CORSIA?
 

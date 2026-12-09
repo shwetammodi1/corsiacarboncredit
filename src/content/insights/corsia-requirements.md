@@ -1,17 +1,28 @@
 ---
-title: "CORSIA Requirements: A Complete Guide to Airline Compliance, Emissions Reporting and Carbon Credits"
+title: "CORSIA Requirements Checklist: Who Is Covered, Who Is Exempt and What to File"
 excerpt: "Every CORSIA requirement explained by compliance area: who must comply, monitoring plans and fuel methods, annual reporting, verification, offsetting and eligible units, phase rules, enforcement and common mistakes."
 date: "2026-11-25"
+lastUpdated: "2026-12-09"
 topic: "Airline Compliance"
 tags: ["CORSIA requirements", "CORSIA compliance requirements", "CORSIA reporting requirements", "CORSIA verification requirements", "CORSIA offsetting requirements"]
 image: "/media/corsia-requirements.jpg"
-metaTitle: "CORSIA Requirements: Complete Guide to Airline Compliance"
-metaDescription: "CORSIA requirements explained: who must comply, monitoring plans, annual reporting, verification, offsetting rules, eligible units, phases and enforcement."
+metaTitle: "CORSIA Requirements Checklist: Who Is Covered, What to File"
+metaDescription: "CORSIA requirements checklist for airlines: who is covered, who is exempt and what to file, from the monitoring plan and emissions report to cancellation."
 ---
 
-**What are the CORSIA requirements?** Aeroplane operators with more than 10,000 tonnes of CO₂ a year from international flights must **monitor** fuel use under an approved plan, **report** their emissions every year and have the reports **verified** by an accredited body. Where they fly between States that both take part in offsetting, they must also **cancel CORSIA Eligible Emissions Units** to cover an offsetting requirement calculated by their national authority, and report the cancellation. For more on those units, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**Is your airline covered by CORSIA, and what does it have to file?** Coverage rests on three tests: the operator flies **international flights** between two different States, emits **more than 10,000 tonnes of CO₂ a year** from those flights, and uses aeroplanes **above 5,700 kg** maximum take-off mass. A covered operator files an **Emissions Monitoring Plan**, an annual **Emissions Report** and a **verification report** from an accredited body. Where it flies between States that both take part in offsetting, it must also cancel **CORSIA Eligible Emissions Units** and file an **Emissions Unit Cancellation Report**. For more on those units, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
 
-This guide takes each CORSIA requirement in turn, explains who it applies to and what it involves in practice, and covers phase rules, enforcement and the mistakes airlines most often make. It reflects ICAO rules and guidance available in **November 2026**.
+Domestic flights, humanitarian, medical and firefighting flights, and operators at or below the 10,000-tonne threshold are exempt. The checklist below puts each requirement, who it applies to and what to submit in one place. For how airlines then work through these obligations, from monitoring to buying and cancelling units, see our guide to [CORSIA compliance](https://corsiacarboncredit.in/blog/corsia-compliance/). The checklist reflects ICAO rules and guidance available in **November 2026**.
+
+| Requirement | Who it applies to | What to submit |
+|---|---|---|
+| Emissions monitoring plan | Every covered operator: international flights, more than 10,000 tonnes of CO₂ a year, aeroplanes above 5,700 kg | An Emissions Monitoring Plan, approved by the national authority and updated when operations change significantly |
+| Fuel monitoring and records | Every covered operator, on every international flight | Fuel data under an approved monitoring method, with records kept for the required retention period |
+| Annual emissions report | Every covered operator, including flights to non-participating States | A verified Emissions Report by State pair, with number of flights and any eligible fuel claims, generally by 30 April of the following year |
+| Independent verification | Every covered operator | A verification report from an accredited, independent verification body, sent with the Emissions Report |
+| Offsetting and cancellation | Covered operators with emissions on routes between two participating States | Cancellation of CORSIA Eligible Emissions Units and an Emissions Unit Cancellation Report; for 2024–2026, units must be cancelled by January 2028 |
+| Exemptions | Domestic flights; humanitarian, medical and firefighting flights; operators at or below 10,000 tonnes | Not covered by these requirements |
+| New entrant exemption | New entrants, for their first three years or until they reach 0.1% of total international revenue tonne kilometres | Exempt from offsetting only |
 
 ## What Is CORSIA?
 

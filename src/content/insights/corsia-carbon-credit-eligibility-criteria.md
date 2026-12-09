@@ -1,24 +1,20 @@
 ---
-title: "What Are CORSIA Carbon Credit Eligibility Criteria?"
+title: "ICAO's Emissions Unit Criteria: Each CORSIA Criterion Explained"
 excerpt: "CORSIA carbon credit eligibility criteria explained: ICAO's programme design elements and integrity criteria, how TAB and the ICAO Council approve programmes, and the unit-level conditions on dates, scope, registries and authorisation."
 date: "2026-12-01"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA carbon credit eligibility criteria", "CORSIA emissions unit criteria", "CORSIA eligible emissions units", "ICAO CORSIA eligibility requirements", "CORSIA approved programmes"]
 image: "/media/corsia-carbon-credit-eligibility-criteria-1600x900.jpg"
-metaTitle: "What Are CORSIA Carbon Credit Eligibility Criteria?"
-metaDescription: "CORSIA carbon credit eligibility criteria explained: ICAO's integrity rules, how TAB and the Council approve programmes and the conditions each unit must meet."
+metaTitle: "ICAO Emissions Unit Criteria: Each CORSIA Rule Explained"
+metaDescription: "ICAO's CORSIA emissions unit criteria one by one: additionality, permanence, leakage, double counting, MRV and safeguards, each in plain words."
 ---
 
-**What are CORSIA carbon credit eligibility criteria?** They are the standards ICAO uses to decide which carbon-crediting programmes can supply units to airlines under CORSIA. Known formally as the **CORSIA Emissions Unit Eligibility Criteria (EUC)**, they have two parts: **programme design elements**, which test a programme's rules and systems, and **carbon offset credit integrity assessment criteria**, which test whether its credits represent real, additional, verified and permanent reductions counted only once. Passing them makes a *programme* eligible. Each *unit* must then also meet the conditions ICAO attaches to that approval, such as eligible dates, scope, exclusions, registry labelling and host-country authorisation. The sections below cover who sets the criteria, how they apply to programmes and to single units, and the reasons credits most often fail.
+Additionality, permanence, leakage, double counting: ICAO's rules for CORSIA carbon credits use words that are rarely explained in plain English. Together they make up the **CORSIA Emissions Unit Eligibility Criteria (EUC)**, the standards ICAO uses to decide which carbon-crediting programmes can supply units to airlines. Below, each criterion is taken one at a time, with a simple meaning: clear methodologies, additionality, quantification, independent validation and verification, permanence, leakage, avoiding double counting, transparency, environmental and social safeguards, and registries.
 
-## Introduction
+**CORSIA** is the Carbon Offsetting and Reduction Scheme for International Aviation, adopted by the International Civil Aviation Organization (ICAO) in 2016. Covered aeroplane operators offset growth in CO₂ emissions from international flights between participating States by cancelling **eligible emissions units**: carbon credits that each represent, usually, one tonne of CO₂ equivalent reduced or removed. Because these units meet a compliance obligation, they must be reliable. A credit that overstates its impact, or is counted twice, would let emissions growth go uncompensated. That is why the EUC have two parts: **programme design elements**, which test a programme's rules and systems, and **carbon offset credit integrity assessment criteria**, which test whether its credits represent real, additional, verified and permanent reductions counted only once.
 
-**CORSIA** is the Carbon Offsetting and Reduction Scheme for International Aviation, adopted by the International Civil Aviation Organization (ICAO) in 2016. It requires covered aeroplane operators to offset growth in CO₂ emissions from international flights between participating States, by cancelling **eligible emissions units**: carbon credits that each represent, usually, one tonne of CO₂ equivalent reduced or removed.
-
-Because airlines use these units to meet a compliance obligation, the units must be reliable. A credit that overstates its impact, or is counted twice, would let emissions growth go uncompensated. That is why ICAO set specific eligibility criteria rather than accepting any credit on the market.
-
-**Not every carbon credit in the voluntary carbon market qualifies for CORSIA.** ICAO sets the criteria, its Technical Advisory Body assesses programmes against them, and the ICAO Council decides which programmes, and which of their units, are eligible.
+**Not every carbon credit in the voluntary carbon market qualifies for CORSIA.** ICAO's Technical Advisory Body assesses programmes against the criteria, and the ICAO Council decides. Passing them makes a *programme* eligible. Each *unit* must then also meet the conditions ICAO attaches to that approval, such as eligible dates, scope, exclusions, registry labelling and host-country authorisation. For the full set of conditions a credit must pass before an airline can use it, see our guide to [CORSIA eligibility requirements](https://corsiacarboncredit.in/blog/corsia-carbon-credit-requirements-eligibility-guide/).
 
 ## What Are CORSIA Carbon Credit Eligibility Criteria?
 

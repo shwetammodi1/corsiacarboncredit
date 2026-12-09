@@ -1,17 +1,20 @@
 ---
-title: "What Are CORSIA Eligible Emissions Units? A Complete Guide to Requirements and Approved Programmes"
+title: "How to Read ICAO's CORSIA Eligible Emissions Units List"
 excerpt: "What makes a carbon credit a CORSIA eligible emissions unit: how ICAO and the TAB approve programmes, the eligibility criteria, vintage and phase rules, host-country authorisation, a verification checklist and common mistakes."
 date: "2026-11-13"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["CORSIA", "CORSIA eligible emissions units", "ICAO", "carbon credit programmes", "airline compliance"]
 image: "/media/corsia-eligible-emissions-units.png"
-metaTitle: "What Are CORSIA Eligible Emissions Units? Complete Guide"
-metaDescription: "What are CORSIA eligible emissions units? The ten approved programmes, ICAO eligibility criteria, vintage and phase rules, authorisation and how to check."
+metaTitle: "ICAO's CORSIA Eligible Emissions Units List Explained"
+metaDescription: "How to read ICAO's CORSIA Eligible Emissions Units document: the programme list, vintage windows, authorisation conditions and how to track new editions."
 ---
 
-**What are CORSIA Eligible Emissions Units?** They are carbon credits that aeroplane operators can cancel to meet their offsetting requirements under the Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA). Only units that meet all of ICAO's conditions count. The unit must come from a carbon-crediting programme the ICAO Council has approved for the relevant compliance period, and it must fall within that programme's approved scope. It must also meet the date and authorisation rules and be labelled as CORSIA eligible in the programme's registry. For more on how these units are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+One ICAO document decides which carbon credits aeroplane operators can cancel under the Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA): *CORSIA Eligible Emissions Units*. The ICAO Council publishes its decisions there, after advice from its Technical Advisory Body (TAB). For each approved carbon-crediting programme, the document shows the compliance periods it is approved for, the eligible unit dates (vintages), the scope of the approval, any excluded activities or methodologies, and the registry where eligible units must be held.
 
-Most carbon credits on the market do not meet all of these conditions. This guide explains how ICAO decides eligibility and which criteria matter. It also covers vintage and phase rules, host-country authorisation, how airlines use eligible units, a verification checklist and common mistakes. It is based on ICAO's *CORSIA Eligible Emissions Units* document (April 2026 edition) and TAB recommendations published in September 2026.
+Reading it well means checking more than the programme list. The document also sets conditions that each unit must meet, such as host-country authorisation, rules that stop the same reduction being claimed twice, and a CORSIA eligible label in the programme's registry. Most carbon credits on the market do not meet all of these conditions. The sections below take each part in turn: the programmes, the vintage windows for each compliance period, the conditions, and why you should always confirm you have the latest edition, because ICAO keeps assessing more programmes and its decisions change over time. We refer to the April 2026 edition and TAB recommendations published in September 2026.
+
+For more on how these units are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. For a wider introduction, see our guide to [CORSIA eligible carbon credits](https://corsiacarboncredit.in/blog/corsia-eligible-carbon-credits/).
 
 ![Infographic of CORSIA eligible emissions units, with an aircraft over a globe and project types including renewable energy projects, forest conservation, carbon removal and methane reduction credits](/media/corsia-eligible-emissions-units-infographic-1200x800.jpg)
 

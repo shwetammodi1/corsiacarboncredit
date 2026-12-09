@@ -1,29 +1,20 @@
 ---
-title: "What Role Do Carbon Credit Registries Play in CORSIA Compliance?"
+title: "CORSIA Registries: How to Open an Account, Transfer and Cancel Units"
 excerpt: "How carbon credit registries support CORSIA compliance: issuance, serial numbers, accounts, transfers and cancellation, programme registries vs the ICAO CORSIA Central Registry, double counting and registry checks for airlines."
 date: "2026-12-01"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Airline Compliance"
 tags: ["CORSIA carbon credit registries", "CORSIA programme registry", "ICAO CORSIA Central Registry", "carbon credit serial numbers", "CORSIA carbon credit cancellation"]
 image: "/media/corsia-carbon-credit-registries-1600x900.jpg"
-metaTitle: "What Role Do Carbon Credit Registries Play in CORSIA Compliance?"
-metaDescription: "How carbon credit registries support CORSIA compliance: serial numbers, ownership, transfers and cancellation, and how they differ from ICAO's Central Registry."
+metaTitle: "CORSIA Registries: Open an Account and Cancel Units"
+metaDescription: "Practical registry steps for CORSIA: opening an account, receiving unit transfers, cancelling units for CORSIA and the proof an airline gives its State."
 ---
 
-**What role do carbon credit registries play in CORSIA compliance?** A registry is the official record of each carbon credit. Under CORSIA, every eligible emissions unit is **issued with a unique serial number** in its programme's designated registry, **held in an account**, **transferred** between account holders and finally **cancelled for CORSIA**, so it can never be used again. The cancellation record is the evidence an airline reports to its State to show it has met its offsetting requirement. Registries are separate from ICAO's **CORSIA Central Registry**, which collects information reported by States and does not hold or trade credits. You will see what a registry records, how it differs from the ICAO CORSIA Central Registry, and how airlines use one to verify and cancel units.
+Buying CORSIA eligible units is only half the job. To count them, an airline has to work through a registry: **open an account**, **receive the units by transfer**, **cancel them for CORSIA** and then **give its State the cancellation record** as proof. Every eligible emissions unit sits in its programme's designated registry with a unique serial number, and the cancellation must record that it is for CORSIA, the aeroplane operator and the compliance period. For the wider picture of offset providers and how registries are run, see our page on [CORSIA registry management](https://corsiacarboncredit.in/blog/carbon-offset-providers-registry-management-corsia-eligible-credits/).
 
-## Introduction
+Under the **Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA)**, covered airlines offset growth in international aviation CO₂ by cancelling **CORSIA Eligible Emissions Units (EEUs)**, each usually representing one tonne of CO₂ equivalent reduced or removed. A registry keeps each unit transparent, uniquely identified, clearly owned and, once used, permanently cancelled. **An airline cannot rely only on a purchase receipt, invoice or supplier confirmation** to show that units were used for CORSIA. It needs registry records of the specific serial numbers cancelled for CORSIA in its name and for the relevant compliance period, which it lists in its Emissions Unit Cancellation Report.
 
-The **Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA)** requires covered airlines to offset growth in international aviation CO₂ by cancelling **CORSIA Eligible Emissions Units (EEUs)**. Each unit usually represents one tonne of CO₂ equivalent reduced or removed.
-
-For this to work, every unit must be:
-
-- **transparent:** its origin and history can be checked,
-- **uniquely identified:** no two units share the same identity,
-- **accurately owned:** it is clear who holds it at any time,
-- **permanently cancelled:** once used, it cannot be used again.
-
-Carbon credit registries provide all four. **An airline cannot rely only on a purchase receipt, invoice or supplier confirmation** to show that units were used for CORSIA. It needs registry records of the specific serial numbers cancelled for CORSIA in its name and for the relevant compliance period.
+Each programme sets its own account-opening procedures, usually including know-your-customer checks, so the steps below describe the general pattern. Programme registries are also separate from ICAO's **CORSIA Central Registry**, which collects information reported by States and does not hold or trade credits.
 
 ## What Is a Carbon Credit Registry?
 
