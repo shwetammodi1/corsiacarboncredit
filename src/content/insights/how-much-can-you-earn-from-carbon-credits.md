@@ -1,19 +1,34 @@
 ---
-title: "How Much Can You Earn from Carbon Credits? A Complete Guide"
+title: "How Much Can You Earn from Carbon Credits? Worked Examples in INR"
 excerpt: "What carbon credits are worth by project type, worked earning examples for farmers, landowners and businesses, the costs that cut into profit, India's CCTS, CORSIA units and whether it is worth it."
 date: "2026-11-21"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["carbon credit earnings", "carbon credit income", "carbon credit profit", "carbon credits for farmers", "carbon credit price per ton"]
 image: "/media/how-much-can-you-earn-from-carbon-credits.jpg"
-metaTitle: "How Much Can You Earn from Carbon Credits? Prices and Profit"
-metaDescription: "How much can you earn from carbon credits? See dated prices by project type, worked income examples for farmers and businesses, costs and profit factors."
+metaTitle: "How Much Can You Earn From Carbon Credits? Worked Examples"
+metaDescription: "Estimate carbon credit earnings: credits sold × price, minus validation, verification, registry and broker fees, with small, medium and large INR examples."
 ---
 
-**How much can you earn from carbon credits?** There is no fixed amount. Earnings equal the number of credits you **actually sell** multiplied by the **agreed price**, minus project costs, fees and revenue sharing. Reported prices vary widely: the average voluntary credit retired in **Q3 2026 sold for about USD 6.92 per tonne**, while some removal credits sell for **well over USD 100**. For how credits work in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Your carbon credit income comes down to one sum: **credits sold × price per credit, minus costs**. Those costs include validation, verification, registry fees, broker commission and any revenue share. There is no fixed amount, and project size changes the answer a lot. Reported prices vary widely: the average voluntary credit retired in **Q3 2026 sold for about USD 6.92 per tonne**, while some removal credits sell for **well over USD 100**. For how credits work in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
 
-This guide explains what credits are worth, how to estimate potential income and profit, and which costs and risks reduce what you keep. Every price below is dated and sourced, and every example is clearly hypothetical. **Nothing here is a promise of income.**
+The three worked examples below show the sum for a small, medium and large project. They are **illustrative only**: the prices come from figures used on this page, and every other number is a stated assumption. When you reach the selling stage, our answer to [how do you get paid for carbon credits](https://corsiacarboncredit.in/blog/how-do-you-get-paid-for-carbon-credits/) covers contracts and payment. **Nothing here is a promise of income.**
 
-## Introduction to Carbon Credit Earnings
+**Illustrative earnings examples in INR (hypothetical figures)**
+
+Assumptions used in all three examples:
+
+- **Exchange rate:** USD 1 = ₹85 (assumed; check the current rate).
+- **Validation:** ₹1,50,000 and **verification:** ₹1,50,000 for one monitoring period (assumed). Both are kept the same for every size, because these costs are largely fixed.
+- **Registry fees:** ₹8 per credit issued (assumed).
+- **Broker commission:** 10% of gross revenue (assumed).
+- **Left out:** development, monitoring, revenue sharing and tax, so real net income would be lower.
+
+1. **Small project, 500 credits at USD 6.92** (the Q3 2026 average above): gross 500 × 6.92 × 85 = **₹2,94,100**. Costs: ₹1,50,000 + ₹1,50,000 + ₹4,000 + ₹29,410 = ₹3,33,410. Net: **a loss of ₹39,310**. This is why small projects often join an aggregated project.
+2. **Medium project, 10,000 credits at USD 10** (the hypothetical price used in Example 1 further down): gross 10,000 × 10 × 85 = **₹85,00,000**. Costs: ₹1,50,000 + ₹1,50,000 + ₹80,000 + ₹8,50,000 = ₹12,30,000. Net: **₹72,70,000**.
+3. **Large project, 100,000 credits at USD 15** (the hypothetical price used in Example 2 further down): gross 100,000 × 15 × 85 = **₹12,75,00,000**. Costs: ₹1,50,000 + ₹1,50,000 + ₹8,00,000 + ₹1,27,50,000 = ₹1,38,50,000. Net: **₹11,36,50,000**.
+
+## What a Carbon Credit Is and What You Need to Earn
 
 A **carbon credit** is a tradable certificate representing **one metric tonne of CO₂ equivalent (tCO₂e)** reduced or removed, subject to the issuing programme's rules. Credits earn money because companies, airlines, governments and traders buy them to meet climate targets or compliance obligations.
 

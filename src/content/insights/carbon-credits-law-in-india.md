@@ -1,26 +1,32 @@
 ---
-title: "Carbon Credits Law in India: Legal Framework, Government Rules and Carbon Market Regulations"
+title: "Carbon Credit Law in India: Timeline of Acts, Amendments and Notifications"
 excerpt: "The legal framework behind India's carbon market: the Energy Conservation Act and its 2022 amendment, the CCTS, the 2025 emission intensity target rules, CERC trading rules and penalties."
 date: "2026-11-17"
+lastUpdated: "2026-12-09"
 topic: "India Carbon Market"
 tags: ["carbon credits law in India", "Energy Conservation Amendment Act 2022", "Carbon Credit Trading Scheme", "GHG emission intensity target rules", "carbon credit certificate"]
 image: "/media/carbon-credits-law-in-india.jpg"
-metaTitle: "Carbon Credits Law in India: The Legal Framework Explained"
-metaDescription: "Carbon credits law in India explained: the Energy Conservation Act, CCTS 2023, emission intensity target rules, CERC trading rules, authorities and penalties."
+metaTitle: "Carbon Credit Law in India: Acts and Notifications Timeline"
+metaDescription: "India's carbon credit law in date order: the Energy Conservation Act, its 2022 amendment, CCTS 2023, the 2025 target rules and CERC's 2026 trading rules."
 ---
 
-**Carbon credits law in India** is not a single statute. It is a layered framework:
+India did not pass its **carbon credit law** in one go. The legal base was built step by step: an energy efficiency Act in 2001, an amendment in 2022 that allowed a carbon credit trading scheme, the scheme itself in 2023, binding targets in 2025 and trading regulations in 2026. Each step added one piece, and knowing the order makes it easier to see which instrument does what.
 
-- the **Energy Conservation Act, 2001**, amended in 2022 to empower a carbon credit trading scheme
-- the **Carbon Credit Trading Scheme (CCTS), 2023**, notified by the Ministry of Power
-- the **Greenhouse Gases Emission Intensity Target Rules, 2025**, notified by MoEFCC, which set targets for obligated industries
-- **CERC's 2026 regulations** for trading Carbon Credit Certificates on power exchanges
+The table below lists those steps in date order and what each one changed. The sections after it explain each instrument, who enforces it and what businesses must do. For how these rules work together as a market today, see our overview of [carbon trading regulations in India](https://corsiacarboncredit.in/blog/carbon-trading-regulations-in-india/). For international and aviation carbon credit rules, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. The page is based on official notifications and reporting available in November 2026. It is general information, not legal advice.
 
-Together, these create the Indian Carbon Market. For international and aviation carbon credit rules, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+| Year | Law/Notification | What changed |
+|---|---|---|
+| 2001 | Energy Conservation Act, 2001 | Set up BEE, allowed energy consumption norms for designated consumers and supported the PAT scheme. It dealt with energy, not greenhouse gases |
+| 2022 (assent 19 December 2022, in force 1 January 2023) | Energy Conservation (Amendment) Act, 2022 | Empowered the Central Government to specify a carbon credit trading scheme and inserted section 14AA on issuing Carbon Credit Certificates |
+| 28 June 2023 | Carbon Credit Trading Scheme, 2023 (Ministry of Power) | Set up the Indian Carbon Market, its governance and the compliance mechanism |
+| 19 December 2023 | CCTS amendment | Added the offset mechanism for non-obligated entities |
+| July 2024 | BEE detailed procedures | Explained the compliance mechanism and the accreditation of carbon verification agencies |
+| 8 October 2025 | Greenhouse Gases Emission Intensity Target Rules, 2025 (MoEFCC) | Set binding targets for the first sectors, with CCC surrender and environmental compensation for shortfalls |
+| January 2026 (reported) | Amendments to the target rules | Rules amended to add sectors, with further targets reported in January 2026 |
+| 27 February 2026 | CERC (Terms and Conditions for Purchase and Sale of Carbon Credit Certificates) Regulations, 2026 | Set the rules for trading CCCs on power exchanges |
+| 21 March 2026 | Indian Carbon Market portal | Implementation step: the portal was launched |
 
-This guide explains each legal instrument, who enforces it and what businesses must do. It is based on official notifications and reporting available in November 2026. It is general information, not legal advice.
-
-## What Is the Carbon Credit Law in India?
+## Why India's Carbon Credit Law Came in Layers
 
 A **carbon credit** represents a verified reduction or removal of greenhouse gases, generally **one tonne of CO₂ equivalent (tCO₂e)**. In India's regulated market, the unit is called a **Carbon Credit Certificate (CCC)**.
 
@@ -65,7 +71,7 @@ The **Energy Conservation (Amendment) Act, 2022** received presidential assent o
 
 The amendment is the **legal basis** for the market. The detailed design came later, through the scheme and its rules.
 
-## Carbon Credit Trading Scheme (CCTS), 2023: India's Main Regulatory Framework
+## 2023: The Carbon Credit Trading Scheme and Its Offset Amendment
 
 The **Carbon Credit Trading Scheme, 2023** was notified by the **Ministry of Power** on **28 June 2023** under the amended Energy Conservation Act. It set up the **Indian Carbon Market (ICM)**, its governance structure and its two mechanisms.
 

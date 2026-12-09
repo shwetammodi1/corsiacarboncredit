@@ -1,19 +1,32 @@
 ---
-title: "How Do You Calculate Carbon Credits? Formula and Examples"
+title: "How to Calculate Carbon Credits: The Formula and a Worked Example"
 excerpt: "The formula behind carbon credit calculation: baseline minus project emissions minus leakage and deductions, CO₂e and GWP conversions, worked renewable, methane and forestry examples, verification and CORSIA."
 date: "2026-11-19"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["how to calculate carbon credits", "carbon credit formula", "CO2 equivalent calculation", "carbon credit calculation", "global warming potential"]
 image: "/media/how-do-you-calculate-carbon-credits.jpg"
-metaTitle: "How Do You Calculate Carbon Credits? Formula and Examples"
-metaDescription: "How do you calculate carbon credits? Learn the formula, CO₂e and GWP conversion, leakage and buffer deductions, worked examples and how CORSIA differs."
+metaTitle: "How to Calculate Carbon Credits: Formula and Worked Example"
+metaDescription: "Calculate carbon credits with one formula: baseline minus project emissions minus leakage. See a step-by-step illustrative Indian rooftop solar example."
 ---
 
-**How do you calculate carbon credits?** You estimate what emissions would have been without a project (the **baseline**). Then you subtract what the project actually emits, plus any **leakage** and other deductions the methodology requires, and express the result in **tonnes of CO₂ equivalent (tCO₂e)**. After independent verification, the programme can issue credits, generally **one credit per tonne of CO₂e** reduced or removed. For how credits are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**How do you calculate carbon credits?** With one formula: **baseline emissions − project emissions − leakage = emission reductions**. The baseline is what would have been emitted without the project. Project emissions are what the project itself causes, and leakage is any extra emissions it pushes outside its boundary. The methodology may then require further deductions, such as an uncertainty discount. The result is expressed in **tonnes of CO₂ equivalent (tCO₂e)**, and after independent verification the programme can issue credits, generally **one credit per tonne of CO₂e**. For how credits are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
 
-Careful calculation matters because each credit is a promise that a real tonne of emissions was avoided or removed. Overestimates mean buyers pay for reductions that never happened. This guide focuses on the **formula and worked calculations**. For a broader explanation of monitoring and measurement, see our companion guide on [how carbon credits are measured](/blog/how-to-measure-carbon-credits/).
+The focus here is the arithmetic: the formula, the inputs it needs and worked numbers. How the data behind those inputs is collected, monitored and checked is a separate question, covered in our guide on [how to measure carbon credits](https://corsiacarboncredit.in/blog/how-to-measure-carbon-credits/). Careful calculation matters because each credit is a promise that a real tonne was avoided or removed. Overestimates mean buyers pay for reductions that never happened.
 
-## Introduction to Carbon Credit Calculation
+**Worked example (illustrative): a rooftop solar project in India**
+
+*Every number below is an assumption chosen to show the method. None is an official grid emission factor, methodology default or real project result.*
+
+- **Assumption 1, electricity generated:** 1,500 MWh in one year, fed to the grid in place of grid power.
+- **Assumption 2, grid emission factor (EF):** 0.7 tCO₂/MWh. In a real project, EF comes from the methodology and the official grid value it points to, not from this example.
+- **Step 1, baseline emissions:** 1,500 MWh × 0.7 tCO₂/MWh = **1,050 tCO₂e**
+- **Step 2, project emissions (assumed):** 10 tCO₂e, for example from backup diesel use → 1,050 − 10 = **1,040 tCO₂e**
+- **Step 3, leakage (assumed):** 0 tCO₂e for this illustration → **1,040 tCO₂e**
+- **Step 4, other deductions (assumed):** a 5% uncertainty discount, 1,040 × 0.05 = 52 → 1,040 − 52 = **988 tCO₂e**
+- **Result:** up to **988 credits**, but only if a validation and verification body confirms the data and the programme approves issuance.
+
+## What a Carbon Credit Represents
 
 A **carbon credit** is a certificate issued by a carbon-crediting programme. It represents a quantified, verified reduction or removal of greenhouse gases.
 

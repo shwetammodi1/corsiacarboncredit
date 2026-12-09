@@ -1,17 +1,20 @@
 ---
-title: "How Are Carbon Credits Earned? Ways, Process and Income"
+title: "Who Can Earn Carbon Credits? Farmers, MSMEs, Factories and Projects"
 excerpt: "Seven ways to earn carbon credits, from reforestation and farming to methane capture and carbon removal, how farmers and businesses take part, the earning process, income examples and CORSIA."
 date: "2026-11-21"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["how to earn carbon credits", "carbon credits for farmers", "carbon credits for landowners", "carbon credit income", "carbon offset projects"]
 image: "/media/how-are-carbon-credits-earned.jpg"
-metaTitle: "How Are Carbon Credits Earned? Ways, Process and Income"
-metaDescription: "How are carbon credits earned? Explore seven ways to earn them, how farmers and businesses take part, the step-by-step process, income examples and CORSIA."
+metaTitle: "Who Can Earn Carbon Credits? Farmers, MSMEs and Projects"
+metaDescription: "Who can earn carbon credits? How farmers, MSMEs, factories and renewable, forestry or waste projects qualify, and how small sites join through aggregation."
 ---
 
-**How are carbon credits earned?** You earn carbon credits by running an **eligible project** that reduces or removes greenhouse gases, such as reforestation, methane capture or improved farming. The project follows an **approved methodology**, monitors its results and has them **independently verified**. The crediting programme then **issues** credits into a registry, generally one for each verified tonne of CO₂ equivalent. You earn money only when those credits are **sold**. For how credits are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Farmers, small businesses (MSMEs), factories and developers of renewable energy, forestry and waste projects can all earn carbon credits. What they have in common is an **eligible project** that reduces or removes greenhouse gases, follows an **approved methodology** and has its results **independently verified**. The crediting programme then **issues** credits into a registry, generally one for each verified tonne of CO₂ equivalent. For how credits are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
 
-This guide focuses on the **ways people and organisations earn credits**: which activities can qualify, how farmers, landowners and businesses take part, and what turns credits into income.
+Size decides how you take part. A factory or a large landfill gas project can register on its own. A small farm, workshop or household usually cannot cover certification costs alone, so it joins through **aggregation**: a developer, cooperative or farmer group combines many small sites into one project. Some developers run **programme-style projects**, such as cookstove or biogas programmes, where many households take part under one registration and share the revenue.
+
+Credits become money only when they are **sold**. For that final step, see our answer to [how do you get paid for carbon credits](https://corsiacarboncredit.in/blog/how-do-you-get-paid-for-carbon-credits/).
 
 ## What Does Earning Carbon Credits Mean?
 

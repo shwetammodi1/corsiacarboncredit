@@ -1,17 +1,18 @@
 ---
-title: "CORSIA Carbon Market: How It Works, Market Structure, Demand, Supply and Future Opportunities"
+title: "How CORSIA Credits Trade: Primary Market, Secondary Market, OTC Brokers and Exchanges"
 excerpt: "How the CORSIA carbon market works: who takes part, where eligible units come from, why demand exceeds supply, what drives prices, and what may shape its future."
 date: "2026-11-14"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["CORSIA", "CORSIA carbon market", "carbon credit trading", "CORSIA eligible emissions units", "Article 6"]
 image: "/media/corsia-carbon-market.png"
-metaTitle: "CORSIA Carbon Market: How It Works, Supply, Demand, Prices"
-metaDescription: "Learn how the CORSIA carbon market works: participants, eligible units, airline demand, constrained supply, price drivers, and the market's future outlook."
+metaTitle: "How CORSIA Credits Trade: Primary, OTC and Exchanges"
+metaDescription: "How airlines buy CORSIA eligible units: primary deals, secondary resale, OTC brokers and exchange contracts, how a deal settles and which route fits."
 ---
 
-The **CORSIA carbon market** is the market in which airlines obtain carbon credits that ICAO recognises as eligible, then cancel them to meet their offsetting requirements under the Carbon Offsetting and Reduction Scheme for International Aviation. It is not a single exchange. It is a network of carbon-crediting programmes, project developers, host governments, registries, brokers and aeroplane operators. Each unit must meet ICAO's eligibility rules before it can count. For more guides on eligible units and airline compliance, explore [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+**CORSIA eligible emissions units** reach airlines by four main routes: bought straight from the project developer (the **primary market**), from an earlier holder who resells them (the **secondary market**), through a broker in an **over-the-counter (OTC)** deal, or as a standardised contract on a **trading platform or exchange**. Every route ends the same way. The units move into the buyer's registry account and are later cancelled for CORSIA. What changes is how the price is found, how much paperwork the buyer handles, how fast the deal closes and who carries the risk if a unit's eligibility is in doubt. For how the wider [CORSIA carbon credit market](https://corsiacarboncredit.in/blog/corsia-carbon-credit-market/) works and who takes part in it, see our main guide. For more on eligible units and airline compliance, explore [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
 
-This guide explains how the market works and who takes part. It covers why airline demand is running well ahead of eligible supply, what affects prices and what could shape the market's future. Time-sensitive figures reflect information available in November 2026.
+A deal settles in stages. Buyer and seller agree a contract, the seller transfers the units to the buyer's account in the programme's registry, and payment follows the contract terms. Buying alone is not compliance: units count only once they are cancelled for CORSIA and reported to the airline's State. As a rough rule, a primary deal suits a buyer that wants steady supply over several years and can check the project itself. A broker or OTC deal suits a buyer that needs specific units quickly. A platform suits smaller, standard lots where a visible price matters. The sections below cover the market structure, supply, prices and outlook behind these choices. Time-sensitive figures reflect information available in November 2026.
 
 ## What Is the CORSIA Carbon Market?
 

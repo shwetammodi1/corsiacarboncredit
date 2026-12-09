@@ -1,25 +1,26 @@
 ---
-title: "Carbon Market Policy in India: Government Strategy, Carbon Credit Trading Framework and Future Roadmap"
+title: "India's Carbon Market Policy: Direction, Article 6 and What It Means for Credit Sellers"
 excerpt: "India's carbon market policy explained: why India chose a market-based approach, how it evolved from PAT to the CCTS, its objectives and institutions, and what the roadmap looks like."
 date: "2026-11-17"
+lastUpdated: "2026-12-09"
 topic: "India Carbon Market"
 tags: ["carbon market policy in India", "Indian Carbon Market", "Carbon Credit Trading Scheme", "PAT scheme", "India net zero 2070"]
 image: "/media/carbon-market-policy-in-india.jpg"
-metaTitle: "Carbon Market Policy in India: Strategy and Future Roadmap"
-metaDescription: "Carbon market policy in India explained: the shift from PAT to the CCTS, policy objectives, compliance and offset mechanisms, institutions and the roadmap."
+metaTitle: "India's Carbon Market Policy: What It Means for Sellers"
+metaDescription: "How India's NDC goals, the CCTS offset mechanism and Article 6 shape carbon market policy, and what an Indian project developer must do to sell abroad."
 ---
 
-**Carbon market policy in India** is the government's strategy for cutting greenhouse gas emissions through a domestic carbon market rather than through a carbon tax. It is put into practice through the **Carbon Credit Trading Scheme (CCTS), 2023**, made under the Energy Conservation Act:
+**Can an Indian project developer still sell carbon credits to buyers abroad now that India has its own carbon market?** The answer depends on where **carbon market policy in India** is heading. India's updated NDC (2022) aims to reduce the emissions intensity of GDP by 45% by 2030 from 2005 levels, and India has announced net zero by 2070. To support those goals, policy has moved from energy efficiency schemes to a domestic carbon market under the **Carbon Credit Trading Scheme (CCTS), 2023**, made under the Energy Conservation Act.
 
-- **Energy-intensive industries** receive emission intensity targets for each sector.
-- **Other projects** can earn credits through a voluntary offset mechanism.
-- **Carbon Credit Certificates (CCCs)** are traded on regulated power exchanges.
+For sellers, three parts of that policy matter most:
 
-The policy supports India's climate commitments, including its net-zero target for 2070. For international and aviation carbon markets, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+- **The offset mechanism:** non-obligated entities, such as project developers, can register eligible projects using methodologies approved under the CCTS and earn **Carbon Credit Certificates (CCCs)** for the domestic market.
+- **Article 6 of the Paris Agreement:** international transfer of mitigation outcomes needs host-country authorisation and **corresponding adjustments**, so the same reduction is not counted twice. MoEFCC leads India's engagement.
+- **Separate systems:** CCCs and ordinary voluntary credits from Indian projects are **not automatically eligible** for CORSIA or for international transfers.
 
-This guide explains why India chose this approach, how the policy evolved, what it aims to achieve and where it is heading. It is based on official notifications and reporting available in November 2026.
+So a developer who wants to sell abroad must first check which market a credit is meant for and whether government authorisation is needed. For the full set of market rules, see our overview of [carbon trading regulations in India](https://corsiacarboncredit.in/blog/carbon-trading-regulations-in-india/). For international and aviation carbon markets, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. The page is based on official notifications and reporting available in November 2026.
 
-## What Is Carbon Market Policy and Why Does India Need It?
+## Why India Chose a Carbon Market to Meet Its Climate Goals
 
 **Carbon market policy** is the set of government decisions that create and shape a market for greenhouse gas reductions. It covers who must take part, what targets apply, how units are issued and traded, and who supervises the system.
 
@@ -87,7 +88,7 @@ The intended benefits are:
 
 These are **policy objectives**. The legally binding requirements are those set out in the notified scheme, rules and regulations.
 
-## Carbon Credit Trading Scheme (CCTS) and Its Role in India's Carbon Market Policy
+## CCTS Rules That Shape What Indian Sellers Can Offer
 
 The **CCTS** is the legal instrument that turns policy into practice. It was made under the Energy Conservation Act, 2001, as amended in 2022.
 

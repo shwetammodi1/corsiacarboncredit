@@ -1,24 +1,25 @@
 ---
-title: "Carbon Credits Regulations in India: Rules, Policies, Compliance and Carbon Trading Framework"
+title: "CCTS Compliance Mechanism in India: Obligated Entities, Intensity Targets and Credit Surrender"
 excerpt: "How India regulates carbon credits: the Energy Conservation Act, the Carbon Credit Trading Scheme, the roles of MoP, BEE, MoEFCC, CERC and Grid-India, and what businesses must do."
 date: "2026-11-17"
+lastUpdated: "2026-12-09"
 topic: "India Carbon Market"
 tags: ["carbon credits regulations in India", "Carbon Credit Trading Scheme", "Indian Carbon Market", "BEE", "carbon credit certificate"]
 image: "/media/carbon-credits-regulations-in-india.jpg"
-metaTitle: "Carbon Credits Regulations in India: CCTS Rules Explained"
-metaDescription: "Carbon credits regulations in India explained: the CCTS, compliance and offset mechanisms, roles of BEE, MoP, MoEFCC and CERC, and how trading will work."
+metaTitle: "CCTS Compliance Mechanism: Rules for Obligated Entities"
+metaDescription: "Who must comply under India's CCTS, how emission intensity targets work per unit of output, and when obligated entities earn or must surrender CCCs."
 ---
 
-**Carbon credits regulations in India** are set mainly by the **Carbon Credit Trading Scheme (CCTS), 2023**. The scheme was made under the **Energy Conservation Act, 2001**, as amended in 2022, and it creates the **Indian Carbon Market**. It has two parts:
+Under India's **Carbon Credit Trading Scheme (CCTS), 2023**, the **compliance mechanism** is the part that creates legal obligations. It applies only to **obligated entities**: companies in sectors notified by the government, which must meet a **greenhouse gas emission intensity target** for each compliance year. The outcome works in two directions:
 
-- a **compliance mechanism**, under which notified energy-intensive industries must meet greenhouse gas emission intensity targets
-- a voluntary **offset mechanism**, under which other entities can earn credits for reduction projects
+- an entity that beats its target can earn **Carbon Credit Certificates (CCCs)**, each worth one tonne of CO₂e
+- an entity that misses its target must buy and **surrender** CCCs to cover the gap
 
-The **Ministry of Power** owns the scheme. The **Bureau of Energy Efficiency (BEE)** administers it, the **Central Electricity Regulatory Commission (CERC)** regulates trading, and **Grid Controller of India (Grid-India)** runs the registry. Both mechanisms issue **Carbon Credit Certificates (CCCs)**, each worth one tonne of CO₂e. For international and aviation carbon markets, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+As of March 2026, about 490 entities across seven sectors had obligations in force. The first compliance years are 2025–26 and 2026–27, with FY 2023–24 as the baseline year for the first sectors. The scheme also has a voluntary **offset mechanism** for non-obligated entities, which this page covers more briefly.
 
-This guide explains the rules, the institutions and the trading process in plain language, based on official notifications and reporting available in November 2026.
+The CCTS was made under the **Energy Conservation Act, 2001**, as amended in 2022. The **Ministry of Power** owns the scheme, the **Bureau of Energy Efficiency (BEE)** administers it, the **Central Electricity Regulatory Commission (CERC)** regulates trading, and **Grid Controller of India (Grid-India)** runs the registry. For the full set of market rules, see our overview of [carbon trading regulations in India](https://corsiacarboncredit.in/blog/carbon-trading-regulations-in-india/). For international and aviation carbon markets, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. The facts here are based on official notifications and reporting available in November 2026.
 
-## What Are Carbon Credits and Why Are They Regulated in India?
+## Why Compliance Needs a Trusted Carbon Credit
 
 A **carbon credit** represents a measured reduction or removal of greenhouse gases, generally **one tonne of carbon dioxide equivalent (tCO₂e)**. CO₂e converts gases such as methane into the amount of CO₂ with the same warming effect.
 
@@ -26,7 +27,7 @@ Governments regulate carbon markets because a credit is only valuable if everyon
 
 For India, a regulated market supports national climate goals. The country's updated Nationally Determined Contribution under the Paris Agreement aims to reduce the emissions intensity of GDP by 45% by 2030 from 2005 levels, and India has a net-zero target for 2070. A domestic carbon price gives industries a financial reason to cut emissions where it is cheapest to do so.
 
-## Overview of India's Carbon Credit Trading Scheme (CCTS)
+## How the CCTS Compliance Mechanism Is Set Up
 
 The **Carbon Credit Trading Scheme, 2023** was notified by the Ministry of Power on **28 June 2023**. An amendment on **19 December 2023** added the offset mechanism. The scheme establishes the **Indian Carbon Market (ICM)**, India's domestic carbon market.
 
