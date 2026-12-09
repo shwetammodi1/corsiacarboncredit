@@ -2,6 +2,7 @@
 title: "CORSIA Carbon Credits Insurance: Coverage, Risks and Protection"
 excerpt: "How insurance fits into CORSIA: corresponding adjustment insurance for first-phase units, approved insurer lists, other carbon project policies, what is and is not covered, costs, buffers versus insurance, and buyer and seller protection."
 date: "2026-11-24"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA carbon credits insurance", "carbon credit insurance", "corresponding adjustment insurance", "carbon credit delivery risk", "CORSIA compliance risk"]
 image: "/media/corsia-carbon-credits-insurance.jpg"
@@ -16,17 +17,20 @@ Under CORSIA's first-phase rules, programmes must deal with this risk, and some 
 - **Insurance is not a general ICAO requirement** for every CORSIA unit.
 - **Insurance cannot make an ineligible credit eligible.**
 
-For more background, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
-
-## Introduction to CORSIA Carbon Credits Insurance
-
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is ICAO's global market-based measure for international aviation. Airlines with offsetting requirements must **cancel eligible emissions units**. That makes carbon credits a **compliance tool** for aviation, not just a voluntary choice.
+Under **CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation), airlines that owe offsets meet them by **cancelling eligible emissions units**. That makes carbon credits a **compliance tool** for aviation, not just a voluntary choice.
 
 Compliance raises the stakes. If an airline cancels a unit that later proves ineligible or double-counted, it may not meet its obligation. Buyers, sellers and project developers therefore need **risk management**.
 
 **Carbon credit insurance** is one part of that toolkit. It transfers specified financial risks to an insurer in exchange for a premium.
 
 **Insurance is a risk-management tool, not a CORSIA eligibility requirement in itself**, unless a specific programme rule, contract or regulation requires it for a particular unit or transaction. The most important example is the corresponding adjustment rule explained below.
+
+## Key takeaways
+
+- The best-known CORSIA product covers the risk that a host country fails to apply a promised **corresponding adjustment**, by providing a replacement unit or money to buy one.
+- **Gold Standard** (approved policies from MIGA, Artio MGA Services, CFC Underwriting, Oka and, since July 2026, Blenheim) and the **Climate Action Reserve** (criteria published in August 2026) accept approved insurance for first-phase units.
+- Insurance is **not a general ICAO requirement**, cannot make an ineligible credit eligible, and usually does not cover market price falls.
+- There is **no standard premium**. Cost depends on location, volume, the risks covered, limits, deductibles and the insurer's assessment.
 
 ## What Is Carbon Credit Insurance?
 
@@ -188,7 +192,7 @@ Two points are clear:
 - **Commercial insurance and CORSIA eligibility are different things.** A delivery or performance policy does not affect eligibility.
 - **Insurance cannot make an otherwise ineligible credit CORSIA eligible.** A credit with the wrong vintage or an unapproved methodology stays ineligible, insured or not.
 
-Always check ICAO's latest **CORSIA Eligible Emissions Units** document and the programme's current rules. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains the eligibility checks.
+Always check ICAO's latest **CORSIA Eligible Emissions Units** document and the programme's current rules before treating units as [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/).
 
 ## Carbon Credit Insurance for Buyers and Sellers
 
@@ -267,7 +271,7 @@ Our guide to [registry management for CORSIA eligible credits](/blog/carbon-offs
 
 - Programmes such as Gold Standard and the Climate Action Reserve have published **insurance criteria or approved lists** for CORSIA.
 - **Political risk insurers** and **specialist carbon insurers** have entered the market.
-- Supply of authorised units remains short of demand. IATA estimated first-phase demand at 200–250 million units against about 72 million authorised in August 2026.
+- Authorised supply is still short. Only about 72 million units were covered by authorisations in August 2026, while IATA put first-phase demand at 200–250 million.
 
 **Possible developments, not predictions:**
 
@@ -278,38 +282,22 @@ Our guide to [registry management for CORSIA eligible credits](/blog/carbon-offs
 
 Research groups have also published discussion papers on whether insurance can address **reversal risk** more broadly, which remains an open question.
 
+## What this means for you
+
+Before you sign a CORSIA deal, ask whether the units carry approved corresponding adjustment cover, who the insured party is and what the policy excludes. Then read that policy alongside the sales contract, because insurance works best next to due diligence, clear replacement terms and correct registry records.
+
 ## Frequently Asked Questions
-
-::: accordion What is CORSIA carbon credits insurance?
-Insurance that protects buyers, sellers or developers against specified risks in CORSIA-related credits, most notably the risk that a host country fails to apply a corresponding adjustment.
-:::
-
-::: accordion Is insurance mandatory for CORSIA carbon credits?
-Not as a general ICAO requirement. But some programmes accept or require approved insurance for first-phase units whose corresponding adjustment is not yet confirmed.
-:::
 
 ::: accordion Can carbon credits be insured against invalidation?
 Yes, for specified events. Corresponding adjustment insurance is the main CORSIA example, and some policies cover invalidation from defined errors or fraud. Coverage depends on policy wording.
-:::
-
-::: accordion What does carbon credit insurance cover?
-It depends on the policy. Possible cover includes corresponding adjustment failure, delivery shortfalls, defined invalidation events, political risks, environmental liability and professional negligence.
 :::
 
 ::: accordion Does carbon credit insurance protect against price fluctuations?
 Generally no. Market price movements and normal investment losses are usually excluded. Buyers manage price risk through contracts and procurement strategy.
 :::
 
-::: accordion How much does carbon credit insurance cost?
-There is no standard rate. Premiums depend on project location, methodology, volume, risks covered, limits, deductibles and the insurer's assessment.
-:::
-
 ::: accordion Can carbon project developers purchase insurance?
 Yes. Developers can buy corresponding adjustment, performance, political risk, environmental liability and business interruption cover, depending on availability in their market.
-:::
-
-::: accordion What is the difference between carbon credit insurance and buffer pools?
-A buffer pool is credits held back by a programme to cover reversals across many projects. Insurance is a contract with a third-party insurer that pays for specified losses.
 :::
 
 ::: accordion Can insurance make a carbon credit CORSIA-eligible?
@@ -319,14 +307,6 @@ No. Insurance cannot fix an unapproved programme, wrong vintage or ineligible me
 ::: accordion How can buyers protect themselves when purchasing CORSIA carbon credits?
 Check ICAO's eligible units list, the CORSIA label, the Letter of Authorisation and registry records. Use strong contracts with replacement obligations, and confirm any approved insurance and who it protects.
 :::
-
-## Conclusion
-
-Insurance has become an important part of the CORSIA market, mainly because of **corresponding adjustment risk**. Programmes such as Gold Standard and the Climate Action Reserve accept **approved insurance** as a way to compensate if a host country does not deliver the adjustment it promised. Other policies, such as political risk, performance and liability cover, help manage project and transaction risks.
-
-But insurance is **not a general ICAO requirement**, **cannot make an ineligible credit eligible**, and usually **does not cover price risk**. It works best alongside thorough due diligence, clear contracts and correct registry records.
-
-To learn more about CORSIA carbon credits and carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

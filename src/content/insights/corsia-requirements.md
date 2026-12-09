@@ -10,7 +10,7 @@ metaTitle: "CORSIA Requirements Checklist: Who Is Covered, What to File"
 metaDescription: "CORSIA requirements checklist for airlines: who is covered, who is exempt and what to file, from the monitoring plan and emissions report to cancellation."
 ---
 
-**Is your airline covered by CORSIA, and what does it have to file?** Coverage rests on three tests: the operator flies **international flights** between two different States, emits **more than 10,000 tonnes of CO₂ a year** from those flights, and uses aeroplanes **above 5,700 kg** maximum take-off mass. A covered operator files an **Emissions Monitoring Plan**, an annual **Emissions Report** and a **verification report** from an accredited body. Where it flies between States that both take part in offsetting, it must also cancel **CORSIA Eligible Emissions Units** and file an **Emissions Unit Cancellation Report**. For more on those units, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**Is your airline covered by CORSIA, and what does it have to file?** Coverage rests on three tests: the operator flies **international flights** between two different States, emits **more than 10,000 tonnes of CO₂ a year** from those flights, and uses aeroplanes **above 5,700 kg** maximum take-off mass. A covered operator files an **Emissions Monitoring Plan**, an annual **Emissions Report** and a **verification report** from an accredited body. Where it flies between States that both take part in offsetting, it must also cancel **CORSIA Eligible Emissions Units** and file an **Emissions Unit Cancellation Report**.
 
 Domestic flights, humanitarian, medical and firefighting flights, and operators at or below the 10,000-tonne threshold are exempt. The checklist below puts each requirement, who it applies to and what to submit in one place. For how airlines then work through these obligations, from monitoring to buying and cancelling units, see our guide to [CORSIA compliance](https://corsiacarboncredit.in/blog/corsia-compliance/). The checklist reflects ICAO rules and guidance available in **November 2026**.
 
@@ -26,7 +26,7 @@ Domestic flights, humanitarian, medical and firefighting flights, and operators 
 
 ## What Is CORSIA?
 
-**CORSIA** stands for the **Carbon Offsetting and Reduction Scheme for International Aviation**. It was adopted by the **International Civil Aviation Organization (ICAO)**, the UN agency for civil aviation, in 2016. Its requirements are set out in ICAO's **Standards and Recommended Practices (SARPs)** in **Annex 16, Volume IV** to the Chicago Convention, supported by ICAO's implementation documents.
+**CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation) was adopted by the **International Civil Aviation Organization (ICAO)**, the UN agency for civil aviation, in 2016. Its requirements are set out in ICAO's **Standards and Recommended Practices (SARPs)** in **Annex 16, Volume IV** to the Chicago Convention, supported by ICAO's implementation documents.
 
 The scheme addresses CO₂ from international aviation in two ways:
 
@@ -305,35 +305,29 @@ Running these steps as a continuous cycle, rather than as a once-a-year exercise
 
 - updates to monitoring, reporting or unit rules through ICAO periodic reviews
 - changes to **emissions unit eligibility criteria** for later compliance periods
-- more host countries implementing **Article 6** authorisations, which could ease supply. IATA estimated first-phase demand at 200–250 million units, against about 72 million covered by compatible authorisations in August 2026.
+- more host countries implementing **Article 6** authorisations, which could ease supply. IATA's figures show the gap: first-phase demand of 200–250 million units, with only about 72 million covered by compatible authorisations in August 2026.
 - a larger role for **sustainable aviation fuel**, reducing offsetting requirements
 
 Our step-by-step guide on [how CORSIA works](https://corsiacarboncredit.in/blog/how-does-corsia-work/) shows how these requirements fit together in the annual cycle.
 
+## Quick checklist
+
+Monitoring, reporting and verification apply to every covered operator, while offsetting depends on which States take part and becomes much wider from 2027. Mark off each item for the year:
+
+- [ ] Check scope: the 10,000-tonne threshold, the 5,700 kg aircraft mass, flight types and covered State pairs.
+- [ ] Get your Emissions Monitoring Plan approved, with an approved fuel method, and update it when operations change.
+- [ ] Monitor fuel on every international flight and keep records for the required retention period.
+- [ ] Have the annual Emissions Report, by State pair, verified by an accredited body and submit it, generally by 30 April.
+- [ ] Review the offsetting requirement your national authority calculates.
+- [ ] Source units against current ICAO guidance, checking programme approval, vintage, authorisation and labels.
+- [ ] Cancel units and file the Emissions Unit Cancellation Report; for 2024–2026, units must be cancelled by January 2028.
+
+Relying on outdated guidance, or assuming any carbon credit will do, is where most problems start.
+
 ## Frequently Asked Questions
-
-::: accordion What are the main requirements of CORSIA?
-Covered operators must monitor fuel use under an approved plan, report verified CO₂ emissions every year and, for routes between participating States, cancel eligible emissions units to cover their offsetting requirement.
-:::
-
-::: accordion Who needs to comply with CORSIA?
-Aeroplane operators with more than 10,000 tonnes of CO₂ a year from international flights, using aeroplanes above 5,700 kg maximum take-off mass. Humanitarian, medical and firefighting flights are excluded.
-:::
-
-::: accordion What are the CORSIA reporting requirements for airlines?
-Operators submit an annual verified Emissions Report to their national authority, generally by 30 April of the following year, covering emissions by State pair and any eligible fuel claims.
-:::
-
-::: accordion What is CORSIA emissions monitoring?
-Recording fuel use on every international flight under an approved Emissions Monitoring Plan, using an approved method, and converting fuel to CO₂ with ICAO's conversion factors.
-:::
 
 ::: accordion Does CORSIA require airlines to buy carbon credits?
 Only if they have an offsetting requirement on covered routes. In that case they must acquire and cancel CORSIA eligible emissions units, not ordinary voluntary credits.
-:::
-
-::: accordion What are CORSIA eligible emissions units?
-Carbon credits from ICAO-approved programmes that meet the compliance period's conditions, including vintage, host-country authorisation and a CORSIA label in the registry.
 :::
 
 ::: accordion What are the three phases of CORSIA?
@@ -344,21 +338,9 @@ The pilot phase (2021–2023) and first phase (2024–2026), with voluntary Stat
 The national authority multiplies the airline's emissions on covered routes by ICAO's growth factor, then subtracts reductions from CORSIA eligible fuels.
 :::
 
-::: accordion What happens if an airline does not meet CORSIA requirements?
-Its national authority can require corrections and apply enforcement measures under national law. Penalties are set by each State and are not uniform.
-:::
-
 ::: accordion Are CORSIA requirements mandatory for all international airlines?
 No. Monitoring and reporting apply to operators above the thresholds. Offsetting applies only to routes between participating States, and some flights and new entrants are exempt.
 :::
-
-## Conclusion
-
-**CORSIA requirements** fall into four areas: **monitoring** fuel use under an approved plan, **reporting** annual emissions, **verifying** those reports independently and, where routes are covered, **offsetting** growth by cancelling eligible emissions units. The first three apply to every covered operator. The fourth depends on which States take part, and becomes much wider from 2027.
-
-Airlines that keep accurate fuel data, maintain up-to-date monitoring plans, plan verification early and check every unit's eligibility will find compliance manageable. Relying on outdated guidance or assuming any carbon credit will do is where problems start.
-
-To learn more about CORSIA eligible units and airline compliance, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

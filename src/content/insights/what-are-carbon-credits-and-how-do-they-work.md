@@ -148,27 +148,28 @@ One point deserves emphasis: buying carbon credits and reducing emissions inside
 
 ### How Do Carbon Credits Support Aviation and CORSIA?
 
-International aviation is difficult to decarbonise quickly because alternatives such as sustainable fuels and new aircraft technologies are still scaling up. To address emissions growth in the sector, the International Civil Aviation Organization (ICAO) developed CORSIA, the Carbon Offsetting and Reduction Scheme for International Aviation.
+International aviation is difficult to decarbonise quickly because alternatives such as sustainable fuels and new aircraft technologies are still scaling up. To address emissions growth in the sector, the International Civil Aviation Organization (ICAO) developed CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation).
 
-Under CORSIA, airlines monitor and report their international flight emissions each year, with verification of those reports. Offsetting requirements apply according to the scheme’s rules, and operators meet them by cancelling eligible emissions units. Readers who want additional context on this segment can learn more about [CORSIA Carbon Credits](https://corsiacarboncredit.in/) and how eligible units are positioned in aviation offsetting.
+Under CORSIA, airlines monitor and report their international flight emissions each year, with verification of those reports. Offsetting requirements apply according to the scheme’s rules, and operators meet them by cancelling eligible emissions units.
 
 CORSIA has its own eligibility requirements. Units must come from programmes approved by ICAO, and conditions such as vintage restrictions for each compliance phase and requirements on avoiding double claiming apply. Registry documentation and cancellation records are essential to demonstrate compliance. This means ordinary voluntary carbon credits cannot automatically be used for CORSIA compliance. Always check ICAO’s latest published requirements.
 
-**In short,** understanding what carbon credits are and how they work means seeing the whole chain: a measured outcome, independent verification, registry tracking, and retirement. Used carefully alongside real emission reductions, high-quality credits can play a useful supporting role.
+Understanding how carbon credits work means seeing the whole chain: a measured outcome, independent verification, registry tracking, and retirement. Used carefully alongside real emission reductions, high-quality credits can play a useful supporting role.
+
+### Quick checklist
+
+- [ ] Confirm the project follows an approved methodology with a credible baseline
+- [ ] Check that an independent body validated the design and verified the results
+- [ ] Look up each credit's serial number, vintage and status in the registry
+- [ ] Read the verification reports and check whether any claims have already been made against the credits
+- [ ] Make sure ownership is recorded in your registry account after purchase
+- [ ] Retire or cancel the credits when you use them, so they cannot be used twice
+- [ ] For CORSIA use, check ICAO's latest requirements before assuming a credit qualifies
 
 ### Frequently Asked Questions
 
-**1. What are carbon credits in simple words?**
-A carbon credit is a tradable unit that represents a measured amount of greenhouse gas emissions reduced, avoided, or removed, generally one tonne of CO₂e. Organisations can buy and retire credits to support climate projects or address emissions they cannot yet eliminate.
-
-**2. How does the carbon credit system work?**
-A project follows an approved methodology, measures its results, and has them independently verified. The programme then issues credits in a registry, buyers purchase them, and the credits are retired when used for a claim or compliance purpose.
-
-**3. How is one carbon credit generated?**
+**1. How is one carbon credit generated?**
 A credit is generated when a project demonstrates a verified reduction, avoidance, or removal of one tonne of CO₂e compared with a baseline, under an approved methodology. After verification, the programme issues the credit with a unique serial number.
 
-**4. How do companies buy and sell carbon credits?**
+**2. How do companies buy and sell carbon credits?**
 Project developers sell credits directly to buyers or through brokers and trading platforms. Buyers hold them in registry accounts and retire them when making a claim. In compliance markets, only units that meet the scheme’s rules can be used.
-
-**5. Are all carbon credits eligible under CORSIA?**
-No. CORSIA accepts only emissions units that meet ICAO’s eligibility requirements. Ordinary voluntary carbon credits are not automatically eligible, so check ICAO’s current guidance before assuming a credit qualifies.

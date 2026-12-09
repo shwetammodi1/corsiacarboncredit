@@ -2,6 +2,7 @@
 title: "CORSIA Carbon Credits Trading in India: Market Opportunities and Process"
 excerpt: "How CORSIA carbon credit trading works for Indian buyers, sellers and project developers: ICAO eligibility, host-country authorisation, India's 2027 offsetting start, the CCTS, step-by-step buying and selling, and the main challenges."
 date: "2026-11-24"
+lastUpdated: "2026-12-09"
 topic: "India Carbon Market"
 tags: ["CORSIA carbon credits India", "CORSIA carbon credit trading", "CORSIA eligible carbon credits", "Indian carbon credit market", "host-country authorisation"]
 image: "/media/corsia-carbon-credits-trading-in-india.jpg"
@@ -9,13 +10,11 @@ metaTitle: "CORSIA Carbon Credits Trading in India: Rules and Process"
 metaDescription: "CORSIA carbon credits trading in India explained: ICAO eligibility, host-country authorisation, India's 2027 start, the CCTS, and how to buy and sell units."
 ---
 
-**How does CORSIA carbon credits trading work in India?** CORSIA is ICAO's offsetting scheme for international aviation. Under it, airlines must **cancel eligible emissions units**. Indian project developers can supply these units, but **only** if the credits come from an **ICAO-approved programme** and meet **unit-level conditions**. For the first phase, those conditions include **host-country authorisation** from India with a **corresponding adjustment**. There is **no central CORSIA exchange**: units are traded through brokers, exchanges and direct deals, then transferred and cancelled in programme registries. India's own **Carbon Credit Certificates are a separate, domestic instrument**. Indian airlines will face CORSIA offsetting requirements from **2027**. For more background, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**How does CORSIA carbon credits trading work in India?** CORSIA is ICAO's offsetting scheme for international aviation. Under it, airlines must **cancel eligible emissions units**. Indian project developers can supply these units, but **only** if the credits come from an **ICAO-approved programme** and meet **unit-level conditions**. For the first phase, those conditions include **host-country authorisation** from India with a **corresponding adjustment**. There is **no central CORSIA exchange**: units are traded through brokers, exchanges and direct deals, then transferred and cancelled in programme registries. India's own **Carbon Credit Certificates are a separate, domestic instrument**. Indian airlines will face CORSIA offsetting requirements from **2027**.
 
 This guide explains the rules, the trading process for buyers and sellers, how India's domestic market fits in, and the real opportunities and challenges.
 
-## Introduction to CORSIA Carbon Credit Trading in India
-
-**CORSIA**, the **Carbon Offsetting and Reduction Scheme for International Aviation**, was adopted by the International Civil Aviation Organization (ICAO) in 2016. It aims to stabilise net CO₂ emissions from international aviation by requiring airlines to offset emissions growth.
+**CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation) was adopted by the International Civil Aviation Organization (ICAO) in 2016. It aims to stabilise net CO₂ emissions from international aviation by requiring airlines to offset emissions growth.
 
 Carbon credit trading matters to aviation because airlines cannot yet cut emissions fast enough with fuel efficiency and sustainable aviation fuel alone. **Eligible emissions units** let them compensate for the rest.
 
@@ -26,6 +25,12 @@ India connects with this market in three ways:
 - **As an aviation market:** Indian airlines will face offsetting requirements from 2027.
 
 Interest is growing because CORSIA units have been priced above the average voluntary credit, and buyers increasingly want **high-integrity, authorised** credits.
+
+## At a glance
+
+- **Price:** CORSIA Phase 1 units were assessed at **USD 13.00 per tCO₂e** by Fastmarkets, as of 18 November 2026.
+- **Demand vs supply:** IATA put first-phase demand at **200–250 million units**; authorised supply covered about **72 million units**, as of August 2026.
+- **India's domestic market:** large-scale trading of Carbon Credit Certificates had not started as of November 2026; BEE was quoted that month as saying trading would begin for most sectors by the end of 2027.
 
 ## What Is CORSIA and How Does It Work?
 
@@ -101,7 +106,7 @@ The ICAO Council approves **emissions unit programmes** against the **CORSIA Emi
 
 ### Individual credit eligibility
 
-Programme approval **does not make every credit eligible**. Each unit must also meet the compliance period's conditions:
+Even within an approved programme, each unit must also meet the compliance period's conditions:
 
 - **Activity start dates and vintages:** for the first phase, generally activities starting on or after 1 January 2016 and vintages from 2021 to 2026.
 - **Methodologies:** some methodologies or project types are excluded within approved programmes.
@@ -109,7 +114,7 @@ Programme approval **does not make every credit eligible**. Each unit must also 
 - **Corresponding adjustments:** under **Article 6 of the Paris Agreement**, India adds the authorised tonnes back to its own emissions accounts, so they are not counted twice.
 - **Registry labelling and cancellation:** units must be labelled as CORSIA eligible and cancelled through the registry.
 
-**Always check ICAO's latest "CORSIA Eligible Emissions Units" document.** Approvals and conditions are updated, and older lists may be out of date. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains these checks in more detail.
+**Always check ICAO's latest "CORSIA Eligible Emissions Units" document.** Approvals and conditions are updated, and older lists of [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) may be out of date.
 
 ## Can Indian Carbon Projects Supply CORSIA-Eligible Credits?
 
@@ -172,7 +177,7 @@ An **airline buys for compliance** and cancels the units. A **trader or intermed
 
 ## Opportunities for Indian Carbon Credit Developers and Suppliers
 
-- **Aviation-related demand:** IATA estimated first-phase demand at **200–250 million units**, while authorised supply covered about **72 million units** in August 2026.
+- **Aviation-related demand:** IATA's first-phase demand estimate is far above the authorised supply (see the figures at the top of this guide).
 - **Second-phase demand:** an ICF analysis estimated that about **1.36 billion tonnes** of CO₂ could need offsetting under CORSIA from 2027 to 2035.
 - **International buyer relationships** with airlines and traders.
 - **High-integrity project development**, especially in activities on India's Article 6.2 list.
@@ -206,7 +211,7 @@ An **airline buys for compliance** and cancels the units. A **trader or intermed
 | **Buyers and sellers** | Airlines, traders, international developers | Obligated Indian entities, domestic project owners | Companies, traders |
 | **International acceptance** | Accepted for CORSIA if eligible | Domestic, not automatically accepted elsewhere | Varies by buyer |
 
-Other international compliance instruments, such as **EU ETS allowances**, are different again.
+Other international compliance instruments, such as **EU ETS allowances**, are different again. For comparison with another national compliance market, see our guide to the [carbon credit price in Australia](/blog/carbon-credit-price-australia-chart/).
 
 **Indian CCCs are not automatically CORSIA eligible** and cannot be treated as interchangeable with CORSIA EEUs.
 
@@ -228,34 +233,18 @@ Other international compliance instruments, such as **EU ETS allowances**, are d
 
 This article does not forecast prices or guarantee business opportunities.
 
+## What this means for buyers and sellers
+
+Neither side can skip a link in the chain: buyers should confirm programme approval, vintage, the CORSIA label and India's Letter of Authorisation before paying, while sellers need authorisation with a corresponding adjustment before their units count for CORSIA. Prices move, so treat any quote as a snapshot and plan around demand from Indian airlines from 2027. Buyers can [browse listed units on our marketplace](/marketplace/), and Indian developers holding authorised inventory can [put it up for sale here](https://carboncredit.dstechnoverse.com/sell).
+
 ## Frequently Asked Questions
 
 ::: accordion Can CORSIA carbon credits be traded in India?
 Yes, CORSIA-eligible units can be bought and sold by Indian participants through brokers, traders and programme registries. There is no Indian or ICAO CORSIA exchange, and units must meet ICAO eligibility rules.
 :::
 
-::: accordion How does CORSIA carbon credit trading work?
-Projects issue credits under an ICAO-approved programme. Eligible units are labelled in the registry, sold to airlines or traders, and cancelled by airlines to meet their offsetting obligations.
-:::
-
 ::: accordion Can Indian companies sell CORSIA-eligible carbon credits?
 Yes, if their credits come from an approved programme, meet the vintage and scope rules, and are authorised by India with a corresponding adjustment. Without authorisation, first-phase units are not eligible.
-:::
-
-::: accordion Who can buy CORSIA carbon credits in India?
-Airlines buy for compliance. Traders, brokers and investors may also buy to resell or finance projects, but only airlines use them for CORSIA obligations.
-:::
-
-::: accordion Are Indian carbon credits automatically eligible for CORSIA?
-No. Programme approval, vintage, methodology, host-country authorisation, corresponding adjustment and labelling must all be satisfied.
-:::
-
-::: accordion What is the difference between CORSIA credits and Indian Carbon Credit Certificates?
-CORSIA units are international units for airline offsetting under ICAO rules. CCCs are domestic certificates under India's Carbon Credit Trading Scheme. They are not interchangeable.
-:::
-
-::: accordion How can I buy CORSIA carbon credits in India?
-Define the compliance period, check ICAO's current eligible units list, verify each credit's vintage, label and Letter of Authorisation, do registry due diligence, agree contract terms, then complete transfer and cancellation.
 :::
 
 ::: accordion What documents are required to sell CORSIA carbon credits?
@@ -265,18 +254,6 @@ Typically the project design document, verification reports, registry records, e
 ::: accordion Which Indian carbon projects can qualify for CORSIA?
 Only projects under approved programmes that meet ICAO's conditions and receive Indian authorisation. India's Article 6.2 list focuses on activities such as storage-linked renewables, solar thermal, offshore wind, green hydrogen and compressed biogas.
 :::
-
-::: accordion What is the future of CORSIA carbon credit trading in India?
-Indian airlines face offsetting requirements from 2027, which will create domestic demand. Supply will depend on India's authorisation process and on projects meeting ICAO's rules.
-:::
-
-## Conclusion
-
-CORSIA carbon credits trading in India is **not an open exchange**. It is a regulated chain: an ICAO-approved programme, an eligible project and vintage, **Indian host-country authorisation with a corresponding adjustment**, registry labelling, and transfer and cancellation for an airline.
-
-India's role is growing, as a **supplier**, a **host country** and, from **2027**, a market whose airlines must offset. But opportunities depend on eligibility, authorisation and demand, and India's domestic **CCCs remain separate** from CORSIA units.
-
-For comparison with another national compliance market, see our guide to the [carbon credit price in Australia](/blog/carbon-credit-price-australia-chart/). To learn more about CORSIA carbon credits and international carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

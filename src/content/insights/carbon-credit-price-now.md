@@ -16,9 +16,16 @@ This page tracks the latest **compliance carbon prices**: what companies and air
 - **CORSIA Phase 1 units** for international aviation: **USD 13.00 per tCO₂e** as of **18 November 2026**, a spot assessment (Fastmarkets)
 - **India's Carbon Credit Certificates:** **no official exchange price** as of **November 2026** (Bureau of Energy Efficiency)
 
-Other compliance markets, such as the **UK ETS**, **China's national ETS**, **South Korea's emissions trading scheme** and **California's cap-and-trade programme**, set their own allowance prices. This page does not yet carry dated figures for them, so check each scheme's official auction results or exchange data before relying on a number. For aviation-specific guidance, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Other compliance markets, such as the **UK ETS**, **China's national ETS**, **South Korea's emissions trading scheme** and **California's cap-and-trade programme**, set their own allowance prices. This page does not yet carry dated figures for them, so check each scheme's official auction results or exchange data before relying on a number.
 
 Compliance prices are **not** voluntary credit prices, and the two should not be mixed. If you want to know what one voluntary credit costs, see our guide to [carbon credit price per ton](https://corsiacarboncredit.in/blog/carbon-credit-price-per-ton/). The sections below also list dated voluntary figures for comparison, such as the Q3 2026 average of about **USD 6.92 per tCO₂e** (Sylvera).
+
+## At a glance
+
+- **Voluntary credits, all types:** about **USD 6.92 per tCO₂e** in **Q3 2026**, average of credits retired (Sylvera)
+- **CORSIA Phase 1 units:** **USD 13.00 per tCO₂e** as of **18 November 2026**, down from **USD 19.00** on **28 January 2026** (Fastmarkets)
+- **Reforestation (ARR) removals:** about **USD 12.80 to 23.47 per tCO₂e** in **Q3 2026**, depending on rating (Sylvera)
+- **EU ETS allowances:** around **€90 per tonne** as of **12–13 November 2026**, a compliance price, not a voluntary one (GMK Center)
 
 ## What Is the Current Carbon Credit Price in 2026?
 
@@ -120,11 +127,11 @@ EU allowances traded **around €90 per tonne** in mid-November 2026. Allowances
 
 ### CORSIA Carbon Credit Price
 
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is **ICAO's** global market-based measure for international aviation. Airlines with offsetting requirements must cancel **CORSIA eligible emissions units**, creating compliance demand.
+Under **CORSIA**, ICAO's scheme for international flights, airlines that owe offsets meet them by cancelling **CORSIA eligible emissions units**. That obligation is what creates compliance demand for these units.
 
 Units must come from a **programme approved by the ICAO Council** and meet **unit-level conditions**. For the first phase (2024–2026), these include eligible vintages, host-country authorisation with a corresponding adjustment, and CORSIA labelling in the registry.
 
-Because labelled supply is limited, CORSIA units have been assessed **above** the average voluntary price. Fastmarkets reported that more than **55 million tCO₂e** had been tagged as Phase 1 eligible by November 2026. IATA estimated demand at **200–250 million units** for the first phase.
+Because labelled supply is limited, CORSIA units have been assessed **above** the average voluntary price. Fastmarkets reported that more than **55 million tCO₂e** had been tagged as Phase 1 eligible by November 2026. That is well short of IATA's first-phase demand estimate of **200–250 million units**.
 
 **There is no guaranteed universal CORSIA price**, and ICAO does not set one. Our guide to the [CORSIA carbon credit price](/blog/corsia-carbon-credits-price-costs-and-pricing-factors/) covers this market in more detail.
 
@@ -291,11 +298,11 @@ Quality and certification can **improve** buyer interest, but they **do not guar
 - **Ignoring transaction and registry fees**
 - **Trusting unsupported price forecasts**
 
-## Frequently Asked Questions About Carbon Credit Prices
+## What this means for buyers and sellers
 
-::: accordion What is the carbon credit price right now in 2026?
-There is no single price. The average voluntary credit retired in Q3 2026 sold for about USD 6.92 per tCO₂e (Sylvera), and CORSIA Phase 1 units were assessed at USD 13.00 on 18 November 2026 (Fastmarkets).
-:::
+Treat every price on this page as a dated snapshot: voluntary credits averaged about **USD 7 per tonne** in Q3 2026, CORSIA Phase 1 units sat near **USD 13** in November, and EU allowances near **€90** belong to a separate compliance market. Buyers should compare quotes for the same project type, vintage and programme, while sellers should expect quality and eligibility, not price alone, to win buyers. If you want to see current offers side by side, browse the listings on our [marketplace](/marketplace/).
+
+## Frequently Asked Questions About Carbon Credit Prices
 
 ::: accordion How much does one carbon credit cost today?
 From a few dollars for lower-rated avoidance credits to over USD 100 for durable removals. The figure depends on project type, quality, vintage and eligibility.
@@ -305,22 +312,6 @@ From a few dollars for lower-rated avoidance credits to over USD 100 for durable
 About USD 6.92 per tCO₂e in Q3 2026 and USD 6.12 for Q1–Q3 2026, based on Sylvera's averages of credits retired.
 :::
 
-::: accordion Why are some carbon credits more expensive than others?
-Removals, higher ratings, newer vintages, strong additionality, permanence, co-benefits and compliance eligibility all increase what buyers will pay. Abundant, older or lower-rated credits sell for less.
-:::
-
-::: accordion What is the current price of CORSIA carbon credits?
-Fastmarkets assessed CORSIA Phase 1 spot units at USD 13.00 per tCO₂e on 18 November 2026, down from USD 19.00 in January 2026. There is no official ICAO price.
-:::
-
-::: accordion What is the carbon credit price in India?
-No official exchange price for India's Carbon Credit Certificates was available as of November 2026. Voluntary credits from Indian projects sell at international market prices.
-:::
-
-::: accordion Are carbon credit prices expected to increase?
-They may rise or fall. Demand for quality credits and CORSIA compliance could support prices, while new supply could weigh on them. Forecasts vary widely and are not guarantees.
-:::
-
 ::: accordion Where can I check live carbon credit prices?
 Use price reporting agencies such as Fastmarkets and S&P Global Platts, data providers such as Sylvera, exchanges such as ICE, marketplaces and broker quotes. Always check the date and figure type.
 :::
@@ -328,18 +319,6 @@ Use price reporting agencies such as Fastmarkets and S&P Global Platts, data pro
 ::: accordion What is the difference between voluntary and compliance carbon credit prices?
 Voluntary credits are project-based and bought by choice. Compliance prices, such as EU allowances at around €90 in November 2026, are for government permits under a cap. They are different instruments.
 :::
-
-::: accordion Does one carbon credit always represent one tonne of CO₂?
-Generally one metric tonne of CO₂ equivalent (tCO₂e), which can include other greenhouse gases converted into CO₂ terms, under the issuing programme's rules.
-:::
-
-## Conclusion
-
-So, what is the carbon credit price now? In November 2026, the average voluntary credit costs about **USD 7 per tonne**, CORSIA Phase 1 units about **USD 13**, and durable removals far more. EU allowances near **€90** belong to a different, compliance market, and India's CCCs have **no official price yet**.
-
-Prices differ because credits differ in **project type, quality, certification, vintage and eligibility**. Voluntary, compliance and CORSIA markets each have their own demand and pricing. Buyers and sellers should rely on **current, dated and reliable data**, and compare like with like.
-
-To learn more about CORSIA carbon credits and carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

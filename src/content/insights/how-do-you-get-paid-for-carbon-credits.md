@@ -2,6 +2,7 @@
 title: "How Do You Get Paid for Carbon Credits? A Complete Guide"
 excerpt: "The full journey from a carbon project to payment: who can earn, the eight steps to selling credits, where to sell, how revenue is calculated, current price data, CORSIA sales and how to avoid scams."
 date: "2026-11-21"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["how to sell carbon credits", "carbon credit payment", "carbon credit income", "carbon credit buyers", "carbon credits for farmers"]
 image: "/media/how-do-you-get-paid-for-carbon-credits.jpg"
@@ -9,18 +10,16 @@ metaTitle: "How Do You Get Paid for Carbon Credits? A Complete Guide"
 metaDescription: "How do you get paid for carbon credits? Learn the selling process, who buys credits, payment terms, revenue calculations, price data and scam warning signs."
 ---
 
-**How do you get paid for carbon credits?** You develop an eligible project that reduces or removes emissions, register it with a carbon-crediting programme, and have its results independently verified. The programme then issues credits into a registry. You sell those credits to a buyer, transfer them, and receive payment under the terms of your sales contract. For how credits are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**How do you get paid for carbon credits?** You develop an eligible project that reduces or removes emissions, register it with a carbon-crediting programme, and have its results independently verified. The programme then issues credits into a registry. You sell those credits to a buyer, transfer them, and receive payment under the terms of your sales contract.
 
 This guide explains the complete journey, from planning a project to receiving payment, for farmers, landowners, businesses and project developers. It uses dated, sourced price data and **does not promise any particular income**.
-
-## Introduction to Getting Paid for Carbon Credits
 
 A **carbon credit** is a tradable certificate representing **one metric tonne of CO₂ equivalent (tCO₂e)** reduced or removed, subject to the issuing programme's rules.
 
 Credits generate revenue because organisations buy them:
 
 - **companies** to compensate for emissions they cannot yet cut, or to meet net-zero pledges
-- **airlines** to meet obligations under CORSIA
+- **airlines** to meet obligations under CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation)
 - **governments** to help meet climate targets through international cooperation
 - **brokers and traders** to resell to end buyers
 
@@ -259,14 +258,14 @@ Buyers judge credits by their **quality, documentation, verification, registry r
 
 - **Voluntary carbon market:** buyers purchase credits by choice, for their own climate targets or claims.
 - **Compliance carbon markets:** buyers purchase units because a law or scheme requires it.
-- **CORSIA:** ICAO's Carbon Offsetting and Reduction Scheme for International Aviation requires airlines to offset growth in international aviation emissions. They do this by cancelling **CORSIA eligible emissions units**.
+- **CORSIA:** ICAO's scheme for international aviation requires airlines to offset growth in international aviation emissions. They do this by cancelling **CORSIA eligible emissions units**.
 
 To sell into CORSIA, a credit must meet **two sets of requirements**:
 
 1. **Programme eligibility:** the issuing programme must be approved by the ICAO Council for the relevant compliance period.
 2. **Unit eligibility:** the credit must meet that period's conditions, including **vintage**, scope, **host-country authorisation** with a corresponding adjustment, and labelling in the registry.
 
-Airlines are the main buyers, and demand is driven by their compliance deadlines. **Ordinary voluntary credits are not automatically CORSIA eligible**, even from the same programme. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains these checks.
+Airlines are the main buyers, and demand is driven by their compliance deadlines. **Ordinary voluntary credits are not automatically accepted as [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/)**, even from the same programme.
 
 ## Risks and Challenges When Getting Paid for Carbon Credits
 
@@ -328,15 +327,21 @@ Warning signs include:
 
 Prices and demand can rise or fall, so plans should not depend on a single forecast.
 
+## Quick checklist
+
+Payment comes only after every link in the chain holds, so confirm each one:
+
+- [ ] Get carbon rights and land tenure confirmed in writing.
+- [ ] Choose a crediting programme and a methodology that fits, and check additionality.
+- [ ] Have the design validated by an accredited VVB and register the project.
+- [ ] Keep complete monitoring records and get the results independently verified.
+- [ ] Check the issued credits and their serial numbers in the programme registry.
+- [ ] Check the buyer, then sign a contract that sets quantity, price, vintage, delivery and payment terms.
+- [ ] Transfer or retire the credits, invoice the buyer and take tax advice on the income.
+
+Actual income depends on credit quality, project costs, buyer demand, contract terms and market conditions, and no one can guarantee a price or a buyer. Holders of issued, registry-listed credits can [put them in front of buyers](https://carboncredit.dstechnoverse.com/sell).
+
 ## Frequently Asked Questions
-
-::: accordion How do you get paid for carbon credits?
-Develop an eligible project, register it, monitor results and have them independently verified. Once the programme issues credits, sell them to a buyer and receive payment, usually by bank transfer, under your sales contract.
-:::
-
-::: accordion How much money can you make selling carbon credits?
-It varies widely. The average voluntary credit retired in Q3 2026 sold for about USD 6.92 per tonne (Sylvera), while removals often earn far more. Net income is lower after fees, commissions and revenue sharing.
-:::
 
 ::: accordion Who buys carbon credits from farmers and businesses?
 Companies with climate targets, airlines under CORSIA, governments through Article 6 cooperation, and brokers or traders who resell credits. Farmers usually sell through aggregators.
@@ -350,21 +355,9 @@ Individuals cannot sell credits for everyday green actions. Landowners and farme
 Often a year or more from project start to first issuance, and longer for nature-based projects. After issuance, payment timing depends on the contract: on delivery, in stages, or in advance under a forward deal.
 :::
 
-::: accordion How are carbon credit payments calculated?
-Gross revenue = number of credits sold × agreed price per credit. Net income is what remains after verification, registry, broker and monitoring costs, taxes and any revenue sharing.
-:::
-
 ::: accordion Can carbon credits be sold under CORSIA?
 Yes, but only CORSIA eligible emissions units from ICAO-approved programmes that meet the compliance period's conditions, including vintage and host-country authorisation. Ordinary voluntary credits do not automatically qualify.
 :::
-
-## Conclusion
-
-So, how do you get paid for carbon credits? You develop an eligible project, register it, measure the reductions or removals, get them independently verified, receive issued credits and sell them through a suitable channel under a clear contract.
-
-**Actual income depends on credit quality, project costs, buyer demand, contract terms and market conditions.** No one can guarantee a price or a buyer. Careful planning, clear carbon rights and checking every counterparty matter as much as the project itself.
-
-To learn more about CORSIA carbon credits and international carbon market developments, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

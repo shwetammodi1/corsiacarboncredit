@@ -17,7 +17,18 @@ Under India's **Carbon Credit Trading Scheme (CCTS), 2023**, the **compliance me
 
 As of March 2026, about 490 entities across seven sectors had obligations in force. The first compliance years are 2025–26 and 2026–27, with FY 2023–24 as the baseline year for the first sectors. The scheme also has a voluntary **offset mechanism** for non-obligated entities, which this page covers more briefly.
 
-The CCTS was made under the **Energy Conservation Act, 2001**, as amended in 2022. The **Ministry of Power** owns the scheme, the **Bureau of Energy Efficiency (BEE)** administers it, the **Central Electricity Regulatory Commission (CERC)** regulates trading, and **Grid Controller of India (Grid-India)** runs the registry. For the full set of market rules, see our overview of [carbon trading regulations in India](https://corsiacarboncredit.in/blog/carbon-trading-regulations-in-india/). For international and aviation carbon markets, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. The facts here are based on official notifications and reporting available in November 2026.
+The CCTS was made under the **Energy Conservation Act, 2001**, as amended in 2022. The **Ministry of Power** owns the scheme, the **Bureau of Energy Efficiency (BEE)** administers it, the **Central Electricity Regulatory Commission (CERC)** regulates trading, and **Grid Controller of India (Grid-India)** runs the registry. For the full set of market rules, see our overview of [carbon trading regulations in India](https://corsiacarboncredit.in/blog/carbon-trading-regulations-in-india/). The facts here are based on official notifications and reporting available in November 2026.
+
+## At a glance
+
+| Rule | Body | What it requires |
+|---|---|---|
+| Energy Conservation Act, 2001 (amended 2022) | Ministry of Power | Gives the government power to specify a carbon credit trading scheme |
+| Carbon Credit Trading Scheme, 2023 (amended 19 December 2023) | Ministry of Power | Sets up the Indian Carbon Market, with a compliance mechanism and an offset mechanism |
+| Detailed procedures (July 2024) | Bureau of Energy Efficiency (BEE) | Explain how to comply in practice and how carbon verification agencies are accredited |
+| Emission intensity target notifications (October 2025, January 2026) | Government, with MoEFCC involved | Obligated entities meet a per-unit GHG intensity target each compliance year, or surrender CCCs for the gap |
+| CERC CCC trading regulations, 2026 | CERC | CCCs trade on designated power exchanges, with surveillance and bans on manipulation and insider trading |
+| CCC registry | Grid-India | Keeps accounts and tracks issuance, transfer and surrender of CCCs |
 
 ## Why Compliance Needs a Trusted Carbon Credit
 
@@ -177,6 +188,12 @@ Indian projects have long issued credits under international voluntary programme
 
 Indian rules may increasingly align with international frameworks. Any such links will depend on future government decisions.
 
+## What to do next
+
+- **Obligated entities in notified sectors:** meet the intensity target for 2025–26 and 2026–27, keep emissions and production data accurate, have it verified, and plan to surrender CCCs for any shortfall.
+- **Companies unsure whether they are covered:** check the sector notifications now, build reliable emissions data systems, and weigh efficiency investment against buying CCCs.
+- **Voluntary participants and market watchers:** follow BEE procedures, CERC trading rules and the exchanges, since expected trading start dates still range from 2026 to the end of 2027.
+
 ## Frequently Asked Questions
 
 ::: accordion What are the carbon credit regulations in India?
@@ -185,14 +202,6 @@ They are mainly the Carbon Credit Trading Scheme, 2023, made under the Energy Co
 
 ::: accordion What is the Carbon Credit Trading Scheme (CCTS) in India?
 It is India's domestic carbon market. Notified energy-intensive entities must meet emission intensity targets under a compliance mechanism, and other entities can earn credits through an offset mechanism. Both issue Carbon Credit Certificates.
-:::
-
-::: accordion Which government authority regulates carbon credits in India?
-Several share the role. The Ministry of Power owns the scheme, BEE administers it, MoEFCC leads climate policy and Article 6, CERC regulates trading, and Grid-India runs the registry.
-:::
-
-::: accordion Who is eligible to participate in India's carbon credit market?
-Obligated entities in notified sectors must participate. Non-obligated entities can participate voluntarily through the offset mechanism by registering eligible projects.
 :::
 
 ::: accordion How can companies earn carbon credits in India?
@@ -206,12 +215,6 @@ No. Only entities in sectors notified under the compliance mechanism have obliga
 ::: accordion What is the difference between voluntary carbon credits and Indian Carbon Credit Certificates?
 Voluntary credits are issued by independent programmes such as Verra for voluntary claims. Carbon Credit Certificates are issued under India's government scheme for domestic compliance and trading. Neither is automatically accepted in the other system.
 :::
-
-## Key Takeaways
-
-Carbon credits regulations in India are built around the Carbon Credit Trading Scheme. The Ministry of Power sets the framework, BEE runs the scheme, CERC regulates trading and Grid-India keeps the registry. Notified industries must meet emission intensity targets, while others can earn certificates through offsets. Obligations apply only to notified entities, and timelines for trading are still developing.
-
-Businesses should check whether they are covered, invest in reliable emissions data and follow official updates closely. For more on international carbon credits, eligibility and aviation compliance, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

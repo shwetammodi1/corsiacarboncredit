@@ -20,9 +20,15 @@ These benefits come from work the scheme already demands. ICAO's **Carbon Offset
 
 Because one set of rules covers international aviation, an airline flying across many States is not left juggling a patchwork of national schemes. The climate side of the scheme is covered in our guide to [CORSIA aviation sustainability](https://corsiacarboncredit.in/blog/corsia-carbon-credits-aviation-sustainability/). The focus here is the business case: what compliance gives an airline commercially, what it costs, and where its limits lie. CORSIA does **not** make an airline carbon-neutral, and it does not guarantee financial returns.
 
+## Key takeaways
+
+- CORSIA combines annual MRV with offsetting where it applies, under one ICAO framework for international aviation.
+- Compliance gives airlines verified emissions data, regulatory preparedness and incentives for fuel efficiency.
+- Claiming CORSIA eligible fuels can reduce an airline's offsetting requirement.
+- CORSIA has real costs and does not make airlines carbon-neutral. Offsetting complements, but does not replace, direct emissions reductions.
+
 ## What Is CORSIA and Why Was It Introduced?
 
-- **Full form:** Carbon Offsetting and Reduction Scheme for International Aviation.
 - **ICAO's role:** the International Civil Aviation Organization, a United Nations agency, sets global standards for international aviation, including CORSIA through Annex 16, Volume IV to the Chicago Convention.
 - **Why 2016:** ICAO's Assembly adopted CORSIA in 2016, so that international aviation, which falls outside national targets, would have a single global measure for its emissions.
 - **How it addresses CO₂:** covered airlines offset growth in CO₂ above a baseline of **85% of 2019 emissions** for 2024–2035, on routes between participating States.
@@ -143,11 +149,11 @@ CORSIA is a cost, but it can support better financial management:
 
 ## How Does CORSIA Create Opportunities in the Carbon Credit Market?
 
-- **Demand for eligible units:** airlines with offsetting requirements must buy and cancel CORSIA eligible emissions units.
+- **Demand for eligible units:** each airline that has an offsetting requirement creates demand for [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/), which it buys and then cancels.
 - **Opportunities for projects:** eligible reduction and removal projects can sell to airlines.
 - **Approved programmes:** units must come from programmes approved by the ICAO Council, after assessment by its Technical Advisory Body.
 - **Opportunities for developers and traders,** subject to eligibility.
-- **Two levels of eligibility:** programme approval does not make every unit eligible. Units must meet conditions such as scope, vintage and authorisation.
+- **Two levels of eligibility:** a unit from an approved programme must still meet conditions such as scope, vintage and authorisation.
 - **Market infrastructure:** registries, suppliers, brokers and verification bodies all play a role.
 - **Quality matters:** airlines need units that will be accepted by their State and stand up to scrutiny.
 
@@ -240,17 +246,11 @@ Airlines should check their own State's implementing legislation for the consequ
 - **"Every airline has identical offsetting obligations."** False. Obligations depend on each airline's covered emissions and fuel claims.
 - **"CORSIA is only about buying carbon credits."** False. It also involves annual MRV, eligible fuels, reporting and recordkeeping.
 
-## Conclusion
+## What this means for you
 
-So, what are the benefits of CORSIA compliance for airlines and the aviation industry? It brings **reliable emissions data**, **regulatory preparedness**, **incentives for efficiency and eligible fuels**, **structured access to the carbon market** and a **single global framework** for international aviation emissions. These benefits come with costs and limits: CORSIA compensates for emissions growth but does not make flights carbon-neutral. Airlines must keep investing in direct emissions reductions, fuel efficiency, sustainable aviation fuels and, where offsetting applies, credible eligible units.
-
-To learn more about CORSIA compliance and eligible carbon credits, explore the guides at [CORSIA Carbon Credits](https://corsiacarboncredit.in/), including our overview of [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/).
+Start by checking whether your airline is a covered operator and which of its routes carry offsetting, then budget early for MRV, verification and eligible units. CORSIA rules are set by ICAO and applied by each State, so confirm current guidance with ICAO and your State authority. Keep putting money into direct cuts, such as fuel efficiency and sustainable aviation fuels, because offsetting does not make flights carbon-neutral.
 
 ## Frequently Asked Questions
-
-::: accordion What are the main benefits of CORSIA compliance for airlines?
-Reliable, verified emissions data, structured compliance processes, incentives to improve fuel efficiency, the option to reduce offsetting through eligible fuels, structured access to the carbon market and better sustainability reporting.
-:::
 
 ::: accordion How does CORSIA help reduce international aviation emissions?
 It compensates for emissions growth above the baseline by funding verified reductions elsewhere, and it encourages direct cuts through efficiency and eligible fuels. Offsetting itself does not reduce aircraft emissions.
@@ -260,44 +260,13 @@ It compensates for emissions growth above the baseline by funding verified reduc
 It improves how airlines measure, report and address their emissions, and creates incentives for efficiency and cleaner fuels. Real sustainability gains also depend on direct reductions.
 :::
 
-::: accordion What are the financial benefits of CORSIA for airlines?
-Mainly indirect: better visibility of fuel use, which can support savings, and better planning of compliance costs. CORSIA also adds costs, and it does not guarantee financial returns.
-:::
-
-::: accordion How does CORSIA benefit the global aviation industry?
-It gives international aviation one global framework, with consistent MRV, common rules and common eligible units, reducing fragmentation between national and regional approaches.
-:::
-
 ::: accordion Does CORSIA encourage the use of Sustainable Aviation Fuels?
 Yes. Airlines can reduce their offsetting requirement by claiming CORSIA eligible fuels that meet sustainability criteria and achieve at least a 10% life cycle emissions reduction.
-:::
-
-::: accordion How does CORSIA create demand for carbon credits?
-Airlines with offsetting requirements must cancel CORSIA eligible emissions units, creating demand for credits from ICAO-approved programmes that meet the period's conditions.
 :::
 
 ::: accordion Are all airlines required to purchase CORSIA carbon credits?
 No. Only covered operators with offsetting requirements, on routes between participating States, need to cancel units, and the amount varies. Smaller operators and some flights are outside the scheme.
 :::
-
-::: accordion Does CORSIA compliance make an airline carbon-neutral?
-No. CORSIA offsets growth above a baseline on covered routes. Most of an airline's emissions are not offset, and flights still emit CO₂.
-:::
-
-::: accordion How does CORSIA support the future of sustainable aviation?
-It addresses emissions growth while technology, operations and sustainable fuels scale up, supporting ICAO's long-term aspirational goal of net-zero carbon emissions from international aviation by 2050.
-:::
-
-## Key Takeaways
-
-- CORSIA combines annual MRV with offsetting where it applies.
-- Airlines gain better data, preparedness and efficiency incentives.
-- The industry gains a single global framework.
-- Eligible fuels can reduce offsetting requirements.
-- CORSIA has real costs and does not make airlines carbon-neutral.
-- Offsetting complements, but does not replace, direct emissions reductions.
-
-**Note:** CORSIA rules are set by ICAO and implemented by each State, so check current guidance from ICAO and your State authority for your airline's situation.
 
 ### Sources
 

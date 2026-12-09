@@ -2,7 +2,7 @@
 title: "CORSIA Carbon Credit Requirements: Eligibility Guide"
 excerpt: "Learn CORSIA carbon credit requirements: ICAO eligibility rules, Phase 1 vintages, approved programmes, documentation and steps to verify units before buying."
 date: "2026-10-22"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/ca5c13890ca7cc7fd5303b2b230a9da76c0b59db-1672x940.png?w=1200&auto=format"
@@ -15,6 +15,17 @@ sanityOverride: true
 ## CORSIA Carbon Credit Requirements: Eligibility, Rules and Compliance Guide
 
 [**CORSIA carbon credit requirements**](https://corsiacarboncredit.in/services/) are the conditions a carbon credit must meet before an airline can cancel it to meet its offsetting requirement under CORSIA, the Carbon Offsetting and Reduction Scheme for International Aviation. The International Civil Aviation Organization (ICAO) sets these conditions. They apply by compliance period and must be checked against current ICAO documents, not a seller’s description.
+
+### At a glance
+
+| Rule | Body | What it requires |
+|---|---|---|
+| CORSIA Emissions Unit Eligibility Criteria | ICAO Council, after assessment by its Technical Advisory Body (TAB) | Programmes meet design and integrity criteria such as additionality, permanence, leakage control and no double counting |
+| *CORSIA Eligible Emissions Units* document (14th edition, 1 April 2026) | ICAO Council | Lists approved programmes with eligible unit dates, scope, exclusions and designated registry for each compliance period |
+| First-phase dates (2024–2026) | ICAO | First crediting period started on or after 1 January 2016; reductions occurred from 1 January 2021 to 31 December 2026 |
+| Host-country authorisation | Host country | An attestation authorising the units for CORSIA, to avoid double-claiming |
+| Corresponding adjustment or guarantee | Crediting programme | Programme verifies the adjustment was applied, or a programme-approved guarantee covers the units |
+| Cancellation and reporting | State authority | Operators cancel units for CORSIA and report the information their State requires |
 
 ### What Are CORSIA Carbon Credit Requirements?
 
@@ -45,7 +56,7 @@ In the 14th edition (1 April 2026), the programmes approved for the **first phas
 
 This list has changed several times, so treat it as a dated snapshot. For each programme, ICAO sets out an eligibility timeframe, eligible unit dates, a scope of eligibility and a designated registry.
 
-**Approval of a programme does not make every unit eligible.** ICAO states that not all units from approved programmes qualify. For first-phase use, the document generally requires that:
+ICAO states that not all units from approved programmes qualify. For first-phase use, the document generally requires that:
 
 - the activity started its first crediting period on or after 1 January 2016
 - the emission reductions occurred between 1 January 2021 and 31 December 2026
@@ -142,19 +153,21 @@ Readers researching CORSIA-related carbon credits can use the eligible units che
 
 If step 4 or 5 fails, the units cannot be used for the first phase.
 
+### What to do next
+
+- **Buyers and traders:** before you sign, name the compliance period and check every unit against ICAO’s current document and its programme entry.
+- **Sellers offering first-phase units:** have the letter of authorization, the adjustment or guarantee evidence and the registry serial numbers ready to share.
+- **Aircraft operators:** confirm cancellation and reporting evidence with your State authority, and watch the 2027–2029 list, which may change after TAB’s 2026 assessment cycle.
+
+Holding an offer you are unsure about? [Talk to our desk](/contact/) before any money moves.
+
 #### Frequently Asked Questions (FAQs)
 
-**1. What are the requirements for CORSIA carbon credits?**
-A unit must come from a programme the ICAO Council has approved for the relevant compliance period, and must fall within that programme’s listed scope, dates and exclusions. For the first phase, this generally includes reductions from 2021–2026, host-country authorisation, and corresponding adjustment or guarantee conditions.
-
-**2. Are all voluntary carbon credits eligible under CORSIA?**
-No. Many voluntary credits are not eligible. Even credits from approved programmes qualify only if they meet the programme’s entry in ICAO’s document.
-
-**3. How can I verify whether a carbon credit is CORSIA-eligible?**
+**1. How can I verify whether a carbon credit is CORSIA-eligible?**
 Check the ICAO document *CORSIA Eligible Emissions Units* for the compliance period, then confirm the unit’s programme, project, methodology, vintage and registry record. Ask for authorisation and adjustment evidence where required. If unsure, ask a qualified adviser or your State authority.
 
-**4. Does CORSIA carbon credit eligibility depend on the vintage?**
+**2. Does CORSIA carbon credit eligibility depend on the vintage?**
 Yes. Each programme entry has “eligible unit dates”. For the first phase (2024–2026), the reductions generally must have occurred between 1 January 2021 and 31 December 2026, and the activity must meet the crediting-start condition.
 
-**5. Which authority publishes CORSIA carbon credit eligibility requirements?**
+**3. Which authority publishes CORSIA carbon credit eligibility requirements?**
 ICAO. The Council approves the criteria and the list of eligible programmes, based on recommendations from its Technical Advisory Body, and publishes them on the ICAO CORSIA website.

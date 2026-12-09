@@ -12,7 +12,7 @@ metaDescription: "Carbon trading vs carbon credits explained: how government all
 
 Carbon trading and carbon credits are often treated as the same thing, but they are not. **Carbon trading** is the activity: buying and selling units that represent greenhouse gas emissions, which puts a price on carbon. A **carbon credit** is only one type of unit traded. It generally represents **one tonne of CO₂ equivalent (tCO₂e)** that a verified project has reduced or removed.
 
-The other main unit is the **emissions allowance**, a permit to emit issued by a government under a cap. **Compliance markets** usually trade allowances, sometimes with limited use of credits. In **voluntary markets**, companies buy project-based credits by choice. For the basic definition and types of credit, see our guide on [what is a carbon credit](https://corsiacarboncredit.in/blog/what-is-carbon-credit-meaning-types-and-how-it-works/). For aviation's carbon market, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+The other main unit is the **emissions allowance**, a permit to emit issued by a government under a cap. **Compliance markets** usually trade allowances, sometimes with limited use of credits. In **voluntary markets**, companies buy project-based credits by choice. For the basic definition and types of credit, see our guide on [what is a carbon credit](https://corsiacarboncredit.in/blog/what-is-carbon-credit-meaning-types-and-how-it-works/).
 
 This guide sets out the differences side by side, then explains how trading works step by step, the main market types, what drives prices and how CORSIA fits in.
 
@@ -81,7 +81,7 @@ Companies with spare allowances, or developers with credits, sell them. Buyers a
 ### Step 6: Surrender or retirement
 
 - **Compliance:** companies **surrender** enough allowances, or eligible units where the rules allow, to cover their verified emissions for the period.
-- **Voluntary:** buyers **retire** credits against a stated claim. Under CORSIA, airlines **cancel** eligible units for compliance.
+- **Voluntary:** buyers **retire** credits against a stated claim. Under CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation), airlines **cancel** eligible units for compliance.
 
 ### Illustrative example (hypothetical)
 
@@ -196,7 +196,7 @@ Carbon trading is a useful tool, **not a complete solution**. It works best alon
 
 ## What Is the Connection Between Carbon Trading, Carbon Credits and CORSIA?
 
-**CORSIA** stands for the **Carbon Offsetting and Reduction Scheme for International Aviation**. ICAO, the UN's civil aviation agency, created it as the **global market-based measure** for international aviation's CO₂.
+ICAO, the UN's civil aviation agency, created **CORSIA** to address CO₂ from international aviation.
 
 International aviation needed its own mechanism for two reasons: its emissions cross borders, and it is hard to decarbonise quickly. CORSIA works like this:
 
@@ -207,20 +207,16 @@ Airlines meet their offsetting requirements with **CORSIA eligible emissions uni
 
 Airlines acquire units through bilateral deals, brokers or exchanges. ICAO does not sell credits. The airline then **cancels** the units in the registry for CORSIA and **reports** the cancellation to its State.
 
-**Ordinary voluntary credits are not automatically eligible**, and programme approval does not make every unit qualify. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains the conditions. Our article on the [CORSIA carbon credit market](/blog/corsia-carbon-credit-market/) shows how the market works.
+**Ordinary voluntary credits are not automatically eligible**, and even a unit from an approved programme must meet the conditions for [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/). Our article on the [CORSIA carbon credit market](/blog/corsia-carbon-credit-market/) shows how the market works.
+
+## Bottom line
+
+Think of carbon trading as the market and a carbon credit as one unit sold in it. If your company is covered by a cap or an intensity scheme such as India's CCTS, focus on allowances or CCCs and your surrender deadline; if you are buying by choice, pick high-integrity project credits and retire them against a clear claim. Airlines with CORSIA requirements need eligible units that meet ICAO's conditions, not ordinary voluntary credits.
 
 ## Frequently Asked Questions
 
 ::: accordion What is carbon trading in simple words?
 It is buying and selling the right to emit, or proof of emission cuts. Companies that reduce emissions cheaply can sell units to those that find it harder.
-:::
-
-::: accordion What is a carbon credit and how does it work?
-A carbon credit is a verified unit, generally one tonne of CO₂e reduced or removed by a project. It is issued into a registry, can be sold and transferred, and is retired when used.
-:::
-
-::: accordion What is the difference between carbon trading and carbon credits?
-Carbon trading is the market activity. Carbon credits are one type of unit traded in it. Allowances, which are government permits to emit, are another.
 :::
 
 ::: accordion How do companies buy and sell carbon credits?
@@ -230,22 +226,6 @@ Through bilateral deals, brokers, marketplaces or exchanges. The credits are tra
 ::: accordion What are the two main types of carbon markets?
 Compliance markets, which are required by law and mainly trade allowances, and voluntary markets, where companies choose to buy project-based credits.
 :::
-
-::: accordion How is the price of a carbon credit determined?
-By supply and demand, project type, quality, verification, vintage, location, eligibility for compliance uses, buyer preferences and transaction costs.
-:::
-
-::: accordion How are carbon credits used under CORSIA?
-Airlines with offsetting requirements buy CORSIA eligible emissions units that meet ICAO's conditions. They cancel them in the registry for CORSIA and report the cancellation to their State.
-:::
-
-## Key Takeaways
-
-So, what is carbon trading and carbon credit? Carbon trading is the market for carbon units. Carbon credits are units representing verified reductions or removals, while allowances are government permits under a cap.
-
-Together, they create financial incentives to cut emissions, but only when credits have high integrity, monitoring is transparent, verification is reliable and market rules are sound.
-
-To learn more about carbon credits and aviation compliance, explore the CORSIA resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

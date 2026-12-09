@@ -10,11 +10,18 @@ metaTitle: "Who Can Earn Carbon Credits? Farmers, MSMEs and Projects"
 metaDescription: "Who can earn carbon credits? How farmers, MSMEs, factories and renewable, forestry or waste projects qualify, and how small sites join through aggregation."
 ---
 
-Farmers, small businesses (MSMEs), factories and developers of renewable energy, forestry and waste projects can all earn carbon credits. What they have in common is an **eligible project** that reduces or removes greenhouse gases, follows an **approved methodology** and has its results **independently verified**. The crediting programme then **issues** credits into a registry, generally one for each verified tonne of CO₂ equivalent. For how credits are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Farmers, small businesses (MSMEs), factories and developers of renewable energy, forestry and waste projects can all earn carbon credits. What they have in common is an **eligible project** that reduces or removes greenhouse gases, follows an **approved methodology** and has its results **independently verified**. The crediting programme then **issues** credits into a registry, generally one for each verified tonne of CO₂ equivalent.
 
 Size decides how you take part. A factory or a large landfill gas project can register on its own. A small farm, workshop or household usually cannot cover certification costs alone, so it joins through **aggregation**: a developer, cooperative or farmer group combines many small sites into one project. Some developers run **programme-style projects**, such as cookstove or biogas programmes, where many households take part under one registration and share the revenue.
 
 Credits become money only when they are **sold**. For that final step, see our answer to [how do you get paid for carbon credits](https://corsiacarboncredit.in/blog/how-do-you-get-paid-for-carbon-credits/).
+
+## Key takeaways
+
+- Credits are earned only when a programme issues them for reductions or removals that follow an approved methodology and are independently verified.
+- Routes include reforestation, farming practices, renewable energy, methane capture, waste, energy efficiency and carbon removal, but no activity qualifies automatically.
+- Small farms and households usually take part through aggregators, cooperatives or programme-style projects.
+- Earning credits is not earning money: income comes only when credits are sold, and no price or income is guaranteed.
 
 ## What Does Earning Carbon Credits Mean?
 
@@ -217,14 +224,14 @@ Land helps for forestry and farming routes, but it is not always required. For e
 
 ## Are Carbon Credits Earned Through CORSIA Different?
 
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is ICAO's global market-based measure for international aviation. Airlines with offsetting requirements must cancel **CORSIA eligible emissions units**.
+Under **CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation), ICAO's scheme for international flights, airlines meet their offsetting requirements by cancelling **CORSIA eligible emissions units**.
 
 Credits are not earned "through CORSIA" directly. They are earned under crediting programmes in the normal way, and must then meet **extra requirements**:
 
 - **Programme eligibility:** the programme must be approved by the ICAO Council for the relevant compliance period.
 - **Unit-level eligibility:** the unit must meet that period's conditions. For the first phase (2024–2026), these include activity start dates, vintages from 2021 to 2026, host-country authorisation with a corresponding adjustment, and CORSIA labelling in the registry.
 
-**Generating a carbon credit does not automatically make it CORSIA eligible**, and most voluntary credits do not qualify. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains these checks.
+**Generating a carbon credit does not automatically make it CORSIA eligible**, and most voluntary credits do not qualify as [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/).
 
 India is also developing an **offset mechanism** under its **Carbon Credit Trading Scheme (CCTS)**, under which non-obligated entities can register eligible projects to earn **Carbon Credit Certificates**. These are domestic instruments, separate from both voluntary and CORSIA units, and a November 2026 report quoted the Bureau of Energy Efficiency as saying trading would begin for most sectors by the end of 2027.
 
@@ -239,15 +246,11 @@ India is also developing an **offset mechanism** under its **Carbon Credit Tradi
 - **Trusting guaranteed-income claims.** Genuine developers cannot guarantee prices or issuance.
 - **Confusing estimated reductions with issued credits.** Only issued credits can be sold.
 
+## What this means for you
+
+If you run a farm, factory or small business, first find out whether your activity has an approved methodology and who holds the carbon rights, then talk to a developer or aggregator if your site is small. Budget for monitoring and verification every period, and treat any promise of guaranteed income as a warning sign. Once your project holds issued credits, you can [offer them to buyers through our seller page](https://carboncredit.dstechnoverse.com/sell).
+
 ## Frequently Asked Questions
-
-::: accordion How can an individual earn carbon credits?
-Not from everyday actions. Individuals can take part by joining an eligible registered project, such as an aggregated farming, forestry, cookstove or biogas programme run by a project developer, which shares revenue under a contract.
-:::
-
-::: accordion Can farmers earn money from carbon credits?
-Yes, through eligible practices such as reduced tillage, cover crops, rice methane reduction or agroforestry, usually via an aggregator. Income depends on credits issued, prices, costs and the revenue share, and is not guaranteed.
-:::
 
 ::: accordion How much can you earn from one carbon credit?
 It depends on project type, quality and demand. The average voluntary credit retired in Q3 2026 sold for about USD 6.92 per tonne (Sylvera), while some removal credits sell for over USD 100. Costs and revenue sharing reduce what you keep.
@@ -261,21 +264,9 @@ Not always. Forestry and soil carbon projects need land and clear land rights. M
 There is no fixed timeline. Development, validation, registration, monitoring and verification often take a year or more before first issuance, and nature-based projects often take longer.
 :::
 
-::: accordion Can businesses generate and sell carbon credits?
-Yes, if they develop a project that meets a programme's methodology and additionality rules and is verified. They cannot sell credits for reductions they also claim in their own emissions reporting.
-:::
-
 ::: accordion Are carbon credits a guaranteed source of income?
 No. Issuance depends on eligibility and verification, and income depends on market prices, buyer demand, costs and contract terms. Be wary of anyone promising guaranteed returns.
 :::
-
-## Conclusion
-
-So, how are carbon credits earned? Through **eligible emission reduction and carbon removal projects**, such as reforestation, better farming practices, methane capture, waste management, energy efficiency, renewable energy and carbon removal technologies.
-
-Earning credits requires an **appropriate methodology**, careful **monitoring**, **independent verification** and **formal issuance** by a crediting programme. Earning money then depends on selling those credits at a fair price under a clear contract.
-
-To learn more about CORSIA carbon credits and carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

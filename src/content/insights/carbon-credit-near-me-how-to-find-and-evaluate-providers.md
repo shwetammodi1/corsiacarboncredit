@@ -80,7 +80,7 @@ Credits can be sourced internationally, but eligibility, documentation, and buye
 
 #### CORSIA and aviation
 
-The Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA) is a global scheme developed by ICAO to address growth in international aviation emissions. Aircraft operators covered by it may need to cancel eligible emissions units to meet their offsetting requirements. Only units that meet applicable ICAO requirements, including approved programs and eligibility criteria for the relevant compliance period, can be used for CORSIA compliance. Buying a voluntary credit does not, by itself, satisfy any CORSIA obligation.
+CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation) is a global scheme developed by ICAO to address growth in international aviation emissions. Aircraft operators covered by it may need to cancel eligible emissions units to meet their offsetting requirements. Only units that meet applicable ICAO requirements, including approved programs and eligibility criteria for the relevant compliance period, can be used for CORSIA compliance. Buying a voluntary credit does not, by itself, satisfy any CORSIA obligation.
 
 #### Questions to ask before purchasing
 
@@ -102,6 +102,20 @@ Its approach separates general carbon credit sourcing from CORSIA-eligible units
 
 If you want help turning a requirement into a shortlist, these [**carbon credit solutions**](https://corsiacarboncredit.in/) are a practical starting point. Visit the website to discuss your volume, intended use, and documentation needs, and confirm which options are available and suitable for you.
 
+### Quick checklist
+
+Tick these off before you pay any provider or broker:
+
+- [ ] Define your volume, purpose, vintage window and the programs or project types you can accept.
+- [ ] See the credits in a named registry, with serial numbers, and proof the provider owns them.
+- [ ] Read the project design document and verification reports.
+- [ ] Check additionality, permanence, leakage and double-counting risk.
+- [ ] Complete KYC and agree clear price, volume, delivery and retirement terms in the contract.
+- [ ] Ask for references from past buyers.
+- [ ] Get proof of transfer or retirement in your name.
+
+Once every box is ticked, [send us your requirement](/contact/) for a shortlist of documented units.
+
 **Frequently Asked Questions**
 
 **1. What should I look for when choosing a carbon credit provider?**
@@ -115,6 +129,3 @@ Check the registry record and serial numbers, then review the project documents 
 
 **4. Can I buy carbon credits from an international provider?**
 Yes, in many cases. Registries make cross-border transactions possible, but eligibility, documentation, and buyer requirements vary by market and intended use, so confirm these before purchasing.
-
-**5. Are all carbon credits eligible for CORSIA compliance?**
-No. CORSIA eligibility depends on applicable ICAO requirements, including approved programs, eligibility criteria, and the relevant compliance period. Many credits are valid for voluntary use but do not qualify for CORSIA.

@@ -37,7 +37,7 @@ Timing matters when you buy, because each compliance period has its own eligibil
 
 **What this means for buyers:** a unit labelled for the first phase is not automatically usable for 2027–2029, and the reverse also applies. Always buy against a specific compliance period.
 
-Supply is also tight. In August 2026 IATA estimated first-phase demand at **200–250 million units**, against about **72 million** units covered by compatible host-country authorisations. In October 2026 ICAO joined the IATA-led alliance working to increase supply, which is targeting 225–250 million units by spring 2027.
+Supply is also tight. IATA's August 2026 figures showed roughly **72 million** units backed by compatible host-country authorisations, a fraction of the **200–250 million units** it expected first-phase demand to reach. In October 2026 ICAO joined the IATA-led alliance working to increase supply, which is targeting 225–250 million units by spring 2027.
 
 ## Step 1: Confirm Your Offsetting Requirement
 
@@ -246,30 +246,24 @@ From 2027 the second phase begins, more States take part, and demand is expected
 
 Airlines that plan early, check every unit and keep good records will find compliance cheaper and easier.
 
+## Quick checklist
+
+- [ ] Estimate your offsetting requirement from your verified emissions, and add a small margin
+- [ ] Download ICAO's latest eligible units document and note the conditions for your compliance period
+- [ ] Choose a buying channel: developer, trader or broker, exchange or forward agreement
+- [ ] Get the project documents, Letter of Authorisation, serial numbers and CORSIA label before you pay
+- [ ] Compare each quote with a recent, dated price assessment
+- [ ] Sign a contract with an eligibility warranty, delivery terms and replacement remedies
+- [ ] Cancel the units for CORSIA and report to your State by 31 January 2028 for the first phase
+
+To see labelled units that are on sale now, visit our [marketplace](/marketplace/).
+
+**Note:** Approved programmes, CORSIA rules and prices change, so confirm the current position with ICAO's published documents, your national authority and your supplier before you sign anything.
+
 ## Frequently Asked Questions
-
-::: accordion How do I buy CORSIA eligible carbon credits?
-Estimate how many units you need, check the eligibility rules for the compliance period, choose a buying channel and supplier, carry out due diligence, sign a contract with eligibility and replacement terms, receive the units in a registry account, cancel them for CORSIA and report the cancellation to your State.
-:::
-
-::: accordion Who can buy CORSIA eligible carbon credits?
-Anyone with a registry account can usually buy them, including airlines, traders, financial institutions and companies. Only aeroplane operators can cancel them to meet a CORSIA offsetting requirement.
-:::
 
 ::: accordion Where can I buy CORSIA eligible carbon credits?
 From project developers, traders and brokers, and on platforms such as ICE futures, Xpansiv CBL and IATA's Aviation Carbon Exchange. Check each venue's current rules, because no marketplace is approved by ICAO.
-:::
-
-::: accordion How much do CORSIA eligible carbon credits cost in 2026?
-Fastmarkets assessed first-phase units at $13.00 per tonne on 18 November 2026, down from $19.00 in January. Deal prices vary with the project, vintage, delivery date and contract terms.
-:::
-
-::: accordion How can I check that a carbon credit is CORSIA eligible?
-Check ICAO's latest eligible emissions units document, the programme's conditions and excluded methodologies, the vintage, the Letter of Authorisation, and the CORSIA label for each serial number in the public registry.
-:::
-
-::: accordion What is the vintage requirement for the first phase?
-Units used for the 2024–2026 compliance period must have a vintage from 2021 to 2026, and the project activity must have started on or after 1 January 2016.
 :::
 
 ::: accordion Do I need a registry account to buy CORSIA credits?
@@ -280,21 +274,6 @@ You need an account in the programme's registry, or a service provider that can 
 It is a document from the host country authorising the use of the units for international purposes, such as CORSIA. First-phase units need it, together with a corresponding adjustment, so the reduction is not also counted by the host country.
 :::
 
-::: accordion When must first-phase units be cancelled?
-Airlines must cancel units for the 2024–2026 compliance period and submit their Emissions Unit Cancellation Report to their State by 31 January 2028.
-:::
-
 ::: accordion Can I use the same credits for the 2027–2029 period?
 Only if the units meet the eligibility conditions for 2027–2029 and are labelled for that period. Fewer programmes are approved for it so far, so check each unit separately.
 :::
-
-## Key Takeaways
-
-- Buying CORSIA eligible carbon credits starts with an estimate of your offsetting requirement and a clear set of eligibility rules for the compliance period.
-- Ten programmes are approved for the first phase, but each approval has its own conditions on methodologies, vintages and authorisation.
-- You can buy from developers, traders, exchanges or through forward agreements, but no marketplace is approved by ICAO.
-- Due diligence and a strong contract protect you from units that are not eligible.
-- Prices moved from $19.00 in January to $13.00 in November 2026, so compare quotes with dated assessments.
-- Your obligation is met only when you cancel units for CORSIA and report the cancellation to your State by 31 January 2028 for the first phase.
-
-**Note:** Approved programmes, CORSIA rules and prices change, so confirm the current position with ICAO's published documents, your national authority and your supplier before you sign anything.

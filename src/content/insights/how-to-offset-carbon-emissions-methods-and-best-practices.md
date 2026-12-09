@@ -2,6 +2,7 @@
 title: "How to Offset Carbon Emissions: Methods and Best Practices"
 excerpt: "Learn how to offset carbon emissions: measure, reduce, choose verified carbon credits, understand project types, limits and CORSIA aviation rules in India."
 date: "2026-10-21"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/1b948794e44076b1f5fb38b0c3ff04eb7304770a-1672x941.png?w=1200&auto=format"
@@ -84,7 +85,7 @@ Offsetting has real constraints:
 
 Measure emissions, prioritise feasible direct reductions, set credible reduction targets, and consider high-integrity credits for residual emissions. Report transparently, including how much you reduced directly and how many credits you retired.
 
-In India, businesses should also watch the Carbon Credit Trading Scheme. The Ministry of Power notified it in June 2023 under the Energy Conservation Act, 2001, and an amendment in December 2023 added an offset mechanism for non-obligated entities. Voluntary credits and scheme-specific certificates follow different rules, so they should not be treated as interchangeable. mondaq
+In India, businesses should also watch the Carbon Credit Trading Scheme. The Ministry of Power notified it in June 2023 under the Energy Conservation Act, 2001, and an amendment in December 2023 added an offset mechanism for non-obligated entities. Voluntary credits and scheme-specific certificates follow different rules, so they should not be treated as interchangeable.
 
 ### How to Choose Carbon Credits and How CORSIA Carbon Credit Can Help
 
@@ -103,9 +104,9 @@ The last point matters most. A credit that works well for a voluntary climate co
 
 #### Understanding CORSIA Carbon Offsetting
 
-CORSIA is the Carbon Offsetting and Reduction Scheme for International Aviation, established by the International Civil Aviation Organization (ICAO). Aircraft operators covered by the scheme must follow its requirements, and not all carbon credits qualify for CORSIA compliance.
+CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation) was established by the International Civil Aviation Organization (ICAO). Aircraft operators covered by the scheme must follow its requirements, and not all carbon credits qualify for CORSIA compliance.
 
-Eligibility depends on several factors. The units must come from a programme that ICAO has approved for the relevant compliance period and must meet its published conditions. For the first phase, eligible units generally represent reductions generated between 1 January 2021 and 31 December 2026, from projects whose first crediting period began on or after 1 January 2016. Host-country authorisation and a corresponding adjustment are also required where the applicable framework calls for them, so the same tonne is not counted twice. ICAO updates its list of eligible units, so always check the latest edition before purchasing. normecgroup
+Eligibility depends on several factors. The units must come from a programme that ICAO has approved for the relevant compliance period and must meet its published conditions. For the first phase, eligible units generally represent reductions generated between 1 January 2021 and 31 December 2026, from projects whose first crediting period began on or after 1 January 2016. Host-country authorisation and a corresponding adjustment are also required where the applicable framework calls for them, so the same tonne is not counted twice. ICAO updates its list of eligible units, so always check the latest edition before purchasing.
 
 #### How CORSIA Carbon Credit Can Help
 
@@ -113,26 +114,30 @@ CORSIA Carbon Credit is a marketplace and advisory desk operated from Indore. It
 
 Not every listed credit is CORSIA-eligible, and a purchase does not by itself guarantee compliance. Before sourcing units for aviation, review the CORSIA-eligible units checklist and confirm each unit against ICAO’s current requirements.
 
-If you are planning to offset carbon emissions or need to understand your CORSIA obligations, explore the resources above or talk to the CORSIA Carbon Credit team about your requirements.
+### Quick checklist
+
+Work through these in order, since the credit purchase belongs near the end:
+
+- [ ] Measure your emissions with a recognised method such as the Greenhouse Gas Protocol, across Scopes 1, 2 and 3.
+- [ ] Identify the main sources and cut what you can first.
+- [ ] Calculate remaining emissions with consistent data and clear boundaries.
+- [ ] Choose projects that match your goals and the intended use of the credits.
+- [ ] Check the programme, methodology, independent verification, vintage and registry serial numbers.
+- [ ] Confirm the eligibility rules for your purpose; for aviation, check ICAO's latest list of CORSIA eligible units.
+- [ ] Retire the credits in the registry, keep records and report what you reduced and what you offset.
+
+When you reach the buying stage, [ask our team to help source units](/contact/) that fit your purpose.
 
 ### Frequently Asked Questions
 
-#### 1. What does it mean to offset carbon emissions?
-
-It means funding emissions reductions or carbon removals elsewhere, usually through retired carbon credits, to compensate for emissions you cannot yet eliminate. It works alongside direct reductions, not in place of them.
-
-#### 2. How can a business offset its carbon emissions?
+#### 1. How can a business offset its carbon emissions?
 
 A business should measure its footprint, reduce avoidable emissions, and calculate what remains. It can then select verified credits from credible programmes, retire them in a registry, and report the approach transparently.
 
-#### 3. What is the difference between carbon reduction and carbon offsetting?
+#### 2. What is the difference between carbon reduction and carbon offsetting?
 
 Carbon reduction lowers emissions from your own operations. Carbon offsetting finances reductions or removals outside your operations to compensate for emissions you still produce.
 
-#### 4. Are all carbon credits suitable for offsetting emissions?
+#### 3. Are all carbon credits suitable for offsetting emissions?
 
 No. Quality depends on the methodology, additionality, verification, permanence, leakage controls and registry records. Suitability also depends on the purpose, since voluntary and compliance uses have different rules.
-
-#### 5. Can any carbon credit be used for CORSIA compliance?
-
-No. CORSIA accepts only eligible emissions units that meet ICAO’s requirements on programme, vintage and host-country authorisation, including a corresponding adjustment where required.

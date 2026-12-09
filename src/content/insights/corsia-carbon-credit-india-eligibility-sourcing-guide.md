@@ -2,6 +2,7 @@
 title: "CORSIA Carbon Credit India: Eligibility & Sourcing Guide "
 excerpt: "Learn how CORSIA carbon credits work in India, what makes units eligible, how to evaluate suppliers, and what affects pricing before you buy."
 date: "2026-10-15"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/f78592d9f7a24f1d0d7012a377f6fd7a09efe569-1536x1024.png?w=1200&auto=format"
@@ -17,7 +18,7 @@ sanityOverride: true
 
 #### What are CORSIA carbon credits?
 
-CORSIA stands for the Carbon Offsetting and Reduction Scheme for International Aviation. It was established by the International Civil Aviation Organization (ICAO), the UN agency responsible for the framework. The scheme addresses CO₂ emissions from covered international flights. It does not cover domestic aviation or other greenhouse gases.
+CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation) was established by the International Civil Aviation Organization (ICAO), the UN agency responsible for the framework. The scheme addresses CO₂ emissions from covered international flights. It does not cover domestic aviation or other greenhouse gases.
 
 Aircraft operators with CORSIA obligations offset part of their covered emissions by cancelling eligible emissions units. One unit generally represents one tonne of CO₂ equivalent reduced or removed. Which units count depends on ICAO’s requirements, the approved emissions unit programs and the compliance period in question.
 
@@ -102,19 +103,27 @@ Good sourcing starts before any purchase. Organizations should settle four point
 
 If you are an aviation stakeholder, exporter or corporate buyer working through these questions, visit [corsiacarboncredit.in](https://corsiacarboncredit.in/) to discuss your requirements and confirm whether the available options suit your needs.
 
+### Quick checklist
+
+Run through these points before you sign with any supplier:
+
+- [ ] Define the intended use, quantity and timeline for the credits.
+- [ ] Confirm the compliance period that applies and its rules.
+- [ ] Check that the unit comes from a program approved for CORSIA and that its vintage falls within the allowed range.
+- [ ] Check whether host-country authorization or related adjustment requirements apply to the transaction.
+- [ ] Review registry records, ownership details and any authorization papers.
+- [ ] Get written eligibility confirmation and clear delivery and retirement terms from the supplier.
+- [ ] Request a quote for the specific units you need, not a general price.
+
+With these answers ready, [contact our team](/contact/) with the quantity, vintage and compliance period you need.
+
 ### **Frequently Asked Questions**
 
-**1. What are CORSIA carbon credits in India?**
-They are emissions units that Indian aviation stakeholders may source to offset covered international flight emissions under ICAO’s CORSIA scheme. Whether a particular unit qualifies depends on ICAO rules, the approved program, the vintage and the compliance period, not on where it is traded.
-
-**2. Can Indian carbon credits be used for CORSIA compliance?**
+**1. Can Indian carbon credits be used for CORSIA compliance?**
 Only if the specific units meet CORSIA’s requirements. Being generated or verified in India is not enough. Eligibility depends on applicable ICAO rules, approved programs, vintage and the relevant compliance period, and some transactions may also involve host-country authorization requirements.
 
-**3. How can I find CORSIA-eligible carbon credit suppliers in India?**
+**2. How can I find CORSIA-eligible carbon credit suppliers in India?**
 Start by defining your quantity, timeline and compliance period. Then shortlist suppliers who can provide registry records, ownership details and written eligibility confirmation for the exact units. Compare delivery terms and documentation instead of choosing on location alone.
 
-**4. What is the price of CORSIA carbon credits in India?**
-There is no fixed price. It varies with unit eligibility, vintage, project type, supply and demand, volume, delivery terms and market conditions. Request a quote for the specific units you need.
-
-**5. Do Indian airlines need to comply with CORSIA?**
+**3. Do Indian airlines need to comply with CORSIA?**
 It depends on the scheme’s applicable requirements, including state participation, route coverage and the phase in question. Obligations are not identical for every airline or flight. Operators should check the latest ICAO guidance and confirm their position with the relevant Indian aviation authority.

@@ -2,6 +2,7 @@
 title: "Carbon Trading Regulations in India: Market Rules, Trading Mechanisms and Compliance Framework"
 excerpt: "How carbon trading is regulated in India: the CCTS's intensity-based compliance and offset mechanisms, who regulates what, how Carbon Credit Certificates will trade, and what businesses must do."
 date: "2026-11-17"
+lastUpdated: "2026-12-09"
 topic: "India Carbon Market"
 tags: ["carbon trading regulations in India", "Indian Carbon Market", "Carbon Credit Certificates", "CERC", "carbon trading compliance"]
 image: "/media/carbon-trading-regulations-in-india.jpg"
@@ -14,9 +15,19 @@ metaDescription: "Carbon trading regulations in India explained: CCTS compliance
 - **Obligated industries** earn CCCs by beating government-notified **emission intensity targets**, or must buy them if they fall short.
 - **Voluntary offset projects** can also earn CCCs.
 
-Trading takes place only on **CERC-approved power exchanges**, and **Grid-India** keeps the registry. It is not an open, unrestricted carbon exchange. For international and aviation carbon markets, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Trading takes place only on **CERC-approved power exchanges**, and **Grid-India** keeps the registry. It is not an open, unrestricted carbon exchange.
 
 This guide explains how trading works, who regulates it and what businesses must do. It is based on official notifications and reporting available in November 2026.
+
+## At a glance
+
+| Rule | Body | What it requires |
+|---|---|---|
+| Carbon Credit Trading Scheme (CCTS), 2023 | Ministry of Power | Creates the Indian Carbon Market, where one Carbon Credit Certificate (CCC) equals one tCO₂e |
+| Greenhouse Gases Emission Intensity Target Rules, 2025 | MoEFCC | Obligated entities in notified sectors meet emission intensity targets per unit of output, against a 2023–24 baseline |
+| Offset mechanism (CCTS amendment, 19 December 2023) | BEE | Non-obligated projects use methodologies approved under the CCTS and earn CCCs after verification and BEE's review |
+| CERC CCC Regulations, 2026 | CERC | CCCs trade on CERC-approved power exchanges, with surveillance, clearing and settlement rules |
+| Registry and verification | Grid-India and accredited verifiers | Emissions are verified by an Accredited Carbon Verification Agency, and Grid-India records issuance, transfer and surrender |
 
 ## What Is Carbon Trading and How Does It Work?
 
@@ -189,6 +200,12 @@ Our article on the [timeline of India's carbon credit laws](/blog/carbon-credits
 
 For eligible reduction projects, a functioning domestic market could provide a new source of revenue, but the details will depend on future notifications. Our guide to [India's carbon market policy for sellers](/blog/carbon-market-policy-in-india/) gives a further overview.
 
+## What to do next
+
+- **Plants in notified sectors:** confirm your plant is named in the target rules, then get your emissions and production data, monitoring and verification ready for each compliance year.
+- **Project developers and other non-obligated businesses:** review the offset mechanism and the methodologies approved under the CCTS before you register a project.
+- **All businesses:** follow official updates from MoP, BEE, MoEFCC, CERC and Grid-India, because details such as when trading starts are still developing.
+
 ## Frequently Asked Questions
 
 ::: accordion What are carbon trading regulations in India?
@@ -203,14 +220,6 @@ It is India's domestic carbon market. Obligated entities must meet emission inte
 CERC regulates trading on power exchanges. The Ministry of Power sets the scheme, BEE administers it, MoEFCC notifies targets and Grid-India runs the registry.
 :::
 
-::: accordion How does carbon credit trading work in India?
-Entities monitor and report emissions, have them verified, and receive CCCs for surpluses. CCCs are then traded on CERC-approved power exchanges and surrendered to cover shortfalls.
-:::
-
-::: accordion Who can participate in India's carbon trading market?
-Obligated entities in notified sectors, and non-obligated entities with registered offset projects. Other participants are permitted under CERC's trading regulations.
-:::
-
 ::: accordion Is carbon trading mandatory for all Indian businesses?
 No. Only obligated entities named in the target rules have mandatory obligations. Other businesses can take part voluntarily through the offset mechanism.
 :::
@@ -218,19 +227,6 @@ No. Only obligated entities named in the target rules have mandatory obligations
 ::: accordion How are carbon credits traded in India?
 Carbon Credit Certificates are traded on CERC-approved power exchanges, with settlement through approved clearing arrangements. Ownership is recorded in the Grid-India registry. Trading start dates are still being confirmed.
 :::
-
-## Key Takeaways
-
-Carbon trading regulations in India create a structured, government-supervised market rather than an open exchange:
-
-- **Obligated industries** trade CCCs to meet intensity targets.
-- **Offset projects** add voluntary supply.
-- **CERC-approved exchanges** host trading.
-- **Grid-India** records every certificate.
-
-Responsibility is shared between MoP, BEE, MoEFCC, CERC and Grid-India, and several implementation details, including when trading starts, are still developing. Businesses should confirm their regulatory status, strengthen their emissions data and follow official updates.
-
-For more on carbon credits, international markets and aviation compliance, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 
