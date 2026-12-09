@@ -2,6 +2,7 @@
 title: "Carbon Credit Trading Scheme in India: How It Works"
 excerpt: "See how India’s Carbon Credit Trading Scheme works, its compliance and offset mechanisms, certificates, benefits, requirements and how it differs from CORSIA."
 date: "2026-10-20"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/f980b7faeb70f3678ee2e64a3b701c8b9094e9f6-1536x1024.png?w=1200&auto=format"
@@ -14,6 +15,17 @@ sanityOverride: true
 India’s [Carbon Credit Trading Scheme](https://corsiacarboncredit.in/) (CCTS) is a government-run carbon market. Large industrial facilities that beat a greenhouse gas (GHG) emissions-intensity target earn tradable certificates, and those that miss it must buy certificates to cover the gap. Eligible projects outside those facilities can also earn certificates through a separate offset route.
 
 This guide explains how the [Carbon Credit Trading Scheme](https://corsiacarboncredit.in/blog/corsia-carbon-credit-india-eligibility-sourcing-guide/) works, who it covers and how it differs from voluntary credits and CORSIA. Status information is stated as of 20 October 2026, and parts of the scheme are still being finalised.
+
+### At a glance
+
+| Rule | Body | What it requires |
+| --- | --- | --- |
+| Energy Conservation (Amendment) Act, 2022 (Section 14AA) | Central Government | Gives the government power to specify a carbon credit trading scheme |
+| Carbon Credit Trading Scheme, 2023 (notified 28 June 2023, amended December 2023) | Ministry of Power | Sets up the scheme; the amendment added the offset mechanism |
+| Emissions-intensity targets for seven sectors (2025–26 and 2026–27) | MoEFCC | Obligated entities meet a tCO₂e-per-output target or buy and surrender certificates for the gap |
+| Detailed Procedure for Compliance Mechanism (v1.0, July 2024) | BEE | Monitoring, reporting and verification by a BEE-accredited agency before certificates are issued |
+| Detailed Procedure for the Offset Mechanism | BEE | Projects earn certificates only under a BEE-approved methodology |
+| Certificate trading | CERC | Trading on CERC-regulated power exchanges; banking allowed, borrowing not |
 
 ### What Is the Carbon Credit Trading Scheme in India?
 
@@ -95,7 +107,7 @@ No outcome here is guaranteed, including financial returns, certificate prices, 
 
 ### How Does India’s Carbon Credit Trading Scheme Relate to CORSIA Carbon Credits?
 
-The Carbon Offsetting and Reduction Scheme for International Aviation [(CORSIA)](https://corsiacarboncredit.in/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) is an international scheme created by the International Civil Aviation Organization (ICAO). Airlines offset growth in international emissions above a baseline. Its first phase runs from 2024 to 2026, and a second phase is planned for 2027–2035.
+[CORSIA](https://corsiacarboncredit.in/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) (Carbon Offsetting and Reduction Scheme for International Aviation) is an international scheme created by the International Civil Aviation Organization (ICAO). Airlines offset growth in international emissions above a baseline. Its first phase runs from 2024 to 2026, and a second phase is planned for 2027–2035.
 
 India’s Carbon Credit Trading Scheme is a separate domestic system. A certificate issued under it is not automatically eligible for CORSIA. For the first phase, eligible units must come from an ICAO-approved programme, fall within the permitted vintage window (generally reductions between 1 January 2021 and 31 December 2026), and carry host-country authorisation with a corresponding adjustment. That adjustment ensures the same tonne is not counted twice. How the Indian scheme, Article 6 authorisation and CORSIA eligibility interact is still being worked out, so check ICAO’s current eligible emissions units document before any transaction.
 
@@ -105,19 +117,16 @@ CORSIA Carbon Credit is an [independent marketplace and advisory desk](https://c
 
 Marketplace listings are indicative and subject to confirmation of availability, eligibility and registry status. Not every listed credit is CORSIA-eligible, and a purchase alone does not guarantee compliance. The eligible units checklist and the guide to corresponding adjustments explain the tests in more detail. You can also browse the carbon credit marketplace or contact the team to discuss your requirements.
 
-#### Frequently Asked Questions
+### What to do next
 
-**1. What is the Carbon Credit Trading Scheme in India?**
-It is India’s regulated carbon market, notified in 2023 under the Energy Conservation Act. Obligated industrial entities receive emissions-intensity targets and earn or buy carbon credit certificates depending on performance. An offset route is available for eligible projects.
+- **Covered facilities in the seven notified sectors:** build verified emissions and production data now, and watch CERC and power exchange notices for confirmed trading session dates.
+- **Project developers outside those sectors:** check that a BEE-approved offset methodology covers the activity before paying for project documentation.
+- **Sellers aiming at airline buyers:** confirm ICAO programme approval, vintage and host-country authorisation with a corresponding adjustment, because a domestic certificate does not qualify for CORSIA by default.
 
-**2. How does carbon credit trading work in India?**
-Entities monitor and report emissions, and an accredited agency verifies the data. BEE then assesses performance against the target. Outperformers receive certificates, and shortfall entities must buy them. Certificates are to be traded on CERC-regulated power exchanges.
+### Frequently Asked Questions
 
-**3. What is the difference between the compliance and offset mechanisms?**
-The compliance mechanism is mandatory for notified entities with binding intensity targets. The offset mechanism is voluntary, and eligible projects earn certificates under BEE-approved methodologies.
-
-**4. Who can participate in India’s Carbon Credit Trading Scheme?**
+**1. Who can participate in India’s Carbon Credit Trading Scheme?**
 Entities in notified sectors are obligated participants, and BEE designates them under the notified rules. Others can take part through the offset mechanism only if their project fits an approved methodology and procedure. Not every business or project qualifies.
 
-**5. Are Indian carbon credit certificates automatically eligible for CORSIA?**
+**2. Are Indian carbon credit certificates automatically eligible for CORSIA?**
 No. CORSIA eligibility depends on ICAO-approved programmes, eligible vintages and host-country authorisation with a corresponding adjustment. A domestic certificate does not meet these conditions by default.

@@ -2,7 +2,7 @@
 title: "CORSIA Phase 1 Requirements: Everything Airlines Need to Know"
 excerpt: "A practical guide to CORSIA's First Phase (2024–2026): who is covered, monitoring, reporting and verification, the 85% of 2019 baseline, offsetting calculations, eligible emissions units, deadlines and what changes in 2027."
 date: "2026-11-27"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Airline Compliance"
 tags: ["CORSIA Phase 1 requirements", "CORSIA first phase", "CORSIA 2024-2026", "CORSIA monitoring reporting and verification", "CORSIA offset requirements"]
 image: "/media/corsia-phase-1-requirements-1600x900.jpg"
@@ -14,9 +14,7 @@ metaDescription: "CORSIA Phase 1 requirements for 2024–2026: who is covered, M
 
 Units for Phase 1 must be bought before they can be cancelled. Our guide to [CORSIA carbon credit prices](/blog/corsia-carbon-credits-price-costs-and-pricing-factors/) explains what eligible units cost in 2026.
 
-## Introduction to CORSIA Phase 1
-
-**CORSIA** stands for the **Carbon Offsetting and Reduction Scheme for International Aviation**. ICAO adopted it in 2016 to address growth in CO₂ emissions from international flights, which fall outside countries' national climate targets under the Paris Agreement. Airlines meet CORSIA by cutting emissions where they can, using eligible fuels, and offsetting the remaining growth with eligible carbon credits.
+ICAO adopted **CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation) in 2016 to address growth in CO₂ emissions from international flights, which fall outside countries' national climate targets under the Paris Agreement. Airlines meet CORSIA by cutting emissions where they can, using eligible fuels, and offsetting the remaining growth with eligible carbon credits.
 
 The **First Phase** matters because:
 
@@ -26,6 +24,17 @@ The **First Phase** matters because:
 - it prepares airlines for the **mandatory Second Phase**, which starts on 1 January 2027
 
 Airlines that understand the requirements early can plan monitoring, budgets and credit purchases without last-minute pressure.
+
+## At a glance
+
+| Rule | Body | What it requires |
+|---|---|---|
+| Monitoring and reporting | Operators above the thresholds, reporting to their administering State (DGCA in India) | Monitor CO₂ from all international flights under an approved Emissions Monitoring Plan and submit an annual Emissions Report, generally by 30 April of the following year |
+| Independent verification | Accredited third-party verification body | Check each annual Emissions Report against the approved monitoring plan before it is submitted |
+| Offsetting requirement | Administering State, using ICAO's Sector's Growth Factor | Offset the operator's share of growth above 85% of 2019 emissions on routes between participating States, less reductions from CORSIA eligible fuels |
+| Eligible emissions units | ICAO Council, advised by the Technical Advisory Body | Units from an approved programme with 2021–2026 vintages, activities started on or after 1 January 2016, host-country authorisation with a corresponding adjustment, and a First Phase label |
+| Cancellation | Operator, reporting to its State | Cancel enough eligible units and submit the Emissions Unit Cancellation Report by 31 January 2028 |
+| Penalties | Each State, under national law | ICAO's Annex 16, Volume IV sets no penalties, so consequences differ between States |
 
 ## What Is CORSIA Phase 1?
 
@@ -59,7 +68,7 @@ Each operator is attributed to **one administering State**, usually the State th
 
 ### Exemptions and special circumstances
 
-- **Humanitarian, medical and firefighting flights** are excluded.
+- **Humanitarian, medical and firefighting flights:** left out of the scheme's scope.
 - **State flights**, such as military, customs and police flights, are outside the scheme.
 - **New entrants** are exempt from offsetting for up to three years, subject to a size limit set in the rules.
 - **Domestic flights** are outside CORSIA, because domestic emissions are covered by national climate targets.
@@ -209,7 +218,7 @@ The Paris Agreement Crediting Mechanism has conditional approval.
 
 ### Programme approval is not unit approval
 
-**Not every credit from an approved programme is eligible.** Some methodologies are excluded. For example, Verra methodologies VMR0006 and AMS-II.G are excluded for the First Phase. Units must also meet the vintage, authorisation and labelling conditions.
+Some methodologies are excluded. For example, Verra methodologies VMR0006 and AMS-II.G are excluded for the First Phase. Units must also meet the vintage, authorisation and labelling conditions.
 
 Our guide to [ICAO's eligible emissions units list](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/) explains the programmes and conditions in more detail.
 
@@ -277,22 +286,16 @@ If you need units, our guide to the [channels to buy CORSIA eligible credits](ht
 
 For airlines in India, offsetting obligations are expected to start in 2027.
 
-## Frequently Asked Questions
+## What to do next
 
-::: accordion What is CORSIA Phase 1?
-It is CORSIA's First Phase, the second offsetting period of the scheme, covering 2024 to 2026. Participation is voluntary for States, but covered operators must offset emissions growth on routes between participating States.
-:::
+- **Every operator above the thresholds:** keep monitoring until 31 December 2026, the end of the last First Phase monitoring year, and submit the verified 2026 Emissions Report to your administering State, generally by 30 April of the following year.
+- **Operators flying between participating States:** expect your State's final 2024–2026 offsetting requirement by 30 November 2027, then cancel enough eligible units and file the Emissions Unit Cancellation Report by 31 January 2028.
+- **Indian carriers:** prepare for offsetting obligations expected from 2027, and confirm the details with DGCA, because Phase 1 rules are applied through national law.
+
+## Frequently Asked Questions
 
 ::: accordion What years does the CORSIA First Phase cover?
 The First Phase covers 1 January 2024 to 31 December 2026, as one three-year compliance period. Units for it must be cancelled by 31 January 2028.
-:::
-
-::: accordion Which airlines must comply with CORSIA Phase 1?
-Aeroplane operators emitting more than 10,000 tonnes of CO₂ a year from international flights with aeroplanes above 5,700 kg must monitor and report. Offsetting applies to their flights between two participating States, with exemptions for humanitarian, medical and firefighting flights and new entrants.
-:::
-
-::: accordion What are the main CORSIA Phase 1 requirements?
-Monitoring emissions under an approved plan, reporting them each year, independent verification, calculation of the offsetting requirement by the State, and cancellation of eligible emissions units with a cancellation report.
 :::
 
 ::: accordion Is CORSIA Phase 1 mandatory for airlines?
@@ -303,14 +306,6 @@ State participation is voluntary, but once two States both participate, offsetti
 The baseline is 85% of international aviation's 2019 CO₂ emissions. The Pilot Phase used 100% of 2019 emissions.
 :::
 
-::: accordion How are airline offsetting requirements calculated?
-The State multiplies the operator's emissions on offsetting routes in each year by ICAO's Sector's Growth Factor, adds the three years together and deducts reductions from CORSIA eligible fuels.
-:::
-
-::: accordion Which carbon credits are eligible under CORSIA Phase 1?
-Units from the ten programmes approved by ICAO, within their approved scope, with 2021–2026 vintages, activities starting on or after 1 January 2016, host-country authorisation with a corresponding adjustment, and a First Phase label.
-:::
-
 ::: accordion What are the reporting and verification requirements?
 Operators submit an annual Emissions Report, verified by an accredited third party, to their administering State, generally by 30 April of the following year. The State then reviews it and sends the data to ICAO.
 :::
@@ -318,19 +313,6 @@ Operators submit an annual Emissions Report, verified by an accredited third par
 ::: accordion What happens after CORSIA Phase 1 ends in 2026?
 The mandatory Second Phase starts on 1 January 2027, with more participating States. Airlines receive their final First Phase requirement by 30 November 2027 and must cancel units by 31 January 2028.
 :::
-
-## Key Takeaways
-
-- CORSIA's First Phase runs from 2024 to 2026 as one compliance period.
-- MRV applies to all operators above the thresholds. Offsetting applies only to routes between participating States.
-- The baseline is 85% of 2019 emissions, and requirements are calculated using the Sector's Growth Factor.
-- Only units that meet every First Phase condition can be cancelled.
-- Final requirements arrive by 30 November 2027, and units must be cancelled by 31 January 2028.
-- National law, not ICAO, sets the penalties for non-compliance.
-
-For more guides on CORSIA compliance and eligible units, explore the resources at [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
-
-**Note:** Phase 1 rules come from ICAO's Annex 16, Volume IV and are applied through national law, so confirm the details with your administering State.
 
 ### Sources
 

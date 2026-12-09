@@ -18,7 +18,7 @@ The sections below explain the criteria a programme must meet, how ICAO assesses
 
 ## What Is ICAO CORSIA?
 
-**CORSIA** stands for the **Carbon Offsetting and Reduction Scheme for International Aviation**. ICAO, the United Nations agency for international civil aviation, adopted it in **2016**.
+ICAO, the United Nations agency for international civil aviation, adopted **CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation) in **2016**.
 
 - **Why it exists:** emissions from international flights are not counted in any country's national target, so ICAO created a single global measure for the sector.
 - **How offsetting works:** covered airlines must offset growth in CO₂ above a baseline, which is **85% of 2019 emissions** for 2024–2035, on routes between participating States.
@@ -192,40 +192,21 @@ For a procurement view, read [how to choose the right CORSIA eligible carbon cre
 - **"Registry registration proves eligibility."** False. Registries hold many credits that are not CORSIA eligible.
 - **"Eligibility is permanent."** False. It is granted per compliance period, and ICAO can change approvals, conditions and exclusions.
 
-## Conclusion
+## Quick checklist
 
-So, what makes a carbon credit eligible under ICAO CORSIA standards? It must come from a **programme approved by the ICAO Council** for the relevant compliance period, after TAB has assessed it against the **Emissions Unit Eligibility Criteria**. The **individual unit** must also meet every condition of that approval, including scope, methodology, dates and authorisation, and be traceable in the programme's registry. Buyers should verify both levels, using current ICAO documentation and registry evidence, before purchasing.
+- [ ] Register the project with a programme the ICAO Council has approved for the compliance period you are targeting, and check the [current ICAO document](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) (the latest edition we could confirm is dated April 2026).
+- [ ] Confirm the activity type and methodology fall within the programme's approved scope and are not excluded.
+- [ ] Check the dates: for the First Phase, generally 2021–2026 vintages from activities starting on or after 1 January 2016.
+- [ ] Obtain host-country authorisation, usually a Letter of Authorisation, with evidence of the corresponding adjustment.
+- [ ] Make sure the programme's registry shows the units with unique serial numbers and a CORSIA label.
+- [ ] Keep verification, issuance and registry records ready, because buyers ask for documents, not statements.
 
-To learn more about CORSIA carbon credits, eligibility and emissions unit integrity, explore the guides at [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+With the label in place, [submit your units through our seller page](https://carboncredit.dstechnoverse.com/sell).
 
 ## Frequently Asked Questions
 
-::: accordion What makes a carbon credit eligible under ICAO CORSIA standards?
-It must come from a programme the ICAO Council has approved for the compliance period, and the unit must meet every condition of that approval, including scope, methodology, dates, host-country authorisation where required and a traceable registry record.
-:::
-
-::: accordion What are the main CORSIA emissions unit eligibility criteria?
-Programme design elements, covering governance, methodologies, registries, verification, transparency and safeguards, and credit integrity criteria, covering additionality, baselines, quantification, verification, permanence, leakage, double counting and no net harm.
-:::
-
-::: accordion Are all voluntary carbon credits eligible under CORSIA?
-No. A voluntary credit qualifies only if its programme is approved for the period and the specific unit meets all of ICAO's conditions.
-:::
-
 ::: accordion Does ICAO approve individual carbon credits or entire programmes?
 ICAO approves programmes, with conditions. Individual units qualify if they meet those conditions, which programmes usually show with a CORSIA label in the registry.
-:::
-
-::: accordion Can every credit from an ICAO-approved programme be used under CORSIA?
-No. Units can be excluded by methodology, activity type, unit type, vintage, start date or missing authorisation, and approval is specific to each compliance period.
-:::
-
-::: accordion What role does the Technical Advisory Body play in CORSIA eligibility?
-TAB assesses programmes against the eligibility criteria and recommends to the ICAO Council which should be eligible, for which periods and with which conditions. The Council makes the final decision.
-:::
-
-::: accordion How can airlines check whether a carbon credit is CORSIA eligible?
-Check the latest ICAO document for the programme and period, then confirm the unit's scope, methodology, dates, authorisation, CORSIA label and status in the registry, and keep the evidence.
 :::
 
 ::: accordion Why are additionality and permanence important for CORSIA credits?
@@ -239,17 +220,6 @@ An approved programme has passed ICAO's assessment for a period. An eligible emi
 ::: accordion Can CORSIA eligibility requirements change over time?
 Yes. ICAO assesses programmes period by period and can add, condition or change approvals and exclusions after each TAB cycle, so always check the current document.
 :::
-
-## Key Takeaways
-
-- Eligibility has two levels: programme approval and unit-level conditions.
-- TAB assesses programmes against the EUC, and the ICAO Council decides.
-- Approval is specific to each compliance period.
-- Scope, methodology, dates and authorisation can each make a unit ineligible.
-- Registry evidence, not supplier claims, proves a unit's details.
-- Always check the latest ICAO document before buying.
-
-**Note:** The latest edition of ICAO's *CORSIA Eligible Emissions Units* document we could confirm is dated April 2026. ICAO updates its decisions during the year, so check the [current ICAO document](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) before relying on any programme or unit.
 
 ### Sources
 

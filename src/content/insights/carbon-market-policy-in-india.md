@@ -18,7 +18,18 @@ For sellers, three parts of that policy matter most:
 - **Article 6 of the Paris Agreement:** international transfer of mitigation outcomes needs host-country authorisation and **corresponding adjustments**, so the same reduction is not counted twice. MoEFCC leads India's engagement.
 - **Separate systems:** CCCs and ordinary voluntary credits from Indian projects are **not automatically eligible** for CORSIA or for international transfers.
 
-So a developer who wants to sell abroad must first check which market a credit is meant for and whether government authorisation is needed. For the full set of market rules, see our overview of [carbon trading regulations in India](https://corsiacarboncredit.in/blog/carbon-trading-regulations-in-india/). For international and aviation carbon markets, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. The page is based on official notifications and reporting available in November 2026.
+So a developer who wants to sell abroad must first check which market a credit is meant for and whether government authorisation is needed. For the full set of market rules, see our overview of [carbon trading regulations in India](https://corsiacarboncredit.in/blog/carbon-trading-regulations-in-india/). The page is based on official notifications and reporting available in November 2026.
+
+## At a glance
+
+| Rule | Body | What it requires |
+|---|---|---|
+| Carbon Credit Trading Scheme, 2023 (notified 28 June 2023; offset mechanism added 19 December 2023) | Ministry of Power, administered by BEE | Sets up the Indian Carbon Market, with a compliance mechanism and an offset mechanism that both issue CCCs (one CCC = one tCO₂e) |
+| Greenhouse Gases Emission Intensity Target Rules, 2025 (8 October 2025) | MoEFCC | Binding emission intensity targets for obligated entities, against a 2023–24 baseline for 2025–26 and 2026–27 |
+| Compliance and verification procedures (July 2024) | BEE | Entities monitor and report; Accredited Carbon Verification Agencies verify |
+| CCC trading regulations (27 February 2026) | CERC | CCCs trade on CERC-approved power exchanges |
+| CCC registry | Grid-India | CCCs are issued into Grid-India registry accounts after BEE's review |
+| Article 6 of the Paris Agreement | MoEFCC leads India's engagement | International transfers need host-country authorisation and corresponding adjustments |
 
 ## Why India Chose a Carbon Market to Meet Its Climate Goals
 
@@ -190,22 +201,22 @@ These frameworks may interact in future, for example if some Indian reductions a
 
 The roadmap points to a broader, deeper domestic market. The pace will depend on future notifications.
 
+## What to do next
+
+- **If your plant is named in the target rules:** plan how to meet the emission intensity target for each compliance year from 2025–26, invest in reliable emissions data, and budget for buying CCCs if you expect a shortfall.
+- **If you develop projects:** register eligible activities under CCTS-approved methodologies to earn CCCs, and before selling abroad, check which market each credit is meant for and whether government authorisation and a corresponding adjustment are needed.
+- **For every business:** follow BEE, MoEFCC and CERC notifications, since exchange trading was reported as starting for most sectors only by the end of 2027.
+
+Developers already holding credits cleared for international buyers can offer them through our [seller page](https://carboncredit.dstechnoverse.com/sell).
+
 ## Frequently Asked Questions
 
 ::: accordion What is India's carbon market policy?
 It is the government's strategy for reducing greenhouse gas emissions through a regulated domestic carbon market. It is put into practice mainly through the Carbon Credit Trading Scheme, 2023, made under the Energy Conservation Act.
 :::
 
-::: accordion What is the main objective of the Indian Carbon Market?
-To reduce emissions cost-effectively by putting a price on carbon. It supports industrial decarbonisation, investment in reduction projects and India's climate commitments.
-:::
-
 ::: accordion What is the Carbon Credit Trading Scheme (CCTS)?
 It is the scheme notified by the Ministry of Power on 28 June 2023. It sets up the Indian Carbon Market, with a compliance mechanism for obligated entities and an offset mechanism for voluntary projects, both issuing Carbon Credit Certificates.
-:::
-
-::: accordion Which government authority is responsible for India's carbon market policy?
-Responsibility is shared. The Ministry of Power sets the scheme, BEE administers it, MoEFCC notifies emission intensity targets, CERC regulates trading and Grid-India runs the registry.
 :::
 
 ::: accordion How does India's carbon market support industries?
@@ -219,19 +230,6 @@ The compliance mechanism sets binding emission intensity targets for notified en
 ::: accordion What is the future of the carbon market in India?
 Officially, more sectors are to receive targets and trading is to run on CERC-approved exchanges. Expected, but not confirmed, are wider coverage, tighter targets, more offset methodologies and possible Article 6 links.
 :::
-
-## Key Takeaways
-
-Carbon market policy in India marks a shift from energy efficiency schemes such as PAT to a full greenhouse gas market under the CCTS:
-
-- the **Energy Conservation Act** provides the legal basis
-- **MoEFCC's target rules** create binding obligations
-- **CERC** regulates trading and **Grid-India** keeps the registry
-- the **compliance and offset mechanisms** together create demand and supply
-
-Several implementation details are still developing. Businesses should know their status, invest in reliable data and follow official updates.
-
-For more on carbon credits, international markets and aviation compliance, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

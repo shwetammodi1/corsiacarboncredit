@@ -10,7 +10,7 @@ metaTitle: "Singapore Eligible Carbon Credits List Explained"
 metaDescription: "Which countries and programmes are on Singapore's eligible carbon credits list, which country lists are published and how to check a project against it."
 ---
 
-Singapore's list of eligible carbon credits is built **country by country**, not as one global list. Carbon tax-liable companies can use a credit to offset **up to 5% of their taxable emissions** only if it comes from a host country with an **Implementation Agreement** with Singapore, and from a **programme and methodology** named on that country's own list. As of 20 November 2026, **14 countries** had signed or concluded agreements, **six** had published country lists, and NEA had memoranda of understanding with **five programmes**: Gold Standard, Verra VCS, GCC, ACR and ART. For aviation's separate scheme, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Singapore's list of eligible carbon credits is built **country by country**, not as one global list. Carbon tax-liable companies can use a credit to offset **up to 5% of their taxable emissions** only if it comes from a host country with an **Implementation Agreement** with Singapore, and from a **programme and methodology** named on that country's own list. As of 20 November 2026, **14 countries** had signed or concluded agreements, **six** had published country lists, and NEA had memoranda of understanding with **five programmes**: Gold Standard, Verra VCS, GCC, ACR and ART.
 
 To check a project against the list, find its host country in the table below, then open that country's Eligibility List and confirm the programme, methodology version and any exclusions. The credit must also come from an **authorised project**, carry a **corresponding adjustment**, date from **2021–2030** and meet the seven principles set out in our [Singapore carbon credit eligibility criteria](https://corsiacarboncredit.in/blog/singapore-eligibility-criteria-carbon-credits/) guide.
 
@@ -271,38 +271,14 @@ Commercial risks include authorisation delays, methodology changes and slow issu
 - continued **demand for high-integrity credits** as the tax rises towards S$50–80 by 2030
 - greater emphasis on **transparent monitoring and registries**
 
-## Conclusion
+## Bottom line
 
-Singapore's carbon credit Eligibility List keeps its carbon tax offset system credible by accepting only authorised, high-integrity Article 6 credits. Eligibility must be checked at **five levels**:
-
-- the **country** and its Implementation Agreement
-- the **programme**
-- the **methodology** on that country's list
-- the **project's authorisation**
-- the **individual credit's** vintage, corresponding adjustment and registry record
-
-With 14 agreements but few credits yet registered, checking the latest official lists before any commitment is essential. For more on CORSIA carbon credits and international carbon market developments, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
+Carbon tax-liable companies in Singapore should contract only for credits that pass all five levels: the host country and its Implementation Agreement, the programme, the methodology on that country's list, the project's authorisation, and the individual credit's vintage, corresponding adjustment and registry record. Project developers should look to countries whose agreements have entered into force and whose lists are published, such as Ghana, Bhutan, Peru, Rwanda and Thailand, where calls for projects have opened, and plan for long lead times. With 14 agreements but few projects registered so far, every buyer, supplier and adviser should check the latest official lists before any commitment.
 
 ## Frequently Asked Questions
 
-::: accordion What is Singapore's carbon credit eligibility list?
-It is the set of host-country-specific lists naming which carbon-crediting programmes and methodologies can produce International Carbon Credits for offsetting up to 5% of Singapore's taxable emissions.
-:::
-
-::: accordion Which countries are eligible to supply carbon credits to Singapore?
-As of 20 November 2026, Singapore listed 14 countries with signed or concluded Implementation Agreements. Country-specific Eligibility Lists were published for Ghana, Bhutan, Peru, Rwanda, Thailand and Mongolia. Check the official site for current status.
-:::
-
-::: accordion Which carbon credit standards are accepted in Singapore?
-NEA has MOUs with Gold Standard, Verra VCS, GCC, ACR and ART. Which ones are accepted for a particular project depends on that host country's Eligibility List. Ghana's list, for example, names Gold Standard and VCS methodologies.
-:::
-
-::: accordion How can I check whether a carbon credit is eligible in Singapore?
-Check the host country's Implementation Agreement and Eligibility List on carbonmarkets-cooperation.gov.sg. Confirm the programme, methodology, project authorisation, 2021–2030 vintage, corresponding adjustment and registry records, then follow NEA's surrender guidance.
-:::
-
 ::: accordion Are all Verra and Gold Standard carbon credits eligible in Singapore?
-No. Only credits from countries with an Implementation Agreement, using methodologies on that country's list, with host-country authorisation and 2021–2030 vintages, are eligible.
+No. Only credits from countries with an Implementation Agreement, using methodologies on that country's list, with host-country authorisation and 2021–2030 vintages, are eligible. Ghana's list, for example, excludes most land-use and forestry methodologies.
 :::
 
 ::: accordion What is the difference between Singapore ICC eligibility and CORSIA eligibility?

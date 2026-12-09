@@ -14,8 +14,6 @@ For an airline, the hardest part of CORSIA procurement is timing. Units must be 
 
 A written procurement strategy sets out when to buy, whether to run a tender or negotiate directly, and which contract terms protect delivery. Whatever the route, ask for **unit-level evidence**, such as serial numbers, vintage, methodology, the CORSIA label and the host-country Letter of Authorisation, and check it in the registry. For Indian airlines, or buyers sourcing from Indian projects, our guide on how to [buy CORSIA carbon credits in India](https://corsiacarboncredit.in/blog/corsia-carbon-credit-india-eligibility-sourcing-guide/) covers the India-specific side.
 
-## Introduction
-
 Airlines with CORSIA offsetting requirements need access to **CORSIA Eligible Emissions Units (EEUs)**. Without enough eligible units, cancelled on time, an airline cannot meet its obligation.
 
 **Buying any voluntary carbon credit is not enough.** Only units from programmes approved by ICAO, which also meet the conditions for the relevant compliance period, count towards compliance. Many credits on the market do not.
@@ -238,7 +236,7 @@ For reference, Fastmarkets assessed First Phase CORSIA eligible units at **US$13
 - **Monitor ICAO updates** on approved programmes and conditions for each period.
 - **Build relationships** with credible suppliers and project developers.
 - **Diversify sources,** across programmes, projects and channels, without relaxing eligibility checks.
-- **Track supply and demand.** In August 2026, IATA reported about 72 million units covered by compatible host-country authorisations, against estimated First Phase demand of 200–250 million units.
+- **Track supply and demand,** since authorised supply has lagged the First Phase demand estimates set out at the top of this guide.
 - **Follow authorisation developments** in host countries.
 - **Keep a written procurement strategy** with approval and documentation rules.
 - **Reassess suppliers and units** regularly.
@@ -256,25 +254,21 @@ Our article on the [CORSIA carbon credit supply shortage](https://corsiacarboncr
 - **Buying without a clear cancellation plan.**
 - **Using outdated ICAO lists.**
 
-## Conclusion
+## Quick checklist
 
-So, how can airlines source high-quality CORSIA eligible emissions units? By choosing **programmes approved** for the right compliance period, checking each **unit's eligibility** in the registry, carrying out **supplier due diligence**, buying under **transparent contracts** and keeping proper **registry documentation** through to cancellation. The most reliable strategy combines current ICAO eligibility checks with strong environmental-integrity and commercial due diligence, whichever sourcing channel is used.
+- [ ] Confirm your offsetting requirement and the compliance period, such as 2024–2026 or 2027–2029.
+- [ ] Check the programme and its approved scope in the latest ICAO *CORSIA Eligible Emissions Units* document.
+- [ ] Get serial numbers, vintage, methodology, the CORSIA label and the Letter of Authorisation for every unit, and check them in the registry.
+- [ ] Confirm the supplier holds the units or may sell them, and discloses every intermediary and fee.
+- [ ] Compare offers on eligibility, delivery certainty and contract terms, not just price.
+- [ ] Spread purchases across sources and put replacement clauses in forward and offtake agreements.
+- [ ] Cancel the units, file the First Phase cancellation report by 31 January 2028 and keep the evidence.
 
-To learn more about CORSIA carbon credits, eligible emissions units and sourcing, explore [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+When the paperwork checks out, [request supplier offers through our desk](/contact/).
+
+**Note:** ICAO updates eligible programmes and conditions during the year, and supply and prices change quickly. Check the latest [ICAO CORSIA Eligible Emissions Units](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) document before you buy; nothing here guarantees eligibility, availability or price.
 
 ## Frequently Asked Questions
-
-::: accordion How can airlines source CORSIA Eligible Emissions Units?
-Through suppliers and brokers, directly from project developers, or on trading platforms, always choosing units from programmes approved for the compliance period and checking each unit's eligibility in the programme registry.
-:::
-
-::: accordion Where can airlines buy CORSIA eligible carbon credits?
-From specialist suppliers, brokers, project developers and platforms such as exchanges and IATA's Aviation Carbon Exchange. ICAO does not sell credits, and no channel guarantees eligibility.
-:::
-
-::: accordion How do airlines identify high-quality CORSIA emissions units?
-They confirm ICAO's formal requirements, meaning programme, scope, dates and authorisation, then review project integrity, such as additionality, quantification, verification, permanence and leakage, and their own preferences.
-:::
 
 ::: accordion Can airlines purchase CORSIA credits directly from project developers?
 Yes, as issued units or through forward agreements, if the project is under an approved programme and the units meet the period's conditions. Forward deals need delivery and replacement clauses.
@@ -284,18 +278,6 @@ Yes, as issued units or through forward agreements, if the project is under an a
 ICAO does not authorise or approve suppliers. Any supplier can sell units it legally holds. What matters is whether the specific units meet ICAO's conditions.
 :::
 
-::: accordion What documents should airlines check before purchasing CORSIA credits?
-The ICAO eligible units document, programme scope, project and methodology details, validation and verification reports, issuance records, serial numbers, vintage, Letter of Authorisation, corresponding adjustment evidence and proof of ownership.
-:::
-
-::: accordion How can airlines verify whether an emissions unit is CORSIA eligible?
-Check the programme and period in the latest ICAO document, then confirm the unit's methodology, dates, authorisation, CORSIA label and active status in the programme registry.
-:::
-
-::: accordion What role do carbon credit registries play in CORSIA procurement?
-They record each unit's serial number, holder, transfers and cancellation, so buyers can confirm details before paying and prove cancellation for CORSIA afterwards.
-:::
-
 ::: accordion Why are host-country authorization and corresponding adjustments important?
 They stop the same tonne being counted by both the host country and the airline. From the First Phase, ICAO requires them for eligible units.
 :::
@@ -303,17 +285,6 @@ They stop the same tonne being counted by both the host country and the airline.
 ::: accordion When should airlines purchase and cancel CORSIA Eligible Emissions Units?
 Buy early enough to secure supply, often before the State notifies the final requirement. Cancel before the deadline. For 2024–2026, the cancellation report is due by 31 January 2028.
 :::
-
-## Key Takeaways
-
-- Start from ICAO's latest list of approved programmes for your period.
-- Every channel needs the same unit-level checks.
-- ICAO approves programmes, not suppliers.
-- Ask for registry evidence and authorisation documents, not marketing claims.
-- Compare offers on eligibility, delivery certainty and terms, not just price.
-- Plan early and diversify sources to secure supply.
-
-**Note:** ICAO updates eligible programmes and conditions during the year, and supply and prices change quickly. Check the latest [ICAO CORSIA Eligible Emissions Units](https://www.icao.int/CORSIA/corsia-eligible-emissions-units) document before you buy; nothing here guarantees eligibility, availability or price.
 
 ### Sources
 

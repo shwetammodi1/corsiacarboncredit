@@ -18,7 +18,14 @@ Recent prices by market, all from sources dated 2026, in US dollars or euros per
 - **CORSIA first-phase units (compliance, aviation):** assessed at **USD 19.00** on 28 January 2026, **USD 13.15** in mid-October for December 2026 delivery, and **USD 13.00** on 18 November (Fastmarkets, green.earth).
 - **EU ETS allowances (compliance, a different instrument):** near **€90** in November 2026, based on ICE December futures.
 
-Before comparing any two figures, check whether each is spot or futures, voluntary or compliance, and in USD or EUR. For aviation-specific pricing, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. Every chart below uses sourced figures and shows its source and date. Research was done in November 2026.
+Before comparing any two figures, check whether each is spot or futures, voluntary or compliance, and in USD or EUR. Every chart below uses sourced figures and shows its source and date. Research was done in November 2026.
+
+## At a glance
+
+- **Voluntary market history:** annual averages ran from USD 3.07 in 2019 to a peak of USD 7.37 in 2022, then USD 6.34 in 2024 (Ecosystem Marketplace, as first reported).
+- **Removal credits:** about USD 19.50 on average, with biochar over USD 160, in 2024 data (Ecosystem Marketplace).
+- **Nature restoration (ARR):** USD 12.80 for lower-rated to USD 23.47 for higher-rated credits in Q3 2026 (Sylvera).
+- **India's Carbon Credit Certificates:** no official trading price had been published as of November 2026.
 
 ## Before You Read a Price Chart: Credits, Allowances and Units
 
@@ -137,7 +144,7 @@ Both issue **Carbon Credit Certificates (CCCs)**, which will trade on CERC-appro
 
 ## CORSIA Carbon Credit Prices and Eligible Emissions Units
 
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is ICAO's market-based measure for international aviation's CO₂. Airlines with offsetting requirements cancel **CORSIA eligible emissions units**. These are credits from programmes the ICAO Council approves for each compliance period, which must also meet unit-level conditions:
+Under **CORSIA**, ICAO's market-based measure for international aviation's CO₂, an airline with an offsetting requirement meets it by cancelling **CORSIA eligible emissions units**. These are credits from programmes the ICAO Council approves for each compliance period, which must also meet unit-level conditions:
 
 - scope
 - vintage, which for the first phase is 2021–2026
@@ -207,11 +214,11 @@ Factors that may shape future prices:
 
 These are **possibilities, not forecasts**. The historical data above shows prices can rise and fall sharply.
 
-## Frequently Asked Questions
+## What this means for buyers and sellers
 
-::: accordion What is a carbon credit price chart?
-It plots carbon credit prices over time, usually in USD per tonne of CO₂e, using averages, assessments or transaction data from a named source.
-:::
+Quotes are only comparable when they match on source, date, unit, currency and market segment, so check those before judging whether a price is fair. Price alone does not prove quality, and voluntary figures cannot stand in for CORSIA units or Indian CCCs. Our article on [carbon trading vs carbon credits](https://corsiacarboncredit.in/blog/what-is-carbon-trading-and-carbon-credit/) explains the basics behind these markets.
+
+## Frequently Asked Questions
 
 ::: accordion What is the current price of one carbon credit?
 There is no single price. The average voluntary credit retired in Q3 2026 sold for about USD 6.92 (Sylvera). CORSIA first-phase units were assessed at USD 13.15 in mid-October 2026, and durable removals can cost over USD 100.
@@ -225,30 +232,9 @@ On Ecosystem Marketplace data, the voluntary average rose from USD 2.51 in 2020 
 Project types differ in cost, additionality, permanence, co-benefits and buyer demand. Durable removals cost far more than abundant avoidance credits such as renewable energy.
 :::
 
-::: accordion What is the difference between voluntary and compliance carbon prices?
-Voluntary prices are for project-based credits bought by choice. Compliance prices are mostly for allowances required by law. EU ETS allowances were about €90 in November 2026, and the two are not interchangeable.
-:::
-
 ::: accordion How can I check carbon credit prices in India?
 India's Carbon Credit Certificates had no official exchange price as of November 2026. Follow BEE and CERC announcements, and do not assume international voluntary prices apply to them.
 :::
-
-::: accordion Are CORSIA eligible carbon credits more expensive?
-They have traded above the average voluntary credit because eligible supply is limited. First-phase assessments ranged from USD 19.00 in January 2026 to USD 13.15 in October 2026.
-:::
-
-## Key Takeaways
-
-A carbon credit price chart is only as good as its data. The figures here show:
-
-- a voluntary market that averaged USD 2.5–7.4 per tonne from 2019 to 2024
-- a 2026 average around USD 7
-- CORSIA units assessed at USD 13–19
-- removals priced far higher
-
-Prices depend on project type, integrity, market rules, eligibility, supply, demand and deal terms. Before comparing any two figures, check the source, the reporting date, the unit and the market segment.
-
-Our article on [carbon trading vs carbon credits](https://corsiacarboncredit.in/blog/what-is-carbon-trading-and-carbon-credit/) explains the basics behind these markets. For CORSIA pricing and eligibility, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

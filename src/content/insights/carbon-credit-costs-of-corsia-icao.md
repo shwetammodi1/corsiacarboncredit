@@ -10,13 +10,19 @@ metaTitle: "CORSIA Credit Prices by Programme and Project Type"
 metaDescription: "How CORSIA eligible credit prices differ by crediting programme and project type, avoidance versus removal, and what buyers should compare in each quote."
 ---
 
-**Why does one CORSIA eligible unit cost more than another?** A large part of the answer is where the unit comes from: the carbon-crediting programme that issued it and the type of project behind it. ICAO does **not** set a fixed price. The ICAO Council decides which programmes, within their approved scope, can supply eligible units, and each unit's price is then agreed in the market. Units differ in programme, methodology, project type, vintage and authorisation status, so they do not all trade at one price. For background on the units themselves, see our guides on [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+**Why does one CORSIA eligible unit cost more than another?** A large part of the answer is where the unit comes from: the carbon-crediting programme that issued it and the type of project behind it. ICAO does **not** set a fixed price. The ICAO Council decides which programmes, within their approved scope, can supply eligible units, and each unit's price is then agreed in the market. Units differ in programme, methodology, project type, vintage and authorisation status, so they do not all trade at one price.
 
 This page looks at how prices differ by programme and by project type, including projects that reduce emissions and projects that remove CO₂. Market-wide figures give a reference point: Fastmarkets assessed first-phase spot units at **USD 13.00 per tCO₂e on 18 November 2026**. That figure is not broken down by programme or project type, so buyers still need to compare quotes for specific units. For the full list of price drivers, see our guide to the [CORSIA carbon credit price](https://corsiacarboncredit.in/blog/corsia-carbon-credits-price-costs-and-pricing-factors/). Time-sensitive figures reflect information available in November 2026.
 
+## At a glance
+
+- **USD 13.00 per tCO₂e:** Fastmarkets assessment for first-phase spot units, as of 18 November 2026.
+- **USD 13.15 per tCO₂e:** assessment for first-phase units for December 2026 delivery, cited in a green.earth market report dated 16 October 2026.
+- **About 44 million units:** labelled CORSIA eligible for the first phase, according to ICAO's August–September 2026 newsletter.
+
 ## What Are Carbon Credit Costs Under ICAO CORSIA?
 
-CORSIA, the **Carbon Offsetting and Reduction Scheme for International Aviation**, is ICAO's global market-based measure for international aviation. Under it, aeroplane operators compensate for growth in CO₂ emissions on routes between participating States. Growth is measured against a baseline, which from 2024 is 85% of 2019 emissions.
+Under CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation), aeroplane operators compensate for growth in CO₂ emissions on routes between participating States. Growth is measured against a baseline, which from 2024 is 85% of 2019 emissions.
 
 Airlines meet that requirement with **CORSIA Eligible Emissions Units (EEUs)**. These are carbon credits from ICAO-approved programmes that also meet unit-level conditions. Each unit generally represents **one tonne of CO₂** reduced or removed elsewhere. The airline buys the units, then **cancels** them in a registry and reports the cancellation to its State.
 
@@ -105,7 +111,7 @@ Only units that pass every ICAO condition count, so eligible supply is much smal
 
 ### 2. Airline demand
 
-Demand comes from offsetting requirements. In September 2025, IATA estimated that airlines would need between 146 million and 236 million eligible units for the first phase. By September 2026, IATA put first-phase demand at 200–250 million units, against about 72 million covered by compatible host-country authorisations as of August 2026.
+Demand comes from offsetting requirements. IATA's estimate of first-phase need has grown: 146–236 million eligible units in September 2025, then 200–250 million in September 2026. Compatible host-country authorisations covered only about 72 million units as of August 2026, so buyers compete for a much smaller pool.
 
 ### 3. Credit quality and environmental integrity
 
@@ -218,22 +224,14 @@ Future costs will depend on factors that cannot be predicted with certainty:
 
 Today, demand clearly exceeds labelled supply, so prices could rise. However, new approvals and authorisations could ease the pressure. This article does not forecast prices.
 
+## What this means for buyers and sellers
+
+A quoted unit price is only one line in an airline's compliance budget, since there is no universal CORSIA carbon credit price. Buyers should compare quotes for specific units by programme, project type, vintage and authorisation status, estimate costs from the ICAO rules for their compliance period and current, clearly dated market information, and then add monitoring, verification and registry costs; sellers should expect to be asked for those same unit details before a price is agreed. To compare listed units side by side, browse our [marketplace](/marketplace/).
+
 ## Frequently Asked Questions
 
-::: accordion How much do CORSIA carbon credits cost?
-There is no fixed price. Prices vary by unit and deal. As one reference point, a market report dated 16 October 2026 cited an assessment of USD 13.15 per tCO₂e for first-phase units for December 2026 delivery, and Fastmarkets assessed spot units at USD 13.00 on 18 November 2026. Always check current data.
-:::
-
-::: accordion Does ICAO set the price of CORSIA carbon credits?
-No. ICAO decides which units are eligible and how offsetting requirements are calculated. Prices are agreed between buyers and sellers in the market.
-:::
-
-::: accordion How are CORSIA carbon credit costs calculated?
-Multiply the number of eligible units required by the price paid per unit. Then add monitoring, verification, transaction and administrative costs to get the total compliance cost.
-:::
-
 ::: accordion What factors affect CORSIA eligible emissions unit prices?
-Eligible supply, airline demand, quality, vintage, programme eligibility, host-country authorisation, market liquidity and the timing of purchases.
+Eligible supply, airline demand, quality, vintage, programme eligibility, host-country authorisation, market liquidity and the timing of purchases. Because units differ on these points, they do not all trade at one price.
 :::
 
 ::: accordion Do airlines have to pay additional costs for CORSIA compliance?
@@ -247,21 +245,6 @@ Certified CORSIA eligible fuels can reduce the offsetting requirement and theref
 ::: accordion Will CORSIA carbon credit prices increase in the future?
 Nobody can say for certain. Demand currently exceeds labelled supply, but new programme approvals, host-country authorisations and market developments could change prices in either direction.
 :::
-
-## Key Takeaways
-
-The carbon credit costs of CORSIA ICAO depend on several factors:
-
-- the price of the eligible units bought
-- the size of each airline's offsetting requirement
-- the balance of eligible supply and demand
-- eligibility and vintage conditions
-- administrative and verification expenses
-- any reductions claimed from CORSIA eligible fuels
-
-There is no universal CORSIA carbon credit price. Airlines should estimate costs from the ICAO rules for their compliance period and from current, clearly dated market information.
-
-To learn more about eligible units, pricing and airline compliance, explore the CORSIA resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

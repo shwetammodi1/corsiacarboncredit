@@ -10,7 +10,7 @@ metaTitle: "How to Calculate Carbon Credits: Formula and Worked Example"
 metaDescription: "Calculate carbon credits with one formula: baseline minus project emissions minus leakage. See a step-by-step illustrative Indian rooftop solar example."
 ---
 
-**How do you calculate carbon credits?** With one formula: **baseline emissions − project emissions − leakage = emission reductions**. The baseline is what would have been emitted without the project. Project emissions are what the project itself causes, and leakage is any extra emissions it pushes outside its boundary. The methodology may then require further deductions, such as an uncertainty discount. The result is expressed in **tonnes of CO₂ equivalent (tCO₂e)**, and after independent verification the programme can issue credits, generally **one credit per tonne of CO₂e**. For how credits are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**How do you calculate carbon credits?** With one formula: **baseline emissions − project emissions − leakage = emission reductions**. The baseline is what would have been emitted without the project. Project emissions are what the project itself causes, and leakage is any extra emissions it pushes outside its boundary. The methodology may then require further deductions, such as an uncertainty discount. The result is expressed in **tonnes of CO₂ equivalent (tCO₂e)**, and after independent verification the programme can issue credits, generally **one credit per tonne of CO₂e**.
 
 The focus here is the arithmetic: the formula, the inputs it needs and worked numbers. How the data behind those inputs is collected, monitored and checked is a separate question, covered in our guide on [how to measure carbon credits](https://corsiacarboncredit.in/blog/how-to-measure-carbon-credits/). Careful calculation matters because each credit is a promise that a real tonne was avoided or removed. Overestimates mean buyers pay for reductions that never happened.
 
@@ -288,7 +288,7 @@ Being issued under one of these programmes **does not make a credit suitable for
 
 ## How Are Carbon Credits Calculated Under CORSIA?
 
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is ICAO's global market-based measure to address CO₂ from international aviation. It involves **two separate calculations**:
+Under **CORSIA** (Carbon Offsetting and Reduction Scheme for International Aviation), ICAO's scheme for CO₂ from international aviation, there are **two separate calculations**:
 
 1. **The airline's offsetting requirement.** The airline monitors fuel use on international flights and converts it to CO₂ using ICAO's fuel conversion factors, for example 3.16 tonnes of CO₂ per tonne of Jet-A or Jet-A1. Its State then applies ICAO's growth factors to emissions on routes between participating States. That determines how many units the airline must cancel.
 2. **Project emission reductions.** These are calculated by carbon projects as described in this guide.
@@ -343,19 +343,17 @@ Each mistake can lead to **over-crediting**: credits that do not represent a rea
 - Greater transparency and links between registries.
 - Further international rules under **Article 6 of the Paris Agreement**, which affect how credits are authorised and counted between countries.
 
+## Quick checklist
+
+- [ ] Set a realistic, conservative baseline using the approved methodology's rules and the project's own data.
+- [ ] Measure project emissions from fuel, electricity, processes and transport inside the project boundary.
+- [ ] Convert every gas to tCO₂e using the GWP values your methodology specifies, without mixing IPCC reports.
+- [ ] Deduct leakage from any activity the project pushes outside its boundary.
+- [ ] Apply uncertainty deductions, buffer contributions and any other methodology-specific adjustments.
+- [ ] Have an accredited VVB validate the design and verify the data and calculations.
+- [ ] Count the result as credits only once the programme issues them into its registry with serial numbers.
+
 ## Frequently Asked Questions
-
-::: accordion How do you calculate carbon credits?
-Estimate baseline emissions, subtract project emissions, leakage and other required deductions, and express the result in tonnes of CO₂e. After independent verification, the programme may issue one credit per verified tonne.
-:::
-
-::: accordion What is the formula for calculating carbon credits?
-A simplified formula is: net emission reductions = baseline emissions − project emissions − leakage − applicable deductions. Each approved methodology has its own detailed equations.
-:::
-
-::: accordion How many tonnes of CO₂e does one carbon credit represent?
-Generally one metric tonne of CO₂ equivalent (tCO₂e) reduced or removed, subject to the issuing programme's rules and verification.
-:::
 
 ::: accordion How are carbon emissions converted into CO₂e?
 Multiply the quantity of each gas by its global warming potential. For example, 1 tonne of methane at a GWP of 28 equals 28 tCO₂e. Use the GWP values your methodology specifies.
@@ -372,14 +370,6 @@ Accredited independent validation and verification bodies check the calculations
 ::: accordion Are carbon credits calculated differently under CORSIA?
 Project reductions are calculated under the crediting programme's methodology. CORSIA separately calculates airlines' offsetting requirements, and only units from ICAO-approved programmes that meet unit-level conditions can be used.
 :::
-
-## Conclusion
-
-So, how do you calculate carbon credits? Start with a realistic baseline, subtract the project's own emissions, leakage and methodology-specific deductions, and express the result in tCO₂e using the specified GWP values.
-
-Accurate results need transparent data, an approved methodology, careful monitoring and independent verification. Even then, only units formally issued by a recognised crediting programme are carbon credits. Small errors in baselines, GWP values or data can greatly overstate results.
-
-To learn more about CORSIA, carbon credits and international carbon market developments, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

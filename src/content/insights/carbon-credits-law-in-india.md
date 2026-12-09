@@ -12,7 +12,20 @@ metaDescription: "India's carbon credit law in date order: the Energy Conservati
 
 India did not pass its **carbon credit law** in one go. The legal base was built step by step: an energy efficiency Act in 2001, an amendment in 2022 that allowed a carbon credit trading scheme, the scheme itself in 2023, binding targets in 2025 and trading regulations in 2026. Each step added one piece, and knowing the order makes it easier to see which instrument does what.
 
-The table below lists those steps in date order and what each one changed. The sections after it explain each instrument, who enforces it and what businesses must do. For how these rules work together as a market today, see our overview of [carbon trading regulations in India](https://corsiacarboncredit.in/blog/carbon-trading-regulations-in-india/). For international and aviation carbon credit rules, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources. The page is based on official notifications and reporting available in November 2026. It is general information, not legal advice.
+The table below lists those steps in date order and what each one changed. The sections after it explain each instrument, who enforces it and what businesses must do. For how these rules work together as a market today, see our overview of [carbon trading regulations in India](https://corsiacarboncredit.in/blog/carbon-trading-regulations-in-india/). The page is based on official notifications and reporting available in November 2026. It is general information, not legal advice.
+
+## At a glance
+
+| Rule | Body | What it requires |
+|---|---|---|
+| Energy Conservation (Amendment) Act, 2022 (section 14AA) | Central Government | Gives the power to specify a carbon credit trading scheme and to issue Carbon Credit Certificates (CCCs) to registered entities |
+| Carbon Credit Trading Scheme, 2023 | Ministry of Power, administered by BEE | Sets up the Indian Carbon Market, with a compliance mechanism for obligated entities and an offset mechanism for non-obligated entities |
+| Greenhouse Gases Emission Intensity Target Rules, 2025 | MoEFCC, with the CPCB reported to levy environmental compensation | Obligated entities in notified sectors meet emission intensity targets, or surrender CCCs for the shortfall and pay compensation of twice the average CCC trading price |
+| BEE detailed procedures (July 2024) | BEE and Accredited Carbon Verification Agencies | Monitoring and reporting of emissions and production data, verified by an accredited agency |
+| CERC Regulations, 2026 | CERC | Rules for buying and selling CCCs on power exchanges |
+| Registry | Grid-India | Records every CCC issuance, transfer and surrender |
+
+## Timeline of India's Carbon Credit Law
 
 | Year | Law/Notification | What changed |
 |---|---|---|
@@ -206,6 +219,12 @@ Wider legal responsibilities include:
 
 Across all of this, the importance of **measurement, verification and transparent registries** will grow. Businesses that build reliable emissions data now will find compliance easier later. Our article on the [CCTS compliance mechanism](https://corsiacarboncredit.in/blog/carbon-credits-regulations-in-india/) covers how the market works in practice. Our guide to [carbon market policy in India](/blog/carbon-market-policy-in-india/) gives a further overview.
 
+## What to do next
+
+- **Companies named in the target rules:** meet your emission intensity targets for 2025–26 and 2026–27 against the 2023–24 baseline, have your data verified by an Accredited Carbon Verification Agency, and surrender CCCs through your Grid-India registry account for any shortfall.
+- **Non-obligated project owners:** register reduction projects under the offset mechanism using approved methodologies, and earn CCCs only after independent verification.
+- **Every business tracking this market:** confirm whether you are an obligated entity, build reliable emissions data now, and check the latest gazette text, because amendments continue.
+
 ## Frequently Asked Questions
 
 ::: accordion Is there a specific carbon credit law in India?
@@ -214,14 +233,6 @@ No single law. India's framework combines the Energy Conservation Act, 2001 (as 
 
 ::: accordion Which Act governs carbon credit trading in India?
 The Energy Conservation Act, 2001, as amended by the Energy Conservation (Amendment) Act, 2022. Section 14AA provides for issuing Carbon Credit Certificates under a notified trading scheme.
-:::
-
-::: accordion What is the Carbon Credit Trading Scheme, 2023?
-It is the scheme notified by the Ministry of Power on 28 June 2023. It creates the Indian Carbon Market, with a compliance mechanism for obligated entities and an offset mechanism for voluntary projects.
-:::
-
-::: accordion Which government authority regulates carbon credits in India?
-Several share the role. The Ministry of Power sets the scheme, BEE administers it, MoEFCC notifies emission intensity targets, CERC regulates trading and Grid-India runs the registry.
 :::
 
 ::: accordion Is carbon credit trading mandatory for all companies in India?
@@ -235,20 +246,6 @@ Obligated entities must beat verified emission intensity targets. Offset project
 ::: accordion What happens if an obligated entity fails to meet carbon credit compliance requirements?
 Under the 2025 target rules, it must surrender CCCs for the shortfall and is liable for environmental compensation, reported as twice the average CCC trading price for that compliance year. Check the current official text for details.
 :::
-
-## Key Takeaways
-
-Carbon credits law in India is a layered framework, not one Act:
-
-- the **Energy Conservation Act** and its 2022 amendment provide the legal power
-- the **CCTS** creates the market
-- **MoEFCC's target rules** create binding obligations and penalties
-- **CERC's regulations** govern trading
-- **BEE and Grid-India** run administration and the registry
-
-Obligations apply only to notified entities, and several implementation details are still developing. Businesses should confirm their status, build reliable emissions data and follow official notifications closely.
-
-To learn more about carbon credits, eligibility and aviation compliance, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

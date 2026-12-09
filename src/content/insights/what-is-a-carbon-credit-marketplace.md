@@ -2,6 +2,7 @@
 title: "What Is a Carbon Credit Marketplace? A Complete Guide"
 excerpt: "What a carbon credit marketplace is, how it differs from a broker, registry and exchange, how transactions and pricing work, what buyers should check, CORSIA purchases, benefits, risks and the future."
 date: "2026-11-21"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["carbon credit marketplace", "carbon credit trading platform", "carbon credit exchange", "buy and sell carbon credits", "voluntary carbon market"]
 image: "/media/what-is-a-carbon-credit-marketplace.jpg"
@@ -9,9 +10,16 @@ metaTitle: "What Is a Carbon Credit Marketplace? Buyers, Sellers, Prices"
 metaDescription: "What is a carbon credit marketplace? Learn how platforms connect buyers and sellers, how prices are set, what to check before buying, and the role in CORSIA."
 ---
 
-**What is a carbon credit marketplace?** It is a platform or market mechanism that helps buyers and sellers **find, compare, buy and sell carbon credits**. Marketplaces list credits from verified projects, show project and price information, and help complete transactions. They usually **do not issue or verify credits** themselves. That is done by crediting programmes, their registries and independent auditors. For how credits are used in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+**What is a carbon credit marketplace?** It is a platform or market mechanism that helps buyers and sellers **find, compare, buy and sell carbon credits**. Marketplaces list credits from verified projects, show project and price information, and help complete transactions. They usually **do not issue or verify credits** themselves. That is done by crediting programmes, their registries and independent auditors.
 
 This guide explains how marketplaces work, who uses them, how prices are formed, and what buyers should check before relying on a listing.
+
+## Key takeaways
+
+- A marketplace helps buyers and sellers find, compare, buy and sell carbon credits, but it usually does not issue or verify them.
+- The registry record, not the listing, is the authoritative proof of a credit's issuance, ownership and retirement.
+- Prices differ by project category, removal or avoidance, vintage, quality and fees. The average voluntary credit retired in Q3 2026 sold for about USD 6.92 per tonne (Sylvera data).
+- Ordinary voluntary marketplace credits are not automatically CORSIA eligible, so buyers must check the programme, vintage, host-country authorisation and CORSIA label.
 
 ## What Is a Carbon Credit Marketplace?
 
@@ -46,7 +54,7 @@ A typical carbon credit market trading process looks like this:
 ## Who Uses Carbon Credit Marketplaces?
 
 - **Businesses and corporations** buy credits for voluntary climate targets and claims.
-- **Airlines and aviation-sector participants** buy CORSIA eligible emissions units for compliance.
+- **Airlines and aviation-sector participants** buy eligible emissions units for compliance under CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation).
 - **Carbon project developers** list issued credits to reach buyers.
 - **Farmers and landowners** usually participate indirectly, through aggregated projects whose developers sell the credits.
 - **Brokers and intermediaries** source credits, provide liquidity and resell.
@@ -140,7 +148,7 @@ Some platforms integrate registry services, or connect directly to programme reg
 
 ## What Is the Role of Carbon Credit Marketplaces in CORSIA?
 
-**CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation, is ICAO's global market-based measure for international aviation. Airlines with offsetting requirements must cancel **CORSIA eligible emissions units**.
+Under **CORSIA**, an airline's offsetting requirement can be settled only with **CORSIA eligible emissions units**, cancelled in the registry.
 
 - **ICAO sets the eligibility rules.** The ICAO Council decides which programmes are eligible for each compliance period.
 - **Airlines must assess their own requirements**, through their State's administering authority.
@@ -148,7 +156,7 @@ Some platforms integrate registry services, or connect directly to programme reg
 
 Airlines can obtain eligible units directly from developers, through brokers, or through exchanges and platforms that offer listings or contracts for CORSIA-eligible units.
 
-However, **ordinary voluntary marketplace credits are not automatically CORSIA eligible**, and **availability on a marketplace does not establish CORSIA compliance**. ICAO does not operate or endorse a particular marketplace. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains the checks.
+However, **ordinary voluntary marketplace credits are not automatically [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/)**, and **availability on a marketplace does not establish CORSIA compliance**. ICAO does not operate or endorse a particular marketplace.
 
 ## Benefits of Using a Carbon Credit Marketplace
 
@@ -188,11 +196,11 @@ Buyers can reduce these risks by checking registry records, using clear contract
 - more **regulatory oversight** of market integrity and claims
 - continued **corporate climate commitments**, though some companies have scaled back
 
-## Frequently Asked Questions
+## What this means for you
 
-::: accordion What is a carbon credit marketplace?
-A platform or market mechanism that helps buyers and sellers find, compare, buy and sell carbon credits. It facilitates transactions but usually does not issue or verify credits, which programmes and their registries do.
-:::
+Use a marketplace to find and compare credits, then check the registry record yourself before paying; for CORSIA, also confirm the programme, vintage, host-country authorisation and label. Our guide on [how carbon credits are created](/blog/how-are-carbon-credits-created/) explains where marketplace credits come from. When you are ready to look at listings, [start on our marketplace](/marketplace/).
+
+## Frequently Asked Questions
 
 ::: accordion How do carbon credit marketplaces make money?
 Business models vary. Common sources include transaction commissions, listing fees, subscriptions, a margin between buying and selling prices, and retirement or advisory services. Check each platform's published terms.
@@ -213,18 +221,6 @@ Not uniformly. Compliance markets trade on regulated venues, and financial rules
 ::: accordion Is a carbon credit marketplace the same as a carbon exchange?
 Not exactly. An exchange is a trading venue with standardised contracts and formal rules. A marketplace is a broader term that includes online listing platforms and other ways of matching buyers and sellers.
 :::
-
-::: accordion Can CORSIA-eligible carbon credits be purchased through online marketplaces?
-Yes, some platforms and exchanges offer CORSIA-eligible units. But listing alone does not prove eligibility: buyers must confirm the programme, vintage, host-country authorisation and CORSIA label in the registry.
-:::
-
-## Conclusion
-
-So, what is a carbon credit marketplace? It is a platform that **connects buyers and sellers**, supports **price discovery** and gives access to many different carbon projects. It makes buying and selling easier, but it does not replace the registry or the crediting programme.
-
-Buyers must still independently assess **credit quality, registry records and eligibility** for their intended purpose, whether that is a voluntary claim or CORSIA compliance.
-
-Our guide on [how carbon credits are created](/blog/how-are-carbon-credits-created/) explains where marketplace credits come from. To learn more about CORSIA carbon credits and carbon markets, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

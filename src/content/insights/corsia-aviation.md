@@ -12,11 +12,18 @@ metaDescription: "Where CORSIA fits in ICAO's basket of measures for aviation em
 
 **Where does CORSIA fit among the ways aviation cuts its emissions?** ICAO's basket of measures has four parts: new aircraft technology, better operations, sustainable aviation fuel (SAF) and, last, offsetting through **CORSIA**, the Carbon Offsetting and Reduction Scheme for International Aviation. The first three cut CO₂ at the source. CORSIA covers the growth they have not yet removed: covered airlines offset growth above a baseline of 85% of 2019 levels on routes between participating States, by cancelling **CORSIA Eligible Emissions Units**.
 
-Below, those options are compared from the airline's side: what each one does, how CORSIA eligible fuels also lower an offsetting requirement, and why a [CORSIA carbon credit](https://corsiacarboncredit.in/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) complements, rather than replaces, cutting fuel burn. It also covers where airline emissions come from, who is covered and the phases. It reflects ICAO rules and market data available in **November 2026**. For more on the units involved, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Below, those options are compared from the airline's side: what each one does, how CORSIA eligible fuels also lower an offsetting requirement, and why a [CORSIA carbon credit](https://corsiacarboncredit.in/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) complements, rather than replaces, cutting fuel burn. It also covers where airline emissions come from, who is covered and the phases. It reflects ICAO rules and market data available in **November 2026**.
+
+## Key takeaways
+
+- ICAO's basket of measures has four parts: new aircraft technology, better operations, SAF and offsetting through CORSIA. The first three cut CO₂ at the source.
+- Operators with more than 10,000 tonnes of CO₂ a year from international flights monitor, report and verify every year, but offsetting applies only to routes between participating States.
+- CORSIA eligible fuels lower an airline's offsetting requirement, while voluntary offsets count only if they are eligible units cancelled for CORSIA.
+- From 1 January 2027, participation is mandatory for most States with significant international aviation, and India joins from that year.
 
 ## What Is CORSIA in Aviation?
 
-CORSIA stands for the **Carbon Offsetting and Reduction Scheme for International Aviation**. It was adopted by the **International Civil Aviation Organization (ICAO)** at its 39th Assembly in 2016, and its detailed rules are set out in **Annex 16, Volume IV** to the Chicago Convention. See our page on the [CORSIA full form](/blog/corsia-full-form-meaning-purpose-and-working-in-aviation/) for what each part of the name means.
+CORSIA was adopted by the **International Civil Aviation Organization (ICAO)** at its 39th Assembly in 2016, and its detailed rules are set out in **Annex 16, Volume IV** to the Chicago Convention. See our page on the [CORSIA full form](/blog/corsia-full-form-meaning-purpose-and-working-in-aviation/) for what each part of the name means.
 
 It was introduced because:
 
@@ -150,7 +157,7 @@ Official CORSIA reporting follows the airline's approved monitoring method and I
 
 - **Participation:** still voluntary. More than 100 States take part.
 - **Offset obligations:** based on a baseline of **85% of 2019 emissions**, with stricter unit conditions including host-country authorisation.
-- **Impact:** demand for authorised units has exceeded supply. IATA estimated first-phase demand at **200–250 million units**, against about **72 million** covered by compatible authorisations in August 2026. Units must be cancelled by **January 2028**.
+- **Impact:** demand for authorised units has exceeded supply. IATA put first-phase airline demand at **200–250 million units**, while compatible authorisations covered only about **72 million** in August 2026. Units must be cancelled by **January 2028**.
 
 ### Second Phase (2027–2035)
 
@@ -212,19 +219,11 @@ Our guide to the [CORSIA carbon credit market](/blog/corsia-carbon-credit-market
 - stricter **integrity requirements** for carbon credits
 - future ICAO decisions on what happens after 2035
 
+## What this means for you
+
+Airline teams should treat offsetting as the last step: fuel efficiency, better operations and CORSIA eligible fuels cut CO₂ at the source, and eligible fuels also lower the offsetting requirement. Growth that remains on routes between participating States has to be covered with units that meet ICAO's programme and unit conditions, and Indian carriers face this from 2027. Our guide to [CORSIA compliance](https://corsiacarboncredit.in/blog/corsia-compliance/) explains how airlines manage these obligations across a full compliance period.
+
 ## Frequently Asked Questions
-
-::: accordion What does CORSIA mean in aviation?
-CORSIA is the Carbon Offsetting and Reduction Scheme for International Aviation, ICAO's global scheme for addressing growth in CO₂ emissions from international flights.
-:::
-
-::: accordion Why was CORSIA introduced in the aviation industry?
-Because international aviation emissions fall outside national climate targets, are expected to grow, and needed one global framework instead of a patchwork of national measures.
-:::
-
-::: accordion How does CORSIA work for airlines?
-Covered airlines monitor, report and verify international CO₂ each year. For routes between participating States, their State calculates an offsetting requirement, which airlines meet by cancelling eligible emissions units.
-:::
 
 ::: accordion Which airlines need to follow CORSIA?
 Operators with more than 10,000 tonnes of CO₂ a year from international flights, using aeroplanes above 5,700 kg maximum take-off mass. Offsetting applies only to their flights between participating States.
@@ -234,33 +233,9 @@ Operators with more than 10,000 tonnes of CO₂ a year from international flight
 No. CORSIA covers international flights only. Domestic flights are counted in countries' national climate commitments instead.
 :::
 
-::: accordion How does CORSIA monitor aviation carbon emissions?
-Through fuel use: airlines record fuel burned on each international flight under an approved monitoring method, convert it to CO₂ using ICAO's factors, and have the annual report verified.
-:::
-
-::: accordion What are CORSIA eligible carbon credits?
-Carbon credits from ICAO-approved programmes that meet the compliance period's conditions, including vintage, host-country authorisation and a CORSIA label in the registry.
-:::
-
-::: accordion What are the CORSIA compliance requirements for airlines?
-An approved monitoring plan, annual verified emissions reports and, for covered routes, cancellation of enough eligible units to meet the offsetting requirement, followed by a cancellation report.
-:::
-
 ::: accordion How does CORSIA support sustainable aviation?
 It addresses emissions growth while cleaner fuels and aircraft develop, and it rewards airlines that use CORSIA eligible fuels by reducing their offsetting requirements.
 :::
-
-::: accordion What is the future of CORSIA in the aviation industry?
-The second phase from 2027 brings mandatory participation for most large aviation States. Longer term, the industry expects fuels, technology and operations to deliver most reductions towards net zero by 2050.
-:::
-
-## Conclusion
-
-**CORSIA aviation** is the international aviation industry's framework for managing CO₂ growth on flights between countries. Covered airlines **monitor, report and verify** their international emissions every year. For routes between participating States, they **offset growth** above the baseline by cancelling **CORSIA Eligible Emissions Units** that meet ICAO's programme and unit conditions.
-
-CORSIA does not cover domestic flights, does not offset all emissions and does not replace cleaner fuels or aircraft. It works alongside them. As participation becomes mandatory for most large aviation States in 2027, understanding the scheme, and the difference between eligible units and ordinary carbon credits, is becoming part of how every international airline operates.
-
-Our guide to [CORSIA compliance](https://corsiacarboncredit.in/blog/corsia-compliance/) explains how airlines manage these obligations across a full compliance period. To learn more about CORSIA carbon credits and airline compliance, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

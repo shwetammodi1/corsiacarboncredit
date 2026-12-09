@@ -2,7 +2,7 @@
 title: "CORSIA Carbon Credits Price: Costs and Pricing Factors"
 excerpt: "CORSIA carbon credits price explained: what drives costs, current dated price signals, how airlines estimate budgets and how to compare eligible units."
 date: "2026-10-21"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/fcdf68a093c5eab20af297ddba81206d61b9eeab-1672x941.png?w=1200&auto=format"
@@ -25,6 +25,13 @@ Several dated price signals give a sense of the range. They are indicators, not 
 - **ICAO analysis (2025 Periodic Review):** Based on limited data, average prices for emissions units during the first phase were estimated at $10 to $40 per tCO₂. europa
 
 These figures differ because they measure different things at different dates. Prices may change with supply, demand and eligibility conditions. For a real purchase, request comparable quotes for the exact units you need.
+
+### At a glance
+
+- **$13.15 per tCO₂e:** a market report's CORSIA Phase 1 December 2026 assessment, as of 16 October 2026. It is an assessment, not a completed trade.
+- **$19 per tCO₂e:** Fastmarkets' Phase 1 spot assessment, as of 28 January 2026, when ICE December 2026 contracts traded between $14.50 and $16.
+- **$10 to $40 per tCO₂:** ICAO's 2025 Periodic Review estimate of average first-phase prices, based on limited data.
+- **36.6–41 million units:** eligible units reported issued and labelled as of 9 October 2026 (one analysis), against demand estimates of 100–150 million tonnes (ICAO range via EDF) to 200–250 million units (IATA).
 
 ### What Factors Affect CORSIA Carbon Credits Pricing?
 
@@ -109,7 +116,9 @@ CORSIA Carbon Credit is a marketplace and advisory desk run from Indore. Its [CO
 
 Not every listed credit is CORSIA-eligible, and a purchase does not by itself guarantee compliance. The CORSIA-eligible units checklist is a useful starting point, and the guide on how [carbon credit](https://corsiacarboncredit.in/blog/carbon-credit-trading-scheme-in-india-how-it-works/) prices are quoted explains how to read a quote. Request current pricing and confirm the specific units, eligibility, availability and transaction terms before making any procurement decision.
 
-If you are planning your CORSIA procurement, review the resources above or speak to the team about your requirements.
+### What this means for buyers and sellers
+
+Buyers should compare offers on total cost, meaning units times price plus fees, and on eligibility, keeping the unit count, unit price and budget as three separate numbers. Sellers holding authorised, labelled units from the first-phase vintage window hold the scarcer part of supply, which can influence price. Share your unit count and compliance period through our [contact page](/contact/) to get current quotes.
 
 ### Frequently Asked Questions
 
@@ -117,18 +126,14 @@ If you are planning your CORSIA procurement, review the resources above or speak
 
 There is no single price. On 16 October 2026, one market assessment for Phase 1 units for December 2026 delivery stood at $13.15 per tCO₂e, while ICAO’s analysis estimated averages between $10 and $40 per tCO₂ for the first phase. Actual prices depend on the specific units, so request current quotes.
 
-#### 2. Why do CORSIA-eligible carbon credit prices vary?
-
-Prices reflect programme, vintage, host-country authorisation, project type, supply and demand, and transaction terms. Fees and delivery arrangements also change the final cost.
-
-#### 3. Are CORSIA carbon credits more expensive than voluntary carbon credits?
+#### 2. Are CORSIA carbon credits more expensive than voluntary carbon credits?
 
 Often they can be, because eligible units must meet extra requirements, including authorisation where applicable. That does not hold for every comparison, so compare similar project types and vintages using dated quotes.
 
-#### 4. How can airlines estimate their CORSIA offsetting costs?
+#### 3. How can airlines estimate their CORSIA offsetting costs?
 
 First determine the unit requirement under CORSIA rules using verified emissions data. Then multiply by a current price per unit and add transaction and service fees.
 
-#### 5. How can buyers verify that carbon credits are eligible for CORSIA?
+#### 4. How can buyers verify that carbon credits are eligible for CORSIA?
 
 Check the unit against ICAO’s current Eligible Emissions Units document for programme, scope and vintage. Then confirm registry records, serial numbers and host-country authorisation evidence where required.

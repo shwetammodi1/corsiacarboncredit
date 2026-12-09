@@ -12,13 +12,11 @@ metaDescription: "How CORSIA eligible credit prices moved in 2026, from US$19 to
 
 CORSIA eligible unit prices swung sharply in 2026. Published assessments for first-phase (2024–2026) units fell from **US$19.00 per tonne of CO₂e** in January (Fastmarkets) to a low of **US$9.45** in July (S&P Global Platts), then recovered to **US$13.00 on 18 November 2026** (Fastmarkets). Over the same year, voluntary credits that cannot be used for CORSIA traded lower on average: Sylvera reported an average voluntary market price of about **US$6.92 per tonne in Q3 2026**.
 
-This page follows that trend: how first-phase prices moved through 2026, how they compare with non-eligible voluntary credits, and how the vintage window (2021 to 2026 for the first phase) and the move to the second phase (2027–2029) split the market. S&P Global began separate assessments for second-phase units on 2 November 2026, so the two phases should not be compared directly. If you want to know why one unit costs more than another, see our guide to what drives the [CORSIA carbon credit price](https://corsiacarboncredit.in/blog/corsia-carbon-credits-price-costs-and-pricing-factors/). Prices for an individual deal depend on the programme, project, vintage, authorisation status, delivery date and contract terms. More guides are on [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+This page follows that trend: how first-phase prices moved through 2026, how they compare with non-eligible voluntary credits, and how the vintage window (2021 to 2026 for the first phase) and the move to the second phase (2027–2029) split the market. S&P Global began separate assessments for second-phase units on 2 November 2026, so the two phases should not be compared directly. If you want to know why one unit costs more than another, see our guide to what drives the [CORSIA carbon credit price](https://corsiacarboncredit.in/blog/corsia-carbon-credits-price-costs-and-pricing-factors/). Prices for an individual deal depend on the programme, project, vintage, authorisation status, delivery date and contract terms.
 
 If you are ready to purchase, our step-by-step guide on [how to buy CORSIA eligible carbon credits](https://corsiacarboncredit.in/blog/how-to-buy-corsia-eligible-carbon-credits/) walks through the full process.
 
-## Introduction to CORSIA Carbon Credit Prices
-
-The **Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA)** is the International Civil Aviation Organization's (ICAO) scheme for addressing CO₂ emissions growth from international flights. Airlines with offsetting requirements meet them by cancelling **CORSIA eligible emissions units**, carbon credits that meet ICAO's rules for the relevant compliance period.
+Under CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation), the International Civil Aviation Organization (ICAO) addresses CO₂ emissions growth from international flights. An airline covers its offsetting requirement by cancelling **CORSIA eligible emissions units**, carbon credits that meet ICAO's rules for the relevant compliance period.
 
 Prices matter to aviation stakeholders because:
 
@@ -28,6 +26,13 @@ Prices matter to aviation stakeholders because:
 - **Policymakers and analysts** use prices to judge whether supply is keeping up with demand.
 
 Prices vary widely. Two eligible units issued in the same year can sell at different prices because of their project type, documentation or delivery terms. Understanding what drives those differences helps buyers avoid overpaying, or paying for units they cannot use.
+
+## At a glance
+
+- **US$13.00 per tCO₂e:** Fastmarkets spot assessment for first-phase units, as of 18 November 2026.
+- **US$19.00 to US$9.45:** first-phase assessments fell from US$19.00 on 28 January 2026 (Fastmarkets) to a low of US$9.45 on 1 July 2026 (S&P Global Platts).
+- **About US$6.92 per tonne:** Sylvera's average voluntary market price, as of Q3 2026.
+- **About 44 million units:** labelled supply reported in ICAO's August–September 2026 newsletter.
 
 ## What Are CORSIA Carbon Credits?
 
@@ -284,60 +289,23 @@ Several trends will shape prices from 2027:
 
 Prices could rise if demand outpaces supply, or stay lower if authorised supply grows quickly. This article does not predict future prices or returns. Our page on [CORSIA market indicators](/blog/corsia-carbon-pulse/) explains which signals buyers can follow.
 
+## What this means for buyers and sellers
+
+Because first-phase assessments moved by about US$10 per tonne within 2026, a budget built on an old figure can be far off: check a current, dated assessment and confirm eligibility in ICAO's latest *CORSIA Eligible Emissions Units* document before you buy, since an ineligible unit has no compliance value at any price. Sellers should note that forward units still waiting for authorisation carry delivery risk, which usually lowers the price a buyer will pay. Airlines that need first-phase units can [ask our team for a quote](/contact/).
+
 ## Frequently Asked Questions
-
-::: accordion How much do CORSIA carbon credits cost?
-There is no fixed price. Fastmarkets assessed first-phase CORSIA eligible units at US$13.00 per tonne of CO₂e on 18 November 2026. Individual deals vary with the unit and contract terms.
-:::
-
-::: accordion What is the price of a CORSIA carbon credit in 2026?
-Assessments for first-phase units ranged from US$19.00 per tonne in January 2026 (Fastmarkets) to a low of US$9.45 in July (S&P Global Platts), and were around US$13 in October and November 2026.
-:::
 
 ::: accordion How much does one CORSIA eligible emissions unit cost?
 One unit represents one tonne of CO₂e, so the price per unit equals the price per tonne: about US$13 for first-phase units in November 2026, based on published assessments.
-:::
-
-::: accordion Why do CORSIA carbon credit prices vary?
-Prices depend on the programme, project type, vintage, authorisation status, quality, delivery date, supply and demand, and transaction costs.
-:::
-
-::: accordion Are CORSIA carbon credits more expensive than voluntary carbon credits?
-Not always. In 2026, first-phase CORSIA assessments were above Sylvera's average voluntary price of about US$6.92 in Q3, but some voluntary credits, such as high-quality removals, cost more.
-:::
-
-::: accordion Where can airlines buy CORSIA eligible carbon credits?
-From project developers, suppliers, brokers and platforms such as ICE futures, Xpansiv CBL, Climate Impact X and IATA's Aviation Carbon Exchange. No marketplace or supplier is endorsed by ICAO.
-:::
-
-::: accordion How do airlines calculate their CORSIA carbon credit costs?
-They multiply the number of units their offsetting requirement needs by the price per unit, then add brokerage, registry, legal and due diligence costs.
 :::
 
 ::: accordion Do host-country-authorised CORSIA credits cost more?
 Authorisation is required for first-phase units, so unauthorised units cannot be used for that phase. Authorised, labelled units usually carry less delivery risk, which buyers may value, but the price of each deal depends on many factors.
 :::
 
-::: accordion Can CORSIA carbon credit prices change over time?
-Yes. Prices moved by about US$10 per tonne within 2026 and can change with ICAO decisions, authorisations, supply and airline demand.
-:::
-
 ::: accordion How can buyers compare CORSIA carbon credit prices?
 Compare units for the same compliance period, vintage, currency, delivery date and fee treatment, check each unit's eligibility, and use dated assessments as a reference.
 :::
-
-## Key Takeaways
-
-- There is no fixed CORSIA carbon credit price. First-phase units were assessed at about US$13 per tonne in November 2026.
-- Assessments ranged from US$19.00 in January to a low of US$9.45 in July 2026.
-- Prices depend on the programme, project type, vintage, authorisation, quality, supply and demand, and transaction costs.
-- CORSIA units cannot be compared directly with voluntary credits, allowances or carbon taxes.
-- An airline's cost depends on its offsetting requirement, not its total emissions.
-- Check eligibility before price. An ineligible unit has no compliance value.
-
-For more guides on eligible units, prices and airline compliance, explore the resources at [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
-
-**Note:** CORSIA prices move quickly, so check a current, dated price assessment before you budget or buy, and confirm eligibility in ICAO's latest *CORSIA Eligible Emissions Units* document.
 
 ### Sources
 

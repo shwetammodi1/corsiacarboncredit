@@ -2,7 +2,7 @@
 title: "CORSIA Carbon Credit Verification: Standards, Process and Requirements"
 excerpt: "How CORSIA carbon credit verification works: validation and verification of projects, the standards and programme rules behind them, ICAO's programme assessment, required documents, the step-by-step process and buyer eligibility checks."
 date: "2026-11-28"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Carbon Market Guides"
 tags: ["CORSIA carbon credit verification", "CORSIA verification standards", "CORSIA verification process", "carbon project validation and verification", "CORSIA eligible emissions units"]
 image: "/media/corsia-carbon-credit-verification-1600x900.jpg"
@@ -18,8 +18,8 @@ Airlines must also cancel units correctly; our guide on [how airlines meet their
 
 **CORSIA carbon credit verification is the combination of project-level verification by independent auditors and ICAO's programme-level eligibility assessment, which together determine whether a credit can be used under CORSIA.**
 
-- **What CORSIA is:** the Carbon Offsetting and Reduction Scheme for International Aviation, adopted by the International Civil Aviation Organization (ICAO) in 2016.
-- **Why ICAO set it up:** to address growth in CO₂ emissions from international flights. Airlines with offsetting requirements cancel eligible carbon credits.
+- **What CORSIA is:** a scheme for international aviation, adopted by the International Civil Aviation Organization (ICAO) in 2016.
+- **Why ICAO set it up:** to address growth in CO₂ emissions from international flights. Airlines meet their offsetting requirements by cancelling eligible carbon credits.
 - **Why integrity matters:** each credit stands in for a tonne of aviation emissions. If credits overstate reductions, the scheme does not deliver its climate goal.
 - **Project validation:** an independent body checks a project's design before crediting.
 - **Project verification:** an independent body checks the results the project actually achieved.
@@ -201,7 +201,7 @@ Requirements vary because methodologies differ. For example, a forestry project 
 - **Publication:** ICAO publishes approved programmes and their conditions in its *CORSIA Eligible Emissions Units* document.
 - **Scopes and exclusions:** each approval lists what is covered. For example, Verra's VMR0006 and AMS-II.G methodologies are excluded for the First Phase.
 
-**Programme approval does not make every credit eligible.** Each unit must meet the approved scope, vintage, authorisation and labelling conditions. Our guide to [how ICAO approves carbon programmes](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) profiles each programme.
+**Each unit must still meet** the approved scope, vintage, authorisation and labelling conditions. Our guide to [how ICAO approves carbon programmes](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) profiles each programme.
 
 ## How Can Airlines Verify Whether a Carbon Credit Is Eligible for CORSIA?
 
@@ -262,44 +262,23 @@ Possible outcomes:
 
 **Following these steps does not guarantee CORSIA eligibility.** ICAO's decisions and host-country actions are outside a developer's control.
 
-## Conclusion
+## Quick checklist
 
-CORSIA carbon credit verification has three separate but connected parts: **independent auditors validate and verify projects** under programme rules, **ICAO assesses programmes** against its eligibility criteria, and **each unit must meet ICAO's conditions** for a compliance period. A credit that passes verification may still fail CORSIA eligibility.
-
-Before buying or using units for compliance, check ICAO's latest requirements and the programme's documents for every unit. For more guides on CORSIA carbon credits, eligible emissions units and carbon markets, explore the resources at [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+- [ ] Pick an ICAO-approved programme for the compliance period you are targeting, and confirm the methodology is not excluded.
+- [ ] Prepare the PDD with a realistic, conservative baseline and clear additionality evidence.
+- [ ] Have an accredited validation body validate the project, then register it with the programme.
+- [ ] Monitor under the approved monitoring plan and have each monitoring report verified before issuance.
+- [ ] Seek host-country authorisation early and confirm the corresponding adjustment arrangement.
+- [ ] Before buying or cancelling, check each unit's vintage, registry record, serial number and CORSIA label against the latest ICAO *CORSIA Eligible Emissions Units* document, since a verified credit can still fail CORSIA eligibility.
 
 ## Frequently Asked Questions
-
-::: accordion What is CORSIA carbon credit verification?
-It is the combination of independent project validation and verification under a programme's rules, ICAO's assessment of programmes, and checks that each unit meets ICAO's conditions for a compliance period.
-:::
-
-::: accordion Who verifies carbon credits under CORSIA?
-Accredited, independent validation and verification bodies verify projects under programme rules. ICAO's Technical Advisory Body and Council assess and approve programmes, not individual projects.
-:::
 
 ::: accordion What standards are used for CORSIA carbon credit verification?
 Projects are verified under each programme's methodologies and rules, with auditors generally accredited under standards such as ISO 14065. ICAO assesses programmes against its Emissions Unit Eligibility Criteria.
 :::
 
-::: accordion What is the difference between carbon credit validation and verification?
-Validation checks a project's design, baseline, additionality and monitoring plan before crediting. Verification checks the results actually achieved after each monitoring period.
-:::
-
 ::: accordion Does ICAO verify every individual carbon credit?
 No. ICAO assesses emissions unit programmes. Independent bodies verify projects, and programmes issue and label the units.
-:::
-
-::: accordion Are all verified carbon credits eligible under CORSIA?
-No. A verified credit must also come from an approved programme, fall within the approved scope, have an eligible vintage, meet authorisation requirements and carry a CORSIA label.
-:::
-
-::: accordion What documents are needed for carbon credit verification?
-Typically the Project Design Document, methodology, baseline and additionality assessments, monitoring plan and reports, validation and verification reports, registry records and, for CORSIA, host-country authorisation.
-:::
-
-::: accordion How can airlines check whether a carbon credit is CORSIA eligible?
-Check ICAO's latest document, the programme's scope and exclusions, the methodology and vintage, the Letter of Authorisation, and the registry record and CORSIA label for each serial number.
 :::
 
 ::: accordion What happens if a carbon credit fails verification?
@@ -309,17 +288,6 @@ The project may need to correct errors or provide more evidence, and credits may
 ::: accordion How often are CORSIA eligibility requirements updated?
 ICAO updates its eligible emissions units document after ICAO Council decisions, which follow the Technical Advisory Body's assessment cycles. Check the latest edition before buying.
 :::
-
-## Key Takeaways
-
-- Project validation, project verification, programme approval and unit eligibility are separate steps.
-- Independent bodies verify projects. ICAO assesses programmes, not individual projects.
-- CORSIA has no single verification standard: programme rules and ICAO's criteria work together.
-- A verified credit is not automatically CORSIA eligible.
-- First Phase units need an approved programme, a 2021–2026 vintage, host-country authorisation and a CORSIA label.
-- Always check documents and registry records yourself.
-
-**Note:** ICAO revises its eligibility decisions over time, so confirm any unit against the latest *CORSIA Eligible Emissions Units* document.
 
 ### Sources
 

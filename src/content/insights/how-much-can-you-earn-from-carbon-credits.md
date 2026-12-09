@@ -10,7 +10,7 @@ metaTitle: "How Much Can You Earn From Carbon Credits? Worked Examples"
 metaDescription: "Estimate carbon credit earnings: credits sold × price, minus validation, verification, registry and broker fees, with small, medium and large INR examples."
 ---
 
-Your carbon credit income comes down to one sum: **credits sold × price per credit, minus costs**. Those costs include validation, verification, registry fees, broker commission and any revenue share. There is no fixed amount, and project size changes the answer a lot. Reported prices vary widely: the average voluntary credit retired in **Q3 2026 sold for about USD 6.92 per tonne**, while some removal credits sell for **well over USD 100**. For how credits work in aviation, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+Your carbon credit income comes down to one sum: **credits sold × price per credit, minus costs**. Those costs include validation, verification, registry fees, broker commission and any revenue share. There is no fixed amount, and project size changes the answer a lot. Reported prices vary widely: the average voluntary credit retired in **Q3 2026 sold for about USD 6.92 per tonne**, while some removal credits sell for **well over USD 100**.
 
 The three worked examples below show the sum for a small, medium and large project. They are **illustrative only**: the prices come from figures used on this page, and every other number is a stated assumption. When you reach the selling stage, our answer to [how do you get paid for carbon credits](https://corsiacarboncredit.in/blog/how-do-you-get-paid-for-carbon-credits/) covers contracts and payment. **Nothing here is a promise of income.**
 
@@ -27,6 +27,13 @@ Assumptions used in all three examples:
 1. **Small project, 500 credits at USD 6.92** (the Q3 2026 average above): gross 500 × 6.92 × 85 = **₹2,94,100**. Costs: ₹1,50,000 + ₹1,50,000 + ₹4,000 + ₹29,410 = ₹3,33,410. Net: **a loss of ₹39,310**. This is why small projects often join an aggregated project.
 2. **Medium project, 10,000 credits at USD 10** (the hypothetical price used in Example 1 further down): gross 10,000 × 10 × 85 = **₹85,00,000**. Costs: ₹1,50,000 + ₹1,50,000 + ₹80,000 + ₹8,50,000 = ₹12,30,000. Net: **₹72,70,000**.
 3. **Large project, 100,000 credits at USD 15** (the hypothetical price used in Example 2 further down): gross 100,000 × 15 × 85 = **₹12,75,00,000**. Costs: ₹1,50,000 + ₹1,50,000 + ₹8,00,000 + ₹1,27,50,000 = ₹1,38,50,000. Net: **₹11,36,50,000**.
+
+## At a glance
+
+- **Renewable energy and cookstove credits:** about USD 2.67 and USD 7.30 per tCO₂e respectively in 2024 (Ecosystem Marketplace).
+- **Reforestation (ARR) credits:** about USD 12.80 to 23.47 per tCO₂e in Q3 2026, from lower- to higher-rated (Sylvera).
+- **CORSIA first-phase units:** assessed at USD 13.00 on 18 November 2026 (Fastmarkets).
+- **India's Carbon Credit Certificates:** no official trading price had been published as of November 2026.
 
 ## What a Carbon Credit Is and What You Need to Earn
 
@@ -266,16 +273,16 @@ India is also building a **domestic carbon market** under the **Carbon Credit Tr
 
 ## Can You Earn More from CORSIA-Eligible Carbon Credits?
 
-**CORSIA**, ICAO's Carbon Offsetting and Reduction Scheme for International Aviation, requires airlines to offset growth in international aviation emissions by cancelling **CORSIA eligible emissions units**.
+Under **CORSIA**, ICAO's scheme for international aviation, airlines offset growth in international aviation emissions by cancelling **CORSIA eligible emissions units**.
 
 For a unit to be eligible:
 
 - it must come from a **programme approved by the ICAO Council** for the compliance period
 - it must meet that period's **unit conditions**, including vintage, scope and, for the first phase, **host-country authorisation** with a corresponding adjustment
 
-Programme and unit requirements must be checked separately. Eligibility gives access to **airline buyers**, whose demand is tied to compliance deadlines rather than voluntary pledges.
+Programme and unit requirements must be checked separately, as our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) sets out. Eligibility gives access to **airline buyers**, whose demand is tied to compliance deadlines rather than voluntary pledges.
 
-**This does not mean every CORSIA-eligible credit sells for more.** CORSIA first-phase units were assessed at about **USD 13.15 in mid-October 2026** (green.earth) and **USD 13.00 on 18 November 2026** (Fastmarkets), after falling earlier in the year. That figure is a market assessment for one product, not a guaranteed premium. Obtaining authorisation also adds time and requirements. Our guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/) explains the checks.
+**This does not mean every CORSIA-eligible credit sells for more.** CORSIA first-phase units were assessed at about **USD 13.15 in mid-October 2026** (green.earth) and **USD 13.00 on 18 November 2026** (Fastmarkets), after falling earlier in the year. That figure is a market assessment for one product, not a guaranteed premium. Obtaining authorisation also adds time and requirements.
 
 ## Common Mistakes That Reduce Carbon Credit Earnings
 
@@ -327,19 +334,11 @@ Large projects, and small participants who join well-run aggregated projects, ar
 
 For developers, the opportunity lies in higher-quality credits. The challenge is meeting stricter integrity requirements at a viable cost.
 
+## What this means for buyers and sellers
+
+Sellers should budget from conservative volume estimates, dated price data and the full list of costs, because fixed validation and verification fees can turn a small project's income into a loss, as the 500-credit example shows. Buyers pay according to project type, quality and vintage, so strong monitoring and verification records help a seller's price. Once your credits are issued in a registry, you can [list them on our seller platform](https://carboncredit.dstechnoverse.com/sell).
+
 ## Frequently Asked Questions
-
-::: accordion How much can you earn from carbon credits?
-There is no fixed amount. Earnings equal credits sold × agreed price, minus costs and revenue sharing. The average voluntary credit retired in Q3 2026 sold for about USD 6.92 per tonne (Sylvera), but prices vary widely by project type.
-:::
-
-::: accordion How much is one carbon credit worth?
-It depends on type and quality. In 2024, renewable energy credits averaged about USD 2.67 and biochar removals over USD 160 per tonne (Ecosystem Marketplace). Reforestation credits averaged about USD 12.80–23.47 in Q3 2026 (Sylvera).
-:::
-
-::: accordion How much can farmers earn from carbon credits?
-Usually a modest amount, depending on farm size, practices, soil and the revenue share agreed with the aggregator. Small farms may earn only tens or hundreds of dollars a year, and income is not guaranteed.
-:::
 
 ::: accordion Can individuals make money by selling carbon credits?
 Not for everyday green actions. Landowners and farmers can earn by joining a registered project through a developer or aggregator, which handles certification and sales and shares the revenue.
@@ -349,29 +348,9 @@ Not for everyday green actions. Landowners and farmers can earn by joining a reg
 Gross revenue = credits sold × selling price. Net profit = gross revenue minus development, verification, registry and other costs, then any revenue sharing and taxes.
 :::
 
-::: accordion How much does it cost to generate carbon credits?
-Costs include feasibility studies, design documents, validation, monitoring, verification, registry fees, commissions and legal work. Many are fixed, so small projects often need aggregation to be viable.
-:::
-
 ::: accordion Do CORSIA-eligible carbon credits earn more money?
 Not automatically. Eligibility gives access to airline buyers, and CORSIA first-phase units were assessed at about USD 13.00 on 18 November 2026 (Fastmarkets). But prices change, and authorisation adds requirements.
 :::
-
-## Conclusion
-
-So, how much can you earn from carbon credits? **There is no fixed amount.** Actual income depends on:
-
-- the number of eligible credits generated
-- the market selling price
-- project quality
-- verification and issuance
-- project expenses
-- buyer agreements
-- revenue-sharing arrangements
-
-Use dated price data, conservative volume estimates and full cost budgets to judge whether a project makes sense.
-
-To learn more about CORSIA carbon credits and international carbon market developments, explore the resources at [CORSIA Carbon Credit](https://corsiacarboncredit.in/).
 
 ### Sources
 

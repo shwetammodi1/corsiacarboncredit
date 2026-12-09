@@ -12,15 +12,22 @@ metaDescription: "CORSIA timeline explained: the pilot phase (2021–2023), firs
 
 CORSIA, the Carbon Offsetting and Reduction Scheme for International Aviation, runs from 2021 to 2035 in three stages: a **pilot phase (2021–2023)**, a **first phase (2024–2026)** and a **second phase (2027–2035)**. State participation was voluntary in the first two stages, with 126 States taking part in 2024 and 130 in 2026. From 1 January 2027, participation becomes required for most large aviation States, and 134 States are listed for 2027. Least developed countries, small island developing States and landlocked developing countries stay exempt unless they volunteer.
 
-The phase decides which routes an airline must offset on, which baseline applies and which units count. A [CORSIA carbon credit](https://corsiacarboncredit.in/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) bought for the first phase has to meet that phase's rules, not the pilot phase's. This guide sets out the dates, which States and airlines are covered when, and what changed between phases, for airline teams, consultants and carbon credit buyers and sellers. For more on the units themselves, see our [CORSIA Carbon Credits](https://corsiacarboncredit.in/) resources.
+The phase decides which routes an airline must offset on, which baseline applies and which units count. A [CORSIA carbon credit](https://corsiacarboncredit.in/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) bought for the first phase has to meet that phase's rules, not the pilot phase's. This guide sets out the dates, which States and airlines are covered when, and what changed between phases, for airline teams, consultants and carbon credit buyers and sellers.
 
 **In short:** CORSIA is ICAO's global scheme that requires covered airlines to monitor, report and verify CO₂ from international flights, and to offset growth above a baseline of 85% of 2019 emissions on routes between participating States, by cancelling CORSIA Eligible Emissions Units. It does not cover domestic flights and does not require airlines to offset all their emissions.
 
 ![Infographic explaining CORSIA, the Carbon Offsetting and Reduction Scheme for International Aviation, with sections on what it is, how it works, key features, eligible credits and its goal](/media/corsia-explained-infographic-1200x675.jpg)
 
+## Key takeaways
+
+- CORSIA runs in three stages: the pilot phase (2021–2023), the first phase (2024–2026) and the second phase (2027–2035), when participation becomes required for most large aviation States.
+- Every in-scope operator monitors fuel, reports emissions and has them verified each year, but offsetting applies only to routes between participating States.
+- From 2024 the baseline is 85% of 2019 emissions, and growth above it is settled by cancelling CORSIA eligible emissions units.
+- Eligibility is checked unit by unit, not just by programme, and the unit rules have tightened for each phase.
+
 ## What Is CORSIA? Understanding the Carbon Offsetting and Reduction Scheme for International Aviation
 
-**CORSIA stands for Carbon Offsetting and Reduction Scheme for International Aviation.** ICAO Member States agreed to establish it at the 39th ICAO Assembly in 2016. Its detailed rules are ICAO Standards and Recommended Practices (SARPs), set out in Annex 16, Volume IV to the Chicago Convention. Monitoring under those rules began on 1 January 2019.
+ICAO Member States agreed to establish CORSIA at the 39th ICAO Assembly in 2016. Its detailed rules are ICAO Standards and Recommended Practices (SARPs), set out in Annex 16, Volume IV to the Chicago Convention. Monitoring under those rules began on 1 January 2019.
 
 In simple terms, CORSIA works in three stages:
 
@@ -34,7 +41,7 @@ CORSIA is also not a voluntary offset programme. It is a set of rules that ICAO 
 
 ## What Is the Full Form of CORSIA?
 
-CORSIA stands for **Carbon Offsetting and Reduction Scheme for International Aviation**. Each part of the name has a meaning:
+Each part of the name **Carbon Offsetting and Reduction Scheme for International Aviation** has a meaning:
 
 - **Carbon:** the scheme covers carbon dioxide (CO₂) from burning aviation fuel.
 - **Offsetting:** airlines compensate for emissions growth by cancelling units that represent reductions or removals elsewhere.
@@ -60,7 +67,7 @@ ICAO, the UN agency for civil aviation, gave its Member States a forum to agree 
 
 CORSIA combines a **yearly** cycle of monitoring, reporting and verification (MRV) with offsetting over **three-year compliance periods**. The steps run in this order:
 
-1. **Identify applicable operators and flights.** MRV applies to aeroplane operators that emit more than 10,000 tonnes of CO₂ a year from international flights using aeroplanes above 5,700 kg maximum take-off mass. Humanitarian, medical and firefighting flights are excluded.
+1. **Identify applicable operators and flights.** MRV applies to aeroplane operators that emit more than 10,000 tonnes of CO₂ a year from international flights using aeroplanes above 5,700 kg maximum take-off mass, leaving out humanitarian, medical and firefighting flights.
 2. **Prepare an Emissions Monitoring Plan** that sets out how fuel use will be measured. The State approves it.
 3. **Monitor fuel consumption** on each international flight.
 4. **Calculate and report CO₂.** Fuel burned is converted to CO₂ using ICAO's fuel-specific factors, and the result goes into an annual Emissions Report to the State.
@@ -137,7 +144,7 @@ Eligibility works at several levels:
 - **Registry tracking.** Units must be issued and labelled as CORSIA eligible in the programme's designated registry.
 - **Cancellation records.** Units are cancelled for CORSIA purposes, and the serial numbers are reported to the State.
 
-**Programme approval does not make every unit eligible.** A credit from an approved standard can still fail on vintage, scope, missing authorisation or labelling. Each unit has to be checked. ICAO does not run a central carbon exchange. Units are bought through bilateral deals, brokers or marketplaces and are tracked in programme registries.
+A credit from an approved standard can still fail on vintage, scope, missing authorisation or labelling. Each unit has to be checked. ICAO does not run a central carbon exchange. Units are bought through bilateral deals, brokers or marketplaces and are tracked in programme registries.
 
 ## What Types of Carbon Projects Can Support CORSIA?
 
@@ -206,7 +213,7 @@ Offsetting alone **does not eliminate** aviation emissions. It compensates for g
 
 ## Challenges and Limitations of CORSIA
 
-- **Availability of eligible units:** IATA estimated first-phase demand at 200–250 million units, against about 72 million covered by compatible host-country authorisations in August 2026.
+- **Availability of eligible units:** compatible host-country authorisations covered about 72 million units in August 2026, well short of IATA's first-phase demand estimate of 200–250 million.
 - **Carbon credit integrity:** offset quality remains under scrutiny.
 - **Regulatory complexity:** programme approvals, unit conditions and phase rules change over time.
 - **Compliance costs:** first-phase units were assessed at about US$19 in January 2026 and US$13 in November 2026 (Fastmarkets).
@@ -230,18 +237,14 @@ Offsetting alone **does not eliminate** aviation emissions. It compensates for g
 - ICAO and IATA expect demand for eligible units to rise sharply. Many analysts see authorised supply as the main bottleneck.
 - Whether CORSIA continues after 2035 is still to be decided in future ICAO reviews.
 
-## Frequently Asked Questions about CORSIA
+## What this means for you
 
-::: accordion What does CORSIA stand for?
-Carbon Offsetting and Reduction Scheme for International Aviation, a global scheme adopted by ICAO in 2016.
-:::
+Work out which phase each reporting year falls in, because that decides your covered routes, your baseline and which units count. With the second phase starting on 1 January 2027, plan early, check unit documentation carefully and follow current ICAO updates. Our step-by-step guide on [how CORSIA works](https://corsiacarboncredit.in/blog/how-does-corsia-work/) explains the calculations in more detail.
+
+## Frequently Asked Questions about CORSIA
 
 ::: accordion What is the main purpose of CORSIA?
 To address growth in CO₂ emissions from international aviation above an agreed baseline, by requiring covered airlines to offset that growth with eligible emissions units.
-:::
-
-::: accordion How does CORSIA work?
-Covered airlines monitor, report and verify CO₂ from international flights each year. For routes between participating States, their State calculates an offsetting requirement, and the airline cancels eligible units to meet it.
 :::
 
 ::: accordion Who needs to comply with CORSIA?
@@ -249,36 +252,16 @@ Operators emitting more than 10,000 tonnes of CO₂ a year from international fl
 :::
 
 ::: accordion Does CORSIA apply to all international flights?
-No. Monitoring and reporting cover in-scope operators' international flights, but offsetting applies only to routes between participating States. Humanitarian, medical and firefighting flights are excluded.
-:::
-
-::: accordion What are the three phases of CORSIA?
-The pilot phase (2021–2023) and first phase (2024–2026), with voluntary State participation, and the second phase (2027–2035), when participation becomes mandatory for most large aviation States.
-:::
-
-::: accordion What are CORSIA eligible carbon credits?
-Carbon credits from ICAO-approved programmes that meet the conditions for a compliance period, such as vintage, host-country authorisation and a CORSIA label in the registry.
+No. Monitoring and reporting cover in-scope operators' international flights, but offsetting applies only to routes between participating States. Humanitarian, medical and firefighting flights are left out of both duties.
 :::
 
 ::: accordion How do airlines meet CORSIA requirements?
 By keeping an approved monitoring plan, reporting verified emissions each year, and cancelling enough eligible emissions units to cover their offsetting requirement before the deadline, then reporting the cancellation.
 :::
 
-::: accordion What is the difference between CORSIA and voluntary carbon markets?
-Voluntary markets let companies buy credits by choice for their own claims. CORSIA is a compliance scheme with ICAO rules on which units count, and airlines must cancel eligible units to meet obligations.
-:::
-
 ::: accordion Why is CORSIA important for the aviation industry?
 It is the only global market-based measure for international aviation emissions, giving airlines one framework, consistent data and a way to address emissions growth while cleaner fuels and aircraft develop.
 :::
-
-## Key Takeaways on the CORSIA Carbon Offsetting and Reduction Scheme
-
-The CORSIA Carbon Offsetting and Reduction Scheme gives international aviation one ICAO-backed system for measuring CO₂ and offsetting emissions growth. Every in-scope operator monitors fuel, reports emissions and has them verified each year. Offsetting applies only to routes between participating States and is settled by cancelling CORSIA-eligible emissions units. Eligibility is checked unit by unit, not just by programme.
-
-With the Second Phase starting in 2027, airlines and carbon market participants need to plan early, check unit documentation carefully and follow current ICAO updates. CORSIA does not replace cleaner fuels and aircraft. It is one part of aviation's path to net zero.
-
-To learn more about eligible units and airline compliance, explore our resources on [CORSIA Carbon Credits](https://corsiacarboncredit.in/). Our step-by-step guide on [how CORSIA works](https://corsiacarboncredit.in/blog/how-does-corsia-work/) explains the calculations in more detail.
 
 ### Sources
 

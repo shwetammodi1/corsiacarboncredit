@@ -2,7 +2,7 @@
 title: "CORSIA Eligible Credits and CORSIA Carbon Offset Units: A Complete Guide"
 excerpt: "What CORSIA eligible credits and carbon offset units are, how they work from issuance to cancellation, what makes a credit eligible, which programmes supply them, how eligibility differs by compliance period, and how to verify units."
 date: "2026-11-27"
-lastUpdated: "2026-12-07"
+lastUpdated: "2026-12-09"
 topic: "Buying Credits"
 tags: ["CORSIA eligible credits", "CORSIA carbon offset units", "CORSIA eligible emissions units", "CORSIA approved carbon credits", "CORSIA compliance credits"]
 image: "/media/corsia-eligible-credits-carbon-offset-units-1500x1000.jpg"
@@ -19,9 +19,16 @@ A credit qualifies only if **two things are true**:
 
 For the full list of programmes and their registries, see our guide to [CORSIA approved carbon credit programs and registries](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/).
 
+## Key takeaways
+
+- CORSIA eligible credits, which ICAO calls CORSIA Eligible Emissions Units, are carbon credits that meet ICAO's rules for a specific compliance period.
+- Ten programmes are approved for the First Phase (2024–2026), but not every credit they issue is eligible.
+- First Phase units need a 2021–2026 vintage, host-country authorisation with a corresponding adjustment, and a CORSIA label.
+- Buying is not enough: units count only once they are cancelled and reported, and First Phase units must be cancelled by 31 January 2028.
+
 ## What Are CORSIA Eligible Credits?
 
-**CORSIA eligible credits are carbon credits approved for use under ICAO's Carbon Offsetting and Reduction Scheme for International Aviation.** Airlines with offsetting requirements cancel them to compensate for growth in CO₂ emissions on covered international routes.
+**CORSIA eligible credits are carbon credits approved for use under ICAO's Carbon Offsetting and Reduction Scheme for International Aviation.** Airlines use them to meet their offsetting requirements, compensating for growth in CO₂ emissions on covered international routes.
 
 Key points:
 
@@ -242,7 +249,7 @@ Programmes issue units, registries track them, and buyers and sellers agree pric
 
 ## Challenges in the CORSIA Eligible Carbon Credit Market
 
-- **Limited eligible supply:** in September 2026, IATA estimated First Phase demand at **200–250 million units**, against about **72 million** covered by compatible authorisations as of August 2026.
+- **Limited eligible supply:** IATA's September 2026 estimate put First Phase demand at **200–250 million units**, while compatible authorisations covered only about **72 million** as of August 2026.
 - **Programme and vintage restrictions:** many existing credits do not qualify.
 - **Host-country authorisation:** issuing Letters of Authorisation takes time, and many countries are still building their Article 6 systems.
 - **Corresponding adjustments:** buyers must trust that host countries will apply them, which is why insurance is used.
@@ -278,32 +285,14 @@ Our article on the [CORSIA carbon credit market](/blog/corsia-carbon-credit-mark
 
 How quickly supply grows, and how prices respond, cannot be predicted with certainty.
 
-## Conclusion
+## What this means for you
 
-CORSIA eligible credits, also called CORSIA carbon offset units, are what make international aviation's offsetting system work. Their value depends entirely on genuine eligibility: an approved programme, a unit within the approved scope, the right vintage, host-country authorisation and a CORSIA label. A credit that misses any of these has no compliance value, however low its price.
-
-Verify every unit against ICAO's latest document and the registry record before you buy, and cancel it correctly for the right compliance period. For more guides on CORSIA carbon credits and the carbon market, explore the resources at [CORSIA Carbon Credits](https://corsiacarboncredit.in/).
+Whichever compliance period you are buying for, treat each unit as unproven until ICAO's current *CORSIA Eligible Emissions Units* document and the registry record confirm its programme, scope, vintage, authorisation and label, because a credit that misses any of these has no compliance value, however low its price. Once it passes, cancel it for the right compliance period and keep every transaction and cancellation record. If you would rather have units that clear these checks quoted for you, [write to us](/contact/).
 
 ## Frequently Asked Questions
 
 ::: accordion What are CORSIA eligible credits?
 They are carbon credits, officially called CORSIA Eligible Emissions Units, that meet ICAO's rules for a specific compliance period. Airlines cancel them to meet their CORSIA offsetting requirements.
-:::
-
-::: accordion What are CORSIA carbon offset units?
-It is an informal name for CORSIA eligible emissions units. Each unit offsets one tonne of CO₂ equivalent, and airlines cancel them to meet their offsetting requirements.
-:::
-
-::: accordion Are all voluntary carbon credits eligible under CORSIA?
-No. A voluntary credit qualifies only if its programme is approved for the compliance period and the unit meets every condition, including scope, vintage, authorisation and the CORSIA label.
-:::
-
-::: accordion How can I check whether a carbon credit is CORSIA eligible?
-Check ICAO's latest eligible emissions units document, the programme's conditions, the methodology, vintage and Letter of Authorisation, and the registry record and CORSIA label for each serial number.
-:::
-
-::: accordion Which programmes issue CORSIA eligible emissions units?
-For the First Phase, ICAO's April 2026 document lists ten: ACR, ART, ISFL, CAR, FCPF, the Global Carbon Council, Gold Standard, Isometric, Premium T-VER and Verra's VCS. PACM has conditional approval.
 :::
 
 ::: accordion What is the difference between a carbon credit and a CORSIA eligible emissions unit?
@@ -314,10 +303,6 @@ A carbon credit meets its programme's rules. A CORSIA eligible emissions unit al
 Yes. Airlines can buy directly from project developers or through traders, brokers and trading platforms. They must then cancel the units in the registry for CORSIA.
 :::
 
-::: accordion What is the role of ICAO in approving eligible carbon credits?
-ICAO's Technical Advisory Body assesses programmes against the Emissions Unit Eligibility Criteria, and the ICAO Council decides which to approve and under what conditions. ICAO does not issue or sell units.
-:::
-
 ::: accordion Why are vintage restrictions important for CORSIA credits?
 Each compliance period accepts only certain vintages, such as 2021–2026 for the First Phase. Units outside the window cannot be used for that period, however cheap they are.
 :::
@@ -325,17 +310,6 @@ Each compliance period accepts only certain vintages, such as 2021–2026 for th
 ::: accordion What happens after an airline purchases CORSIA eligible credits?
 The units are transferred to the airline's registry account or held for it. The airline cancels them for CORSIA, naming itself and the compliance period, and reports the cancellation to its State.
 :::
-
-## Key Takeaways
-
-- CORSIA eligible credits, or carbon offset units, are carbon credits that meet ICAO's rules for a compliance period.
-- Ten programmes are approved for the First Phase, but not every credit they issue is eligible.
-- First Phase units need 2021–2026 vintages, host-country authorisation, a corresponding adjustment and a CORSIA label.
-- Eligibility differs between compliance periods.
-- Buying is not enough: units must be cancelled and reported.
-- Verify every unit yourself against ICAO's latest document and the registry.
-
-**Note:** ICAO's eligibility decisions are revised from time to time, and its current *CORSIA Eligible Emissions Units* document is the reference for any unit.
 
 ### Sources
 

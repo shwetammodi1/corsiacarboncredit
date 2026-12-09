@@ -20,7 +20,7 @@ This guide shows airline sustainability teams, procurement staff and carbon mark
 
 ### What Makes a Carbon Credit Eligible for CORSIA?
 
-CORSIA is administered by the International Civil Aviation Organization (ICAO). Airlines with offsetting obligations must cancel eligible emissions units to cover them. Which units count is not decided by the market. It follows a defined process:
+CORSIA is administered by the International Civil Aviation Organization (ICAO). Which units an airline may cancel against its offsetting obligation is not decided by the market. It follows a defined process:
 
 1. Emissions-unit programmes apply to ICAO.
 2. ICAO’s Technical Advisory Body (TAB) assesses each programme against the CORSIA emissions unit criteria and makes recommendations.
@@ -94,9 +94,16 @@ The voluntary carbon market is built around choices made by organisations and in
 
 Because their purposes differ, their requirements are not interchangeable. A credit with a strong reputation in the voluntary market may not meet CORSIA’s criteria, and a CORSIA eligible unit is not automatically suited to every voluntary claim. Buyers should assess each purpose on its own terms.
 
-### Conclusion
+### Quick checklist
 
-Identifying CORSIA eligible carbon credits is a matter of verification, not assumption. The core steps are to confirm the programme’s approval for the right compliance period, check the specific unit’s type, methodology, vintage and label, verify registry records, and confirm authorisation and adjustment arrangements. Throughout, buyers should rely on current ICAO publications and programme rules rather than secondhand lists. A documented, repeatable due diligence process protects airlines and other buyers from avoidable errors and supports credibility in a market where trust is essential.
+- [ ] Read the current edition of ICAO's *CORSIA Eligible Emissions Units* and note the programme, period, unit categories and conditions.
+- [ ] Check that the project type and methodology are not excluded for that programme.
+- [ ] Match the unit's vintage to the range ICAO lists for your compliance period.
+- [ ] Look up the serial number in the programme registry yourself and confirm its status, ownership and CORSIA label.
+- [ ] Get evidence of host-country authorisation and of the corresponding adjustment arrangements.
+- [ ] Keep a dated record of every check, since rules and listings change.
+
+[Tell our team which units you need](/contact/) once a seller's offer clears every box.
 
 ### Frequently Asked Questions
 
