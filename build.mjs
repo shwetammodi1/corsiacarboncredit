@@ -500,6 +500,79 @@ for (const a of kb) if (!KB_TOPICS.find((t) => t.section === a.section)) {
   throw new Error(`Knowledge base article "${a.slug}" (${a.source}) has section "${a.section}", which is not one of: ${KB_TOPICS.map((t) => t.section).join(" · ")}`);
 }
 const topicOf = (section) => KB_TOPICS.find((t) => t.section === section);
+
+// Topic page copy: search title, meta description and a short intro (markdown, one string per
+// paragraph) that says who the topic is for, the reading order and the main blog guide.
+const TOPIC_PAGES = {
+  "marketplace-basics": {
+    title: "Marketplace Basics: Read Listings and Prices | CORSIA KB",
+    description: "Start here if you are new to our carbon credit marketplace: how to use it, read a listing, understand delivery labels and prices, and check documents.",
+    intro: [
+      "New to our marketplace? This topic explains what you see on the listing pages before you send any enquiry. It is written for first-time buyers, sustainability teams and anyone comparing projects, and it answers the practical questions: what each field on a listing means, what the delivery labels tell you, how a price is quoted and which documents sit behind a project.",
+      "Start with [how to use the carbon credit marketplace](/knowledge-base/using-the-marketplace/), then learn [how to read a carbon credit listing](/knowledge-base/reading-a-carbon-credit-listing/) field by field. Next, [spot, issued and forward credits](/knowledge-base/spot-issued-and-forward-credits/) explains the delivery labels, and [how carbon credit prices are quoted](/knowledge-base/how-carbon-credit-prices-are-quoted/) covers the per-tonne figures. Finish with [the project documents buyers receive](/knowledge-base/project-documents-buyers-receive/). Each article can be read on its own, but this order follows the path from browsing to checking a project.",
+      "For a wider look at how marketplaces fit into the carbon market, read our guide to the [carbon credit marketplace](/blog/what-is-a-carbon-credit-marketplace/).",
+    ],
+  },
+  "buying-credits": {
+    title: "Buying Carbon Credits: Enquiry to Retirement | CORSIA KB",
+    description: "How buying carbon credits works, from first enquiry to a retirement certificate: registry accounts, retiring credits, public claims, vintage and volume.",
+    intro: [
+      "Buying carbon credits involves more steps than paying an invoice. This topic is for companies and other buyers who want to see the whole path, from a first enquiry to a retirement certificate in their name. It covers who holds the credits, what retiring them means, what you can say publicly afterwards and how much to buy.",
+      "Begin with [buying carbon credits step by step](/knowledge-base/buying-carbon-credits-step-by-step/) for the overall process. Then decide between your own account and retirement on your behalf in [registry accounts for buyers](/knowledge-base/registry-accounts-for-buyers/). [Retirement certificates explained](/knowledge-base/retirement-certificates-explained/) shows what to check on the final document, and [claims after retiring credits](/knowledge-base/claims-after-retiring-credits/) covers the wording of public statements. [Choosing vintage and volume](/knowledge-base/choosing-vintage-and-volume/) helps you size a purchase for a voluntary goal or a CORSIA obligation.",
+      "If you are sourcing units in India, our guide to [buying CORSIA carbon credits in India](/blog/corsia-carbon-credit-india-eligibility-sourcing-guide/) covers eligibility and sourcing.",
+    ],
+  },
+  "selling-and-listing": {
+    title: "Selling & Listing Carbon Credits: Seller Guides | CORSIA KB",
+    description: "For project developers, aggregators and traders: who can list credits, what you need to list, pricing, forward sales and what buyers check before paying.",
+    intro: [
+      "Project developers, aggregators and traders use this topic to prepare credits for sale. It answers the questions sellers ask before listing: who is allowed to list, what information and documents are needed, how to set an asking price, how forward sales work and what buyers will check before they pay.",
+      "Read [who can list carbon credits](/knowledge-base/who-can-list-credits/) first to see where you fit. [What information you need to list a project](/knowledge-base/information-needed-to-list-a-project/) works as your preparation checklist, and [how to price carbon credits for sale](/knowledge-base/pricing-credits-for-sale/) covers the factors behind an asking price. If your credits are not yet issued, continue with [forward sales and offtake agreements](/knowledge-base/forward-sales-and-offtake-agreements/). End with [what buyers check before buying](/knowledge-base/what-buyers-check-before-buying/), so that your data room is ready when a buyer asks.",
+      "When you are ready to sell, our guide on [how you get paid for carbon credits](/blog/how-do-you-get-paid-for-carbon-credits/) explains the payment side.",
+    ],
+  },
+  "project-types": {
+    title: "Carbon Project Types: What to Check in Each | CORSIA KB",
+    description: "The six kinds of carbon projects on our marketplace, from forestry and renewables to blue carbon, cookstoves, biogas and industry, and what to check in each.",
+    intro: [
+      "Every carbon credit comes from a project, and the type of project shapes how its credits are measured and what a buyer should ask. This topic suits buyers comparing listings and developers who want to see how their own project type is judged. It covers the six kinds of projects on the marketplace.",
+      "The articles follow the marketplace categories: [forestry and agroforestry credits](/knowledge-base/forestry-and-agroforestry-credits/), [renewable energy credits](/knowledge-base/renewable-energy-credits/), [blue carbon credits](/knowledge-base/blue-carbon-credits/), [cookstove and agriculture credits](/knowledge-base/agriculture-and-cookstove-credits/), [waste and biogas credits](/knowledge-base/waste-and-biogas-credits/) and [industrial efficiency credits](/knowledge-base/industrial-efficiency-credits/). Read the one that matches the listing you are looking at, or go through them in order to see how the quality questions change from trees and coastal soils to stoves, methane and factories.",
+      "For the steps every project goes through before its credits exist, see our guide to [how carbon credits are created](/blog/how-are-carbon-credits-created/).",
+    ],
+  },
+  "corsia-for-airlines": {
+    title: "CORSIA for Airlines: Coverage, Units, Calendar | CORSIA KB",
+    description: "Practical CORSIA guides for airline teams: what the scheme asks of an operator, whether you are covered, checking eligible units and the yearly rhythm.",
+    intro: [
+      "Airline teams working on CORSIA will find the practical basics here. The topic is written for managers, fuel and emissions teams and anyone who buys units for an operator, and it answers four questions: what CORSIA asks of an airline, whether your operation is covered, how to check that units are eligible and how the work spreads across a year.",
+      "Start with [CORSIA explained for airline management](/knowledge-base/corsia-explained-for-airlines/), a one-page brief for decision makers. Then run the five tests in [is your airline covered by CORSIA?](/knowledge-base/is-your-airline-covered-by-corsia/). Before paying for any units, work through [the eligible units checklist for airlines](/knowledge-base/corsia-eligible-units-checklist/). Finally, use [an airline's yearly compliance rhythm](/knowledge-base/corsia-compliance-calendar/) to plan who owns each step and when it falls.",
+      "For the full picture of how airlines meet their obligations, read our guide to [CORSIA compliance](/blog/corsia-compliance/).",
+    ],
+  },
+  "quality-and-registries": {
+    title: "Carbon Credit Quality and Registries Explained | CORSIA KB",
+    description: "How to judge a carbon credit yourself: registries and serial numbers, standards, additionality and permanence, corresponding adjustments and co-benefits.",
+    intro: [
+      "Two credits can look alike on a listing and still differ in quality. This topic is for buyers who want to judge a credit themselves rather than rely on a seller's word. It explains where credits are recorded, what standards do, the main quality tests and how the same tonne is kept from being counted twice.",
+      "Start with [carbon registries and serial numbers](/knowledge-base/carbon-registries-and-serial-numbers/), because the registry record is the base for every other check. [Carbon standards compared](/knowledge-base/carbon-standards-compared/) explains how Verra, Gold Standard, GCC and others differ in practice. [Additionality, permanence and leakage](/knowledge-base/additionality-permanence-and-leakage/) covers the three quality tests in plain language, and [corresponding adjustments made simple](/knowledge-base/corresponding-adjustments-made-simple/) explains authorisation and claims. Finish with [SDGs and co-benefits](/knowledge-base/sdgs-and-co-benefits/), on how much weight to give the SDG tiles on a listing.",
+      "For how the main programmes set their rules, see our guide to [carbon credit standards](/blog/carbon-credits-standards/).",
+    ],
+  },
+  reference: {
+    title: "Carbon Credit Glossary and FAQ | CORSIA Knowledge Base",
+    description: "Plain definitions of the carbon credit and CORSIA terms used on this site, plus answers to the questions buyers, sellers and airlines ask the desk most.",
+    intro: [
+      "Keep this topic open while you read the rest of the site. It is for anyone who meets an unfamiliar term in a listing, a project document or CORSIA work, and for readers who want quick answers before they contact the desk. Both articles are short and easy to search.",
+      "The [carbon credit glossary](/knowledge-base/carbon-credit-glossary/) gives short, plain definitions grouped by theme, with links to the longer articles that explain each idea in depth. The [marketplace FAQ](/knowledge-base/marketplace-faq/) answers the questions we hear most about browsing listings, indicative prices, project documents, retirement certificates, listing your own credits and CORSIA. Use the glossary when a word is unclear, and the FAQ when you want to know how something works on this desk.",
+      "If you are starting from the very beginning, read [what is a carbon credit](/blog/what-is-carbon-credit-meaning-types-and-how-it-works/) first.",
+    ],
+    // Glossary entries have no anchors of their own, so each term links to its glossary section.
+    terms: [
+      ["Carbon credit", "the-basics"], ["tCO₂e", "the-basics"], ["Additionality", "quality-tests"], ["Permanence", "quality-tests"],
+      ["Double counting", "quality-tests"], ["Serial number", "registries-and-transactions"], ["Retirement", "registries-and-transactions"], ["Vintage", "buying-and-selling"],
+    ],
+  },
+};
 const topicArticles = (t) => kb.filter((a) => a.section === t.section);
 const topicRelated = (t) => insights.filter((a) => t.related.test(a.slug)).slice(0, 6);
 const readMins = (md) => Math.max(1, Math.round(md.replace(/[#*_>|`\-\[\]()!]/g, " ").split(/\s+/).filter(Boolean).length / 230));
@@ -867,6 +940,7 @@ ${ctaBand()}`;
   // One page per topic
   KB_TOPICS.forEach((t, ti) => {
     const list = topicArticles(t);
+    const tp = TOPIC_PAGES[t.slug];
     const related = topicRelated(t);
     const prevT = KB_TOPICS[ti - 1], nextT = KB_TOPICS[ti + 1];
     const body = `
@@ -877,7 +951,7 @@ ${ctaBand()}`;
     <div>
       <p class="eyebrow">Topic ${String(ti + 1).padStart(2, "0")} of ${KB_TOPICS.length} · ${list.length} articles</p>
       <h1 class="h1">${esc(t.section)}</h1>
-      <p class="lede">${esc(t.blurb)}</p>
+      ${tp ? `<div class="kbt-intro">${tp.intro.map((p, i) => `<p${i === 0 ? ' class="lede"' : ""}>${inline(p)}</p>`).join("")}</div>` : `<p class="lede">${esc(t.blurb)}</p>`}
     </div>
   </div>
 </div></section>
@@ -888,6 +962,7 @@ ${ctaBand()}`;
     <a class="kbt-side__all" href="/knowledge-base/">← Knowledge base home</a>
   </aside>
   <div>
+    ${tp?.terms ? `<div class="kbt-terms"><h2 class="h3">Most-searched terms</h2><div class="chips">${tp.terms.map(([term, anchor]) => `<a class="chip" href="/knowledge-base/carbon-credit-glossary/#${anchor}">${esc(term)}</a>`).join("")}</div></div>` : ""}
     <ol class="kbt-list">${list.map((a, i) => `<li><a href="/knowledge-base/${a.slug}/">
       <span class="kbt-list__n">${String(i + 1).padStart(2, "0")}</span>
       <span class="kbt-list__body"><b>${esc(a.title)}</b><span>${esc(a.excerpt)}</span><small>${readMins(a.body)} min read</small></span>
@@ -905,11 +980,13 @@ ${ctaBand()}`;
     emit(`/knowledge-base/topic/${t.slug}/`, page({
       path: `/knowledge-base/topic/${t.slug}/`,
       title: `${t.section} — CORSIA Knowledge Base`,
-      description: t.blurb,
+      fullTitle: tp?.title,
+      description: tp?.description || t.blurb,
       body,
       breadcrumbs: [{ name: "Knowledge Base", url: "/knowledge-base/" }, { name: t.section, url: `/knowledge-base/topic/${t.slug}/` }],
-      jsonld: { "@context": "https://schema.org", "@type": "CollectionPage", name: `${t.section} — CORSIA Knowledge Base`, description: t.blurb, url: `${site.url}/knowledge-base/topic/${t.slug}/`, isPartOf: { "@id": `${site.url}/#website` },
-        hasPart: list.map((a) => ({ "@type": "TechArticle", headline: a.title, url: `${site.url}/knowledge-base/${a.slug}/` })) },
+      jsonld: { "@context": "https://schema.org", "@type": "CollectionPage", name: `${t.section} — CORSIA Knowledge Base`, description: tp?.description || t.blurb, url: `${site.url}/knowledge-base/topic/${t.slug}/`, isPartOf: { "@id": `${site.url}/#website` },
+        hasPart: list.map((a) => ({ "@type": "TechArticle", headline: a.title, url: `${site.url}/knowledge-base/${a.slug}/` })),
+        mainEntity: { "@type": "ItemList", numberOfItems: list.length, itemListElement: list.map((a, i) => ({ "@type": "ListItem", position: i + 1, name: a.title, url: `${site.url}/knowledge-base/${a.slug}/` })) } },
     }));
   });
 

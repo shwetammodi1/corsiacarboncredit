@@ -1018,3 +1018,11 @@ em.it, .it { font-style: italic; }
 .next-steps li { counter-increment: ns; display: grid; grid-template-columns: 40px 1fr; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); }
 .next-steps li::before { content: counter(ns, decimal-leading-zero); font-family: var(--mono); font-size: 0.8rem; color: var(--brass); }
 .office .cinfo a { display: inline-block; padding: 6px 0; }
+
+/* knowledge base topic pages: intro and glossary terms */
+.kbt-intro { max-width: 68ch; }
+.kbt-intro p { margin: 0 0 14px; color: var(--ink-2); }
+.kbt-intro p.lede { color: var(--ink-2); }
+.kbt-intro a { color: var(--moss); text-decoration: underline; text-decoration-color: rgba(44, 106, 77, 0.4); }
+.kbt-terms { margin-bottom: 28px; }
+.kbt-terms h2 { margin-bottom: 12px; }
