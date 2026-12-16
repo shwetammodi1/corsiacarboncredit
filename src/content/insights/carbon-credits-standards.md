@@ -202,7 +202,7 @@ The **ICVCM**, the **Integrity Council for the Voluntary Carbon Market**, is an 
 - **assesses methodology categories**, approving some and rejecting others. For example, it decided in 2024 that methodologies for most grid-connected renewable energy did not meet its additionality bar.
 - **allows CCP labels** on credits from approved programmes and categories
 
-ICVCM is a **quality assessment framework**. It is **not a carbon credit standard that issues credits, and not a registry**. CCP status changes as assessments continue, so check [icvcm.org](https://icvcm.org/) for current decisions.
+ICVCM is a **quality assessment framework**. It is **not a carbon credit standard that issues credits, and not a registry**. CCP status changes as assessments continue, so check [icvcm.org](https://icvcm.org/) for current decisions. Our guide to [how the CCP label works](https://corsiacarboncredit.in/blog/ccp-label-core-carbon-principles/) covers the two-tick test.
 
 ## What Is the Relationship Between Carbon Credit Standards and CORSIA?
 

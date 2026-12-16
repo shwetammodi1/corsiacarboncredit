@@ -1109,6 +1109,8 @@ ${ctaBand()}`;
       breadcrumbs: [{ name: "Blog", url: "/blog/" }, { name: a.title, url: `/blog/${a.slug}/` }],
       jsonld: [
         articleLd(a, `/blog/${a.slug}/`, "BlogPosting", a.topic),
+        // Posts with `faqSchema: true` get FAQPage built from their ::: accordion blocks.
+        ...(a.faqSchema ? [faqLd(a.body)].filter(Boolean) : []),
         // BlogPosting has no reviewedBy, so the review goes on the WebPage node.
         ...(reviewer ? [{ "@context": "https://schema.org", "@type": "WebPage", "@id": `${site.url}/blog/${a.slug}/`, url: `${site.url}/blog/${a.slug}/`, name: a.metaTitle || a.title, reviewedBy: personLd(reviewer), ...(a.reviewedDate ? { lastReviewed: a.reviewedDate } : {}) }] : []),
       ],

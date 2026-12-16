@@ -24,7 +24,7 @@ A buyer in the voluntary carbon market rarely sees the project behind a credit, 
 - delivered with **environmental and social safeguards**
 - tracked in a **transparent registry**
 
-These tests sit on top of the [carbon credit standards](https://corsiacarboncredit.in/blog/carbon-credits-standards/), such as Verra and Gold Standard, that write the project rules and issue the credits. Quality frameworks such as the ICVCM's Core Carbon Principles, and independent ratings where available, can help a buyer, but they do not replace reading the project documents and spotting red flags yourself. ICAO's own rules are covered separately in our guide to [ICAO's Emissions Unit Criteria](https://corsiacarboncredit.in/blog/corsia-carbon-credit-eligibility-criteria/).
+These tests sit on top of the [carbon credit standards](https://corsiacarboncredit.in/blog/carbon-credits-standards/), such as Verra and Gold Standard, that write the project rules and issue the credits. Quality frameworks such as the ICVCM's Core Carbon Principles (explained in our guide to the [CCP label](https://corsiacarboncredit.in/blog/ccp-label-core-carbon-principles/)), and independent ratings where available, can help a buyer, but they do not replace reading the project documents and spotting red flags yourself. ICAO's own rules are covered separately in our guide to [ICAO's Emissions Unit Criteria](https://corsiacarboncredit.in/blog/corsia-carbon-credit-eligibility-criteria/).
 
 A credit is only a promise that a tonne of CO₂ equivalent was kept out of, or taken out of, the atmosphere. Below, each criterion is explained with how programmes test it, followed by a buyer's checklist and the common mistakes and red flags to watch for.
 
