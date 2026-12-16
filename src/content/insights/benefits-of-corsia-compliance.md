@@ -3,6 +3,8 @@ title: "The Business Case for CORSIA Compliance: What Airlines Gain"
 excerpt: "The benefits of CORSIA compliance for airlines, the aviation industry and the carbon market: better emissions data, regulatory preparedness, efficiency incentives, eligible fuels, a global framework, and the costs and limits to weigh against them."
 date: "2026-12-03"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Airline Compliance"
 tags: ["benefits of CORSIA compliance", "CORSIA benefits for airlines", "CORSIA aviation sustainability", "CORSIA environmental benefits", "CORSIA and aviation industry"]
 image: "/media/benefits-of-corsia-compliance-1600x900.jpg"

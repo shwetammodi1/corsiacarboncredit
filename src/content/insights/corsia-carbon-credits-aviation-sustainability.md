@@ -3,6 +3,8 @@ title: "Why Are CORSIA Eligible Carbon Credits Important for Aviation Sustainabi
 excerpt: "Why CORSIA eligible carbon credits matter for aviation sustainability: addressing emissions that cannot yet be cut, funding verified projects, environmental integrity, co-benefits, how they work with sustainable aviation fuels and their limits."
 date: "2026-11-28"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA eligible carbon credits", "aviation sustainability", "CORSIA eligible emissions units", "aviation decarbonization", "sustainable aviation fuels"]
 image: "/media/corsia-carbon-credits-aviation-sustainability-1500x1000.jpg"

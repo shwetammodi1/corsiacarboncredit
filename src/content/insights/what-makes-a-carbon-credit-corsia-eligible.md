@@ -3,6 +3,8 @@ title: "How a Project Can Make Its Carbon Credits CORSIA Eligible"
 excerpt: "What makes a carbon credit eligible under ICAO CORSIA standards: the Emissions Unit Eligibility Criteria, TAB and Council approval, unit-level conditions, a buyer's document checklist, reasons credits fail and common misconceptions."
 date: "2026-12-02"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["ICAO CORSIA carbon credit eligibility", "CORSIA eligible carbon credits", "CORSIA emissions unit eligibility criteria", "CORSIA carbon credit requirements", "CORSIA carbon credit verification"]
 image: "/media/what-makes-a-carbon-credit-corsia-eligible-1600x900.jpg"

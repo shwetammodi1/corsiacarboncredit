@@ -3,6 +3,8 @@ title: "How Carbon Credits Work: The Life of a Credit from Project to Retirement
 excerpt: "What are carbon credits and how do they work? Learn the step-by-step process from project design and verification to trading, retirement and aviation use."
 date: "2026-11-09"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/235742a001da09c2ce0c08a4a857e44c9f18669e-1672x941.png?w=1200&auto=format"

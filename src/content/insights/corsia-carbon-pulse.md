@@ -3,6 +3,8 @@ title: "CORSIA Market Indicators: What Buyers Should Track and What Each Signal 
 excerpt: "The CORSIA market indicators a buyer should follow: price assessments, LoA and issuance announcements, ICAO and TAB decisions and airline tenders, with what each signal means."
 date: "2026-11-04"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/e40f2b1f0a9a0017f6287c059a9b53f1149870cf-1672x941.png?w=1200&auto=format"

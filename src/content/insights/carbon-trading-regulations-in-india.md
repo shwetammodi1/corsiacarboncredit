@@ -3,6 +3,8 @@ title: "Carbon Trading Regulations in India: Market Rules, Trading Mechanisms an
 excerpt: "How carbon trading is regulated in India: the CCTS's intensity-based compliance and offset mechanisms, who regulates what, how Carbon Credit Certificates will trade, and what businesses must do."
 date: "2026-11-17"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "India Carbon Market"
 tags: ["carbon trading regulations in India", "Indian Carbon Market", "Carbon Credit Certificates", "CERC", "carbon trading compliance"]
 image: "/media/carbon-trading-regulations-in-india.jpg"

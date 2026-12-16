@@ -3,6 +3,8 @@ title: "How Do You Get Paid for Carbon Credits? A Complete Guide"
 excerpt: "The full journey from a carbon project to payment: who can earn, the eight steps to selling credits, where to sell, how revenue is calculated, current price data, CORSIA sales and how to avoid scams."
 date: "2026-11-21"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["how to sell carbon credits", "carbon credit payment", "carbon credit income", "carbon credit buyers", "carbon credits for farmers"]
 image: "/media/how-do-you-get-paid-for-carbon-credits.jpg"

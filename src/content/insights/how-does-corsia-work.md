@@ -3,6 +3,8 @@ title: "How CORSIA Offsetting Requirements Are Calculated for Airlines"
 excerpt: "How CORSIA carbon offsets work for international airlines: covered routes, the three phases, how offsetting requirements are calculated, eligible emissions units, buying and cancelling units, eligible fuels and compliance."
 date: "2026-11-28"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: ["how do CORSIA carbon offsets work", "CORSIA carbon offsets", "how CORSIA works", "CORSIA airline offsetting requirements", "CORSIA eligible emissions units"]
 image: "/media/how-corsia-carbon-offsets-work-for-airlines-1600x900.jpg"

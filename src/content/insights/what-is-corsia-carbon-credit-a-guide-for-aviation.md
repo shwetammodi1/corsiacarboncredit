@@ -3,6 +3,8 @@ title: "What Is CORSIA Carbon Credit? A Guide for Aviation"
 excerpt: "Learn what CORSIA carbon credits are, how ICAO’s offsetting scheme works, which emissions units may qualify, and what airlines should check before sourcing."
 date: "2026-10-13"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/5eff724a162af99a87a82db55410821c38427d1c-1672x940.png?w=1200&auto=format"

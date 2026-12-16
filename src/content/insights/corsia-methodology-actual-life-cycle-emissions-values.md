@@ -3,6 +3,8 @@ title: "CORSIA Methodology for Calculating Actual Life Cycle Emissions Values"
 excerpt: "How CORSIA measures the full life cycle emissions of sustainable aviation fuel, how actual values are calculated and verified, and how they differ from ICAO default values."
 date: "2026-11-13"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Airline Compliance"
 tags: ["CORSIA", "sustainable aviation fuel", "life cycle assessment", "CORSIA eligible fuels", "carbon intensity"]
 image: "/media/corsia-actual-life-cycle-emissions-values.png"

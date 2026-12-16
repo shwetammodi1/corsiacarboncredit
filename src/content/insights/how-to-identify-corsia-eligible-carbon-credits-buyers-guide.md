@@ -3,6 +3,8 @@ title: "How to Verify a Credit Is CORSIA Eligible: Registry Checks for Buyers"
 excerpt: "Learn how to identify CORSIA eligible carbon credits with a practical checklist covering programmes, vintages, registries, authorisation and due diligence."
 date: "2026-10-29"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/25ce3f6046b90d16cef08f3326448b76c18b5544-1672x940.png?w=1200&auto=format"

@@ -3,6 +3,8 @@ title: "Carbon Credit vs REC: Differences, Uses and Benefits"
 excerpt: "Carbon Credit vs REC explained simply: learn how they differ, what each represents, how businesses use them, and why they work best as complementary tools."
 date: "2026-11-09"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/f607cc665d1dd825d7d060304ebfb2548dbd5250-1672x941.png?w=1200&auto=format"

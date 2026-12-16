@@ -3,6 +3,8 @@ title: "CORSIA Carbon Credits Insurance: Coverage, Risks and Protection"
 excerpt: "How insurance fits into CORSIA: corresponding adjustment insurance for first-phase units, approved insurer lists, other carbon project policies, what is and is not covered, costs, buffers versus insurance, and buyer and seller protection."
 date: "2026-11-24"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA carbon credits insurance", "carbon credit insurance", "corresponding adjustment insurance", "carbon credit delivery risk", "CORSIA compliance risk"]
 image: "/media/corsia-carbon-credits-insurance.jpg"

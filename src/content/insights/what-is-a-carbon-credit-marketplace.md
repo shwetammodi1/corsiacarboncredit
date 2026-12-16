@@ -3,6 +3,8 @@ title: "What Is a Carbon Credit Marketplace? A Complete Guide"
 excerpt: "What a carbon credit marketplace is, how it differs from a broker, registry and exchange, how transactions and pricing work, what buyers should check, CORSIA purchases, benefits, risks and the future."
 date: "2026-11-21"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["carbon credit marketplace", "carbon credit trading platform", "carbon credit exchange", "buy and sell carbon credits", "voluntary carbon market"]
 image: "/media/what-is-a-carbon-credit-marketplace.jpg"

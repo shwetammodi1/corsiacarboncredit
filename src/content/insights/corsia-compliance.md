@@ -3,6 +3,8 @@ title: "How Can Airlines Meet Their CORSIA Carbon Offset Obligations? A CORSIA C
 excerpt: "How airlines meet their CORSIA carbon offset obligations step by step: who is covered, MRV, how obligations are calculated, eligible fuels, sourcing, buying and cancelling eligible units, roles, phases, challenges and a checklist."
 date: "2026-11-28"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Airline Compliance"
 tags: ["CORSIA carbon offset obligations", "CORSIA compliance requirements", "CORSIA offsetting obligations", "CORSIA compliance process", "airline carbon offset requirements"]
 image: "/media/how-airlines-meet-corsia-carbon-offset-obligations-1600x900.jpg"

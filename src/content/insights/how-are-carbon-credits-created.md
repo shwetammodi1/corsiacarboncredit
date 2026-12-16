@@ -3,6 +3,8 @@ title: "How Are Carbon Credits Created? A Step-by-Step Guide"
 excerpt: "How carbon credits are created, from choosing a project and methodology to baselines, additionality, validation, monitoring, verification and registry issuance, plus who does what and how CORSIA units differ."
 date: "2026-11-21"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["how are carbon credits created", "carbon credit creation process", "carbon credit issuance", "carbon credit verification", "carbon offset projects"]
 image: "/media/how-are-carbon-credits-created.jpg"

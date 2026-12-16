@@ -72,6 +72,7 @@ npm test           # redirect rules (functions/_middleware.js) and the Sanity â†
 | What | File |
 |---|---|
 | Phone, email, address, socials, team, buy/sell intake links | `src/data/site.js` |
+| Blog authors and reviewers (byline, "About the author" box, `/author/<id>/` pages, Person schema; shown only when `status` is "published" and the details are filled in) | `src/data/authors.js`, photos in `src/public/images/authors/`; a post picks its author with `author: "<id>"` in its front matter |
 | Marketplace listings | `src/data/projects.json` |
 | Knowledge base articles (32, seven sections) | `src/content/knowledge-base/*.md` |
 | Blog posts (`/blog/`, starts empty; noindex until the first post) | `src/content/insights/*.md` |

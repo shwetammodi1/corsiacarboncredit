@@ -3,6 +3,8 @@ title: "ICAO's Emissions Unit Criteria: Each CORSIA Criterion Explained"
 excerpt: "CORSIA carbon credit eligibility criteria explained: ICAO's programme design elements and integrity criteria, how TAB and the ICAO Council approve programmes, and the unit-level conditions on dates, scope, registries and authorisation."
 date: "2026-12-01"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA carbon credit eligibility criteria", "CORSIA emissions unit criteria", "CORSIA eligible emissions units", "ICAO CORSIA eligibility requirements", "CORSIA approved programmes"]
 image: "/media/corsia-carbon-credit-eligibility-criteria-1600x900.jpg"

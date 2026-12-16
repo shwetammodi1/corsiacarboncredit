@@ -3,6 +3,8 @@ title: "What Is the Value of One Carbon Credit in India? Prices Explained"
 excerpt: "What one carbon credit is worth in India in November 2026: why India's CCCs have no official price yet, what voluntary credits from Indian projects sell for, worked values for 1 to 1,000 credits, the CCTS and international comparisons."
 date: "2026-11-24"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "India Carbon Market"
 tags: ["carbon credit value in India", "one carbon credit price in India", "Carbon Credit Certificate price", "Indian carbon market", "Carbon Credit Trading Scheme"]
 image: "/media/value-of-one-carbon-credit-in-india.jpg"

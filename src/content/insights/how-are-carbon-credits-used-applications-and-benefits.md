@@ -3,6 +3,8 @@ title: "How Are Carbon Credits Used? Applications and Benefits"
 excerpt: "How are carbon credits used? Learn how businesses, airlines and regulated entities use carbon credits, from corporate strategies to CORSIA and offsetting."
 date: "2026-11-09"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/eb612cd40c8440f2a84c41e06ad2c0672fd6f32d-1672x941.png?w=1200&auto=format"

@@ -3,6 +3,8 @@ title: "ICAO's Role in CORSIA: Annex 16, the TAB and Eligible Units"
 excerpt: "How ICAO built and runs CORSIA: the organisation behind the scheme, how its Assembly, Council, CAEP and TAB make the rules, the implementation documents, how the scheme works, eligible units, phases and what ICAO does and does not do."
 date: "2026-11-25"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: ["ICAO CORSIA", "International Civil Aviation Organization CORSIA", "ICAO eligible emissions units", "CORSIA implementation", "ICAO Technical Advisory Body"]
 image: "/media/icao-corsia.jpg"

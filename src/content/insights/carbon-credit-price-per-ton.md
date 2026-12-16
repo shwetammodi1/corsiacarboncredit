@@ -3,6 +3,8 @@ title: "What Is the Price of Carbon Credits Per Ton? A Complete Pricing Guide"
 excerpt: "What one carbon credit costs per tonne of CO₂e in 2026, with dated figures by market and project type, what drives price, CORSIA unit prices, and how to estimate a purchase budget."
 date: "2026-11-18"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["carbon credit price per ton", "cost of one carbon credit", "voluntary carbon market prices", "CORSIA carbon credit price", "carbon offset price per ton"]
 image: "/media/carbon-credit-price-per-ton.jpg"

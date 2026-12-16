@@ -3,6 +3,8 @@ title: "CORSIA Phase 1 vs Phase 2: Key Differences and Requirements"
 excerpt: "CORSIA Phase 1 vs Phase 2 explained: timelines, voluntary and criteria-based State participation, exemptions, the 85% of 2019 baseline, MRV, offsetting calculations, eligible units and how airlines can prepare for 2027."
 date: "2026-12-01"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Airline Compliance"
 tags: ["CORSIA Phase 1 vs Phase 2", "CORSIA Second Phase requirements", "CORSIA First Phase requirements", "CORSIA State participation", "CORSIA offsetting obligations"]
 image: "/media/corsia-phase-1-vs-phase-2-1600x900.jpg"

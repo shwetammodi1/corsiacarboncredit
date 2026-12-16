@@ -2,6 +2,8 @@
 title: "Your Blog Post Title (keep the main keyword, e.g. CORSIA or carbon credit)"
 excerpt: "One or two sentences that sum the post up. Shown on cards and in search results. Aim for 120–160 characters."
 date: "2026-10-11"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credits", "CORSIA"]
 image: ""

@@ -3,6 +3,8 @@ title: "CORSIA Carbon Credits Trading in India: Market Opportunities and Process
 excerpt: "How CORSIA carbon credit trading works for Indian buyers, sellers and project developers: ICAO eligibility, host-country authorisation, India's 2027 offsetting start, the CCTS, step-by-step buying and selling, and the main challenges."
 date: "2026-11-24"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "India Carbon Market"
 tags: ["CORSIA carbon credits India", "CORSIA carbon credit trading", "CORSIA eligible carbon credits", "Indian carbon credit market", "host-country authorisation"]
 image: "/media/corsia-carbon-credits-trading-in-india.jpg"

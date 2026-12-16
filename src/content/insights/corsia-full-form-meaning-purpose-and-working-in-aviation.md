@@ -3,6 +3,8 @@ title: "CORSIA Full Form: Meaning, Purpose and Working in Aviation"
 excerpt: "CORSIA full form: Carbon Offsetting and Reduction Scheme for International Aviation. Learn its meaning, purpose, phases, eligible credits and compliance basics."
 date: "2026-10-22"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/c45fe2c961ecb428eada5acb9d6d6d1d4828c222-1672x941.png?w=1200&auto=format"

@@ -3,6 +3,8 @@ title: "CCTS Compliance Mechanism in India: Obligated Entities, Intensity Target
 excerpt: "How India regulates carbon credits: the Energy Conservation Act, the Carbon Credit Trading Scheme, the roles of MoP, BEE, MoEFCC, CERC and Grid-India, and what businesses must do."
 date: "2026-11-17"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "India Carbon Market"
 tags: ["carbon credits regulations in India", "Carbon Credit Trading Scheme", "Indian Carbon Market", "BEE", "carbon credit certificate"]
 image: "/media/carbon-credits-regulations-in-india.jpg"

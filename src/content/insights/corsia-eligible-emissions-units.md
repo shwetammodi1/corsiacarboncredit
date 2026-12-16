@@ -3,6 +3,8 @@ title: "How to Read ICAO's CORSIA Eligible Emissions Units List"
 excerpt: "What makes a carbon credit a CORSIA eligible emissions unit: how ICAO and the TAB approve programmes, the eligibility criteria, vintage and phase rules, host-country authorisation, a verification checklist and common mistakes."
 date: "2026-11-13"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["CORSIA", "CORSIA eligible emissions units", "ICAO", "carbon credit programmes", "airline compliance"]
 image: "/media/corsia-eligible-emissions-units.png"

@@ -3,6 +3,8 @@ title: "CORSIA Carbon Credit Prices by Programme and Project Type"
 excerpt: "What CORSIA carbon credits cost, why ICAO sets no fixed price, how airlines estimate offsetting budgets, and the extra compliance expenses beyond the unit price."
 date: "2026-11-16"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["CORSIA carbon credit cost", "CORSIA compliance costs", "CORSIA eligible emissions units", "carbon credit prices", "ICAO"]
 image: "/media/carbon-credit-costs-of-corsia-icao.jpg"

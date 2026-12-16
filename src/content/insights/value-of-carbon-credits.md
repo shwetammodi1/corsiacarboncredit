@@ -3,6 +3,8 @@ title: "What Makes a Carbon Credit Worth More? Factors That Drive Its Value"
 excerpt: "How much a carbon credit is worth in November 2026: dated prices by market and project type, what drives value, India's CCCs, whether CORSIA units are worth more, how to calculate value and where to check prices."
 date: "2026-11-18"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["how much is a carbon credit worth", "value of carbon credits", "carbon credit price per tonne", "CORSIA carbon credit price", "voluntary carbon market"]
 image: "/media/value-of-carbon-credits.jpg"

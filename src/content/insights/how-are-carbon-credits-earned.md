@@ -3,6 +3,8 @@ title: "Who Can Earn Carbon Credits? Farmers, MSMEs, Factories and Projects"
 excerpt: "Seven ways to earn carbon credits, from reforestation and farming to methane capture and carbon removal, how farmers and businesses take part, the earning process, income examples and CORSIA."
 date: "2026-11-21"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["how to earn carbon credits", "carbon credits for farmers", "carbon credits for landowners", "carbon credit income", "carbon offset projects"]
 image: "/media/how-are-carbon-credits-earned.jpg"

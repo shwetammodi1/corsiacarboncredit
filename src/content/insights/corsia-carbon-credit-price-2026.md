@@ -3,6 +3,8 @@ title: "CORSIA Carbon Credit Price Trend: Eligible vs Non-Eligible Units"
 excerpt: "How much CORSIA eligible carbon credits cost in 2026, with dated price assessments, what drives prices, how they compare with voluntary credits and allowances, how airlines estimate costs, and how to buy and compare units."
 date: "2026-11-27"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["CORSIA carbon credit prices", "CORSIA carbon credit price per ton", "CORSIA eligible emissions units price", "CORSIA compliance costs", "aviation carbon credit prices"]
 image: "/media/corsia-carbon-credit-prices-how-much-1600x900.jpg"

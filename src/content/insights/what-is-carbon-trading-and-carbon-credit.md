@@ -3,6 +3,8 @@ title: "Carbon Trading vs Carbon Credits: What Is the Difference?"
 excerpt: "Carbon trading is the buying and selling of carbon units; a carbon credit is one such unit for a tonne of CO₂e reduced or removed. How both work, market types, prices and CORSIA."
 date: "2026-11-19"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["what is carbon trading", "what is a carbon credit", "cap and trade", "compliance carbon market", "CORSIA carbon credits"]
 image: "/media/what-is-carbon-trading-and-carbon-credit.jpg"

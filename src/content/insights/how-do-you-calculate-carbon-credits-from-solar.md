@@ -3,6 +3,8 @@ title: "How Do You Calculate Carbon Credits from Solar? Guide"
 excerpt: "How solar carbon credits are calculated: MWh generated × grid emission factor, India's official CEA factors, worked 1,000 MWh and 1 MW examples, rooftop solar, programme eligibility rules and CORSIA."
 date: "2026-11-23"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["solar carbon credit calculation", "carbon credits from solar energy", "grid emission factor", "renewable energy carbon credits", "solar plant carbon credits"]
 image: "/media/how-do-you-calculate-carbon-credits-from-solar.jpg"

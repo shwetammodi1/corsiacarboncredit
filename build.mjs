@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { site, categories, sdgs } from "./src/data/site.js";
+import { authors } from "./src/data/authors.js";
 import { page, esc, fmt, arrow, ctaBand, waLink, waIcon, searchIcon, mark, ORG_ID } from "./src/lib/layout.mjs";
 import { execFileSync } from "node:child_process";
 import { renderMarkdown, inline, parseFrontmatter } from "./src/lib/markdown.mjs";
@@ -97,8 +98,38 @@ const absUrl = (u) => (u.startsWith("http") ? u : site.url + u);
 const publishedOf = (a) => a.date || datesOf(a).first;
 const modifiedOf = (a) => [publishedOf(a), a.lastUpdated || a.updated].filter(Boolean).sort().pop();
 
+// ---------------------------------------------------------------- authors (src/data/authors.js)
+// A person is shown on the site only when published and complete; otherwise posts keep the desk
+// byline and Organization schema, and no author page is built.
+const AUTHOR_REQUIRED = ["name", "jobTitle", "credentials", "bio_short", "photo", "linkedin"];
+// The placeholder is the uppercase word "TODO" (ids such as "todo-author" are fine).
+const filled = (v) => v != null && String(v).trim() !== "" && !/\bTODO\b/.test(String(v));
+const authorById = new Map(authors.map((p) => [p.id, p]));
+const authorMissing = (p) => [
+  ...AUTHOR_REQUIRED.filter((k) => !filled(p[k])),
+  ...(filled(p.photo) && !fs.existsSync(path.join(SRC, "public", p.photo)) ? [`photo file src/public${p.photo}`] : []),
+];
+for (const p of authors) {
+  const missing = p.status === "published" ? authorMissing(p) : [];
+  if (missing.length) console.warn(`  Author "${p.id}" is published but incomplete (${missing.join(", ")}); the desk byline is used instead`);
+}
+const liveAuthor = (id) => { const p = authorById.get(id); return p && p.status === "published" && !authorMissing(p).length ? p : null; };
+const DEFAULT_AUTHOR = authors.find((p) => p.role === "author")?.id;
+const postAuthor = (a) => liveAuthor(a.author || DEFAULT_AUTHOR);
+const authorPath = (p) => `/author/${p.id}/`;
+const personLd = (p) => ({
+  "@type": "Person",
+  "@id": `${site.url}${authorPath(p)}#person`,
+  name: p.name,
+  url: site.url + authorPath(p),
+  jobTitle: p.jobTitle,
+  sameAs: [p.linkedin],
+  worksFor: { "@id": ORG_ID },
+});
+
 // Article / TechArticle structured data for knowledge base and insights pages.
 function articleLd(a, path, type, section) {
+  const person = type === "BlogPosting" ? postAuthor(a) : null;
   const published = publishedOf(a);
   const modified = modifiedOf(a);
   return {
@@ -109,7 +140,7 @@ function articleLd(a, path, type, section) {
     image: [absUrl(a.image)],
     datePublished: published,
     dateModified: modified,
-    author: { "@type": "Organization", "@id": ORG_ID, name: site.name, url: site.url + "/" },
+    author: person ? personLd(person) : { "@type": "Organization", "@id": ORG_ID, name: site.name, url: site.url + "/" },
     publisher: { "@type": "Organization", "@id": ORG_ID, name: site.name, logo: { "@type": "ImageObject", url: site.url + "/brand/logo-512.png" } },
     mainEntityOfPage: { "@type": "WebPage", "@id": site.url + path },
     url: site.url + path,
@@ -947,18 +978,39 @@ ${ctaBand()}`;
   insights.forEach((a) => {
     const r = renderMarkdown(a.body);
     const related = insights.filter((x) => x.topic === a.topic && x.slug !== a.slug).slice(0, 3);
+    for (const [k, id] of [["author", a.author], ["reviewedBy", a.reviewedBy]]) if (id && !authorById.has(id)) console.warn(`  Post "${a.slug}": ${k} "${id}" is not in src/data/authors.js`);
+    const person = postAuthor(a);
+    const byline = person
+      ? `<span class="byline"><img class="byline__photo" src="${person.photo}" alt="" width="32" height="32"><span>By <a href="${authorPath(person)}">${esc(person.name)}</a>, ${esc(person.jobTitle)}</span></span>`
+      : `<span>By the CORSIA Carbon Credit desk</span>`;
+    // "About the author" sits just above the Sources heading, or at the end of the article.
+    let prose = r.html;
+    if (person) {
+      const box = `<aside class="author-box" aria-label="About the author">
+  <img class="author-box__photo" src="${person.photo}" alt="${esc(person.name)}" width="88" height="88" loading="lazy">
+  <div>
+    <p class="author-box__label">About the author</p>
+    <p class="author-box__name"><a href="${authorPath(person)}">${esc(person.name)}</a></p>
+    <p class="author-box__cred">${esc(person.credentials)}</p>
+    <p class="author-box__bio">${esc(person.bio_short)}</p>
+    <p class="author-box__links"><a href="${person.linkedin}" rel="noopener" target="_blank">LinkedIn</a><a href="${authorPath(person)}">More articles by ${esc(person.name)}</a></p>
+  </div>
+</aside>`;
+      const m = prose.match(/<h[2-4][^>]*>\s*(?:Sources|References)\b[^<]*<\/h[2-4]>/);
+      prose = m ? prose.slice(0, m.index) + box + prose.slice(m.index) : prose + box;
+    }
     const body = `
 <div class="wrap">
   <header class="art-head" style="max-width:1040px">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><a href="/blog/?topic=${encodeURIComponent(a.topic)}">${esc(a.topic)}</a></nav>
     <h1 class="h1">${esc(a.title)}</h1>
     <p class="lede">${esc(a.excerpt)}</p>
-    <div class="art-meta"><span>${dateLong(a.date)}</span>${a.lastUpdated ? `<span>Last updated: ${dateFull(a.lastUpdated)}</span>` : ""}<span>${r.minutes} min read</span><span>By the CORSIA Carbon Credit desk</span></div>
+    <div class="art-meta"><span>${dateLong(a.date)}</span>${a.lastUpdated ? `<span>Last updated: ${dateFull(a.lastUpdated)}</span>` : ""}<span>${r.minutes} min read</span>${byline}</div>
   </header>
   <div class="doc-grid doc-grid--2">
     <article>
       <div class="art-cover"><img src="${a.image}" alt="" width="1200" height="630"></div>
-      <div class="prose">${r.html}</div>
+      <div class="prose">${prose}</div>
       ${a.tags?.length ? `<div class="tags">${a.tags.map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
     </article>
     <aside class="toc" aria-label="On this page">${tocLinks(r.toc)}</aside>
@@ -975,6 +1027,48 @@ ${ctaBand()}`;
       jsonld: articleLd(a, `/blog/${a.slug}/`, "BlogPosting", a.topic),
     }));
   });
+}
+
+// ---------------------------------------------------------------- author pages
+// Only published, complete authors get a page (and therefore a sitemap entry).
+function authorPages() {
+for (const p of authors) {
+  if (!liveAuthor(p.id)) continue;
+  const posts = insights.filter((a) => postAuthor(a)?.id === p.id).sort((x, y) => y.date.localeCompare(x.date));
+  const years = Number(p.yearsExperience);
+  const facts = [p.credentials, Number.isFinite(years) && years > 0 ? `${years} years' experience` : ""].filter(Boolean);
+  const body = `
+<div class="wrap">
+  <header class="art-head" style="max-width:1040px">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/about/">About</a><span>/</span><span>${esc(p.name)}</span></nav>
+  </header>
+  <section class="author-page">
+    <img class="author-page__photo" src="${p.photo}" alt="${esc(p.name)}" width="180" height="180">
+    <div>
+      <h1 class="h1">${esc(p.name)}</h1>
+      <p class="author-page__role">${esc(p.jobTitle)}</p>
+      <ul class="author-page__facts">${facts.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>
+      ${filled(p.bio_long) ? `<div class="prose author-page__bio"><p>${esc(p.bio_long)}</p></div>` : ""}
+      ${Array.isArray(p.expertise) && p.expertise.some(filled) ? `<h2 class="author-page__h">Expertise</h2><ul class="tags author-page__tags">${p.expertise.filter(filled).map((e) => `<li>${esc(e)}</li>`).join("")}</ul>` : ""}
+      <p class="author-page__links"><a href="${p.linkedin}" rel="noopener" target="_blank">LinkedIn</a><span>Works for <a href="/about/">${esc(filled(p.worksFor) ? p.worksFor : site.parent.name)}</a></span></p>
+    </div>
+  </section>
+  ${posts.length ? `<section class="author-page__posts"><h2 class="author-page__h">Articles by ${esc(p.name)}</h2><ul>${posts.map((a) => `<li><a href="/blog/${a.slug}/">${esc(a.title)}</a><span>${dateLong(a.date)}</span></li>`).join("")}</ul></section>` : ""}
+</div>
+${ctaBand()}`;
+  const titleFull = `${p.name} – ${p.jobTitle} | ${site.name}`;
+  emit(authorPath(p), page({
+    path: authorPath(p),
+    title: p.name,
+    fullTitle: titleFull.length <= 60 ? titleFull : `${p.name} – ${p.jobTitle}`.length <= 60 ? `${p.name} – ${p.jobTitle}` : `${p.name} | ${site.name}`,
+    description: p.bio_short,
+    body,
+    ogType: "profile",
+    ogImage: site.url + p.photo,
+    breadcrumbs: [{ name: "About", url: "/about/" }, { name: p.name, url: authorPath(p) }],
+    jsonld: { "@context": "https://schema.org", "@type": "ProfilePage", url: site.url + authorPath(p), mainEntity: personLd(p) },
+  }));
+}
 }
 
 // ---------------------------------------------------------------- about
@@ -1165,6 +1259,7 @@ services();
 calculator();
 knowledgeBase();
 insightsPages();
+authorPages();
 about();
 contact();
 legal();

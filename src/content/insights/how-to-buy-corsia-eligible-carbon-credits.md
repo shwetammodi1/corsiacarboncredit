@@ -3,6 +3,8 @@ title: "How to Buy CORSIA Eligible Carbon Credits: Buying Channels and Steps"
 excerpt: "A practical buyer's guide to CORSIA eligible carbon credits in 2026: confirming your requirement, checking eligibility, choosing a buying channel, due diligence, contracts, registry transfer, cancellation and reporting."
 date: "2026-11-27"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["how to buy CORSIA eligible carbon credits", "buy CORSIA carbon credits", "CORSIA eligible emissions units", "CORSIA procurement", "CORSIA carbon credits 2026"]
 image: "/media/how-to-buy-corsia-eligible-carbon-credits-1600x900.jpg"

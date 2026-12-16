@@ -3,6 +3,8 @@ title: "Why CORSIA Eligible Supply Is Short: Authorisation, Vintage and Project 
 excerpt: "Why so few carbon credits qualify for CORSIA: Letters of Authorisation, corresponding adjustments, vintage and start-date limits, a slow project pipeline, and what this means for Indian project developers."
 date: "2026-11-19"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Airline Compliance"
 tags: ["CORSIA carbon credit supply", "CORSIA carbon credit shortage", "CORSIA eligible emissions units", "letters of authorization", "aviation carbon market"]
 image: "/media/corsia-carbon-credit-supply-shortage.jpg"

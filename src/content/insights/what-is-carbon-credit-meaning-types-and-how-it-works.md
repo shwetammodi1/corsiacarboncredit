@@ -3,6 +3,8 @@ title: "What Is Carbon Credit? Meaning, Types and How It Works"
 excerpt: "What is a carbon credit? Learn the meaning, how credits are created, verified and retired, key project types, and how to judge quality, including for CORSIA."
 date: "2026-10-20"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/dc7e5d3e94232273789283a611a95a78a55ab34d-1536x1024.png?w=1200&auto=format"

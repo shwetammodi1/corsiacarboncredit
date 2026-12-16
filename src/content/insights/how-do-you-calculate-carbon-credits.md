@@ -3,6 +3,8 @@ title: "How to Calculate Carbon Credits: The Formula and a Worked Example"
 excerpt: "The formula behind carbon credit calculation: baseline minus project emissions minus leakage and deductions, CO₂e and GWP conversions, worked renewable, methane and forestry examples, verification and CORSIA."
 date: "2026-11-19"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["how to calculate carbon credits", "carbon credit formula", "CO2 equivalent calculation", "carbon credit calculation", "global warming potential"]
 image: "/media/how-do-you-calculate-carbon-credits.jpg"

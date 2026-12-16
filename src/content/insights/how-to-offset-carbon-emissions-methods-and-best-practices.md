@@ -3,6 +3,8 @@ title: "How to Offset Carbon Emissions: Methods and Best Practices"
 excerpt: "Learn how to offset carbon emissions: measure, reduce, choose verified carbon credits, understand project types, limits and CORSIA aviation rules in India."
 date: "2026-10-21"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/1b948794e44076b1f5fb38b0c3ff04eb7304770a-1672x941.png?w=1200&auto=format"

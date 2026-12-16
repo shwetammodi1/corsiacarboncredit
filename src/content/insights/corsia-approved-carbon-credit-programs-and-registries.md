@@ -3,6 +3,8 @@ title: "How ICAO Approves Carbon Credit Programmes for CORSIA"
 excerpt: "Which carbon credit programmes ICAO has approved for CORSIA in 2026, how the TAB and Council approve them, what each programme's registry does, the ICAO CORSIA Central Registry, and how to verify an eligible unit."
 date: "2026-11-27"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["CORSIA approved carbon credit programs and registries", "ICAO approved carbon credit programs", "CORSIA approved registries", "CORSIA eligible emissions units", "CORSIA Central Registry"]
 image: "/media/corsia-approved-carbon-credit-programs-and-registries-1600x900.jpg"

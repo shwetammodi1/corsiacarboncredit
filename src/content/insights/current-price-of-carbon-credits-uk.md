@@ -3,6 +3,8 @@ title: "Current Price of Carbon Credits UK: Latest Rates and Market Trends"
 excerpt: "The latest dated UK carbon prices in November 2026: UK ETS allowances, Woodland Carbon Code and Peatland Code units, how UKAs differ from carbon credits, price history, worked costs and international comparisons."
 date: "2026-11-24"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["UK carbon credit price", "UK ETS allowance price", "Woodland Carbon Code price", "Peatland Code price", "carbon price per tonne UK"]
 image: "/media/current-price-of-carbon-credits-uk.jpg"

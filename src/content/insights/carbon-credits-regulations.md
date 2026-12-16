@@ -3,6 +3,8 @@ title: "Carbon Credits Regulations: Global Rules, Compliance Requirements and Ca
 excerpt: "How carbon credits are regulated: the Paris Agreement and Article 6, voluntary vs compliance markets, programme rules, India's CCTS, double counting and CORSIA."
 date: "2026-11-17"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credits regulations", "Article 6", "compliance carbon market", "Carbon Credit Trading Scheme", "CORSIA regulations"]
 image: "/media/carbon-credits-regulations.webp"

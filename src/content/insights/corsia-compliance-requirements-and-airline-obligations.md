@@ -5,6 +5,8 @@ metaTitle: "CORSIA Compliance Calendar: MRV and Cancellation Deadlines"
 metaDescription: "Step-by-step CORSIA compliance calendar for airlines: monitoring plan, yearly fuel monitoring, verified reports and the 2024–2026 cancellation deadline."
 date: "2026-11-04"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/82b5b12a5cffd7f45bfc3543ff67818a4ddf9c8e-1672x941.png?w=1200&auto=format"

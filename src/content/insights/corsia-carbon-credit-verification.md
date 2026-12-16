@@ -3,6 +3,8 @@ title: "CORSIA Carbon Credit Verification: Standards, Process and Requirements"
 excerpt: "How CORSIA carbon credit verification works: validation and verification of projects, the standards and programme rules behind them, ICAO's programme assessment, required documents, the step-by-step process and buyer eligibility checks."
 date: "2026-11-28"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["CORSIA carbon credit verification", "CORSIA verification standards", "CORSIA verification process", "carbon project validation and verification", "CORSIA eligible emissions units"]
 image: "/media/corsia-carbon-credit-verification-1600x900.jpg"

@@ -1,0 +1,56 @@
+// Blog authors and reviewers.
+//
+// A person appears on the site only when `status` is "published" AND name, jobTitle, credentials,
+// bio_short, photo and linkedin are all filled in (no "TODO") and the photo file exists. Until then
+// posts keep the "By the CORSIA Carbon Credit desk" byline and Organization schema, and no
+// /author/<id>/ page is built. The build warns about a "published" person with missing details.
+//
+// Fields
+//   id               URL slug for /author/<id>/, e.g. "firstname-lastname". Posts refer to it in their
+//                    front matter (`author: "<id>"`, `reviewedBy: "<id>"`), so change it there too.
+//   role             "author" or "reviewer". Posts without an `author` field use the first "author".
+//   name, jobTitle   Shown in the byline and on the author page.
+//   credentials      e.g. "PhD, Environmental Science, <University>, Germany"
+//   yearsExperience  Number of years, e.g. 12.
+//   bio_short        1–2 sentences, shown in the "About the author" box under each post.
+//   bio_long         100–150 words, shown on the author page.
+//   expertise        List of topics, e.g. ["CORSIA eligible units", "Verra", "Gold Standard"].
+//   photo            Square image in src/public/images/authors/, written as "/images/authors/<id>.jpg".
+//   linkedin         Full profile URL.
+//   email            Optional.
+//   worksFor         Employer name.
+//   status           "draft" or "published".
+export const authors = [
+  {
+    id: "todo-author",
+    role: "author",
+    name: "TODO",
+    jobTitle: "TODO",
+    credentials: "TODO",
+    yearsExperience: "TODO",
+    bio_short: "TODO",
+    bio_long: "TODO",
+    expertise: ["TODO"],
+    photo: "TODO",
+    linkedin: "TODO",
+    email: "TODO",
+    worksFor: "DS Technoverse",
+    status: "draft",
+  },
+  {
+    id: "todo-reviewer",
+    role: "reviewer",
+    name: "TODO",
+    jobTitle: "TODO",
+    credentials: "TODO",
+    yearsExperience: "TODO",
+    bio_short: "TODO",
+    bio_long: "TODO",
+    expertise: ["TODO"],
+    photo: "TODO",
+    linkedin: "TODO",
+    email: "TODO",
+    worksFor: "DS Technoverse",
+    status: "draft",
+  },
+];

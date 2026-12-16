@@ -3,6 +3,8 @@ title: "CORSIA Carbon Credits News: Latest Updates and Developments"
 excerpt: "A dated roundup of CORSIA carbon credit news to November 2026: ICAO decisions and TAB recommendations, eligible unit programmes, the supply shortfall and IATA alliance, prices, insurance, India and what to watch next."
 date: "2026-11-26"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA carbon credits news", "latest CORSIA news", "ICAO CORSIA updates", "CORSIA carbon market news", "CORSIA eligible emissions units"]
 image: "/media/corsia-carbon-credits-news.jpg"

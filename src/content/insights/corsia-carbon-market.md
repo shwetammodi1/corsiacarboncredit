@@ -3,6 +3,8 @@ title: "How CORSIA Credits Trade: Primary Market, Secondary Market, OTC Brokers 
 excerpt: "How the CORSIA carbon market works: who takes part, where eligible units come from, why demand exceeds supply, what drives prices, and what may shape its future."
 date: "2026-11-14"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["CORSIA", "CORSIA carbon market", "carbon credit trading", "CORSIA eligible emissions units", "Article 6"]
 image: "/media/corsia-carbon-market.png"

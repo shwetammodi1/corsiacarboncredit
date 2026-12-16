@@ -3,6 +3,8 @@ title: "CORSIA Eligible Credits and CORSIA Carbon Offset Units: A Complete Guide
 excerpt: "What CORSIA eligible credits and carbon offset units are, how they work from issuance to cancellation, what makes a credit eligible, which programmes supply them, how eligibility differs by compliance period, and how to verify units."
 date: "2026-11-27"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["CORSIA eligible credits", "CORSIA carbon offset units", "CORSIA eligible emissions units", "CORSIA approved carbon credits", "CORSIA compliance credits"]
 image: "/media/corsia-eligible-credits-carbon-offset-units-1500x1000.jpg"

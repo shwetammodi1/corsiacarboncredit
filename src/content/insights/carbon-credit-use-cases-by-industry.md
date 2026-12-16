@@ -3,6 +3,8 @@ title: "Carbon Credit Use Cases: How Businesses, Industries and Airlines Use Car
 excerpt: "Practical carbon credit use cases by sector: residual emissions, supply chains, manufacturing, energy, logistics, forestry, tech and airlines under CORSIA, with worked examples and a responsible-use checklist."
 date: "2026-11-18"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["how are carbon credits used", "carbon credit use cases", "carbon credits for businesses", "carbon credits in aviation", "carbon credit retirement"]
 image: "/media/carbon-credit-use-cases-by-industry.jpg"

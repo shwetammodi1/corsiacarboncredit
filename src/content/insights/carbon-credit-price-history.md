@@ -3,6 +3,8 @@ title: "Carbon Credit Price History: Historical Trends and Market Evolution"
 excerpt: "How carbon credit prices have changed since Kyoto: CDM credits, EU ETS phases, voluntary market averages from 2008 to 2026, CORSIA assessments and India's PAT and CCTS, each with sourced, dated figures."
 date: "2026-11-23"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credit price history", "historical carbon credit prices", "carbon credit price trends", "EU ETS price history", "CORSIA carbon credit price history"]
 image: "/media/carbon-credit-price-history.jpg"

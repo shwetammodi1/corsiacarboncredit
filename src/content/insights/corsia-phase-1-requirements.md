@@ -3,6 +3,8 @@ title: "CORSIA Phase 1 Requirements: Everything Airlines Need to Know"
 excerpt: "A practical guide to CORSIA's First Phase (2024–2026): who is covered, monitoring, reporting and verification, the 85% of 2019 baseline, offsetting calculations, eligible emissions units, deadlines and what changes in 2027."
 date: "2026-11-27"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Airline Compliance"
 tags: ["CORSIA Phase 1 requirements", "CORSIA first phase", "CORSIA 2024-2026", "CORSIA monitoring reporting and verification", "CORSIA offset requirements"]
 image: "/media/corsia-phase-1-requirements-1600x900.jpg"

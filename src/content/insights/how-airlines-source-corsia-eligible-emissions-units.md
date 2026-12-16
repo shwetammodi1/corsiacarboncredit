@@ -3,6 +3,8 @@ title: "How Airlines Plan CORSIA Procurement: Timing, Deadlines and Contracts"
 excerpt: "How airlines can source high-quality CORSIA eligible emissions units: sourcing channels, quality checks, supplier due diligence, documents to request, a 12-step procurement process, comparing offers, risks and long-term access to supply."
 date: "2026-12-03"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["CORSIA emissions unit sourcing", "CORSIA carbon credit procurement", "CORSIA eligible carbon credit suppliers", "CORSIA carbon credit due diligence", "CORSIA eligible emissions units"]
 image: "/media/how-airlines-source-corsia-eligible-emissions-units-1600x900.jpg"

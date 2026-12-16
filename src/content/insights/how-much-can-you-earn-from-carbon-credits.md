@@ -3,6 +3,8 @@ title: "How Much Can You Earn from Carbon Credits? Worked Examples in INR"
 excerpt: "What carbon credits are worth by project type, worked earning examples for farmers, landowners and businesses, the costs that cut into profit, India's CCTS, CORSIA units and whether it is worth it."
 date: "2026-11-21"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credit earnings", "carbon credit income", "carbon credit profit", "carbon credits for farmers", "carbon credit price per ton"]
 image: "/media/how-much-can-you-earn-from-carbon-credits.jpg"

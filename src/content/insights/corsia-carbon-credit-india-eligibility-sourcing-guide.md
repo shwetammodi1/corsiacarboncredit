@@ -3,6 +3,8 @@ title: "CORSIA Carbon Credit India: Eligibility & Sourcing Guide "
 excerpt: "Learn how CORSIA carbon credits work in India, what makes units eligible, how to evaluate suppliers, and what affects pricing before you buy."
 date: "2026-10-15"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/f78592d9f7a24f1d0d7012a377f6fd7a09efe569-1536x1024.png?w=1200&auto=format"

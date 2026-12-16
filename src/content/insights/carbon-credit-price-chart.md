@@ -3,6 +3,8 @@ title: "Carbon Credit Price Chart: Last 12 Months of Prices by Market"
 excerpt: "The last 12 months of carbon prices by market, with voluntary, CORSIA and EU ETS figures side by side, and how to read a price chart: spot or futures, compliance or voluntary, and which currency."
 date: "2026-11-19"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["carbon credit price chart", "carbon credit price history", "carbon credit prices 2026", "CORSIA carbon credit price", "voluntary carbon credit prices"]
 image: "/media/carbon-credit-price-chart.jpg"

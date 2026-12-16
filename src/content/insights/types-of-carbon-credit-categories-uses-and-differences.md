@@ -3,6 +3,8 @@ title: "Types of Carbon Credit: Categories, Uses and Differences"
 excerpt: "Explore the types of carbon credit, from forestry and renewable energy to removals, plus how voluntary, compliance and CORSIA-eligible units differ in practice."
 date: "2026-10-30"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/e386443f91dc20baf872890b76210e9955d87687-1672x941.png?w=1200&auto=format"

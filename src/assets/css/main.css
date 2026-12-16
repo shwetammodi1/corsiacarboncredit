@@ -953,3 +953,37 @@ em.it, .it { font-style: italic; }
 
 /* count-up numbers keep width steady */
 [data-count] { font-variant-numeric: tabular-nums; }
+
+/* author byline, "About the author" box and author page (src/data/authors.js) */
+.byline { display: inline-flex; align-items: center; gap: 8px; }
+.byline__photo { width: 32px; height: 32px; border-radius: 50%; object-fit: cover; background: var(--paper-2); flex: none; }
+.byline a { color: var(--ink-2); }
+.prose .author-box { display: grid; grid-template-columns: 88px 1fr; gap: 18px; margin: 40px 0 8px; padding: 18px; border: 1px solid var(--line); background: var(--card); border-radius: var(--radius); }
+.prose .author-box__photo { width: 88px; height: 88px; border-radius: 50%; object-fit: cover; border: 0; background: var(--paper-2); }
+.prose .author-box p { margin: 0 0 6px; }
+.prose .author-box__label { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--brass); }
+.prose .author-box__name { font-family: var(--serif); font-size: 1.3rem; }
+.prose .author-box__name a { color: var(--ink); text-decoration: none; }
+.prose .author-box__cred { font-size: 0.86rem; color: var(--ink-3); }
+.prose .author-box__bio { font-size: 0.95rem; color: var(--ink-2); }
+.prose .author-box__links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.88rem; }
+@media (max-width: 520px) { .prose .author-box { grid-template-columns: 1fr; } }
+.author-page { display: grid; grid-template-columns: 180px 1fr; gap: 32px; max-width: 1040px; margin-top: 10px; }
+.author-page__photo { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; background: var(--paper-2); }
+.author-page__role { font-family: var(--mono); font-size: 0.8rem; color: var(--brass); letter-spacing: 0.04em; text-transform: uppercase; margin: 10px 0 14px; }
+.author-page__facts { list-style: none; padding: 0; margin: 0 0 18px; color: var(--ink-2); }
+.author-page__facts li { padding: 2px 0; }
+.author-page__bio { max-width: 68ch; }
+.author-page__h { font-size: 1.4rem; margin: 28px 0 12px; }
+.author-page__tags { list-style: none; padding: 0; margin: 0; }
+.author-page__tags li { font-family: var(--mono); font-size: 0.74rem; border: 1px solid var(--line); padding: 4px 9px; border-radius: 999px; color: var(--ink-3); }
+.author-page__links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 22px; }
+.author-page__posts { max-width: 1040px; margin-top: 40px; }
+.author-page__posts ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.author-page__posts li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.author-page__posts li span { font-family: var(--mono); font-size: 0.76rem; color: var(--ink-3); white-space: nowrap; }
+@media (max-width: 640px) {
+  .author-page { grid-template-columns: 1fr; }
+  .author-page__photo { width: 120px; height: 120px; }
+  .author-page__posts li { flex-direction: column; gap: 4px; }
+}

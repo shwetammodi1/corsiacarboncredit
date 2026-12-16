@@ -3,6 +3,8 @@ title: "Choosing Between CORSIA Eligible Carbon Credits: Quality, Risk and Price
 excerpt: "How airlines can choose the right CORSIA eligible carbon credits: programme approval, compliance period, vintage, host-country authorisation, project quality, registry checks, suppliers, prices and a due diligence checklist."
 date: "2026-12-01"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["CORSIA eligible carbon credits", "CORSIA eligible emissions units", "CORSIA carbon credit selection", "CORSIA compliance credits", "CORSIA credit verification"]
 image: "/media/how-to-choose-corsia-eligible-carbon-credits-1600x900.jpg"

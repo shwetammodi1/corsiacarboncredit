@@ -3,6 +3,8 @@ title: "Voluntary Carbon Credit Prices by Project Type in 2026"
 excerpt: "A dated November 2026 snapshot of what one carbon credit costs: voluntary averages, prices by project type, removals, CORSIA units, EU ETS allowances, India's market and how to check a quote."
 date: "2026-11-20"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["current carbon credit price", "carbon credit value 2026", "carbon credit price per tonne", "CORSIA carbon credit price", "carbon credit price in India"]
 image: "/media/current-value-of-carbon-credits.jpg"

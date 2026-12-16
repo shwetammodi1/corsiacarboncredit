@@ -3,6 +3,8 @@ title: "CORSIA Registries: How to Open an Account, Transfer and Cancel Units"
 excerpt: "How carbon credit registries support CORSIA compliance: issuance, serial numbers, accounts, transfers and cancellation, programme registries vs the ICAO CORSIA Central Registry, double counting and registry checks for airlines."
 date: "2026-12-01"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Airline Compliance"
 tags: ["CORSIA carbon credit registries", "CORSIA programme registry", "ICAO CORSIA Central Registry", "carbon credit serial numbers", "CORSIA carbon credit cancellation"]
 image: "/media/corsia-carbon-credit-registries-1600x900.jpg"

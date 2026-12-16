@@ -3,6 +3,8 @@ title: "CORSIA Methodology for Actual Life Cycle Emissions Values"
 excerpt: "Learn how CORSIA actual life cycle emissions values are calculated: ICAO methodology, core LCA, ILUC, data needs, verification and use in SAF assessment."
 date: "2026-10-23"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/ac8d2100cef9f61c66f124e1ae3cf35396699e26-1536x1024.png?w=1200&auto=format"

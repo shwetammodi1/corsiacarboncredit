@@ -3,6 +3,8 @@ title: "CORSIA and Aviation's Basket of Measures: From SAF to Offsets"
 excerpt: "CORSIA from the aviation industry's side: where airline emissions come from, how the scheme works for operators, who is covered, how emissions are measured, eligible carbon credits, the phases, and how CORSIA compares with SAF, efficiency and new aircraft."
 date: "2026-11-25"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA aviation", "aviation carbon emissions", "aviation decarbonization", "CORSIA airline requirements", "international aviation emissions"]
 image: "/media/corsia-aviation.jpg"

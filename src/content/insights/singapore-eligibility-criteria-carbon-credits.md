@@ -3,6 +3,8 @@ title: "Singapore Carbon Credit Eligibility Criteria: A Complete Guide"
 excerpt: "How Singapore decides which international carbon credits can offset its carbon tax: the ICC Framework, the seven eligibility principles, host-country authorisation, how projects are assessed and the 5% limit."
 date: "2026-11-20"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Carbon Market Guides"
 tags: ["Singapore eligibility criteria carbon credits", "International Carbon Credit Framework", "Singapore carbon tax", "Article 6", "Implementation Agreements"]
 image: "/media/singapore-eligibility-criteria-carbon-credits.jpg"

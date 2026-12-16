@@ -3,6 +3,8 @@ title: "What Is an ACCU Worth? How Project Method Shapes Its Value"
 excerpt: "What one Australian Carbon Credit Unit is worth today, with the latest dated ACCU price, worked values for 1 to 1,000 ACCUs, what sellers actually receive, price history, value drivers and international comparisons."
 date: "2026-11-23"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["ACCU price", "Australian carbon credit price", "carbon credit value Australia", "current ACCU price", "carbon credit trading Australia"]
 image: "/media/how-much-is-a-carbon-credit-worth-in-australia.jpg"

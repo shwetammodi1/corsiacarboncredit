@@ -3,6 +3,8 @@ title: "Carbon Credit Trading Scheme in India: How It Works"
 excerpt: "See how India’s Carbon Credit Trading Scheme works, its compliance and offset mechanisms, certificates, benefits, requirements and how it differs from CORSIA."
 date: "2026-10-20"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/f980b7faeb70f3678ee2e64a3b701c8b9094e9f6-1536x1024.png?w=1200&auto=format"

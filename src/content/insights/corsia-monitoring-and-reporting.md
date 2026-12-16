@@ -3,6 +3,8 @@ title: "How Does Carbon Offset Monitoring and Reporting Work Under CORSIA?"
 excerpt: "How CORSIA monitoring, reporting and verification work: Emissions Monitoring Plans, fuel use methods, ICAO CORSIA CERT, the 30 April Emissions Report, third-party verification, State review, offsetting calculations and unit cancellation reports."
 date: "2026-12-01"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Airline Compliance"
 tags: ["CORSIA monitoring and reporting", "CORSIA MRV system", "CORSIA emissions monitoring plan", "ICAO CORSIA CERT", "CORSIA emissions unit cancellation"]
 image: "/media/corsia-monitoring-and-reporting-1600x900.jpg"

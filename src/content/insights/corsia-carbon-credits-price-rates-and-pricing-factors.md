@@ -3,6 +3,8 @@ title: "How to Estimate an Airline's CORSIA Compliance Cost"
 excerpt: "CORSIA carbon credits price varies by unit, vintage and supply. Learn dated market benchmarks, key pricing factors and what buyers should check before buying."
 date: "2026-11-04"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/32daaccc5a025dc163f93901cea3f22c17277657-1672x941.png?w=1200&auto=format"

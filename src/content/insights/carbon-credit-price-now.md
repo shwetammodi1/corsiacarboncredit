@@ -3,6 +3,8 @@ title: "Compliance Carbon Prices Today: EU ETS, UK ETS and Other Markets"
 excerpt: "The latest dated carbon credit prices in November 2026: voluntary averages, CORSIA spot assessments, EU allowances, India's CCTS, prices by project type, what moves prices and how buyers and sellers should use them."
 date: "2026-11-23"
 lastUpdated: "2026-12-09"
+author: "todo-author"
+reviewedBy: ""
 topic: "Buying Credits"
 tags: ["carbon credit price now", "carbon credit price today", "CORSIA carbon credit price", "voluntary carbon credit prices", "carbon credit price trends"]
 image: "/media/carbon-credit-price-now.jpg"
