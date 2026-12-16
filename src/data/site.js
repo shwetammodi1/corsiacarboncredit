@@ -56,6 +56,10 @@ export const site = {
       phoneHref: "tel:+918085778977",
       phoneSchema: "+91-80857-78977",
       email: "dstechnoverse@gmail.com",
+      whatsapp: true,
+      // Shown on /contact/ and used for openingHoursSpecification (Asia/Kolkata).
+      hours: { label: "Mon – Sat, 10:00 – 19:00 IST", days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], opens: "10:00", closes: "19:00" },
+      contactPoint: { areaServed: ["IN", "AE"], availableLanguage: ["English", "Hindi"] },
     },
     {
       label: "UAE – Dubai branch",
@@ -67,6 +71,7 @@ export const site = {
       phone: "+971 52 735 8300",
       phoneHref: "tel:+971527358300",
       phoneSchema: "+971-52-735-8300",
+      contactPoint: { areaServed: "AE" },
     },
   ],
   team: [

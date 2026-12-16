@@ -1006,3 +1006,15 @@ em.it, .it { font-style: italic; }
 .office h3 { font-size: 1.3rem; margin-bottom: 14px; }
 .office__map { display: inline-block; margin-top: 14px; font-size: 0.9rem; }
 @media (max-width: 760px) { .offices { grid-template-columns: 1fr; } }
+
+/* contact page: ways to reach us and next steps */
+.reach { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.reach li { border: 1px solid var(--line); background: var(--card); padding: 18px; border-radius: var(--radius); }
+.reach .k { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); display: block; margin-bottom: 8px; }
+.reach a { font-size: 1.05rem; font-weight: 500; display: inline-block; padding: 4px 0; }
+.reach p { margin: 8px 0 0; font-size: 0.9rem; color: var(--ink-2); }
+@media (max-width: 760px) { .reach { grid-template-columns: 1fr; } }
+.next-steps { list-style: none; counter-reset: ns; padding: 0; margin: 24px 0 0; display: grid; gap: 12px; max-width: 760px; }
+.next-steps li { counter-increment: ns; display: grid; grid-template-columns: 40px 1fr; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); }
+.next-steps li::before { content: counter(ns, decimal-leading-zero); font-family: var(--mono); font-size: 0.8rem; color: var(--brass); }
+.office .cinfo a { display: inline-block; padding: 6px 0; }

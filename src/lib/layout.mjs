@@ -147,7 +147,13 @@ const siteGraph = () => ({
       telephone: site.offices[0].phoneSchema,
       address: postalAddress(site.offices[0]),
       // Head office and branches, each with its own address and phone.
-      location: site.offices.map((o) => ({ "@type": "Place", name: `${site.name} – ${o.label}`, address: postalAddress(o), telephone: o.phoneSchema })),
+      location: site.offices.map((o) => ({
+        "@type": "Place", name: `${site.name} – ${o.label}`, address: postalAddress(o), telephone: o.phoneSchema,
+        ...(o.hours ? { openingHoursSpecification: { "@type": "OpeningHoursSpecification", dayOfWeek: o.hours.days, opens: o.hours.opens, closes: o.hours.closes } } : {}),
+      })),
+      contactPoint: site.offices.filter((o) => o.contactPoint).map((o) => ({
+        "@type": "ContactPoint", contactType: "customer service", telephone: o.phoneSchema, ...(o.email ? { email: o.email } : {}), ...o.contactPoint,
+      })),
       areaServed: ["IN", "Worldwide"],
       sameAs: site.social.map((s) => s.url),
       parentOrganization: { "@type": "Organization", name: site.parent.name, url: site.parent.url, logo: `${site.url}/brand/dstechnoverse.png` },

@@ -36,8 +36,8 @@ export const seo = {
     description: "Carbon markets desk of DSTechnoverse, founded 2015, with offices in Indore and Dubai: CORSIA compliance plus Verra and Gold Standard registration support.",
   },
   "/contact/": {
-    title: "Contact Us",
-    description: "Talk to the CORSIA Carbon Credit desk in Indore about buying credits, listing a project or CORSIA compliance. Call or WhatsApp +91 80857 78977.",
+    fullTitle: "Contact Us | CORSIA Carbon Credit, Indore & Dubai",
+    description: "Contact the CORSIA Carbon Credit desk by phone, WhatsApp or email, in Indore or Dubai, to buy or sell credits or work through a CORSIA obligation.",
   },
   "/privacy/": {
     title: "Privacy Policy",

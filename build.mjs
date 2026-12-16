@@ -1160,8 +1160,10 @@ ${ctaBand()}`;
 
 // ---------------------------------------------------------------- contact
 function contact() {
-  const a = site.address;
   const projMap = Object.fromEntries(projects.map((p) => [p.slug, p.name]));
+  const hq = site.offices[0];
+  const wa = waLink("Hi, I'm contacting you from corsiacarboncredit.in about CORSIA / carbon credits.");
+  const directions = (o) => `https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(`${o.street}, ${o.city}${o.region ? `, ${o.region}` : ""}${o.postcode ? ` ${o.postcode}` : ""}, ${o.countryName}`)}`;
   const body = `
 ${phead({
   crumbs: [{ label: "Contact" }],
@@ -1170,16 +1172,21 @@ ${phead({
   title: "Tell us what you need.",
   lede: "Buying, selling, or working out a CORSIA obligation — describe your position and we’ll respond with an assessment rather than a brochure.",
 })}
-<section class="section section--tight"><div class="wrap contact-grid">
+<section class="section section--tight"><div class="wrap">
+  <h2 class="h2">How to reach us</h2>
+  <ul class="reach">
+    <li><span class="k">Call</span><a href="${hq.phoneHref}">Call ${esc(hq.phone)}</a><p>To talk a requirement through with the desk.</p></li>
+    <li><span class="k">WhatsApp</span><a href="${wa}" target="_blank" rel="noopener">WhatsApp ${esc(hq.phone)}</a><p>Quick questions and documents.</p></li>
+    <li><span class="k">Email</span><a href="mailto:${hq.email}">${esc(hq.email)}</a><p>Detailed requirements, files and anything you want on record.</p></li>
+  </ul>
+</div></section>
+
+<section class="section section--tight section--rule"><div class="wrap contact-grid">
   <div>
-    <ul class="cinfo">
-      <li><span class="k">Phone / WhatsApp</span><a href="${site.phoneHref}">${site.phone}</a></li>
-      <li><span class="k">Email</span><a href="mailto:${site.email}">${site.email}</a></li>
-      <li><span class="k">Office</span><span class="v">${a.line1}<br>${a.line2}<br>${a.city}, ${a.region} ${a.postcode}</span></li>
-      <li><span class="k">Hours</span><span class="v">${site.hours}</span></li>
+    <h2 class="h2">Send us your requirement</h2>
+    <ul class="cinfo" style="margin-top:24px">
       <li><span class="k">Structured intake</span><a href="${site.intake.buy}" target="_blank" rel="noopener">Post a buy requirement ↗</a><br><a href="${site.intake.sell}" target="_blank" rel="noopener">List inventory ↗</a></li>
     </ul>
-    <div class="map"><iframe title="Office location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${encodeURIComponent(`${a.line1}, ${a.line2}, ${a.city} ${a.postcode}`)}&z=15&output=embed"></iframe></div>
   </div>
   <form class="form" id="enquiry" data-email="${site.email}" data-projects="${esc(JSON.stringify(projMap))}" novalidate>
     <div class="fgroup"><label for="f-topic">I want to</label>
@@ -1207,8 +1214,37 @@ ${phead({
     <p class="form__ok">Your message is ready in WhatsApp or your email app — press send there and we’ll reply within one working day.</p>
     <p class="small muted" style="margin:16px 0 0">Nothing you type here is stored on this website. See our <a href="/privacy/">privacy note</a>.</p>
   </form>
+</div></section>
+
+<section class="section section--tight section--rule"><div class="wrap">
+  <h2 class="h2">Offices</h2>
+  <div class="offices">${site.offices.map((o) => `
+    <div class="office">
+      <h3>${esc(o.label)}</h3>
+      <ul class="cinfo">
+        <li><span class="k">Address</span><span class="v">${o.lines.map(esc).join("<br>")}</span></li>
+        <li><span class="k">Phone</span><a href="${o.phoneHref}">Call ${esc(o.phone)}</a>${o.whatsapp ? `<br><a href="${wa}" target="_blank" rel="noopener">WhatsApp ${esc(o.phone)}</a>` : ""}</li>
+        ${o.email ? `<li><span class="k">Email</span><a href="mailto:${o.email}">${esc(o.email)}</a></li>` : ""}
+        ${o.hours ? `<li><span class="k">Hours</span><span class="v">${esc(o.hours.label)}</span></li>` : ""}
+      </ul>
+      <a class="link office__map" href="${directions(o)}" target="_blank" rel="noopener">Get directions ↗</a>
+    </div>`).join("")}
+  </div>
+</div></section>
+
+<section class="section section--tight section--rule"><div class="wrap">
+  <h2 class="h2">What happens next</h2>
+  <ol class="next-steps">
+    <li>We read your requirement and check whether the route can work.</li>
+    <li>We reply with an assessment and any questions.</li>
+    <li>If it makes sense, we schedule a call.</li>
+  </ol>
 </div></section>`;
-  emit("/contact/", page({ path: "/contact/", breadcrumbs: [{ name: "Contact", url: "/contact/" }], title: "Contact", description: `Contact the ${site.name} desk in Indore — ${site.phone}, ${site.email}.`, body }));
+  emit("/contact/", page({
+    path: "/contact/", breadcrumbs: [{ name: "Contact", url: "/contact/" }], title: "Contact", body,
+    description: `Contact the ${site.name} desk in Indore — ${site.phone}, ${site.email}.`,
+    jsonld: { "@context": "https://schema.org", "@type": "ContactPage", "@id": `${site.url}/contact/#webpage`, url: `${site.url}/contact/`, name: `Contact ${site.name}`, mainEntity: { "@id": ORG_ID } },
+  }));
 }
 
 // ---------------------------------------------------------------- legal + 404
