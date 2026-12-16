@@ -1073,7 +1073,9 @@ ${ctaBand()}`;
 
 // ---------------------------------------------------------------- about
 function about() {
-  const a = site.address;
+  // Blog posts and knowledge base articles, counted at build time; pages that canonicalise to
+  // another guide are not counted twice.
+  const guideCount = kb.length + insights.filter((x) => !x.canonical).length;
   const body = `
 ${phead({
   crumbs: [{ label: "About" }],
@@ -1094,15 +1096,31 @@ ${phead({
   </div>
 </div></section>
 
-<div class="wrap"><div class="figures" style="border-top:1px solid var(--line)">
+<section class="section section--rule"><div class="wrap split">
+  <div>
+    <p class="eyebrow"><span class="n">02</span> Experience</p>
+    <h2 class="h2" style="margin-top:18px">Carbon markets experience</h2>
+  </div>
+  <div>
+    <div class="prose"><p>Our carbon markets team brings together qualified environmental science and carbon credit professionals, including PhD holders who studied in Germany. The team has worked in carbon markets for around ten years and has helped companies register projects with Verra, Gold Standard and CORSIA.</p></div>
+    <ul class="xp-cards">
+      <li><span class="xp-cards__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON.leaf}</svg></span>Verra (VCS) registration support</li>
+      <li><span class="xp-cards__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON.mark}</svg></span>Gold Standard registration support</li>
+      <li><span class="xp-cards__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON.plane}</svg></span>CORSIA eligibility and compliance</li>
+    </ul>
+  </div>
+</div></section>
+
+<div class="wrap"><div class="figures figures--5" style="border-top:1px solid var(--line)">
   <div class="figure"><div class="figure__n">${site.parent.founded}</div><div class="figure__l">DSTechnoverse founded, Indore</div></div>
+  <div class="figure"><div class="figure__n">${site.carbonMarketsYears}</div><div class="figure__l">Years in carbon markets</div></div>
   <div class="figure"><div class="figure__n">${site.clients}</div><div class="figure__l">Clients across the wider firm</div></div>
   <div class="figure"><div class="figure__n">${projects.length}</div><div class="figure__l">Projects on the marketplace</div></div>
-  <div class="figure"><div class="figure__n">${kb.length + insights.length}</div><div class="figure__l">Published guides on carbon markets</div></div>
+  <div class="figure"><div class="figure__n">${guideCount}</div><div class="figure__l">Published guides on carbon markets</div></div>
 </div></div>
 
 <section class="section"><div class="wrap">
-  <div class="sec-head"><div><p class="eyebrow"><span class="n">02</span> Principles</p><h2 class="h2">How we work</h2></div></div>
+  <div class="sec-head"><div><p class="eyebrow"><span class="n">03</span> Principles</p><h2 class="h2">How we work</h2></div></div>
   <div class="values">
     <div><b>Will it work? First.</b><p>Our first answer tells you whether the route you have in mind can work at all, before you pay anyone to pursue it.</p></div>
     <div><b>A written trail</b><p>Every recommendation is written down with its reasons, so it still makes sense to a verifier or auditor years later.</p></div>
@@ -1112,20 +1130,32 @@ ${phead({
 </div></section>
 
 <section class="section section--rule section--paper2"><div class="wrap">
-  <div class="sec-head"><div><p class="eyebrow"><span class="n">03</span> People</p><h2 class="h2">The team</h2></div><a class="btn btn--ghost" href="${site.parent.url}/team" target="_blank" rel="noopener">Full DSTechnoverse team ↗</a></div>
-  <div class="team">${site.team.map((m) => `<div class="member"><img src="${m.image}" alt="${esc(m.name)}" loading="lazy"><div><h3>${esc(m.name)}</h3><p class="role">${esc(m.role)}</p><p>${esc(m.bio)}</p><div class="links">${m.links.map((l) => `<a class="link" href="${l.url}" target="_blank" rel="noopener">${l.name}</a>`).join("")}</div></div></div>`).join("")}</div>
+  <div class="sec-head"><div><p class="eyebrow"><span class="n">04</span> People</p><h2 class="h2">The team</h2></div><a class="btn btn--ghost" href="${site.parent.url}/team" target="_blank" rel="noopener">Full DSTechnoverse team ↗</a></div>
+  <p class="lede team-intro">Our carbon markets work is led by environmental scientists and carbon credit specialists, supported by our data and software team.</p>
+  <div class="team">${authors.filter((p) => liveAuthor(p.id)).map((p) => `<div class="member"><img src="${p.photo}" alt="${esc(p.name)}" loading="lazy"><div><h3>${esc(p.name)}</h3><p class="role">${esc(p.jobTitle)}</p><p>${esc(p.credentials)}</p><div class="links"><a class="link" href="${p.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="link" href="${authorPath(p)}">Articles</a></div></div></div>`).join("")}${site.team.map((m) => `<div class="member"><img src="${m.image}" alt="${esc(m.name)}" loading="lazy"><div><h3>${esc(m.name)}</h3><p class="role">${esc(m.role)}</p><p>${esc(m.bio)}</p><div class="links">${m.links.map((l) => `<a class="link" href="${l.url}" target="_blank" rel="noopener">${l.name}</a>`).join("")}</div></div></div>`).join("")}</div>
 </div></section>
 
-<section class="section section--rule"><div class="wrap split">
-  <div><p class="eyebrow"><span class="n">04</span> Office</p><h2 class="h2" style="margin-top:18px">Indore, Madhya Pradesh</h2><p class="lede" style="margin-top:18px">We work with operators and developers across India and internationally.</p></div>
-  <ul class="cinfo">
-    <li><span class="k">Address</span><span class="v">${a.line1}, ${a.line2}, ${a.city}, ${a.region} ${a.postcode}</span></li>
-    <li><span class="k">Phone</span><a href="${site.phoneHref}">${site.phone}</a></li>
-    <li><span class="k">Email</span><a href="mailto:${site.email}">${site.email}</a></li>
-  </ul>
+<section class="section section--rule"><div class="wrap">
+  <div class="sec-head"><div><p class="eyebrow"><span class="n">05</span> Offices</p><h2 class="h2">Offices</h2></div></div>
+  <p class="lede">We work with aircraft operators, buyers and project developers across India, the Gulf and internationally.</p>
+  <div class="offices">${site.offices.map((o) => `
+    <div class="office">
+      <h3>${esc(o.label)}</h3>
+      <ul class="cinfo">
+        <li><span class="k">Address</span><span class="v">${o.lines.map(esc).join("<br>")}</span></li>
+        <li><span class="k">Phone</span><a href="${o.phoneHref}">${esc(o.phone)}</a></li>
+        ${o.email ? `<li><span class="k">Email</span><a href="mailto:${o.email}">${esc(o.email)}</a></li>` : ""}
+      </ul>
+      <a class="link office__map" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(`${o.street}, ${o.city}${o.region ? `, ${o.region}` : ""}${o.postcode ? ` ${o.postcode}` : ""}, ${o.countryName}`)}" target="_blank" rel="noopener">Get directions ↗</a>
+    </div>`).join("")}
+  </div>
 </div></section>
 ${ctaBand()}`;
-  emit("/about/", page({ path: "/about/", breadcrumbs: [{ name: "About", url: "/about/" }], title: "About", description: `${site.name} is the carbon markets desk of DSTechnoverse, an environmental data and analytics consultancy in Indore founded in ${site.parent.founded}.`, body }));
+  emit("/about/", page({
+    path: "/about/", breadcrumbs: [{ name: "About", url: "/about/" }], title: "About", body,
+    description: `${site.name} is the carbon markets desk of DSTechnoverse, an environmental data and analytics consultancy in Indore founded in ${site.parent.founded}.`,
+    jsonld: { "@context": "https://schema.org", "@type": "AboutPage", "@id": `${site.url}/about/#webpage`, url: `${site.url}/about/`, name: `About ${site.name}`, mainEntity: { "@id": ORG_ID } },
+  }));
 }
 
 // ---------------------------------------------------------------- contact

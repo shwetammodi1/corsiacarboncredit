@@ -987,3 +987,22 @@ em.it, .it { font-style: italic; }
   .author-page__photo { width: 120px; height: 120px; }
   .author-page__posts li { flex-direction: column; gap: 4px; }
 }
+
+/* about page: five stats, experience cards, offices */
+.figures--5 { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 760px) {
+  .figures--5 { grid-template-columns: 1fr 1fr; }
+  .figures--5 .figure:last-child { grid-column: 1 / -1; border-right: 0; }
+  .figures--5 .figure:nth-last-child(2) { border-bottom: 1px solid var(--line); }
+}
+.xp-cards { list-style: none; padding: 0; margin: 24px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.xp-cards li { display: flex; flex-direction: column; gap: 10px; padding: 16px; border: 1px solid var(--line); background: var(--card); border-radius: var(--radius); font-size: 0.93rem; color: var(--ink-2); }
+.xp-cards__ico { width: 28px; height: 28px; color: var(--brass); }
+.xp-cards__ico svg { width: 100%; height: 100%; }
+@media (max-width: 760px) { .xp-cards { grid-template-columns: 1fr; } .xp-cards li { flex-direction: row; align-items: center; } }
+.team-intro { margin: -6px 0 24px; }
+.offices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 24px; }
+.office { border: 1px solid var(--line); background: var(--card); padding: 20px; border-radius: var(--radius); }
+.office h3 { font-size: 1.3rem; margin-bottom: 14px; }
+.office__map { display: inline-block; margin-top: 14px; font-size: 0.9rem; }
+@media (max-width: 760px) { .offices { grid-template-columns: 1fr; } }

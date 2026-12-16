@@ -32,8 +32,8 @@ export const seo = {
     description: "Practical guides on CORSIA compliance, buying and selling carbon credits, pricing, due diligence, case studies and India's carbon market.",
   },
   "/about/": {
-    title: "About Us",
-    description: "CORSIA Carbon Credit is the carbon markets desk of DSTechnoverse, an environmental data and analytics firm in Indore, India, founded in 2015.",
+    fullTitle: "About CORSIA Carbon Credit | DSTechnoverse, Indore & Dubai",
+    description: "Carbon markets desk of DSTechnoverse, founded 2015, with offices in Indore and Dubai: CORSIA compliance plus Verra and Gold Standard registration support.",
   },
   "/contact/": {
     title: "Contact Us",

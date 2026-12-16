@@ -38,7 +38,37 @@ export const site = {
     sell: "https://carboncredit.dstechnoverse.com/sell",
     home: "https://carboncredit.dstechnoverse.com/",
   },
+  // About page stats. clients is the wider DSTechnoverse firm; the other figures are counted at build time.
   clients: "1,200+",
+  carbonMarketsYears: "10+",
+  // Offices shown on /about/ and in the Organization schema. phoneSchema is the format used in JSON-LD.
+  offices: [
+    {
+      label: "India – Head office",
+      lines: ["201, Arihant Kalashri Pride", "380 Alok Nagar, Kanadia Main Road (opp. Moriya Garden)", "Indore, Madhya Pradesh 452016"],
+      street: "201, Arihant Kalashri Pride, 380 Alok Nagar, Kanadia Main Road (opp. Moriya Garden)",
+      city: "Indore",
+      region: "Madhya Pradesh",
+      postcode: "452016",
+      country: "IN",
+      countryName: "India",
+      phone: "+91 80857 78977",
+      phoneHref: "tel:+918085778977",
+      phoneSchema: "+91-80857-78977",
+      email: "dstechnoverse@gmail.com",
+    },
+    {
+      label: "UAE – Dubai branch",
+      lines: ["205B Al Nakheel Building", "Karama, Dubai, UAE"],
+      street: "205B Al Nakheel Building, Karama",
+      city: "Dubai",
+      country: "AE",
+      countryName: "United Arab Emirates",
+      phone: "+971 52 735 8300",
+      phoneHref: "tel:+971527358300",
+      phoneSchema: "+971-52-735-8300",
+    },
+  ],
   team: [
     {
       name: "Shwetam Modi",

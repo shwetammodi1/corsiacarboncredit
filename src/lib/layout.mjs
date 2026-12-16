@@ -123,6 +123,14 @@ const clip = (s, n) => {
 
 // Organization and WebSite nodes, emitted on every page so search engines tie each page to the business.
 const ORG_ID = `${site.url}/#organization`;
+const postalAddress = (o) => ({
+  "@type": "PostalAddress",
+  streetAddress: o.street,
+  addressLocality: o.city,
+  ...(o.region ? { addressRegion: o.region } : {}),
+  ...(o.postcode ? { postalCode: o.postcode } : {}),
+  addressCountry: o.country,
+});
 const siteGraph = () => ({
   "@context": "https://schema.org",
   "@graph": [
@@ -134,9 +142,12 @@ const siteGraph = () => ({
       logo: { "@type": "ImageObject", url: `${site.url}/brand/logo-512.png`, width: 512, height: 512 },
       image: `${site.url}/brand/logo-512.png`,
       description: site.description,
+      foundingDate: String(site.parent.founded),
       email: site.email,
-      telephone: site.phone.replace(/\s/g, ""),
-      address: { "@type": "PostalAddress", streetAddress: `${site.address.line1}, ${site.address.line2}`, addressLocality: site.address.city, addressRegion: site.address.region, postalCode: site.address.postcode, addressCountry: "IN" },
+      telephone: site.offices[0].phoneSchema,
+      address: postalAddress(site.offices[0]),
+      // Head office and branches, each with its own address and phone.
+      location: site.offices.map((o) => ({ "@type": "Place", name: `${site.name} – ${o.label}`, address: postalAddress(o), telephone: o.phoneSchema })),
       areaServed: ["IN", "Worldwide"],
       sameAs: site.social.map((s) => s.url),
       parentOrganization: { "@type": "Organization", name: site.parent.name, url: site.parent.url, logo: `${site.url}/brand/dstechnoverse.png` },
