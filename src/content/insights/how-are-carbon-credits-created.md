@@ -5,6 +5,7 @@ date: "2026-11-21"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["how are carbon credits created", "carbon credit creation process", "carbon credit issuance", "carbon credit verification", "carbon offset projects"]
 image: "/media/how-are-carbon-credits-created.jpg"

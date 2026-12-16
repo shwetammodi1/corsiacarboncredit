@@ -5,6 +5,7 @@ date: "2026-11-17"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credits regulations", "Article 6", "compliance carbon market", "Carbon Credit Trading Scheme", "CORSIA regulations"]
 image: "/media/carbon-credits-regulations.webp"

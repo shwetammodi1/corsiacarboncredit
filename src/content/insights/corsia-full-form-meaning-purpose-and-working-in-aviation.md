@@ -4,7 +4,8 @@ excerpt: "CORSIA full form: Carbon Offsetting and Reduction Scheme for Internati
 date: "2026-10-22"
 lastUpdated: "2026-12-09"
 author: "todo-author"
-reviewedBy: ""
+reviewedBy: "todo-reviewer"
+reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/c45fe2c961ecb428eada5acb9d6d6d1d4828c222-1672x941.png?w=1200&auto=format"

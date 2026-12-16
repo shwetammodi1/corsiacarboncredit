@@ -4,7 +4,8 @@ excerpt: "CORSIA carbon credits price explained: what drives costs, current date
 date: "2026-10-21"
 lastUpdated: "2026-12-09"
 author: "todo-author"
-reviewedBy: ""
+reviewedBy: "todo-reviewer"
+reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/fcdf68a093c5eab20af297ddba81206d61b9eeab-1672x941.png?w=1200&auto=format"

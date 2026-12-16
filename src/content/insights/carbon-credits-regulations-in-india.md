@@ -5,6 +5,7 @@ date: "2026-11-17"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "India Carbon Market"
 tags: ["carbon credits regulations in India", "Carbon Credit Trading Scheme", "Indian Carbon Market", "BEE", "carbon credit certificate"]
 image: "/media/carbon-credits-regulations-in-india.jpg"

@@ -5,6 +5,7 @@ date: "2026-11-27"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CORSIA carbon credit prices", "CORSIA carbon credit price per ton", "CORSIA eligible emissions units price", "CORSIA compliance costs", "aviation carbon credit prices"]
 image: "/media/corsia-carbon-credit-prices-how-much-1600x900.jpg"

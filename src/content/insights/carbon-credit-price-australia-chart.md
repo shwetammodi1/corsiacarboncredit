@@ -4,7 +4,8 @@ excerpt: "A sourced ACCU price chart and history, from early Emissions Reduction
 date: "2026-11-23"
 lastUpdated: "2026-12-09"
 author: "todo-author"
-reviewedBy: ""
+reviewedBy: "todo-reviewer"
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["ACCU price chart", "Australian carbon credit unit price", "carbon credit price Australia", "Australian carbon market", "ACCU historical prices"]
 image: "/media/carbon-credit-price-australia-chart.jpg"

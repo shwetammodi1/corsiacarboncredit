@@ -5,6 +5,7 @@ date: "2026-11-28"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["how do CORSIA carbon offsets work", "CORSIA carbon offsets", "how CORSIA works", "CORSIA airline offsetting requirements", "CORSIA eligible emissions units"]
 image: "/media/how-corsia-carbon-offsets-work-for-airlines-1600x900.jpg"

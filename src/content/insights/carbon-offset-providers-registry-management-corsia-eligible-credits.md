@@ -5,6 +5,7 @@ date: "2026-11-16"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["carbon offset providers", "carbon credit registry", "CORSIA eligible credits", "carbon credit traceability", "CORSIA compliance"]
 image: "/media/carbon-offset-providers-registry-management-corsia-cover.jpg"

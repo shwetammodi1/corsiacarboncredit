@@ -5,11 +5,12 @@ date: "2026-11-26"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA carbon credits news", "latest CORSIA news", "ICAO CORSIA updates", "CORSIA carbon market news", "CORSIA eligible emissions units"]
 image: "/media/corsia-carbon-credits-news.jpg"
-metaTitle: "CORSIA Carbon Credits News: Latest Updates November 2026"
-metaDescription: "CORSIA carbon credits news to November 2026: ICAO and TAB decisions, eligible unit programmes, the supply shortfall, prices and what airlines should watch."
+metaTitle: "CORSIA Carbon Credits News and Market Updates (2026)"
+metaDescription: "CORSIA carbon credits news for 2026: ICAO and TAB decisions, eligible unit programmes, the supply shortfall, prices and what airlines should watch."
 ---
 
 **What is the latest CORSIA carbon credits news?** As of **26 November 2026**, the main stories are a **shortfall of eligible units** for CORSIA's first phase, an **industry and ICAO alliance** formed in October 2026 to speed up supply, **prices for first-phase units around US$13 per tonne**, and ICAO's assessment of programmes for the **2027–2029 compliance period**, which begins when CORSIA's mandatory second phase starts on 1 January 2027.

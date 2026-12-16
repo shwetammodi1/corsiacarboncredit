@@ -4,7 +4,8 @@ excerpt: "What CORSIA eligible credits and carbon offset units are, how they wor
 date: "2026-11-27"
 lastUpdated: "2026-12-09"
 author: "todo-author"
-reviewedBy: ""
+reviewedBy: "todo-reviewer"
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CORSIA eligible credits", "CORSIA carbon offset units", "CORSIA eligible emissions units", "CORSIA approved carbon credits", "CORSIA compliance credits"]
 image: "/media/corsia-eligible-credits-carbon-offset-units-1500x1000.jpg"

@@ -5,6 +5,7 @@ date: "2026-12-03"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CORSIA emissions unit sourcing", "CORSIA carbon credit procurement", "CORSIA eligible carbon credit suppliers", "CORSIA carbon credit due diligence", "CORSIA eligible emissions units"]
 image: "/media/how-airlines-source-corsia-eligible-emissions-units-1600x900.jpg"

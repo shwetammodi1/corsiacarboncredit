@@ -5,6 +5,7 @@ date: "2026-11-19"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["how to calculate carbon credits", "carbon credit formula", "CO2 equivalent calculation", "carbon credit calculation", "global warming potential"]
 image: "/media/how-do-you-calculate-carbon-credits.jpg"

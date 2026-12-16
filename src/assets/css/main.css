@@ -1026,3 +1026,4 @@ em.it, .it { font-style: italic; }
 .kbt-intro a { color: var(--moss); text-decoration: underline; text-decoration-color: rgba(44, 106, 77, 0.4); }
 .kbt-terms { margin-bottom: 28px; }
 .kbt-terms h2 { margin-bottom: 12px; }
+.byline-review a { color: var(--ink-2); }

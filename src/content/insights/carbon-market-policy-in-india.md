@@ -5,6 +5,7 @@ date: "2026-11-17"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "India Carbon Market"
 tags: ["carbon market policy in India", "Indian Carbon Market", "Carbon Credit Trading Scheme", "PAT scheme", "India net zero 2070"]
 image: "/media/carbon-market-policy-in-india.jpg"

@@ -5,6 +5,7 @@ date: "2026-11-28"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA carbon offset obligations", "CORSIA compliance requirements", "CORSIA offsetting obligations", "CORSIA compliance process", "airline carbon offset requirements"]
 image: "/media/how-airlines-meet-corsia-carbon-offset-obligations-1600x900.jpg"

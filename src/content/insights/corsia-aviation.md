@@ -5,6 +5,7 @@ date: "2026-11-25"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA aviation", "aviation carbon emissions", "aviation decarbonization", "CORSIA airline requirements", "international aviation emissions"]
 image: "/media/corsia-aviation.jpg"
@@ -77,7 +78,7 @@ A flight from Mumbai to Singapore crosses national borders. Without a coordinate
 
 ### Participating States
 
-Each operator is attributed to a State, which approves its monitoring plan, reviews its reports and calculates any offsetting requirement. In India, CORSIA is administered by the **Directorate General of Civil Aviation (DGCA)**.
+Each operator is attributed to a State, which approves its monitoring plan, reviews its reports and calculates any offsetting requirement. For Indian operators, that State role sits with the **Directorate General of Civil Aviation (DGCA)**.
 
 ### International route coverage
 

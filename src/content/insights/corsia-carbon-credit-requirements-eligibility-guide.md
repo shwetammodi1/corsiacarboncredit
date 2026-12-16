@@ -4,7 +4,8 @@ excerpt: "Learn CORSIA carbon credit requirements: ICAO eligibility rules, Phase
 date: "2026-10-22"
 lastUpdated: "2026-12-09"
 author: "todo-author"
-reviewedBy: ""
+reviewedBy: "todo-reviewer"
+reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/ca5c13890ca7cc7fd5303b2b230a9da76c0b59db-1672x940.png?w=1200&auto=format"

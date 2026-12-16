@@ -5,6 +5,7 @@ date: "2026-12-03"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["benefits of CORSIA compliance", "CORSIA benefits for airlines", "CORSIA aviation sustainability", "CORSIA environmental benefits", "CORSIA and aviation industry"]
 image: "/media/benefits-of-corsia-compliance-1600x900.jpg"

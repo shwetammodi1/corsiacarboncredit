@@ -5,6 +5,7 @@ date: "2026-11-24"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["UK carbon credit price", "UK ETS allowance price", "Woodland Carbon Code price", "Peatland Code price", "carbon price per tonne UK"]
 image: "/media/current-price-of-carbon-credits-uk.jpg"

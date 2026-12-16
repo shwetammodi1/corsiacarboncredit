@@ -5,6 +5,7 @@ date: "2026-11-14"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credit certification", "validation", "verification", "carbon registry", "CORSIA eligible carbon credits"]
 image: "/media/carbon-credit-certification-process.png"

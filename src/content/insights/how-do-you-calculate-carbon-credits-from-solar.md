@@ -5,6 +5,7 @@ date: "2026-11-23"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["solar carbon credit calculation", "carbon credits from solar energy", "grid emission factor", "renewable energy carbon credits", "solar plant carbon credits"]
 image: "/media/how-do-you-calculate-carbon-credits-from-solar.jpg"

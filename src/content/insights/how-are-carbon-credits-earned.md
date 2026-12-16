@@ -5,6 +5,7 @@ date: "2026-11-21"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["how to earn carbon credits", "carbon credits for farmers", "carbon credits for landowners", "carbon credit income", "carbon offset projects"]
 image: "/media/how-are-carbon-credits-earned.jpg"

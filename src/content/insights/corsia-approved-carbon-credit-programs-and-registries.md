@@ -5,6 +5,7 @@ date: "2026-11-27"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["CORSIA approved carbon credit programs and registries", "ICAO approved carbon credit programs", "CORSIA approved registries", "CORSIA eligible emissions units", "CORSIA Central Registry"]
 image: "/media/corsia-approved-carbon-credit-programs-and-registries-1600x900.jpg"

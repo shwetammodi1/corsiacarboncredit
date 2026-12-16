@@ -5,6 +5,7 @@ date: "2026-11-16"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CORSIA carbon credit cost", "CORSIA compliance costs", "CORSIA eligible emissions units", "carbon credit prices", "ICAO"]
 image: "/media/carbon-credit-costs-of-corsia-icao.jpg"

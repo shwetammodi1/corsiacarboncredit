@@ -116,6 +116,8 @@ for (const p of authors) {
 const liveAuthor = (id) => { const p = authorById.get(id); return p && p.status === "published" && !authorMissing(p).length ? p : null; };
 const DEFAULT_AUTHOR = authors.find((p) => p.role === "author")?.id;
 const postAuthor = (a) => liveAuthor(a.author || DEFAULT_AUTHOR);
+// A reviewer shows only when the post names one in `reviewedBy` and that person is published and complete.
+const postReviewer = (a) => (a.reviewedBy ? liveAuthor(a.reviewedBy) : null);
 const authorPath = (p) => `/author/${p.id}/`;
 const personLd = (p) => ({
   "@type": "Person",
@@ -1057,6 +1059,10 @@ ${ctaBand()}`;
     const related = insights.filter((x) => x.topic === a.topic && x.slug !== a.slug).slice(0, 3);
     for (const [k, id] of [["author", a.author], ["reviewedBy", a.reviewedBy]]) if (id && !authorById.has(id)) console.warn(`  Post "${a.slug}": ${k} "${id}" is not in src/data/authors.js`);
     const person = postAuthor(a);
+    const reviewer = postReviewer(a);
+    const reviewLine = reviewer
+      ? `<span class="byline-review">Reviewed by <a href="${authorPath(reviewer)}">${esc(reviewer.name)}</a>, ${esc(reviewer.credentials)}</span>${a.reviewedDate ? `<span>Reviewed on ${dateFull(a.reviewedDate)}</span>` : ""}`
+      : "";
     const byline = person
       ? `<span class="byline"><img class="byline__photo" src="${person.photo}" alt="" width="32" height="32"><span>By <a href="${authorPath(person)}">${esc(person.name)}</a>, ${esc(person.jobTitle)}</span></span>`
       : `<span>By the CORSIA Carbon Credit desk</span>`;
@@ -1082,7 +1088,7 @@ ${ctaBand()}`;
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><a href="/blog/?topic=${encodeURIComponent(a.topic)}">${esc(a.topic)}</a></nav>
     <h1 class="h1">${esc(a.title)}</h1>
     <p class="lede">${esc(a.excerpt)}</p>
-    <div class="art-meta"><span>${dateLong(a.date)}</span>${a.lastUpdated ? `<span>Last updated: ${dateFull(a.lastUpdated)}</span>` : ""}<span>${r.minutes} min read</span>${byline}</div>
+    <div class="art-meta"><span>${dateLong(a.date)}</span>${a.lastUpdated ? `<span>Last updated: ${dateFull(a.lastUpdated)}</span>` : ""}<span>${r.minutes} min read</span>${byline}${reviewLine}</div>
   </header>
   <div class="doc-grid doc-grid--2">
     <article>
@@ -1101,7 +1107,11 @@ ${ctaBand()}`;
     emit(`/blog/${a.slug}/`, page({
       path: `/blog/${a.slug}/`, title: a.metaTitle || a.title, description: a.metaDescription || a.excerpt, body, ogType: "article", ogImage: a.ogImage, canonical: a.canonical,
       breadcrumbs: [{ name: "Blog", url: "/blog/" }, { name: a.title, url: `/blog/${a.slug}/` }],
-      jsonld: articleLd(a, `/blog/${a.slug}/`, "BlogPosting", a.topic),
+      jsonld: [
+        articleLd(a, `/blog/${a.slug}/`, "BlogPosting", a.topic),
+        // BlogPosting has no reviewedBy, so the review goes on the WebPage node.
+        ...(reviewer ? [{ "@context": "https://schema.org", "@type": "WebPage", "@id": `${site.url}/blog/${a.slug}/`, url: `${site.url}/blog/${a.slug}/`, name: a.metaTitle || a.title, reviewedBy: personLd(reviewer), ...(a.reviewedDate ? { lastReviewed: a.reviewedDate } : {}) }] : []),
+      ],
     }));
   });
 }
@@ -1112,6 +1122,7 @@ function authorPages() {
 for (const p of authors) {
   if (!liveAuthor(p.id)) continue;
   const posts = insights.filter((a) => postAuthor(a)?.id === p.id).sort((x, y) => y.date.localeCompare(x.date));
+  const reviewed = insights.filter((a) => postReviewer(a)?.id === p.id).sort((x, y) => y.date.localeCompare(x.date));
   const years = Number(p.yearsExperience);
   const facts = [p.credentials, Number.isFinite(years) && years > 0 ? `${years} years' experience` : ""].filter(Boolean);
   const body = `
@@ -1131,6 +1142,7 @@ for (const p of authors) {
     </div>
   </section>
   ${posts.length ? `<section class="author-page__posts"><h2 class="author-page__h">Articles by ${esc(p.name)}</h2><ul>${posts.map((a) => `<li><a href="/blog/${a.slug}/">${esc(a.title)}</a><span>${dateLong(a.date)}</span></li>`).join("")}</ul></section>` : ""}
+  ${reviewed.length ? `<section class="author-page__posts"><h2 class="author-page__h">Articles reviewed by ${esc(p.name)}</h2><ul>${reviewed.map((a) => `<li><a href="/blog/${a.slug}/">${esc(a.title)}</a><span>${dateLong(a.date)}</span></li>`).join("")}</ul></section>` : ""}
 </div>
 ${ctaBand()}`;
   const titleFull = `${p.name} – ${p.jobTitle} | ${site.name}`;

@@ -5,6 +5,7 @@ date: "2026-11-17"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "India Carbon Market"
 tags: ["carbon trading regulations in India", "Indian Carbon Market", "Carbon Credit Certificates", "CERC", "carbon trading compliance"]
 image: "/media/carbon-trading-regulations-in-india.jpg"

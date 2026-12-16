@@ -5,6 +5,7 @@ date: "2026-11-24"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "India Carbon Market"
 tags: ["CORSIA carbon credits India", "CORSIA carbon credit trading", "CORSIA eligible carbon credits", "Indian carbon credit market", "host-country authorisation"]
 image: "/media/corsia-carbon-credits-trading-in-india.jpg"

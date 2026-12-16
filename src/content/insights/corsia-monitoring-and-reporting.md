@@ -5,6 +5,7 @@ date: "2026-12-01"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA monitoring and reporting", "CORSIA MRV system", "CORSIA emissions monitoring plan", "ICAO CORSIA CERT", "CORSIA emissions unit cancellation"]
 image: "/media/corsia-monitoring-and-reporting-1600x900.jpg"

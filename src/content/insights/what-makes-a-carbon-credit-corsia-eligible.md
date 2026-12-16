@@ -5,6 +5,7 @@ date: "2026-12-02"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["ICAO CORSIA carbon credit eligibility", "CORSIA eligible carbon credits", "CORSIA emissions unit eligibility criteria", "CORSIA carbon credit requirements", "CORSIA carbon credit verification"]
 image: "/media/what-makes-a-carbon-credit-corsia-eligible-1600x900.jpg"

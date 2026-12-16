@@ -5,6 +5,7 @@ date: "2026-11-17"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "India Carbon Market"
 tags: ["carbon credits law in India", "Energy Conservation Amendment Act 2022", "Carbon Credit Trading Scheme", "GHG emission intensity target rules", "carbon credit certificate"]
 image: "/media/carbon-credits-law-in-india.jpg"

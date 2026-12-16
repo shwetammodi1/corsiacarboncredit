@@ -5,6 +5,7 @@ date: "2026-11-21"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credit earnings", "carbon credit income", "carbon credit profit", "carbon credits for farmers", "carbon credit price per ton"]
 image: "/media/how-much-can-you-earn-from-carbon-credits.jpg"

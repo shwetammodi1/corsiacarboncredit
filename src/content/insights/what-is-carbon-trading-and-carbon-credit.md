@@ -4,7 +4,8 @@ excerpt: "Carbon trading is the buying and selling of carbon units; a carbon cre
 date: "2026-11-19"
 lastUpdated: "2026-12-09"
 author: "todo-author"
-reviewedBy: ""
+reviewedBy: "todo-reviewer"
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["what is carbon trading", "what is a carbon credit", "cap and trade", "compliance carbon market", "CORSIA carbon credits"]
 image: "/media/what-is-carbon-trading-and-carbon-credit.jpg"

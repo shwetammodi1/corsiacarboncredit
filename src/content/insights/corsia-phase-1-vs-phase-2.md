@@ -5,6 +5,7 @@ date: "2026-12-01"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA Phase 1 vs Phase 2", "CORSIA Second Phase requirements", "CORSIA First Phase requirements", "CORSIA State participation", "CORSIA offsetting obligations"]
 image: "/media/corsia-phase-1-vs-phase-2-1600x900.jpg"

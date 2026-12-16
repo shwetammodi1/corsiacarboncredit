@@ -5,6 +5,7 @@ date: "2026-11-23"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["carbon credit price now", "carbon credit price today", "CORSIA carbon credit price", "voluntary carbon credit prices", "carbon credit price trends"]
 image: "/media/carbon-credit-price-now.jpg"

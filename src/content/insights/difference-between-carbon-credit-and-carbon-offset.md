@@ -5,6 +5,7 @@ date: "2026-11-14"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credit vs carbon offset", "carbon offsetting", "carbon credit retirement", "voluntary carbon market", "CORSIA carbon credits"]
 image: "/media/carbon-credit-vs-carbon-offset.png"

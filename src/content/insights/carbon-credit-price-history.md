@@ -5,6 +5,7 @@ date: "2026-11-23"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credit price history", "historical carbon credit prices", "carbon credit price trends", "EU ETS price history", "CORSIA carbon credit price history"]
 image: "/media/carbon-credit-price-history.jpg"

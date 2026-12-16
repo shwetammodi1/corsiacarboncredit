@@ -5,6 +5,7 @@ date: "2026-11-27"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA Phase 1 requirements", "CORSIA first phase", "CORSIA 2024-2026", "CORSIA monitoring reporting and verification", "CORSIA offset requirements"]
 image: "/media/corsia-phase-1-requirements-1600x900.jpg"
@@ -66,7 +67,7 @@ Offsetting applies **route by route**. A flight creates an offsetting requiremen
 
 ### Attribution to an administering State
 
-Each operator is attributed to **one administering State**, usually the State that issued its air operator certificate (AOC). That State approves its monitoring plan, receives its reports, calculates its offsetting requirement and oversees compliance. In India, CORSIA is administered by the **Directorate General of Civil Aviation (DGCA)**.
+Each operator is attributed to **one administering State**, usually the State that issued its air operator certificate (AOC). That State approves its monitoring plan, receives its reports, calculates its offsetting requirement and oversees compliance. For an operator attributed to India, these tasks are handled by the **Directorate General of Civil Aviation (DGCA)**.
 
 ### Exemptions and special circumstances
 

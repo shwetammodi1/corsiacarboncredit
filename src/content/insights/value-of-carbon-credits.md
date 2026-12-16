@@ -5,6 +5,7 @@ date: "2026-11-18"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["how much is a carbon credit worth", "value of carbon credits", "carbon credit price per tonne", "CORSIA carbon credit price", "voluntary carbon market"]
 image: "/media/value-of-carbon-credits.jpg"

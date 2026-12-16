@@ -5,6 +5,7 @@ date: "2026-11-14"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "India Carbon Market"
 tags: ["green credit vs carbon credit", "Green Credit Programme India", "Carbon Credit Trading Scheme", "environmental credits", "CORSIA"]
 image: "/media/green-credit-vs-carbon-credit.png"

@@ -5,6 +5,7 @@ date: "2026-12-02"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA offsetting requirements", "CORSIA offsetting formula", "CORSIA Sector Growth Factor", "CORSIA Individual Growth Factor", "CORSIA eligible fuels"]
 image: "/media/how-airlines-calculate-corsia-offset-requirements-1600x900.jpg"

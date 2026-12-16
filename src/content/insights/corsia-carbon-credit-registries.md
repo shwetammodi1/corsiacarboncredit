@@ -5,6 +5,7 @@ date: "2026-12-01"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA carbon credit registries", "CORSIA programme registry", "ICAO CORSIA Central Registry", "carbon credit serial numbers", "CORSIA carbon credit cancellation"]
 image: "/media/corsia-carbon-credit-registries-1600x900.jpg"

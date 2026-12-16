@@ -5,6 +5,7 @@ date: "2026-11-28"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["difference between CORSIA eligible credits and regular carbon credits", "CORSIA eligible credits", "regular carbon credits", "voluntary carbon credits", "CORSIA credit requirements"]
 image: "/media/corsia-eligible-credits-vs-regular-carbon-credits-1600x900.jpg"

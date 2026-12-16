@@ -5,6 +5,7 @@ date: "2026-11-18"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["how are carbon credits used", "carbon credit use cases", "carbon credits for businesses", "carbon credits in aviation", "carbon credit retirement"]
 image: "/media/carbon-credit-use-cases-by-industry.jpg"

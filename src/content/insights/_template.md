@@ -4,6 +4,7 @@ excerpt: "One or two sentences that sum the post up. Shown on cards and in searc
 date: "2026-10-11"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credits", "CORSIA"]
 image: ""

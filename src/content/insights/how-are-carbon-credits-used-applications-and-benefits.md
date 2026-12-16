@@ -5,6 +5,7 @@ date: "2026-11-09"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/eb612cd40c8440f2a84c41e06ad2c0672fd6f32d-1672x941.png?w=1200&auto=format"

@@ -5,6 +5,7 @@ date: "2026-11-13"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA", "ICAO", "international aviation emissions", "CORSIA eligible emissions units", "airline compliance"]
 image: "/media/corsia-carbon-offsetting-and-reduction-scheme.png"

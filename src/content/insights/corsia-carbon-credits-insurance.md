@@ -5,6 +5,7 @@ date: "2026-11-24"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA carbon credits insurance", "carbon credit insurance", "corresponding adjustment insurance", "carbon credit delivery risk", "CORSIA compliance risk"]
 image: "/media/corsia-carbon-credits-insurance.jpg"

@@ -5,6 +5,7 @@ date: "2026-11-19"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["carbon credit explained", "what is a carbon credit", "how carbon credits work", "types of carbon credits", "CORSIA carbon credits"]
 image: "/media/carbon-credit-explained.png"

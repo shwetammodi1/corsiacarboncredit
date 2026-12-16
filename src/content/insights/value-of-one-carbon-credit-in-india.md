@@ -5,6 +5,7 @@ date: "2026-11-24"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "India Carbon Market"
 tags: ["carbon credit value in India", "one carbon credit price in India", "Carbon Credit Certificate price", "Indian carbon market", "Carbon Credit Trading Scheme"]
 image: "/media/value-of-one-carbon-credit-in-india.jpg"

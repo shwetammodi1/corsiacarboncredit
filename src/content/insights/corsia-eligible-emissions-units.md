@@ -5,6 +5,7 @@ date: "2026-11-13"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CORSIA", "CORSIA eligible emissions units", "ICAO", "carbon credit programmes", "airline compliance"]
 image: "/media/corsia-eligible-emissions-units.png"

@@ -5,6 +5,7 @@ date: "2026-11-23"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["ACCU price", "Australian carbon credit price", "carbon credit value Australia", "current ACCU price", "carbon credit trading Australia"]
 image: "/media/how-much-is-a-carbon-credit-worth-in-australia.jpg"

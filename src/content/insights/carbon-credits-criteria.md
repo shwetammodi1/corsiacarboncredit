@@ -5,6 +5,7 @@ date: "2026-11-20"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["carbon credits criteria", "carbon credit quality criteria", "additionality", "carbon project eligibility", "CORSIA carbon credit eligibility"]
 image: "/media/carbon-credits-criteria.jpg"

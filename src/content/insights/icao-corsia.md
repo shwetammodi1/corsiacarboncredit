@@ -5,6 +5,7 @@ date: "2026-11-25"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["ICAO CORSIA", "International Civil Aviation Organization CORSIA", "ICAO eligible emissions units", "CORSIA implementation", "ICAO Technical Advisory Body"]
 image: "/media/icao-corsia.jpg"

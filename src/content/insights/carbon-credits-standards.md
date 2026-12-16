@@ -5,6 +5,7 @@ date: "2026-11-20"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credits standards", "Verra", "Gold Standard", "American Carbon Registry", "Climate Action Reserve"]
 image: "/media/carbon-credits-standards.jpg"

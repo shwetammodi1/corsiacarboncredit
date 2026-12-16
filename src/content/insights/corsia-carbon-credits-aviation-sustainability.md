@@ -5,6 +5,7 @@ date: "2026-11-28"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA eligible carbon credits", "aviation sustainability", "CORSIA eligible emissions units", "aviation decarbonization", "sustainable aviation fuels"]
 image: "/media/corsia-carbon-credits-aviation-sustainability-1500x1000.jpg"

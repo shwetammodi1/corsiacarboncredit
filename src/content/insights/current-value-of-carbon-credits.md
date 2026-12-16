@@ -5,6 +5,7 @@ date: "2026-11-20"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["current carbon credit price", "carbon credit value 2026", "carbon credit price per tonne", "CORSIA carbon credit price", "carbon credit price in India"]
 image: "/media/current-value-of-carbon-credits.jpg"

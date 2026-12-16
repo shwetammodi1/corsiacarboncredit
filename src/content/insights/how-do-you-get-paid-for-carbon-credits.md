@@ -5,6 +5,7 @@ date: "2026-11-21"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["how to sell carbon credits", "carbon credit payment", "carbon credit income", "carbon credit buyers", "carbon credits for farmers"]
 image: "/media/how-do-you-get-paid-for-carbon-credits.jpg"

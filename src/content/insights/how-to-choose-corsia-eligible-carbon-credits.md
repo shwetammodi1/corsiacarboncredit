@@ -5,6 +5,7 @@ date: "2026-12-01"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CORSIA eligible carbon credits", "CORSIA eligible emissions units", "CORSIA carbon credit selection", "CORSIA compliance credits", "CORSIA credit verification"]
 image: "/media/how-to-choose-corsia-eligible-carbon-credits-1600x900.jpg"

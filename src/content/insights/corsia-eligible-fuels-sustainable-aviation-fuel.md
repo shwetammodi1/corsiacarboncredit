@@ -5,6 +5,7 @@ date: "2026-12-05"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["Sustainable Aviation Fuel in CORSIA", "CORSIA Eligible Fuels", "SAF and CORSIA compliance", "SAF lifecycle emissions", "CORSIA fuel sustainability criteria"]
 image: "/media/corsia-eligible-fuels-sustainable-aviation-fuel-1600x900.jpg"

@@ -5,6 +5,7 @@ date: "2026-11-25"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA requirements", "CORSIA compliance requirements", "CORSIA reporting requirements", "CORSIA verification requirements", "CORSIA offsetting requirements"]
 image: "/media/corsia-requirements.jpg"
@@ -66,7 +67,7 @@ States are responsible for:
 - calculating **offsetting requirements**
 - checking **cancellation reports** and reporting to ICAO
 
-In India, CORSIA is administered by the **Directorate General of Civil Aviation (DGCA)**.
+In India, these State responsibilities are carried out by the **Directorate General of Civil Aviation (DGCA)**.
 
 ### Route-based participation
 

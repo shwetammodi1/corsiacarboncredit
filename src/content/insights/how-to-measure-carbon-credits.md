@@ -5,6 +5,7 @@ date: "2026-11-17"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credit measurement", "CO2e", "baseline emissions", "MRV", "carbon removal measurement"]
 image: "/media/how-to-measure-carbon-credits.webp"

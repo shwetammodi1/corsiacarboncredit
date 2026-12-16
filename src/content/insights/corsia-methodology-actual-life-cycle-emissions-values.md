@@ -5,6 +5,7 @@ date: "2026-11-13"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA", "sustainable aviation fuel", "life cycle assessment", "CORSIA eligible fuels", "carbon intensity"]
 image: "/media/corsia-actual-life-cycle-emissions-values.png"

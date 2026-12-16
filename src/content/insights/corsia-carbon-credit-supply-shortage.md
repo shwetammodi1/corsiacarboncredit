@@ -5,6 +5,7 @@ date: "2026-11-19"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA carbon credit supply", "CORSIA carbon credit shortage", "CORSIA eligible emissions units", "letters of authorization", "aviation carbon market"]
 image: "/media/corsia-carbon-credit-supply-shortage.jpg"

@@ -5,6 +5,7 @@ date: "2026-11-27"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "Buying Credits"
 tags: ["how to buy CORSIA eligible carbon credits", "buy CORSIA carbon credits", "CORSIA eligible emissions units", "CORSIA procurement", "CORSIA carbon credits 2026"]
 image: "/media/how-to-buy-corsia-eligible-carbon-credits-1600x900.jpg"

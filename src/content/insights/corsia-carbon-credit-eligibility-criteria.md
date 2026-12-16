@@ -5,6 +5,7 @@ date: "2026-12-01"
 lastUpdated: "2026-12-09"
 author: "todo-author"
 reviewedBy: ""
+reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA carbon credit eligibility criteria", "CORSIA emissions unit criteria", "CORSIA eligible emissions units", "ICAO CORSIA eligibility requirements", "CORSIA approved programmes"]
 image: "/media/corsia-carbon-credit-eligibility-criteria-1600x900.jpg"
