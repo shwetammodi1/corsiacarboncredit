@@ -2,7 +2,7 @@
 title: "Carbon Credit Quality Criteria: CCPs, Ratings and Red Flags"
 excerpt: "Quality criteria for judging any voluntary carbon credit: additionality, baselines, permanence, leakage and double counting, the ICVCM CCP label, independent ratings and the red flags to watch for."
 date: "2026-11-20"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-19"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -24,7 +24,7 @@ A buyer in the voluntary carbon market rarely sees the project behind a credit, 
 - delivered with **environmental and social safeguards**
 - tracked in a **transparent registry**
 
-These tests sit on top of the [carbon credit standards](https://corsiacarboncredit.in/blog/carbon-credits-standards/), such as Verra and Gold Standard, that write the project rules and issue the credits. Quality frameworks such as the ICVCM's Core Carbon Principles (explained in our guide to the [CCP label](https://corsiacarboncredit.in/blog/ccp-label-core-carbon-principles/)), and independent ratings where available, can help a buyer, but they do not replace reading the project documents and spotting red flags yourself. ICAO's own rules are covered separately in our guide to [ICAO's Emissions Unit Criteria](https://corsiacarboncredit.in/blog/corsia-carbon-credit-eligibility-criteria/).
+These tests sit on top of the [carbon credit standards](https://corsiacarboncredit.in/blog/carbon-credits-standards/), such as Verra and Gold Standard, that write the project rules and issue the credits. Quality frameworks such as the ICVCM's Core Carbon Principles (explained below), and independent ratings where available, can help a buyer, but they do not replace reading the project documents and spotting red flags yourself. ICAO's own rules are covered separately in our guide to [ICAO's Emissions Unit Criteria](https://corsiacarboncredit.in/blog/corsia-carbon-credit-eligibility-criteria/).
 
 A credit is only a promise that a tonne of CO₂ equivalent was kept out of, or taken out of, the atmosphere. Below, each criterion is explained with how programmes test it, followed by a buyer's checklist and the common mistakes and red flags to watch for.
 
@@ -178,6 +178,24 @@ A credible credit is traceable through its whole life:
 
 Our explainer on [additionality, permanence and leakage](/knowledge-base/additionality-permanence-and-leakage/) covers three of these criteria in more depth.
 
+## Where the CCP label fits
+
+The ten criteria above are general tests you can apply to any credit. The Integrity Council for the Voluntary Carbon Market (ICVCM) turns tests like these into one common threshold: ten Core Carbon Principles, grouped under governance, emissions impact and sustainable development. ICVCM checks programmes and methodologies against these principles, not single projects.
+
+A credit gets the CCP label through a "two-tick" test. Its programme must be CCP-Eligible, and the credit must come from a CCP-Approved methodology. One tick is not enough: a CCP-Eligible programme can still issue credits under methodologies that are not approved, and those credits carry no label. ICVCM's assessment status page listed 13 CCP-Eligible programmes as of October 2026.
+
+Here is how the criteria on this page line up with the three CCP groups:
+
+| Criterion on this page | CCP group |
+|---|---|
+| Additionality, baseline, measurability, permanence, leakage, double counting | Emissions impact |
+| Validation and verification, monitoring and reporting, registry transparency | Governance |
+| Environmental and social safeguards | Sustainable development |
+
+The match is rough. Registry transparency, for example, also helps prevent double counting.
+
+The label is a shortcut to quality, not a guarantee. A buyer should still read the project documents and check the registry record. The label also says nothing about CORSIA eligibility, which ICAO decides separately. Our guide to the [CCP label](https://corsiacarboncredit.in/blog/ccp-label-core-carbon-principles/) explains the principles and the programme list in full.
+
 ## What Are the Eligibility Criteria for Carbon Credit Projects?
 
 Project eligibility depends on:
@@ -255,19 +273,19 @@ Their criteria are **not identical**. Methodology choices, additionality tests a
 
 Due diligence protects buyers from paying for weak credits and making claims they cannot support.
 
-## Common Mistakes When Evaluating Carbon Credit Criteria
+## Red Flags When Evaluating Carbon Credits
 
-- **Assuming all certified credits are equally good:** quality varies by project and methodology.
-- **Ignoring additionality:** this is the most common weakness in low-quality credits.
-- **Accepting unrealistic baselines:** inflated baselines lead to over-crediting.
-- **Overlooking permanence risks:** forest and soil carbon can be reversed.
-- **Ignoring leakage**, which leads to an overstated net benefit.
-- **Confusing validation with verification:** one checks the design, the other checks the results.
-- **Treating registry registration as proof of CORSIA eligibility:** CORSIA has its own conditions.
-- **Assuming every credit from an eligible programme qualifies for CORSIA:** unit-level rules still apply.
-- **Confusing issuance with retirement:** an issued credit has not been used until it is retired.
+- **Certification is offered as the only proof of quality:** quality varies by project and methodology.
+- **The additionality evidence is thin or missing:** this is the most common weakness in low-quality credits.
+- **The baseline looks high next to similar projects:** inflated baselines lead to over-crediting.
+- **A forest or soil project has no clear plan for reversals:** forest and soil carbon can be reversed.
+- **No leakage deduction appears in the calculations**, which leads to an overstated net benefit.
+- **Only a validation report is shared, with no verification of results:** one checks the design, the other checks the results.
+- **A registry listing is presented as proof of CORSIA eligibility:** CORSIA has its own conditions.
+- **A credit is called CORSIA eligible only because of its programme:** unit-level rules still apply.
+- **The seller cannot show whether the credits are still active or already retired:** an issued credit has not been used until it is retired.
 
-To avoid these mistakes:
+To check for these red flags:
 
 - read the project documents rather than relying on labels
 - use independent ratings where available
