@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["carbon credit price now", "carbon credit price today", "CORSIA carbon credit price", "voluntary carbon credit prices", "carbon credit price trends"]
 image: "/media/carbon-credit-price-now.jpg"
+coverAlt: "Compliance carbon prices today in the EU ETS, UK ETS and other markets"
 metaTitle: "Compliance Carbon Prices Today: EU ETS, UK ETS and More"
 metaDescription: "Compliance carbon prices with dates and sources: EU ETS allowances near €90 in November 2026, CORSIA Phase 1 units at USD 13.00 and India's CCC status."
 ---

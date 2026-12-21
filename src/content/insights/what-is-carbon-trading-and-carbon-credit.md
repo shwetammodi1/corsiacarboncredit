@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["what is carbon trading", "what is a carbon credit", "cap and trade", "compliance carbon market", "CORSIA carbon credits"]
 image: "/media/what-is-carbon-trading-and-carbon-credit.jpg"
+coverAlt: "Carbon trading compared with carbon credits"
 metaTitle: "Carbon Trading vs Carbon Credits: Meaning, Types & Process"
 metaDescription: "Carbon trading vs carbon credits explained: how government allowances differ from project-based credits, and how compliance and voluntary markets use each."
 ---

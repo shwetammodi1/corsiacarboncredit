@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CORSIA eligible credits", "CORSIA carbon offset units", "CORSIA eligible emissions units", "CORSIA approved carbon credits", "CORSIA compliance credits"]
 image: "/media/corsia-eligible-credits-carbon-offset-units-1500x1000.jpg"
+coverAlt: "CORSIA eligible credits and carbon offset units explained"
 metaTitle: "CORSIA Eligible Carbon Credits: Emissions Units Explained"
 metaDescription: "What are CORSIA eligible carbon credits (Eligible Emissions Units)? See which programmes ICAO approves, vintage rules and how to verify a unit."
 ---

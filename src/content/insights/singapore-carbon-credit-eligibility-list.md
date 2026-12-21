@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["Singapore carbon credit eligibility list", "Singapore ICC eligibility list", "Implementation Agreements", "Article 6", "Singapore carbon tax"]
 image: "/media/singapore-carbon-credit-eligibility-list.jpg"
+coverAlt: "Singapore's eligible carbon credits list by country and programme"
 metaTitle: "Singapore Eligible Carbon Credits List Explained"
 metaDescription: "Which countries and programmes are on Singapore's eligible carbon credits list, which country lists are published and how to check a project against it."
 ---

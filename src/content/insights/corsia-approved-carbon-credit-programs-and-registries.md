@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["CORSIA approved carbon credit programs and registries", "ICAO approved carbon credit programs", "CORSIA approved registries", "CORSIA eligible emissions units", "CORSIA Central Registry"]
 image: "/media/corsia-approved-carbon-credit-programs-and-registries-1600x900.jpg"
+coverAlt: "How ICAO approves carbon credit programmes for CORSIA"
 metaTitle: "How ICAO Approves Carbon Programmes for CORSIA"
 metaDescription: "How a carbon programme wins CORSIA approval: the application, the TAB assessment, the Council decision, conditions and exclusions, and re-assessment."
 ---

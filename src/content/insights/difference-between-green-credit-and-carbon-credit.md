@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "India Carbon Market"
 tags: ["green credit vs carbon credit", "Green Credit Programme India", "Carbon Credit Trading Scheme", "environmental credits", "CORSIA"]
 image: "/media/green-credit-vs-carbon-credit.png"
+coverAlt: "India's green credit compared with a carbon credit"
 metaTitle: "Green Credit vs Carbon Credit: Meaning and Key Differences"
 metaDescription: "What is the difference between green credit and carbon credit? Learn India's Green Credit Programme, how carbon credits work, CCTS, and why they differ."
 ---

@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA Phase 1 requirements", "CORSIA first phase", "CORSIA 2024-2026", "CORSIA monitoring reporting and verification", "CORSIA offset requirements"]
 image: "/media/corsia-phase-1-requirements-1600x900.jpg"
+coverAlt: "CORSIA Phase 1 requirements for airlines, 2024 to 2026"
 metaTitle: "CORSIA Phase 1 Requirements: What Airlines Need to Know"
 metaDescription: "CORSIA Phase 1 requirements for 2024–2026: who is covered, MRV, the 85% of 2019 baseline, offset calculations, eligible units and the 2028 cancellation date."
 ---

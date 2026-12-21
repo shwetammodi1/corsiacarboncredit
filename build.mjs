@@ -73,6 +73,57 @@ const fromSanity = await loadSanityContent();
 if (sanityEnabled) console.log(`Sanity ${sanityConfig.projectId}/${sanityConfig.dataset}: ${fromSanity.blog.length} blog posts, ${fromSanity.kb.length} knowledge base articles`);
 const kb = merge("kb", loadDir("content/knowledge-base"), fromSanity.kb).sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
 const insights = merge("insights", loadDir("content/insights"), fromSanity.blog).sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+
+// Blog cover images, the LCP element of every post. A local cover gets WebP copies at three widths,
+// made with sharp the first time it is seen and kept next to the original in src/public/media, so
+// they are committed and a build without sharp still serves them. The original JPG/PNG stays the
+// fallback and the og:image. Sanity and Unsplash covers are resized by their own CDN.
+const COVER_WIDTHS = [600, 900, 1200];
+const COVER_SIZES = "(max-width: 768px) 100vw, 800px";
+const covers = new Map();
+{
+  let sharp = null;
+  try { sharp = (await import("sharp")).default; } catch { console.warn("  sharp not installed: covers without WebP files are served as they are"); }
+  let made = 0;
+  for (const image of new Set(insights.map((a) => a.image))) {
+    if (/^https:\/\/(cdn\.sanity\.io|images\.unsplash\.com)\//.test(image)) {
+      const at = (w) => { const url = new URL(image); url.searchParams.set("w", w); return url.toString(); };
+      // Sanity file names end in -<width>x<height>.<ext>, which gives the aspect ratio.
+      const [, w, h] = image.match(/-(\d+)x(\d+)\.\w+\?/) || [];
+      covers.set(image, { srcset: COVER_WIDTHS.map((x) => `${at(x)} ${x}w`).join(", "), ...(w ? { width: 1200, height: Math.round((1200 * h) / w) } : {}) });
+      continue;
+    }
+    if (!image.startsWith("/media/")) continue;
+    const base = image.replace(/\.[a-z0-9]+$/i, "");
+    const file = (w) => path.join(SRC, "public", `${base}-${w}.webp`);
+    for (const w of COVER_WIDTHS) {
+      if (!sharp || fs.existsSync(file(w))) continue;
+      // Quality 75, stepped down for busy infographics until the file is under its size target.
+      const target = { 600: 50, 900: 85, 1200: 120 }[w] * 1024;
+      for (const quality of [75, 65, 55]) {
+        const buf = await sharp(path.join(SRC, "public", image)).resize({ width: w }).webp({ quality }).toBuffer();
+        if (buf.length <= target || quality === 55) { fs.writeFileSync(file(w), buf); break; }
+      }
+      made++;
+    }
+    if (!COVER_WIDTHS.every((w) => fs.existsSync(file(w)))) continue;
+    const meta = sharp ? await sharp(file(1200)).metadata() : {};
+    covers.set(image, { type: "image/webp", srcset: COVER_WIDTHS.map((w) => `${base}-${w}.webp ${w}w`).join(", "), width: meta.width, height: meta.height });
+  }
+  if (made) console.log(`  Made ${made} WebP cover files`);
+}
+// The cover as a <picture>, and the matching preload for the page head. Both use the same srcset,
+// so the browser reuses the preloaded file. The cover is above the fold, so it is never lazy.
+const coverImg = (a) => {
+  const c = covers.get(a.image);
+  const img = (extra = "") => `<img src="${a.image}"${extra} alt="${esc(a.coverAlt || a.title)}" width="${c?.width || 1200}" height="${c?.height || 630}" fetchpriority="high" decoding="async">`;
+  if (!c) return img();
+  return c.type ? `<picture><source type="${c.type}" srcset="${c.srcset}" sizes="${COVER_SIZES}">${img()}</picture>` : img(` srcset="${c.srcset}" sizes="${COVER_SIZES}"`);
+};
+const coverPreload = (a) => {
+  const c = covers.get(a.image);
+  return c ? `<link rel="preload" as="image"${c.type ? ` type="${c.type}"` : ""} imagesrcset="${c.srcset}" imagesizes="${COVER_SIZES}" fetchpriority="high">` : `<link rel="preload" as="image" href="${a.image}" fetchpriority="high">`;
+};
 // First and last commit date of every content file, from one git call. Falls back to the build date.
 const today = new Date().toISOString().slice(0, 10);
 const gitDates = (() => {
@@ -200,9 +251,10 @@ const sdgStyle = (n) => {
 const sdgTiles = (list) => `<div class="sdgs" role="list" aria-label="Sustainable Development Goals">${list
   .map((n) => `<span class="sdg" role="listitem" style="${sdgStyle(n)}" title="SDG ${n}: ${esc(sdgs[n][0])}" aria-label="SDG ${n}: ${esc(sdgs[n][0])}">${n}</span>`).join("")}</div>`;
 
-const projectCard = (p, i = 0) => `<a class="pcard" href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-name="${esc(p.name)}" data-search="${esc([p.name, p.developer, p.country, p.registry, p.category, p.methodology, p.projectType].join(" ").toLowerCase())}">
+// `eager` is set only for the first cards of the marketplace grid; every other card image is lazy.
+const projectCard = (p, i = 0, eager = false) => `<a class="pcard" href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-name="${esc(p.name)}" data-search="${esc([p.name, p.developer, p.country, p.registry, p.category, p.methodology, p.projectType].join(" ").toLowerCase())}">
   <div class="pcard__img">
-    <img src="${atW(p.image, 700)}" srcset="${srcset(p.image, [400, 700])}" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" alt="" loading="lazy" decoding="async">
+    <img src="${atW(p.image, 700)}" srcset="${srcset(p.image, [400, 700])}" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" alt="${esc(`${p.name}, ${p.category.toLowerCase()} project`)}"${eager ? ` fetchpriority="low"` : ` loading="lazy"`} decoding="async">
     <span class="pcard__cat">${esc(p.category)}</span>
     <span class="pcard__status pill pill--${p.status}">${p.status}</span>
   </div>
@@ -621,7 +673,7 @@ ${phead({
   <div class="wrap">
     <div class="mk-summary"><span>Showing <b id="mk-count">${projects.length}</b> projects · <b id="mk-vol">${fmt(totalVolume)}</b> tCO₂e</span><span>Prices in USD per tCO₂e · inventory as of ${asOf}</span></div>
     <h2 class="sr-only">All projects</h2>
-    <div class="grid-cards">${projects.map((p, i) => projectCard(p, i)).join("")}</div>
+    <div class="grid-cards">${projects.map((p, i) => projectCard(p, i, i < 3)).join("")}</div>
     <div class="table-scroll"><table class="mk-table">
       <thead><tr><th>Project</th><th>Category</th><th>Registry</th><th>Methodology</th><th>Vintage</th><th>Delivery</th><th class="num">Volume</th><th class="num">$/tCO₂e</th></tr></thead>
       <tbody>${projects.map((p, i) => `<tr data-href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-name="${esc(p.name)}" data-search="${esc([p.name, p.developer, p.country, p.registry, p.category, p.methodology, p.projectType].join(" ").toLowerCase())}">
@@ -1092,7 +1144,7 @@ ${ctaBand()}`;
   </header>
   <div class="doc-grid doc-grid--2">
     <article>
-      <div class="art-cover"><img src="${a.image}" alt="" width="1200" height="630"></div>
+      <div class="art-cover">${coverImg(a)}</div>
       <div class="prose">${prose}</div>
       ${a.tags?.length ? `<div class="tags">${a.tags.map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
     </article>
@@ -1105,7 +1157,7 @@ ${related.length ? `<section class="section section--rule section--paper2" style
 </div></section>` : ""}
 ${ctaBand()}`;
     emit(`/blog/${a.slug}/`, page({
-      path: `/blog/${a.slug}/`, title: a.metaTitle || a.title, description: a.metaDescription || a.excerpt, body, ogType: "article", ogImage: a.ogImage, canonical: a.canonical,
+      path: `/blog/${a.slug}/`, title: a.metaTitle || a.title, description: a.metaDescription || a.excerpt, body, ogType: "article", ogImage: a.ogImage, canonical: a.canonical, preload: coverPreload(a),
       breadcrumbs: [{ name: "Blog", url: "/blog/" }, { name: a.title, url: `/blog/${a.slug}/` }],
       jsonld: [
         articleLd(a, `/blog/${a.slug}/`, "BlogPosting", a.topic),

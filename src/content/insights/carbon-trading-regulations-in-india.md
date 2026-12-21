@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "India Carbon Market"
 tags: ["carbon trading regulations in India", "Indian Carbon Market", "Carbon Credit Certificates", "CERC", "carbon trading compliance"]
 image: "/media/carbon-trading-regulations-in-india.jpg"
+coverAlt: "Carbon trading regulations in India: market rules and trading mechanisms"
 metaTitle: "Carbon Trading Regulations in India: Rules and Mechanisms"
 metaDescription: "Carbon trading regulations in India explained: CCTS compliance and offset mechanisms, MoP, BEE, CERC and Grid-India roles, and how CCCs will be traded."
 ---

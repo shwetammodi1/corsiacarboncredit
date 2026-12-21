@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CORSIA", "CORSIA eligible emissions units", "ICAO", "carbon credit programmes", "airline compliance"]
 image: "/media/corsia-eligible-emissions-units.png"
+coverAlt: "How to read ICAO's CORSIA eligible emissions units list"
 metaTitle: "ICAO's CORSIA Eligible Emissions Units List Explained"
 metaDescription: "How to read ICAO's CORSIA Eligible Emissions Units document: the programme list, vintage windows, authorisation conditions and how to track new editions."
 ---

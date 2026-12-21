@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["carbon offset providers", "carbon credit registry", "CORSIA eligible credits", "carbon credit traceability", "CORSIA compliance"]
 image: "/media/carbon-offset-providers-registry-management-corsia-cover.jpg"
+coverAlt: "Carbon offset providers and registry management for CORSIA-eligible credits"
 metaTitle: "Carbon Offset Providers & Registries for CORSIA Credits"
 metaDescription: "How carbon offset providers and registry management work for CORSIA eligible credits: roles, issuance, transfer, cancellation and how buyers verify units."
 ---

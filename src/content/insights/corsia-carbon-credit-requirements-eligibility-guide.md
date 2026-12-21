@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/ca5c13890ca7cc7fd5303b2b230a9da76c0b59db-1672x940.png?w=1200&auto=format"
+coverAlt: "CORSIA carbon credit requirements and eligibility"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/ca5c13890ca7cc7fd5303b2b230a9da76c0b59db-1672x940.png?w=1200&h=630&fit=crop&fm=jpg"
 metaTitle: "CORSIA Carbon Credit Requirements: Eligibility Checklist"
 metaDescription: "Check CORSIA carbon credit requirements step by step: ICAO-approved programmes, Phase 1 vintage rules and the documents to ask for before buying."

@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/86f8b43ec3efa3106879e9771549a7efca7422ec-1672x941.png?w=1200&auto=format"
+coverAlt: "Benefits of carbon credits for businesses, project owners and communities"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/86f8b43ec3efa3106879e9771549a7efca7422ec-1672x941.png?w=1200&h=630&fit=crop&fm=jpg"
 metaTitle: "Benefits of Carbon Credits for Businesses and Project Owners"
 metaDescription: "Benefits of carbon credits for companies, project owners and local communities, with practical points for Indian businesses and the challenges to check."

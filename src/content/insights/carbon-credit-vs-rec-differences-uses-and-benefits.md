@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/f607cc665d1dd825d7d060304ebfb2548dbd5250-1672x941.png?w=1200&auto=format"
+coverAlt: "Carbon credits compared with renewable energy certificates (RECs)"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/f607cc665d1dd825d7d060304ebfb2548dbd5250-1672x941.png?w=1200&h=630&fit=crop&fm=jpg"
 sanityOverride: true
 ---

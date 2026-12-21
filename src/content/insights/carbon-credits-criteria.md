@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["carbon credits criteria", "carbon credit quality criteria", "additionality", "carbon project eligibility", "CORSIA carbon credit eligibility"]
 image: "/media/carbon-credits-criteria.jpg"
+coverAlt: "Carbon credit quality criteria, CCPs, ratings and red flags"
 metaTitle: "Carbon Credit Quality Criteria: CCPs and Red Flags"
 metaDescription: "How to judge any voluntary carbon credit: additionality, baselines, permanence, leakage, double counting, the ICVCM CCP label, ratings and red flags."
 ---

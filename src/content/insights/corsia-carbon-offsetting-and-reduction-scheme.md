@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA", "ICAO", "international aviation emissions", "CORSIA eligible emissions units", "airline compliance"]
 image: "/media/corsia-carbon-offsetting-and-reduction-scheme.png"
+coverAlt: "CORSIA timeline showing the pilot, first and second phases"
 metaTitle: "CORSIA Scheme Timeline: Pilot, First and Second Phase"
 metaDescription: "CORSIA timeline explained: the pilot phase (2021–2023), first phase (2024–2026) and second phase (2027–2035), and which States are covered in each."
 ---

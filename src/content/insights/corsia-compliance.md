@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA carbon offset obligations", "CORSIA compliance requirements", "CORSIA offsetting obligations", "CORSIA compliance process", "airline carbon offset requirements"]
 image: "/media/how-airlines-meet-corsia-carbon-offset-obligations-1600x900.jpg"
+coverAlt: "Steps airlines take to meet their CORSIA carbon offset obligations"
 metaTitle: "CORSIA Compliance: How Airlines Meet Offset Obligations"
 metaDescription: "How can airlines meet their CORSIA carbon offset obligations? A 10-step compliance guide: MRV, calculations, eligible fuels, buying and cancelling units."
 ---

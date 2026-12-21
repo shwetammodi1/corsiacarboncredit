@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA carbon credit eligibility criteria", "CORSIA emissions unit criteria", "CORSIA eligible emissions units", "ICAO CORSIA eligibility requirements", "CORSIA approved programmes"]
 image: "/media/corsia-carbon-credit-eligibility-criteria-1600x900.jpg"
+coverAlt: "ICAO's CORSIA emissions unit eligibility criteria explained"
 metaTitle: "ICAO Emissions Unit Criteria: Each CORSIA Rule Explained"
 metaDescription: "ICAO's CORSIA emissions unit criteria one by one: additionality, permanence, leakage, double counting, MRV and safeguards, each in plain words."
 ---

@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["how do CORSIA carbon offsets work", "CORSIA carbon offsets", "how CORSIA works", "CORSIA airline offsetting requirements", "CORSIA eligible emissions units"]
 image: "/media/how-corsia-carbon-offsets-work-for-airlines-1600x900.jpg"
+coverAlt: "How CORSIA offsetting requirements are calculated for airlines"
 metaTitle: "How CORSIA Offsetting Requirements Are Calculated"
 metaDescription: "How an airline's CORSIA offsetting requirement is calculated: the 85% of 2019 baseline, ICAO's growth factor, MRV, fuel deductions and unit cancellation."
 ---

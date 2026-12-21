@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/be43b61e8c524f5e4936edff772ef127f55a73d6-1672x940.png?w=1200&auto=format"
+coverAlt: "How the CORSIA carbon credit market works and who takes part"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/be43b61e8c524f5e4936edff772ef127f55a73d6-1672x940.png?w=1200&h=630&fit=crop&fm=jpg"
 sanityOverride: true
 ---

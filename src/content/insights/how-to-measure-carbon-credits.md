@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credit measurement", "CO2e", "baseline emissions", "MRV", "carbon removal measurement"]
 image: "/media/how-to-measure-carbon-credits.webp"
+coverAlt: "Measuring emissions and calculating carbon credits"
 metaTitle: "How Do You Measure Carbon Credits? Full Calculation Guide"
 metaDescription: "How do you measure carbon credits? Learn CO₂e, baseline and project emissions, leakage, removals and MRV, with worked examples of carbon credit calculation."
 ---

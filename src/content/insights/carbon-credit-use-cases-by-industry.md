@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["how are carbon credits used", "carbon credit use cases", "carbon credits for businesses", "carbon credits in aviation", "carbon credit retirement"]
 image: "/media/carbon-credit-use-cases-by-industry.jpg"
+coverAlt: "Carbon credit use cases for businesses, industries and airlines"
 metaTitle: "Carbon Credit Use Cases by Industry, Airlines and Business"
 metaDescription: "How are carbon credits used in practice? Real use cases across business, manufacturing, energy, logistics, forestry and airlines, plus how to use them well."
 ---

@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["how to sell carbon credits", "carbon credit payment", "carbon credit income", "carbon credit buyers", "carbon credits for farmers"]
 image: "/media/how-do-you-get-paid-for-carbon-credits.jpg"
+coverAlt: "How payment for carbon credits works"
 metaTitle: "How Do You Get Paid for Carbon Credits? A Complete Guide"
 metaDescription: "How do you get paid for carbon credits? Learn the selling process, who buys credits, payment terms, revenue calculations, price data and scam warning signs."
 ---

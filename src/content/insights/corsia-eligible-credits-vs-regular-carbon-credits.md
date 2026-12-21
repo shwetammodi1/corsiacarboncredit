@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["difference between CORSIA eligible credits and regular carbon credits", "CORSIA eligible credits", "regular carbon credits", "voluntary carbon credits", "CORSIA credit requirements"]
 image: "/media/corsia-eligible-credits-vs-regular-carbon-credits-1600x900.jpg"
+coverAlt: "CORSIA eligible credits compared with regular carbon credits"
 metaTitle: "CORSIA Eligible Credits vs Regular Carbon Credits Explained"
 metaDescription: "The difference between CORSIA eligible credits and regular carbon credits: ICAO approval, vintage, authorisation, price factors and how to check eligibility."
 ---

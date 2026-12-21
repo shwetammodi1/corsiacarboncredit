@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["Sustainable Aviation Fuel in CORSIA", "CORSIA Eligible Fuels", "CORSIA SAF requirements", "SAF lifecycle emissions calculation", "Sustainable aviation fuel certification"]
 image: "/media/sustainable-aviation-fuel-in-corsia-compliance-1600x900.jpg"
+coverAlt: "Role of sustainable aviation fuel in CORSIA compliance"
 metaTitle: "Sustainable Aviation Fuel in CORSIA: Role, Rules and Claims"
 metaDescription: "How SAF supports CORSIA compliance: eligible fuels, sustainability criteria, life cycle emissions, certification and how qualifying fuel cuts offsetting duties."
 canonical: "https://corsiacarboncredit.in/blog/corsia-eligible-fuels-sustainable-aviation-fuel/"

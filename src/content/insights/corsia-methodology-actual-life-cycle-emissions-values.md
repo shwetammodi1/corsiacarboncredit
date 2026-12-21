@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA", "sustainable aviation fuel", "life cycle assessment", "CORSIA eligible fuels", "carbon intensity"]
 image: "/media/corsia-actual-life-cycle-emissions-values.png"
+coverAlt: "Stages in CORSIA's method for actual life cycle emissions values of aviation fuel"
 metaTitle: "CORSIA Actual Life Cycle Emissions Values: SAF Methodology"
 metaDescription: "How the CORSIA methodology calculates actual life cycle emissions values for SAF: stages, ILUC, credits, actual vs default values and how they are verified."
 ---

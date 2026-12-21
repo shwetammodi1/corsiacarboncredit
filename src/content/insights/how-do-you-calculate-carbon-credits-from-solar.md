@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["solar carbon credit calculation", "carbon credits from solar energy", "grid emission factor", "renewable energy carbon credits", "solar plant carbon credits"]
 image: "/media/how-do-you-calculate-carbon-credits-from-solar.jpg"
+coverAlt: "Calculating carbon credits from a solar project"
 metaTitle: "How Do You Calculate Carbon Credits from Solar? Full Guide"
 metaDescription: "How do you calculate carbon credits from solar? Learn the MWh × grid emission factor formula, India's CEA factors, 1 MW examples and eligibility rules."
 ---

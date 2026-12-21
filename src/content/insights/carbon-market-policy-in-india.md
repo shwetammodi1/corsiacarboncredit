@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "India Carbon Market"
 tags: ["carbon market policy in India", "Indian Carbon Market", "Carbon Credit Trading Scheme", "PAT scheme", "India net zero 2070"]
 image: "/media/carbon-market-policy-in-india.jpg"
+coverAlt: "India's carbon market policy, Article 6 and what it means for credit sellers"
 metaTitle: "India's Carbon Market Policy: What It Means for Sellers"
 metaDescription: "How India's NDC goals, the CCTS offset mechanism and Article 6 shape carbon market policy, and what an Indian project developer must do to sell abroad."
 ---

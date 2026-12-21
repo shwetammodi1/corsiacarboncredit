@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credit price history", "historical carbon credit prices", "carbon credit price trends", "EU ETS price history", "CORSIA carbon credit price history"]
 image: "/media/carbon-credit-price-history.jpg"
+coverAlt: "Carbon credit price history and market trends over time"
 metaTitle: "Carbon Credit Price History: Market Trends, Kyoto to 2026"
 metaDescription: "Carbon credit price history from Kyoto to 2026: CDM credits, EU ETS phases, voluntary market averages, CORSIA units and India, with sourced, dated data."
 ---

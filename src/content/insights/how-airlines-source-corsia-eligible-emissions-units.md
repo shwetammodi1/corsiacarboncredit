@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CORSIA emissions unit sourcing", "CORSIA carbon credit procurement", "CORSIA eligible carbon credit suppliers", "CORSIA carbon credit due diligence", "CORSIA eligible emissions units"]
 image: "/media/how-airlines-source-corsia-eligible-emissions-units-1600x900.jpg"
+coverAlt: "Airline CORSIA procurement planning: timing, deadlines and contracts"
 metaTitle: "How Airlines Plan CORSIA Procurement: Timing and Contracts"
 metaDescription: "How airlines plan CORSIA procurement: when to buy, the cancellation deadline, tenders, spot purchases and forward contracts, and how to secure supply."
 ---

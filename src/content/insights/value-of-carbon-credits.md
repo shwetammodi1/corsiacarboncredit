@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["how much is a carbon credit worth", "value of carbon credits", "carbon credit price per tonne", "CORSIA carbon credit price", "voluntary carbon market"]
 image: "/media/value-of-carbon-credits.jpg"
+coverAlt: "Factors that make a carbon credit worth more"
 metaTitle: "What Makes a Carbon Credit Worth More? Value Factors"
 metaDescription: "What makes a carbon credit worth more or less: removal vs avoidance, vintage, co-benefits, quality ratings and registry records, with dated 2026 data."
 ---

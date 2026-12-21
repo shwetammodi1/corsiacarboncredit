@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["ICAO CORSIA carbon credit eligibility", "CORSIA eligible carbon credits", "CORSIA emissions unit eligibility criteria", "CORSIA carbon credit requirements", "CORSIA carbon credit verification"]
 image: "/media/what-makes-a-carbon-credit-corsia-eligible-1600x900.jpg"
+coverAlt: "How a project can make its carbon credits CORSIA eligible"
 metaTitle: "How a Project Can Make Its Credits CORSIA Eligible"
 metaDescription: "What a project developer must do to make carbon credits CORSIA eligible: approved programme, eligible vintage, Letter of Authorisation and registry label."
 ---

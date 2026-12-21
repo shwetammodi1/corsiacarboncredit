@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["CORSIA", "CORSIA carbon market", "carbon credit trading", "CORSIA eligible emissions units", "Article 6"]
 image: "/media/corsia-carbon-market.png"
+coverAlt: "How CORSIA credits trade across primary, secondary, OTC and exchange markets"
 metaTitle: "How CORSIA Credits Trade: Primary, OTC and Exchanges"
 metaDescription: "How airlines buy CORSIA eligible units: primary deals, secondary resale, OTC brokers and exchange contracts, how a deal settles and which route fits."
 ---

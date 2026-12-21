@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/f980b7faeb70f3678ee2e64a3b701c8b9094e9f6-1536x1024.png?w=1200&auto=format"
+coverAlt: "How India's Carbon Credit Trading Scheme works"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/f980b7faeb70f3678ee2e64a3b701c8b9094e9f6-1536x1024.png?w=1200&h=630&fit=crop&fm=jpg"
 sanityOverride: true
 ---

@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["benefits of CORSIA compliance", "CORSIA benefits for airlines", "CORSIA aviation sustainability", "CORSIA environmental benefits", "CORSIA and aviation industry"]
 image: "/media/benefits-of-corsia-compliance-1600x900.jpg"
+coverAlt: "Business case for CORSIA compliance and what airlines gain"
 metaTitle: "CORSIA Compliance: The Business Case for Airlines"
 metaDescription: "The business case for CORSIA compliance: regulatory certainty on international routes, verified ESG data for investors, customer trust and cost planning."
 ---

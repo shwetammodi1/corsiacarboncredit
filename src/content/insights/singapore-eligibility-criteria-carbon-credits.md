@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["Singapore eligibility criteria carbon credits", "International Carbon Credit Framework", "Singapore carbon tax", "Article 6", "Implementation Agreements"]
 image: "/media/singapore-eligibility-criteria-carbon-credits.jpg"
+coverAlt: "Singapore carbon credit eligibility criteria"
 metaTitle: "Singapore Carbon Credit Eligibility Criteria (Carbon Tax)"
 metaDescription: "Which international carbon credits can Singapore companies use against carbon tax? The 7 eligibility principles, Article 6 rules and the 5% limit."
 ---

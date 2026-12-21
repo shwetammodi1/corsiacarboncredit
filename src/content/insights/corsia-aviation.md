@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA aviation", "aviation carbon emissions", "aviation decarbonization", "CORSIA airline requirements", "international aviation emissions"]
 image: "/media/corsia-aviation.jpg"
+coverAlt: "CORSIA and aviation's basket of measures, from sustainable aviation fuel to offsets"
 metaTitle: "CORSIA and Aviation's Basket of Measures: SAF to Offsets"
 metaDescription: "Where CORSIA fits in ICAO's basket of measures for aviation emissions: new aircraft technology, better operations, sustainable aviation fuel and offsets."
 ---

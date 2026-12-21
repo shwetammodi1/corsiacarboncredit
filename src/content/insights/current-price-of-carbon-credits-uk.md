@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["UK carbon credit price", "UK ETS allowance price", "Woodland Carbon Code price", "Peatland Code price", "carbon price per tonne UK"]
 image: "/media/current-price-of-carbon-credits-uk.jpg"
+coverAlt: "Current UK carbon prices and market trends"
 metaTitle: "Current Price of Carbon Credits UK: UKA, Woodland, Peatland"
 metaDescription: "Current price of carbon credits UK: dated UK ETS allowance prices, Woodland and Peatland Code unit prices, how they differ, costs per tonne and price drivers."
 ---

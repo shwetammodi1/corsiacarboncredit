@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["current carbon credit price", "carbon credit value 2026", "carbon credit price per tonne", "CORSIA carbon credit price", "carbon credit price in India"]
 image: "/media/current-value-of-carbon-credits.jpg"
+coverAlt: "Voluntary carbon credit prices by project type in 2026"
 metaTitle: "Voluntary Carbon Credit Prices by Project Type"
 metaDescription: "Voluntary carbon credit prices by project type: renewable energy, cookstoves, REDD+, reforestation, biochar and other removals, each with date and source."
 ---

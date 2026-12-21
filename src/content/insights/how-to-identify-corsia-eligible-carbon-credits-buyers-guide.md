@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/25ce3f6046b90d16cef08f3326448b76c18b5544-1672x940.png?w=1200&auto=format"
+coverAlt: "Registry checks to verify a carbon credit is CORSIA eligible"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/25ce3f6046b90d16cef08f3326448b76c18b5544-1672x940.png?w=1200&h=630&fit=crop&fm=jpg"
 sanityOverride: true
 metaTitle: "How to Verify a Credit Is CORSIA Eligible: Registry Checks"

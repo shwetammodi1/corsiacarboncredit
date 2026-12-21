@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/f78592d9f7a24f1d0d7012a377f6fd7a09efe569-1536x1024.png?w=1200&auto=format"
+coverAlt: "Sourcing CORSIA eligible carbon credits from India"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/f78592d9f7a24f1d0d7012a377f6fd7a09efe569-1536x1024.png?w=1200&h=630&fit=crop&fm=jpg"
 sanityOverride: true
 ---

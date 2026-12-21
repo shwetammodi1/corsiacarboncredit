@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/32daaccc5a025dc163f93901cea3f22c17277657-1672x941.png?w=1200&auto=format"
+coverAlt: "Estimating an airline's CORSIA compliance cost"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/32daaccc5a025dc163f93901cea3f22c17277657-1672x941.png?w=1200&h=630&fit=crop&fm=jpg"
 metaTitle: "How to Estimate an Airline's CORSIA Compliance Cost"
 metaDescription: "Estimate an airline's CORSIA compliance cost: units required × price, plus registry, Letter of Authorization and brokerage fees, with a worked example."

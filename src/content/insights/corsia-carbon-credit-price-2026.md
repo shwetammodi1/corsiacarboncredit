@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CORSIA carbon credit prices", "CORSIA carbon credit price per ton", "CORSIA eligible emissions units price", "CORSIA compliance costs", "aviation carbon credit prices"]
 image: "/media/corsia-carbon-credit-prices-how-much-1600x900.jpg"
+coverAlt: "CORSIA carbon credit price trend for eligible and non-eligible units"
 metaTitle: "CORSIA Credit Price Trend: Eligible vs Non-Eligible Units"
 metaDescription: "How CORSIA eligible credit prices moved in 2026, from US$19 to a US$9.45 low and back to US$13, compared with non-eligible voluntary credits and by phase."
 ---

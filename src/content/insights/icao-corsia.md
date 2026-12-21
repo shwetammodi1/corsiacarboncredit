@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["ICAO CORSIA", "International Civil Aviation Organization CORSIA", "ICAO eligible emissions units", "CORSIA implementation", "ICAO Technical Advisory Body"]
 image: "/media/icao-corsia.jpg"
+coverAlt: "ICAO's role in CORSIA: Annex 16, the TAB and eligible units"
 metaTitle: "ICAO's Role in CORSIA: Annex 16, TAB and Eligible Units"
 metaDescription: "What ICAO does in CORSIA: the Annex 16 Volume IV rules, how the TAB and Council decide eligible emissions units, and what States must do for airlines."
 ---

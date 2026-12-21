@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["CORSIA carbon credit verification", "CORSIA verification standards", "CORSIA verification process", "carbon project validation and verification", "CORSIA eligible emissions units"]
 image: "/media/corsia-carbon-credit-verification-1600x900.jpg"
+coverAlt: "CORSIA carbon credit verification process, from validation to eligibility checks"
 metaTitle: "CORSIA Carbon Credit Verification: Standards and Process"
 metaDescription: "CORSIA carbon credit verification explained: validation vs verification, the standards used, ICAO's programme assessment, documents and eligibility checks."
 ---

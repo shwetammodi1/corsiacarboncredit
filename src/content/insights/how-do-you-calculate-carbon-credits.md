@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["how to calculate carbon credits", "carbon credit formula", "CO2 equivalent calculation", "carbon credit calculation", "global warming potential"]
 image: "/media/how-do-you-calculate-carbon-credits.jpg"
+coverAlt: "Carbon credit calculation formula with a worked example"
 metaTitle: "How to Calculate Carbon Credits: Formula and Worked Example"
 metaDescription: "Calculate carbon credits with one formula: baseline minus project emissions minus leakage. See a step-by-step illustrative Indian rooftop solar example."
 ---

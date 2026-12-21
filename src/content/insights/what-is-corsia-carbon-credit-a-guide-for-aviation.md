@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/5eff724a162af99a87a82db55410821c38427d1c-1672x940.png?w=1200&auto=format"
+coverAlt: "CORSIA carbon credits explained for aviation"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/5eff724a162af99a87a82db55410821c38427d1c-1672x940.png?w=1200&h=630&fit=crop&fm=jpg"
 metaTitle: "What Is a CORSIA Carbon Credit? Simple Guide for Airlines"
 metaDescription: "A CORSIA carbon credit is an ICAO-eligible emissions unit airlines use to offset emissions growth. Learn which units qualify and how to check them."

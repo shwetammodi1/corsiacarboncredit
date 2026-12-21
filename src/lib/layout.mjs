@@ -211,8 +211,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : '<meta name="robots" cont
 <link rel="apple-touch-icon" href="/brand/logo-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://images.unsplash.com">
-${preload}
+${body.includes("https://images.unsplash.com/") ? '<link rel="preconnect" href="https://images.unsplash.com">\n' : ""}${preload}
 <link rel="preload" as="style" href="${FONTS}">
 <link rel="stylesheet" href="${FONTS}" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="${FONTS}"></noscript>

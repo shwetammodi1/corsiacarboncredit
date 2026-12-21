@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/c45fe2c961ecb428eada5acb9d6d6d1d4828c222-1672x941.png?w=1200&auto=format"
+coverAlt: "CORSIA full form, meaning and purpose in aviation"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/c45fe2c961ecb428eada5acb9d6d6d1d4828c222-1672x941.png?w=1200&h=630&fit=crop&fm=jpg"
 metaTitle: "CORSIA Full Form: Meaning, Phases & How It Works (2026)"
 metaDescription: "CORSIA full form is Carbon Offsetting and Reduction Scheme for International Aviation. See what it means, its phases and how airlines comply."

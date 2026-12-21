@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA carbon credits insurance", "carbon credit insurance", "corresponding adjustment insurance", "carbon credit delivery risk", "CORSIA compliance risk"]
 image: "/media/corsia-carbon-credits-insurance.jpg"
+coverAlt: "CORSIA carbon credits insurance coverage and risk protection"
 metaTitle: "CORSIA Carbon Credits Insurance: Coverage, Risks, Protection"
 metaDescription: "CORSIA carbon credits insurance explained: corresponding adjustment cover, approved insurers, what policies cover and exclude, costs and buffers vs insurance."
 ---

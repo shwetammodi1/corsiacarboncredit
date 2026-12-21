@@ -11,6 +11,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/82b5b12a5cffd7f45bfc3543ff67818a4ddf9c8e-1672x941.png?w=1200&auto=format"
+coverAlt: "CORSIA compliance calendar with MRV steps and cancellation deadlines"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/82b5b12a5cffd7f45bfc3543ff67818a4ddf9c8e-1672x941.png?w=1200&h=630&fit=crop&fm=jpg"
 sanityOverride: true
 ---

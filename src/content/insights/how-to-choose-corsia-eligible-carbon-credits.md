@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CORSIA eligible carbon credits", "CORSIA eligible emissions units", "CORSIA carbon credit selection", "CORSIA compliance credits", "CORSIA credit verification"]
 image: "/media/how-to-choose-corsia-eligible-carbon-credits-1600x900.jpg"
+coverAlt: "Choosing CORSIA eligible carbon credits by quality, risk and price"
 metaTitle: "Choosing CORSIA Eligible Credits: Quality, Risk and Price"
 metaDescription: "Several CORSIA eligible credits on offer? Compare them on project quality, delivery risk, price, co-benefits and supplier strength to build the right mix."
 ---

@@ -8,6 +8,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CCP label", "Core Carbon Principles", "ICVCM", "CCP-Eligible programmes", "CCP-Approved methodologies"]
 image: ""
+coverAlt: "Nature landscape photo for the guide to ICVCM's Core Carbon Principles label"
 metaTitle: "CCP Label Explained: ICVCM's Core Carbon Principles"
 metaDescription: "What the CCP label means, how credits earn it through ICVCM's two-tick test, which programmes qualify, and what it means for buyers and Indian developers."
 faqSchema: true

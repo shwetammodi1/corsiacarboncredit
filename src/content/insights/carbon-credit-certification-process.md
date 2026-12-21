@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credit certification", "validation", "verification", "carbon registry", "CORSIA eligible carbon credits"]
 image: "/media/carbon-credit-certification-process.png"
+coverAlt: "Carbon credit certification steps, from validation and verification audits to issuance"
 metaTitle: "Carbon Credit Certification: How Audits Work"
 metaDescription: "What a VVB checks at validation and verification, the documents a carbon project needs, common audit mistakes and how developers can prepare for the audit."
 ---

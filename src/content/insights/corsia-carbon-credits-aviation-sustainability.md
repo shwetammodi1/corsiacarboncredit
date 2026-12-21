@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA eligible carbon credits", "aviation sustainability", "CORSIA eligible emissions units", "aviation decarbonization", "sustainable aviation fuels"]
 image: "/media/corsia-carbon-credits-aviation-sustainability-1500x1000.jpg"
+coverAlt: "CORSIA eligible carbon credits and their role in aviation sustainability"
 metaTitle: "CORSIA Eligible Carbon Credits and Aviation Sustainability"
 metaDescription: "Why CORSIA eligible carbon credits matter for aviation sustainability: their role, integrity rules, co-benefits, how they work with SAF and their limitations."
 ---

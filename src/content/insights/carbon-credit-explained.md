@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["carbon credit explained", "what is a carbon credit", "how carbon credits work", "types of carbon credits", "CORSIA carbon credits"]
 image: "/media/carbon-credit-explained.png"
+coverAlt: "Beginner's guide to carbon credits, with common questions and myths"
 metaTitle: "Carbon Credits for Beginners: Common Questions and Myths"
 metaDescription: "Carbon credits for beginners in plain English: what one credit means, who checks it, and myths such as whether buying credits makes your emissions zero."
 ---

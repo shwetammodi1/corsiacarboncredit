@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credits regulations", "Article 6", "compliance carbon market", "Carbon Credit Trading Scheme", "CORSIA regulations"]
 image: "/media/carbon-credits-regulations.webp"
+coverAlt: "Global carbon credit regulations and compliance requirements"
 metaTitle: "Carbon Credits Regulations: Global Rules and Policies Guide"
 metaDescription: "Carbon credits regulations explained: Paris Agreement Article 6, voluntary vs compliance markets, programme rules, India's CCTS, double counting and CORSIA."
 ---

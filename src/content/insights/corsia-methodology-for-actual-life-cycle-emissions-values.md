@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/ac8d2100cef9f61c66f124e1ae3cf35396699e26-1536x1024.png?w=1200&auto=format"
+coverAlt: "CORSIA methodology for actual life cycle emissions values"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/ac8d2100cef9f61c66f124e1ae3cf35396699e26-1536x1024.png?w=1200&h=630&fit=crop&fm=jpg"
 canonical: "https://corsiacarboncredit.in/blog/corsia-methodology-actual-life-cycle-emissions-values/"
 sanityOverride: true

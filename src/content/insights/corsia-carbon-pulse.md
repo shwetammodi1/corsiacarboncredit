@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/e40f2b1f0a9a0017f6287c059a9b53f1149870cf-1672x941.png?w=1200&auto=format"
+coverAlt: "CORSIA market indicators that carbon credit buyers should track"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/e40f2b1f0a9a0017f6287c059a9b53f1149870cf-1672x941.png?w=1200&h=630&fit=crop&fm=jpg"
 sanityOverride: true
 metaTitle: "CORSIA Market Indicators: What Buyers Should Track"

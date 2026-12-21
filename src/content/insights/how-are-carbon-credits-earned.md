@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["how to earn carbon credits", "carbon credits for farmers", "carbon credits for landowners", "carbon credit income", "carbon offset projects"]
 image: "/media/how-are-carbon-credits-earned.jpg"
+coverAlt: "Farmers, MSMEs, factories and projects that can earn carbon credits"
 metaTitle: "Who Can Earn Carbon Credits? Farmers, MSMEs and Projects"
 metaDescription: "Who can earn carbon credits? How farmers, MSMEs, factories and renewable, forestry or waste projects qualify, and how small sites join through aggregation."
 ---

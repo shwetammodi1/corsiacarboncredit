@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "India Carbon Market"
 tags: ["carbon credits law in India", "Energy Conservation Amendment Act 2022", "Carbon Credit Trading Scheme", "GHG emission intensity target rules", "carbon credit certificate"]
 image: "/media/carbon-credits-law-in-india.jpg"
+coverAlt: "Timeline of carbon credit laws, amendments and notifications in India"
 metaTitle: "Carbon Credit Law in India: Acts and Notifications Timeline"
 metaDescription: "India's carbon credit law in date order: the Energy Conservation Act, its 2022 amendment, CCTS 2023, the 2025 target rules and CERC's 2026 trading rules."
 ---

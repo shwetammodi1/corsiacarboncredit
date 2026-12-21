@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/eb612cd40c8440f2a84c41e06ad2c0672fd6f32d-1672x941.png?w=1200&auto=format"
+coverAlt: "How carbon credits are used: applications and benefits"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/eb612cd40c8440f2a84c41e06ad2c0672fd6f32d-1672x941.png?w=1200&h=630&fit=crop&fm=jpg"
 sanityOverride: true
 ---

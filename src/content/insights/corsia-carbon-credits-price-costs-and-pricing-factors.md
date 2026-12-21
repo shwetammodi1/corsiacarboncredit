@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/fcdf68a093c5eab20af297ddba81206d61b9eeab-1672x941.png?w=1200&auto=format"
+coverAlt: "CORSIA carbon credit costs and the factors that set prices"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/fcdf68a093c5eab20af297ddba81206d61b9eeab-1672x941.png?w=1200&h=630&fit=crop&fm=jpg"
 metaTitle: "CORSIA Carbon Credit Price 2026: Costs & Price Drivers"
 metaDescription: "CORSIA eligible carbon credit prices explained: dated price signals, why eligible units often cost more and how airlines budget for compliance."

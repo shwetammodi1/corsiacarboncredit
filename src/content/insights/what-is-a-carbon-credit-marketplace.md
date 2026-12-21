@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["carbon credit marketplace", "carbon credit trading platform", "carbon credit exchange", "buy and sell carbon credits", "voluntary carbon market"]
 image: "/media/what-is-a-carbon-credit-marketplace.jpg"
+coverAlt: "How a carbon credit marketplace connects buyers and sellers"
 metaTitle: "What Is a Carbon Credit Marketplace? Buyers, Sellers, Prices"
 metaDescription: "What is a carbon credit marketplace? Learn how platforms connect buyers and sellers, how prices are set, what to check before buying, and the role in CORSIA."
 ---

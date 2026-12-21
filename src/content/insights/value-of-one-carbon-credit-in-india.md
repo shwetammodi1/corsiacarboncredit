@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "India Carbon Market"
 tags: ["carbon credit value in India", "one carbon credit price in India", "Carbon Credit Certificate price", "Indian carbon market", "Carbon Credit Trading Scheme"]
 image: "/media/value-of-one-carbon-credit-in-india.jpg"
+coverAlt: "Value of one carbon credit in India"
 metaTitle: "What Is the Value of One Carbon Credit in India? 2026 Guide"
 metaDescription: "What is the value of one carbon credit in India? Why CCCs have no official price yet, what Indian voluntary credits sell for, sample values and price drivers."
 ---

@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: ["CORSIA carbon credits news", "latest CORSIA news", "ICAO CORSIA updates", "CORSIA carbon market news", "CORSIA eligible emissions units"]
 image: "/media/corsia-carbon-credits-news.jpg"
+coverAlt: "Latest CORSIA carbon credits news and market updates"
 metaTitle: "CORSIA Carbon Credits News and Market Updates (2026)"
 metaDescription: "CORSIA carbon credits news for 2026: ICAO and TAB decisions, eligible unit programmes, the supply shortfall, prices and what airlines should watch."
 ---

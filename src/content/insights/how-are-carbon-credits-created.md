@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["how are carbon credits created", "carbon credit creation process", "carbon credit issuance", "carbon credit verification", "carbon offset projects"]
 image: "/media/how-are-carbon-credits-created.jpg"
+coverAlt: "Steps in how carbon credits are created"
 metaTitle: "How Are Carbon Credits Created? Step-by-Step Process Guide"
 metaDescription: "How are carbon credits created? Follow every step, from project design, baselines and additionality to validation, verification and registry issuance."
 ---

@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA requirements", "CORSIA compliance requirements", "CORSIA reporting requirements", "CORSIA verification requirements", "CORSIA offsetting requirements"]
 image: "/media/corsia-requirements.jpg"
+coverAlt: "CORSIA requirements checklist: who is covered, who is exempt and what to file"
 metaTitle: "CORSIA Requirements Checklist: Who Is Covered, What to File"
 metaDescription: "CORSIA requirements checklist for airlines: who is covered, who is exempt and what to file, from the monitoring plan and emissions report to cancellation."
 ---

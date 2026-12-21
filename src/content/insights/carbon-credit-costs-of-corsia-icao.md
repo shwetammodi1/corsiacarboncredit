@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CORSIA carbon credit cost", "CORSIA compliance costs", "CORSIA eligible emissions units", "carbon credit prices", "ICAO"]
 image: "/media/carbon-credit-costs-of-corsia-icao.jpg"
+coverAlt: "CORSIA carbon credit prices by programme and project type"
 metaTitle: "CORSIA Credit Prices by Programme and Project Type"
 metaDescription: "How CORSIA eligible credit prices differ by crediting programme and project type, avoidance versus removal, and what buyers should compare in each quote."
 ---

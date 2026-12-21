@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA offsetting requirements", "CORSIA offsetting formula", "CORSIA Sector Growth Factor", "CORSIA Individual Growth Factor", "CORSIA eligible fuels"]
 image: "/media/how-airlines-calculate-corsia-offset-requirements-1600x900.jpg"
+coverAlt: "How airlines calculate their CORSIA offset requirements"
 metaTitle: "How Do Airlines Calculate Their CORSIA Offset Requirements?"
 metaDescription: "How airlines calculate CORSIA offset requirements: covered emissions, 85% baseline, sector and individual growth factors, eligible fuels and worked examples."
 ---

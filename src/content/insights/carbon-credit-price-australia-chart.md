@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["ACCU price chart", "Australian carbon credit unit price", "carbon credit price Australia", "Australian carbon market", "ACCU historical prices"]
 image: "/media/carbon-credit-price-australia-chart.jpg"
+coverAlt: "Australian carbon credit (ACCU) price chart with historical trends"
 metaTitle: "Carbon Credit Price Australia: ACCU Price Chart 2021–2026"
 metaDescription: "ACCU price chart from 2021 to 2026 with sourced spot prices, the 2022 record high, the latest 2026 spot price and what moves Australian carbon credit prices."
 ---

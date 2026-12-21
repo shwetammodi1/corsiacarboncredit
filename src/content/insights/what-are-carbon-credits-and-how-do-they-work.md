@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/235742a001da09c2ce0c08a4a857e44c9f18669e-1672x941.png?w=1200&auto=format"
+coverAlt: "Life of a carbon credit from project to retirement"
 ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/235742a001da09c2ce0c08a4a857e44c9f18669e-1672x941.png?w=1200&h=630&fit=crop&fm=jpg"
 metaTitle: "How Carbon Credits Work: From Project to Retirement"
 metaDescription: "Follow a carbon credit step by step: project design, validation, verification, issuance into a registry, purchase and retirement so it cannot be reused."

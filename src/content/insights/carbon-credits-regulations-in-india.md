@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "India Carbon Market"
 tags: ["carbon credits regulations in India", "Carbon Credit Trading Scheme", "Indian Carbon Market", "BEE", "carbon credit certificate"]
 image: "/media/carbon-credits-regulations-in-india.jpg"
+coverAlt: "India's CCTS compliance mechanism for obligated entities, targets and credit surrender"
 metaTitle: "CCTS Compliance Mechanism: Rules for Obligated Entities"
 metaDescription: "Who must comply under India's CCTS, how emission intensity targets work per unit of output, and when obligated entities earn or must surrender CCCs."
 ---

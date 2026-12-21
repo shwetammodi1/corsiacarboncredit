@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA monitoring and reporting", "CORSIA MRV system", "CORSIA emissions monitoring plan", "ICAO CORSIA CERT", "CORSIA emissions unit cancellation"]
 image: "/media/corsia-monitoring-and-reporting-1600x900.jpg"
+coverAlt: "How carbon offset monitoring and reporting works under CORSIA"
 metaTitle: "How Does Carbon Offset Monitoring and Reporting Work Under CORSIA?"
 metaDescription: "How CORSIA monitoring and reporting work: monitoring plans, fuel use methods, CERT, annual Emissions Reports, verification, State review and unit cancellation."
 ---

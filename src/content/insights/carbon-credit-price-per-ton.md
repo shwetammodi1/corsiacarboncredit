@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["carbon credit price per ton", "cost of one carbon credit", "voluntary carbon market prices", "CORSIA carbon credit price", "carbon offset price per ton"]
 image: "/media/carbon-credit-price-per-ton.jpg"
+coverAlt: "Carbon credit price per ton by market and credit type"
 metaTitle: "Carbon Credit Price Per Ton (2026): Rates by Market & Type"
 metaDescription: "How much does one carbon credit cost per tonne in 2026? Compare dated prices by market and project type, CORSIA unit prices and cost drivers."
 ---

@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credit vs carbon offset", "carbon offsetting", "carbon credit retirement", "voluntary carbon market", "CORSIA carbon credits"]
 image: "/media/carbon-credit-vs-carbon-offset.png"
+coverAlt: "Carbon credit compared with carbon offset"
 metaTitle: "Carbon Credit vs Carbon Offset: Key Differences Explained"
 metaDescription: "What is the difference between a carbon credit and a carbon offset? Learn their meanings, how credits become offsets through retirement, and how CORSIA fits."
 ---

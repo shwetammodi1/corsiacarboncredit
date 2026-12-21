@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["Sustainable Aviation Fuel in CORSIA", "CORSIA Eligible Fuels", "SAF and CORSIA compliance", "SAF lifecycle emissions", "CORSIA fuel sustainability criteria"]
 image: "/media/corsia-eligible-fuels-sustainable-aviation-fuel-1600x900.jpg"
+coverAlt: "How sustainable aviation fuel reduces airline CORSIA offsetting requirements"
 metaTitle: "CORSIA Eligible Fuels: How SAF Cuts Airline Offsetting Needs"
 metaDescription: "CORSIA eligible fuels explained: SAF vs LCAF, sustainability criteria, life cycle values, approved schemes, and how airlines claim fuel to reduce offsetting."
 ---

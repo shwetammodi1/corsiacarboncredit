@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["how to buy CORSIA eligible carbon credits", "buy CORSIA carbon credits", "CORSIA eligible emissions units", "CORSIA procurement", "CORSIA carbon credits 2026"]
 image: "/media/how-to-buy-corsia-eligible-carbon-credits-1600x900.jpg"
+coverAlt: "Buying channels and steps for CORSIA eligible carbon credits"
 metaTitle: "How to Buy CORSIA Eligible Credits: Channels and Steps"
 metaDescription: "Buy CORSIA eligible credits direct from a developer, via a broker, exchange or marketplace, or forward. Steps to follow and what to put in the contract."
 ---

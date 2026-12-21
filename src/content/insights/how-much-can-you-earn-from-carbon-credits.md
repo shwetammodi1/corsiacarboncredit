@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Carbon Market Guides"
 tags: ["carbon credit earnings", "carbon credit income", "carbon credit profit", "carbon credits for farmers", "carbon credit price per ton"]
 image: "/media/how-much-can-you-earn-from-carbon-credits.jpg"
+coverAlt: "Carbon credit earnings worked out in Indian rupees"
 metaTitle: "How Much Can You Earn From Carbon Credits? Worked Examples"
 metaDescription: "Estimate carbon credit earnings: credits sold × price, minus validation, verification, registry and broker fees, with small, medium and large INR examples."
 ---

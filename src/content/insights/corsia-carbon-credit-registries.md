@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Airline Compliance"
 tags: ["CORSIA carbon credit registries", "CORSIA programme registry", "ICAO CORSIA Central Registry", "carbon credit serial numbers", "CORSIA carbon credit cancellation"]
 image: "/media/corsia-carbon-credit-registries-1600x900.jpg"
+coverAlt: "CORSIA registries: opening an account, transferring and cancelling units"
 metaTitle: "CORSIA Registries: Open an Account and Cancel Units"
 metaDescription: "Practical registry steps for CORSIA: opening an account, receiving unit transfers, cancelling units for CORSIA and the proof an airline gives its State."
 ---

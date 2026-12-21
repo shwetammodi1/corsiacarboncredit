@@ -9,6 +9,7 @@ reviewedDate: ""
 topic: "Buying Credits"
 tags: ["ACCU price", "Australian carbon credit price", "carbon credit value Australia", "current ACCU price", "carbon credit trading Australia"]
 image: "/media/how-much-is-a-carbon-credit-worth-in-australia.jpg"
+coverAlt: "ACCU value and how the project method shapes it"
 metaTitle: "What Is an ACCU Worth? Value by Project Method"
 metaDescription: "Why one ACCU can be worth more than another: generic versus method-specific units, co-benefits, vintage, buyer needs and what sellers can do to add value."
 ---
