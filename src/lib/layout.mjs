@@ -171,7 +171,7 @@ const breadcrumbGraph = (crumbs) => ({
 
 const ldScript = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`;
 
-export function page({ path, title, fullTitle: exactTitle, description, body, jsonld, ogImage, ogType = "website", noindex, preload = "", breadcrumbs, canonical }) {
+export function page({ path, title, fullTitle: exactTitle, description, body, jsonld, ogImage, ogImageAlt, ogType = "website", noindex, preload = "", breadcrumbs, canonical }) {
   // Per-page overrides in src/data/seo.js win over the defaults passed in by the builder.
   const o = seo[path] || {};
   title = o.title ?? title;
@@ -202,11 +202,13 @@ ${noindex ? '<meta name="robots" content="noindex">' : '<meta name="robots" cont
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${og}">
-<meta name="twitter:card" content="summary_large_image">
+${og === ogImage && ogImageAlt ? `<meta property="og:image:alt" content="${esc(ogImageAlt)}">
+` : ""}<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(fullTitle)}">
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${og}">
-<meta name="theme-color" content="#10261f">
+${og === ogImage && ogImageAlt ? `<meta name="twitter:image:alt" content="${esc(ogImageAlt)}">
+` : ""}<meta name="theme-color" content="#10261f">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/brand/logo-512.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">

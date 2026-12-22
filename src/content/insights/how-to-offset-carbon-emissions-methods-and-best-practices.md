@@ -14,7 +14,7 @@ ogImage: "https://cdn.sanity.io/images/gai5n7ff/corsia/1b948794e44076b1f5fb38b0c
 sanityOverride: true
 ---
 
-### What Does It Mean to Offset Carbon Emissions?
+## What Does It Mean to Offset Carbon Emissions?
 
 To offset [carbon emissions](https://corsiacarboncredit.in/blog/carbon-credit-near-me-how-to-find-and-evaluate-providers/) means to finance emissions reductions or carbon removals elsewhere to compensate for emissions your own activities produce. The compensation is usually made with carbon credits, which are retired so they cannot be used again.
 
@@ -24,11 +24,11 @@ Offsetting is different from cutting emissions at source. Installing efficient e
 
 Credit quality also varies. The credibility of an offset depends on the underlying project, the methodology used to calculate its impact, independent verification, and the requirements of the programme that issued it. Two credits with the same tonnage can differ greatly in integrity.
 
-### How Does Carbon Emissions Offsetting Work?
+## How Does Carbon Emissions Offsetting Work?
 
 Offsetting follows a sequence. The credit purchase comes near the end, not the start.
 
-#### The Step-by-Step Process
+### The Step-by-Step Process
 
 1. **Measure your emissions.** Use a recognised method such as the Greenhouse Gas Protocol, which groups emissions into Scope 1 (direct), Scope 2 (purchased energy) and Scope 3 (value chain).
 2. **Identify the main sources.** Find the activities that account for most of your footprint, such as electricity, fuel, freight or flights.
@@ -41,13 +41,13 @@ Offsetting follows a sequence. The credit purchase comes near the end, not the s
 
 Emissions inventories and offset purchases are separate activities. Buying credits does not measure your emissions, and it does not reduce your direct emissions.
 
-#### An Illustrative Business Example
+### An Illustrative Business Example
 
 Consider a hypothetical manufacturer in India. The figures below are illustrative only and are not real company data.
 
 The company measures 5,000 tCO₂e in a year. Through efficiency upgrades and a switch to renewable electricity, it plans to cut 3,000 tCO₂e over time. The remaining 2,000 tCO₂e come from processes it cannot yet change. It may then choose to retire verified credits for part or all of that remainder, while continuing to look for further reductions and reporting the split openly.
 
-### What Are the Main Methods to Offset Carbon Emissions?
+## What Are the Main Methods to Offset Carbon Emissions?
 
 Carbon offsetting methods fall into several project categories. Each can generate credits when it is well designed, measured and verified:
 
@@ -59,7 +59,7 @@ Carbon offsetting methods fall into several project categories. Each can generat
 - **Agricultural emissions reduction:** Practices such as improved rice management or cleaner cooking that cut emissions.
 - **Carbon removal:** Technological approaches, such as direct air capture with storage, and eligible nature-based removals such as mangrove restoration.
 
-#### Avoided Emissions, Reductions and Removals
+### Avoided Emissions, Reductions and Removals
 
 These terms are not interchangeable. Avoided emissions prevent a release that would otherwise have occurred, such as protecting a forest from clearing. Emissions reductions lower emissions from an ongoing activity, such as capturing landfill methane. [Carbon dioxide](https://corsiacarboncredit.in/blog/what-is-corsia-carbon-credit-a-guide-for-aviation/) removal takes CO₂ out of the atmosphere and stores it.
 
@@ -67,13 +67,13 @@ Not every solar installation, tree-planting drive or sustainability initiative a
 
 When comparing options, consider the methodology, additionality, measurement, permanence where relevant, leakage, independent verification and the intended use of the credits.
 
-### Benefits, Limitations and Best Practices for Carbon Offsetting
+## Benefits, Limitations and Best Practices for Carbon Offsetting
 
-#### Potential Benefits
+### Potential Benefits
 
 Offsetting can direct finance to climate projects that might struggle to find funding. It gives organisations a way to address residual emissions that cannot yet be eliminated. Airlines, manufacturers, logistics firms and companies managing supply chain emissions may use credits in different ways, while individuals can use them to address unavoidable personal emissions such as travel.
 
-#### Limitations to Understand
+### Limitations to Understand
 
 Offsetting has real constraints:
 
@@ -85,13 +85,13 @@ Offsetting has real constraints:
 - **Variable quality:** Credits suit different purposes, and not all are equal.
 - **Misleading claims:** Offsetting does not automatically make a product, organisation or individual carbon neutral.
 
-#### A Responsible Approach
+### A Responsible Approach
 
 Measure emissions, prioritise feasible direct reductions, set credible reduction targets, and consider high-integrity credits for residual emissions. Report transparently, including how much you reduced directly and how many credits you retired.
 
 In India, businesses should also watch the Carbon Credit Trading Scheme. The Ministry of Power notified it in June 2023 under the Energy Conservation Act, 2001, and an amendment in December 2023 added an offset mechanism for non-obligated entities. Voluntary credits and scheme-specific certificates follow different rules, so they should not be treated as interchangeable.
 
-### How to Choose Carbon Credits and How CORSIA Carbon Credit Can Help
+## How to Choose Carbon Credits and How CORSIA Carbon Credit Can Help
 
 Before buying, evaluate each credit against a consistent set of checks:
 
@@ -106,19 +106,19 @@ Before buying, evaluate each credit against a consistent set of checks:
 
 The last point matters most. A credit that works well for a voluntary climate commitment may not satisfy a compliance scheme. You can learn more in our guide on what a carbon credit is and how it works.
 
-#### Understanding CORSIA Carbon Offsetting
+### Understanding CORSIA Carbon Offsetting
 
 CORSIA (Carbon Offsetting and Reduction Scheme for International Aviation) was established by the International Civil Aviation Organization (ICAO). Aircraft operators covered by the scheme must follow its requirements, and not all carbon credits qualify for CORSIA compliance.
 
 Eligibility depends on several factors. The units must come from a programme that ICAO has approved for the relevant compliance period and must meet its published conditions. For the first phase, eligible units generally represent reductions generated between 1 January 2021 and 31 December 2026, from projects whose first crediting period began on or after 1 January 2016. Host-country authorisation and a corresponding adjustment are also required where the applicable framework calls for them, so the same tonne is not counted twice. ICAO updates its list of eligible units, so always check the latest edition before purchasing.
 
-#### How CORSIA Carbon Credit Can Help
+### How CORSIA Carbon Credit Can Help
 
 CORSIA Carbon Credit is a marketplace and advisory desk operated from Indore. Its CORSIA services cover offsetting requirement calculation, eligible unit sourcing and pre-purchase due diligence, registry transfer and cancellation, and support with emissions monitoring plans and annual reports. Its carbon credit marketplace lists projects with registry, vintage and project-type details, and the site notes that listings remain subject to confirmation of availability, eligibility and registry status.
 
 Not every listed credit is CORSIA-eligible, and a purchase does not by itself guarantee compliance. Before sourcing units for aviation, review the CORSIA-eligible units checklist and confirm each unit against ICAO’s current requirements.
 
-### Quick checklist
+## Quick checklist
 
 Work through these in order, since the credit purchase belongs near the end:
 
@@ -132,16 +132,16 @@ Work through these in order, since the credit purchase belongs near the end:
 
 When you reach the buying stage, [ask our team to help source units](/contact/) that fit your purpose.
 
-### Frequently Asked Questions
+## Frequently Asked Questions
 
-#### 1. How can a business offset its carbon emissions?
+### 1. How can a business offset its carbon emissions?
 
 A business should measure its footprint, reduce avoidable emissions, and calculate what remains. It can then select verified credits from credible programmes, retire them in a registry, and report the approach transparently.
 
-#### 2. What is the difference between carbon reduction and carbon offsetting?
+### 2. What is the difference between carbon reduction and carbon offsetting?
 
 Carbon reduction lowers emissions from your own operations. Carbon offsetting finances reductions or removals outside your operations to compensate for emissions you still produce.
 
-#### 3. Are all carbon credits suitable for offsetting emissions?
+### 3. Are all carbon credits suitable for offsetting emissions?
 
 No. Quality depends on the methodology, additionality, verification, permanence, leakage controls and registry records. Suitability also depends on the purpose, since voluntary and compliance uses have different rules.

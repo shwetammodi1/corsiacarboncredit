@@ -112,6 +112,15 @@ const covers = new Map();
   }
   if (made) console.log(`  Made ${made} WebP cover files`);
 }
+// og:image for an article: its own cover as an absolute JPG/PNG URL. Social platforms do not all read
+// WebP, so a WebP-only cover falls back to the site default. Sanity's auto=format is dropped for the
+// same reason, so crawlers get the original file type.
+const ogCover = (a) => {
+  if (a.ogImage) return a.ogImage;
+  if (!a.image || /\.webp$/i.test(a.image)) return undefined;
+  if (a.image.startsWith("https://cdn.sanity.io/")) { const url = new URL(a.image); url.searchParams.delete("auto"); return url.toString(); }
+  return absUrl(a.image);
+};
 // A post whose canonical points at another URL is a duplicate kept for its links; it is left out of card lists.
 const ownCanonical = (a) => !a.canonical || a.canonical === `${site.url}/blog/${a.slug}/`;
 const cardInsights = insights.filter(ownCanonical);
@@ -287,7 +296,7 @@ const projectCard = (p, i = 0, eager = false) => `<a class="pcard" href="/market
 </a>`;
 
 const articleCard = (a, base) => `<a class="acard" href="/${base}/${a.slug}/" data-topic="${esc(a.topic || a.section)}">
-  <div class="acard__img">${base === "blog" ? cardImg(a) : `<img src="${a.image}" alt="" loading="lazy" decoding="async" width="1200" height="630">`}</div>
+  <div class="acard__img">${base === "blog" ? cardImg(a) : `<img src="${a.image}" alt="${esc(a.title)}" loading="lazy" decoding="async" width="1200" height="630">`}</div>
   <div class="acard__meta"><span class="t">${esc(a.topic || a.section)}</span>${a.date ? `<span>${dateLong(a.date)}</span>` : ""}</div>
   <h3>${esc(a.title)}</h3>
   <p>${esc(a.excerpt)}</p>
@@ -1088,7 +1097,7 @@ ${ctaBand()}`;
 </div></div>
 <div style="height:80px"></div>`;
     emit(`/knowledge-base/${a.slug}/`, page({
-      path: `/knowledge-base/${a.slug}/`, title: a.metaTitle || a.title, description: a.metaDescription || a.excerpt, body, ogType: "article", ogImage: a.ogImage,
+      path: `/knowledge-base/${a.slug}/`, title: a.metaTitle || a.title, description: a.metaDescription || a.excerpt, body, ogType: "article", ogImage: ogCover(a), ogImageAlt: a.title,
       breadcrumbs: [{ name: "Knowledge Base", url: "/knowledge-base/" }, { name: t.section, url: `/knowledge-base/topic/${t.slug}/` }, { name: a.title, url: `/knowledge-base/${a.slug}/` }],
       jsonld: [articleLd(a, `/knowledge-base/${a.slug}/`, "TechArticle", a.section), ...(FAQ_PAGES.has(a.slug) ? [faqLd(a.body)].filter(Boolean) : [])],
     }));
@@ -1175,7 +1184,7 @@ ${related.length ? `<section class="section section--rule section--paper2" style
 </div></section>` : ""}
 ${ctaBand()}`;
     emit(`/blog/${a.slug}/`, page({
-      path: `/blog/${a.slug}/`, title: a.metaTitle || a.title, description: a.metaDescription || a.excerpt, body, ogType: "article", ogImage: a.ogImage, canonical: a.canonical, preload: coverPreload(a),
+      path: `/blog/${a.slug}/`, title: a.metaTitle || a.title, description: a.metaDescription || a.excerpt, body, ogType: "article", ogImage: ogCover(a), ogImageAlt: a.coverAlt || a.title, canonical: a.canonical, preload: coverPreload(a),
       breadcrumbs: [{ name: "Blog", url: "/blog/" }, { name: a.title, url: `/blog/${a.slug}/` }],
       jsonld: [
         articleLd(a, `/blog/${a.slug}/`, "BlogPosting", a.topic),
