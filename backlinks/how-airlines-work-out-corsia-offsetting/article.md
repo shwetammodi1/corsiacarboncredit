@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "how airlines calculate CORSIA offset requirements", to https://corsiacarboncredit.in/blog/how-airlines-calculate-corsia-offset-requirements/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** how-airlines-work-out-corsia-offsetting-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "How Airlines Work Out Their CORSIA Offsetting Requirement", with a calculator icon and the topics Covered routes, 85% of 2019 baseline and Sector growth factor.
+
 ---
 
 # How Airlines Work Out Their CORSIA Offsetting Requirement

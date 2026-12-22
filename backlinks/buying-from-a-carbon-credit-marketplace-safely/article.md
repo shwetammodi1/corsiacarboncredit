@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "CORSIA Carbon Credits", to https://corsiacarboncredit.in/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** buying-from-a-carbon-credit-marketplace-safely-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "Buying From a Carbon Credit Marketplace Safely: What to Check Before You Pay", with a shopping cart icon and the topics How a purchase flows, Buyer checklist and Aviation buyers.
+
 ---
 
 # Buying From a Carbon Credit Marketplace Safely: What to Check Before You Pay

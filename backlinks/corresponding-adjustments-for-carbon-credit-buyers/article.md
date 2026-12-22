@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "corresponding adjustments explained in plain terms", to https://corsiacarboncredit.in/knowledge-base/corresponding-adjustments-made-simple/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** corresponding-adjustments-for-carbon-credit-buyers-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "Corresponding Adjustments and Letters of Authorisation: A Guide for Carbon Credit Buyers", with a handshake icon and the topics Letter of Authorisation, Corresponding adjustments and What buyers need.
+
 ---
 
 # Corresponding Adjustments and Letters of Authorisation: A Guide for Carbon Credit Buyers

@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "CORSIA Carbon Credits", to https://corsiacarboncredit.in/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** what-the-ccp-label-means-for-carbon-credit-buyers-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "What the CCP Label Means for Carbon Credit Buyers", with a quality badge icon and the topics Core Carbon Principles, The two-tick test and What the label tells you.
+
 ---
 
 # What the CCP Label Means for Carbon Credit Buyers

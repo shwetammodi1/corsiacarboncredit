@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "CORSIA compliance calendar", to https://corsiacarboncredit.in/knowledge-base/corsia-compliance-calendar/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** corsia-compliance-calendar-for-airlines-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "The CORSIA Compliance Calendar for Airlines: What Happens When", with a calendar icon and the topics The annual cycle, The compliance period and Key deadlines.
+
 ---
 
 # The CORSIA Compliance Calendar for Airlines: What Happens When

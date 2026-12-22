@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "CORSIA eligible fuels and SAF", to https://corsiacarboncredit.in/blog/corsia-eligible-fuels-sustainable-aviation-fuel/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** sustainable-aviation-fuel-and-corsia-offsets-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "Sustainable Aviation Fuel and CORSIA: How Fuel Claims Differ from Offsets", with a fuel drop icon and the topics CORSIA eligible fuels, Fuel claims vs offsets and Documents needed.
+
 ---
 
 # Sustainable Aviation Fuel and CORSIA: How Fuel Claims Differ from Offsets

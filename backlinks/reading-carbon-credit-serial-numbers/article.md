@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "checking carbon registries and serial numbers", to https://corsiacarboncredit.in/knowledge-base/carbon-registries-and-serial-numbers/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** reading-carbon-credit-serial-numbers-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "Reading Carbon Credit Serial Numbers: How Buyers Check a Credit Is Real", with a barcode icon and the topics Issuance and transfer, Reading a serial number and Checking an offer.
+
 ---
 
 # Reading Carbon Credit Serial Numbers: How Buyers Check a Credit Is Real

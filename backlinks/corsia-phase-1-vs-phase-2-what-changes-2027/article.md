@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "differences between CORSIA Phase 1 and Phase 2", to https://corsiacarboncredit.in/blog/corsia-phase-1-vs-phase-2/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** corsia-phase-1-vs-phase-2-what-changes-2027-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "CORSIA Phase 1 vs Phase 2: What Changes for Airlines in 2027", with a route icon and the topics Phase 1: 2024–2026, Phase 2: 2027–2035 and What airlines should do.
+
 ---
 
 # CORSIA Phase 1 vs Phase 2: What Changes for Airlines in 2027

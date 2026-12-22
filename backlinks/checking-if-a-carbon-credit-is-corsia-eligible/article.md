@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "registry checks for CORSIA eligible credits", to https://corsiacarboncredit.in/blog/how-to-identify-corsia-eligible-carbon-credits-buyers-guide/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** checking-if-a-carbon-credit-is-corsia-eligible-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "How to Check Whether a Carbon Credit Is CORSIA Eligible: A Buyer's Seven Steps", with a checklist icon and the topics ICAO eligible units list, Vintage and methodology and Registry label and serials.
+
 ---
 
 # How to Check Whether a Carbon Credit Is CORSIA Eligible: A Buyer's Seven Steps

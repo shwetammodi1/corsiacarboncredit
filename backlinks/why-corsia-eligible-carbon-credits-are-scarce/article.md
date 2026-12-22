@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "why CORSIA eligible supply is short", to https://corsiacarboncredit.in/blog/corsia-carbon-credit-supply-shortage/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** why-corsia-eligible-carbon-credits-are-scarce-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "Why CORSIA Eligible Carbon Credits Are Scarce, and What Buyers Can Do", with a hourglass icon and the topics The size of the gap, Authorisation bottleneck and What buyers can do.
+
 ---
 
 # Why CORSIA Eligible Carbon Credits Are Scarce, and What Buyers Can Do

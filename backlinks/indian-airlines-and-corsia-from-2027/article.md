@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "CORSIA Carbon Credits", to https://corsiacarboncredit.in/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** indian-airlines-and-corsia-from-2027-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "Indian Airlines and CORSIA from 2027: A Practical Guide for Operators and Project Developers", with an aircraft icon and the topics What CORSIA asks of airlines, Why 2027 matters and Sourcing eligible units.
+
 ---
 
 # Indian Airlines and CORSIA from 2027: A Practical Guide for Operators and Project Developers

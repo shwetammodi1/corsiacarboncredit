@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "difference between green credits and carbon credits", to https://corsiacarboncredit.in/blog/difference-between-green-credit-and-carbon-credit/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** green-credits-vs-carbon-credits-india-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "Green Credits vs Carbon Credits in India: Two Units That Are Easy to Confuse", with a leaf icon and the topics What a green credit is, Who issues each and Why they differ.
+
 ---
 
 # Green Credits vs Carbon Credits in India: Two Units That Are Easy to Confuse

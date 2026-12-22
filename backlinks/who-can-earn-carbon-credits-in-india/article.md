@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "who can earn carbon credits", to https://corsiacarboncredit.in/blog/how-are-carbon-credits-earned/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** who-can-earn-carbon-credits-in-india-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "Who Can Earn Carbon Credits in India? Farmers, MSMEs, Factories and Project Owners", with a sprouting plant icon and the topics Farmers and landholders, MSMEs and factories and Project developers.
+
 ---
 
 # Who Can Earn Carbon Credits in India? Farmers, MSMEs, Factories and Project Owners

@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "how India's Carbon Credit Trading Scheme works", to https://corsiacarboncredit.in/blog/carbon-credit-trading-scheme-in-india-how-it-works/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** india-carbon-credit-trading-scheme-ccts-explained-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "India's Carbon Credit Trading Scheme (CCTS) Explained: Mechanisms, Certificates and Who Runs What", with a factory icon and the topics Compliance mechanism, Offset mechanism and Carbon Credit Certificates.
+
 ---
 
 # India's Carbon Credit Trading Scheme (CCTS) Explained: Mechanisms, Certificates and Who Runs What

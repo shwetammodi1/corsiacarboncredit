@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "CORSIA Carbon Credits", to https://corsiacarboncredit.in/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** corsia-carbon-credit-prices-2026-what-buyers-should-know-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "CORSIA Carbon Credit Prices in 2026: What Buyers Should Know", with a rising chart icon and the topics 2026 price points, Why prices vary and Comparing quotes.
+
 ---
 
 # CORSIA Carbon Credit Prices in 2026: What Buyers Should Know

@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "carbon credits compared with RECs", to https://corsiacarboncredit.in/blog/carbon-credit-vs-rec-differences-uses-and-benefits/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** carbon-credits-vs-renewable-energy-certificates-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "Carbon Credits vs Renewable Energy Certificates: Two Tools, Two Different Jobs", with a balance scales icon and the topics What a carbon credit is, What a REC is and Double-counting risk.
+
 ---
 
 # Carbon Credits vs Renewable Energy Certificates: Two Tools, Two Different Jobs

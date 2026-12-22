@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "calculating carbon credits from solar", to https://corsiacarboncredit.in/blog/how-do-you-calculate-carbon-credits-from-solar/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** estimating-carbon-credits-from-a-solar-plant-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "Estimating Carbon Credits From a Solar Plant: The Method, the Deductions and the Catches", with a solar panel icon and the topics Generation, Emission factor and Deductions and eligibility.
+
 ---
 
 # Estimating Carbon Credits From a Solar Plant: The Method, the Deductions and the Catches

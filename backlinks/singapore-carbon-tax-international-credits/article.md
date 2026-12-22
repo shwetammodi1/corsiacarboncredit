@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "Singapore's eligible carbon credits list", to https://corsiacarboncredit.in/blog/singapore-carbon-credit-eligibility-list/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** singapore-carbon-tax-international-credits-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "How Singapore's Carbon Tax Opens a Door for International Carbon Credits", with a stack of coins icon and the topics The 5% window, The eligibility list and What developers need.
+
 ---
 
 # How Singapore's Carbon Tax Opens a Door for International Carbon Credits

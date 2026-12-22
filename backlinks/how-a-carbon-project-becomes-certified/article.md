@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "carbon credit certification process", to https://corsiacarboncredit.in/blog/carbon-credit-certification-process/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** how-a-carbon-project-becomes-certified-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "How a Carbon Project Becomes Certified: From Design to Issued Credits", with a certificate icon and the topics Validation, Verification and Issuance.
+
 ---
 
 # How a Carbon Project Becomes Certified: From Design to Issued Credits

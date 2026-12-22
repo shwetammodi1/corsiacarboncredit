@@ -12,6 +12,10 @@
 
 **Backlink:** one contextual link, anchor "retirement certificates explained", to https://corsiacarboncredit.in/knowledge-base/retirement-certificates-explained/ (in the second paragraph). Replace the URL if you want to point to a different page.
 
+**Featured image:** carbon-credit-retirement-certificates-guide-featured.jpg (1200 × 630)
+
+**Image alt text:** Cover graphic titled "Carbon Credit Retirement Certificates: What They Show and How to Check One", with a receipt icon and the topics Why retirement matters, What to check and From certificate to claim.
+
 ---
 
 # Carbon Credit Retirement Certificates: What They Show and How to Check One
