@@ -51,7 +51,7 @@ function header(path) {
 }
 
 export function ctaBand({ title = `Tell us where you stand.<br><em class="it">We’ll tell you what’s achievable.</em>`, text } = {}) {
-  return `<section class="cta-band"><div class="cta-band__bg"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=70" srcset="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=70 1400w, https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2000&q=70 2000w" sizes="100vw" alt="" loading="lazy"></div><div class="wrap">
+  return `<section class="cta-band"><div class="cta-band__bg"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=70" srcset="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=70 1400w, https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2000&q=70 2000w" sizes="100vw" alt="" width="1400" height="933" loading="lazy" decoding="async"></div><div class="wrap">
   <div>
     <p class="eyebrow" style="color:var(--on-forest-2)">Start a conversation</p>
     <h2 style="margin-top:18px">${title}</h2>
@@ -211,12 +211,9 @@ ${og === ogImage && ogImageAlt ? `<meta name="twitter:image:alt" content="${esc(
 ` : ""}<meta name="theme-color" content="#10261f">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/brand/logo-512.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 ${body.includes("https://images.unsplash.com/") ? '<link rel="preconnect" href="https://images.unsplash.com">\n' : ""}${preload}
-<link rel="preload" as="style" href="${FONTS}">
-<link rel="stylesheet" href="${FONTS}" media="print" onload="this.media='all'">
-<noscript><link rel="stylesheet" href="${FONTS}"></noscript>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/ibm-plex-sans-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/newsreader-latin.woff2" crossorigin>
 <link rel="stylesheet" href="/assets/main.css?v=${BUILD_ID}">
 ${ld.map(ldScript).join("\n")}
 </head>
@@ -234,4 +231,3 @@ ${footer()}
 }
 
 const BUILD_ID = Date.now().toString(36);
-const FONTS = "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap";
