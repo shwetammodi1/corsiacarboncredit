@@ -666,7 +666,7 @@ const TOPIC_PAGES = {
   },
 };
 const topicArticles = (t) => kb.filter((a) => a.section === t.section);
-const topicRelated = (t) => insights.filter((a) => t.related.test(a.slug)).slice(0, 6);
+const topicRelated = (t) => cardInsights.filter((a) => t.related.test(a.slug)).slice(0, 6);
 const readMins = (md) => Math.max(1, Math.round(md.replace(/[#*_>|`\-\[\]()!]/g, " ").split(/\s+/).filter(Boolean).length / 230));
 const topicIcon = (t, cls = "kbt-ico") => `<span class="${cls}" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON[t.icon]}</svg></span>`;
 
