@@ -106,18 +106,22 @@ const covers = new Map();
       }
       made++;
     }
+    // A cover whose original is WebP also gets a 1200w JPG copy for og:image.
+    const ogJpg = path.join(SRC, "public", `${base}-og.jpg`);
+    if (sharp && /\.webp$/i.test(image) && !fs.existsSync(ogJpg)) { await sharp(path.join(SRC, "public", image)).resize({ width: 1200 }).jpeg({ quality: 80 }).toFile(ogJpg); made++; }
     if (!COVER_WIDTHS.every((w) => fs.existsSync(file(w)))) continue;
     const meta = sharp ? await sharp(file(1200)).metadata() : {};
     covers.set(image, { type: "image/webp", srcset: COVER_WIDTHS.map((w) => `${base}-${w}.webp ${w}w`).join(", "), width: meta.width, height: meta.height });
   }
-  if (made) console.log(`  Made ${made} WebP cover files`);
+  if (made) console.log(`  Made ${made} cover image files`);
 }
 // og:image for an article: its own cover as an absolute JPG/PNG URL. Social platforms do not all read
-// WebP, so a WebP-only cover falls back to the site default. Sanity's auto=format is dropped for the
-// same reason, so crawlers get the original file type.
+// WebP, so a WebP cover uses its -og.jpg copy, or the site default if there is none. Sanity's
+// auto=format is dropped for the same reason, so crawlers get the original file type.
 const ogCover = (a) => {
   if (a.ogImage) return a.ogImage;
-  if (!a.image || /\.webp$/i.test(a.image)) return undefined;
+  if (!a.image) return undefined;
+  if (/\.webp$/i.test(a.image)) { const jpg = a.image.replace(/\.webp$/i, "-og.jpg"); return a.image.startsWith("/media/") && fs.existsSync(path.join(SRC, "public", jpg)) ? absUrl(jpg) : undefined; }
   if (a.image.startsWith("https://cdn.sanity.io/")) { const url = new URL(a.image); url.searchParams.delete("auto"); return url.toString(); }
   return absUrl(a.image);
 };
