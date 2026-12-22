@@ -14,7 +14,7 @@ metaTitle: "CCTS Compliance Mechanism: Rules for Obligated Entities"
 metaDescription: "Who must comply under India's CCTS, how emission intensity targets work per unit of output, and when obligated entities earn or must surrender CCCs."
 ---
 
-Under India's **Carbon Credit Trading Scheme (CCTS), 2023**, the **compliance mechanism** is the part that creates legal obligations. It applies only to **obligated entities**: companies in sectors notified by the government, which must meet a **greenhouse gas emission intensity target** for each compliance year. The outcome works in two directions:
+Under India's **[Carbon Credit Trading Scheme (CCTS), 2023](/blog/carbon-credit-trading-scheme-in-india-how-it-works/)**, the **compliance mechanism** is the part that creates legal obligations. It applies only to **obligated entities**: companies in sectors notified by the government, which must meet a **greenhouse gas emission intensity target** for each compliance year. The outcome works in two directions:
 
 - an entity that beats its target can earn **Carbon Credit Certificates (CCCs)**, each worth one tonne of CO₂e
 - an entity that misses its target must buy and **surrender** CCCs to cover the gap

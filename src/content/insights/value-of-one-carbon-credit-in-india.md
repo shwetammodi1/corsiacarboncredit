@@ -16,7 +16,7 @@ metaDescription: "What is the value of one carbon credit in India? Why CCCs have
 
 **What is the value of one carbon credit in India?** There is **no single price**. As of **24 November 2026**:
 
-- **Indian Carbon Credit Certificates (CCCs)**, India's domestic credits under the **Carbon Credit Trading Scheme (CCTS)**, had **no exchange trades and no official price**.
+- **Indian Carbon Credit Certificates (CCCs)**, India's domestic credits under the **[Carbon Credit Trading Scheme (CCTS)](/blog/carbon-credit-trading-scheme-in-india-how-it-works/)**, had **no exchange trades and no official price**.
 - **Voluntary carbon credits** from Indian projects, issued under programmes such as Verra or Gold Standard, sell at **international prices in US dollars**. The average voluntary credit retired worldwide sold for about **US$6.92 per tonne in Q3 2026** (Sylvera), but Indian credits vary widely by project type and quality.
 - **CORSIA-eligible units** were assessed at about **US$13.00 per tonne** on 18 November 2026 (Fastmarkets). Few Indian credits currently qualify.
 

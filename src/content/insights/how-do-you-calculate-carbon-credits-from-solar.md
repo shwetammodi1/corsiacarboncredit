@@ -149,7 +149,7 @@ The two results differ by more than 200 tonnes just because of the emission fact
 - **Commissioning date:** sets which vintages and rules apply.
 - **Baseline methodology:** which grid factor and margin weighting is used.
 - **Additionality:** whether the plant needed carbon finance.
-- **Ownership and electricity attributes:** if the same MWh is sold as a **Renewable Energy Certificate** or claimed by an electricity buyer, also selling carbon credits for it could be **double counting**.
+- **Ownership and electricity attributes:** if the same MWh is sold as a **[Renewable Energy Certificate](/blog/carbon-credit-vs-rec-differences-uses-and-benefits/)** or claimed by an electricity buyer, also selling carbon credits for it could be **double counting**.
 - **Monitoring and verification:** meter accuracy and data completeness.
 - **Programme rules:** many programmes now restrict solar credits, as explained below.
 

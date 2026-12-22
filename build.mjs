@@ -124,6 +124,20 @@ const ogCover = (a) => {
 // A post whose canonical points at another URL is a duplicate kept for its links; it is left out of card lists.
 const ownCanonical = (a) => !a.canonical || a.canonical === `${site.url}/blog/${a.slug}/`;
 const cardInsights = insights.filter(ownCanonical);
+// "Keep reading" cards: the three most related posts, scored on shared topic, tags and title words,
+// newest first on a tie. Taking the newest three of a topic sent every link to the same few posts.
+const STOP = new Set(["carbon", "credit", "credits", "corsia", "what", "how", "does", "the", "and", "for", "with", "from", "your", "their", "guide", "complete", "explained", "are", "is", "a", "of", "to", "in", "vs", "do", "you"]);
+const words = (s = "") => new Set(s.toLowerCase().replace(/[^a-z0-9 ]+/g, " ").split(/\s+/).filter((w) => w.length > 2 && !STOP.has(w)));
+const relatedPosts = (a) => {
+  const tags = new Set((a.tags || []).map((t) => t.toLowerCase()));
+  const tw = words(a.title);
+  return cardInsights
+    .filter((x) => x.slug !== a.slug)
+    .map((x) => ({ x, score: (x.topic === a.topic ? 3 : 0) + 2 * (x.tags || []).filter((t) => tags.has(t.toLowerCase())).length + [...words(x.title)].filter((w) => tw.has(w)).length }))
+    .sort((p, q) => q.score - p.score || q.x.date.localeCompare(p.x.date))
+    .slice(0, 3)
+    .map((p) => p.x);
+};
 // A card thumbnail: the 600w WebP of a local cover (with the original as fallback), or the 600w CDN copy.
 const cardImg = (a) => {
   const c = covers.get(a.image);
@@ -1135,7 +1149,7 @@ ${ctaBand()}`;
 
   insights.forEach((a) => {
     const r = renderMarkdown(a.body);
-    const related = cardInsights.filter((x) => x.topic === a.topic && x.slug !== a.slug).slice(0, 3);
+    const related = relatedPosts(a);
     for (const [k, id] of [["author", a.author], ["reviewedBy", a.reviewedBy]]) if (id && !authorById.has(id)) console.warn(`  Post "${a.slug}": ${k} "${id}" is not in src/data/authors.js`);
     const person = postAuthor(a);
     const reviewer = postReviewer(a);

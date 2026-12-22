@@ -14,7 +14,7 @@ metaTitle: "Carbon Trading Regulations in India: Rules and Mechanisms"
 metaDescription: "Carbon trading regulations in India explained: CCTS compliance and offset mechanisms, MoP, BEE, CERC and Grid-India roles, and how CCCs will be traded."
 ---
 
-**Carbon trading regulations in India** come from the **Carbon Credit Trading Scheme (CCTS), 2023**, which was made under the Energy Conservation Act and creates the **Indian Carbon Market**. In this market, **Carbon Credit Certificates (CCCs)**, each worth one tonne of CO₂e, are earned and traded:
+**Carbon trading regulations in India** come from the **[Carbon Credit Trading Scheme (CCTS), 2023](/blog/carbon-credit-trading-scheme-in-india-how-it-works/)**, which was made under the Energy Conservation Act and creates the **Indian Carbon Market**. In this market, **Carbon Credit Certificates (CCCs)**, each worth one tonne of CO₂e, are earned and traded:
 
 - **Obligated industries** earn CCCs by beating government-notified **emission intensity targets**, or must buy them if they fall short.
 - **Voluntary offset projects** can also earn CCCs.

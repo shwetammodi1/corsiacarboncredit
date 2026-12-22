@@ -150,7 +150,7 @@ There are two kinds of market:
 - **Voluntary markets** serve companies' own climate goals.
 - **Compliance markets** serve legal obligations, and only accept units that meet the scheme's rules.
 
-Not every credit is available on every platform or eligible for every scheme. Credits are also **not Renewable Energy Certificates (RECs)**, which represent renewable electricity rather than emission reductions.
+Not every credit is available on every platform or eligible for every scheme. Credits are also **not [Renewable Energy Certificates (RECs)](/blog/carbon-credit-vs-rec-differences-uses-and-benefits/)**, which represent renewable electricity rather than emission reductions.
 
 ## How Are Carbon Credits Used Under CORSIA in the Aviation Industry?
 
