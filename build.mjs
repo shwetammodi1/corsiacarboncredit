@@ -1488,15 +1488,25 @@ function assets() {
   ];
   fs.writeFileSync(path.join(OUT, "search-index.json"), JSON.stringify(idx));
 
-  // Articles report the date their file last changed; every other page the build date.
-  const lastmodOf = (p) => {
+  // Articles report the date their content last changed. The blog and knowledge base lists, and the
+  // home page that shows the latest posts, report their newest article. Other pages have no reliable
+  // content date, so they carry no lastmod rather than the build date, which search engines learn to ignore.
+  const newest = (list) => list.map(modifiedOf).sort().at(-1);
+  const articleOf = (p) => {
     const m = p.match(/^\/(knowledge-base|blog)\/([^/]+)\/$/);
-    const a = m && (m[1] === "blog" ? insights : kb).find((x) => x.slug === m[2]);
-    if (!a) return today;
-    return modifiedOf(a);
+    return m && (m[1] === "blog" ? insights : kb).find((x) => x.slug === m[2]);
   };
+  const lastmodOf = (p) => {
+    const a = articleOf(p);
+    if (a) return modifiedOf(a);
+    if (p === "/" || p === "/blog/") return newest(insights);
+    if (p.startsWith("/knowledge-base/")) return newest(kb);
+    return null;
+  };
+  const xml = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const imageOf = (p) => { const a = articleOf(p); return a?.image ? `<image:image><image:loc>${xml(absUrl(a.image))}</image:loc></image:image>` : ""; };
   fs.writeFileSync(path.join(OUT, "sitemap.xml"),
-    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map((p) => `  <url><loc>${site.url}${p}</loc><lastmod>${lastmodOf(p)}</lastmod></url>`).join("\n")}\n</urlset>\n`);
+    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${pages.map((p) => { const lm = lastmodOf(p); return `  <url><loc>${site.url}${p}</loc>${lm ? `<lastmod>${lm}</lastmod>` : ""}${imageOf(p)}</url>`; }).join("\n")}\n</urlset>\n`);
   fs.writeFileSync(path.join(OUT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
 }
 
