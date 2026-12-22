@@ -3,6 +3,7 @@ title: "CORSIA Scheme Timeline: Pilot, First and Second Phases Explained"
 excerpt: "CORSIA explained from basics to rules: its full form, why ICAO created it, how it works, who implements it, the three phases, airline requirements, eligible carbon credits, benefits, limitations and what comes next."
 date: "2026-11-13"
 lastUpdated: "2026-12-22"
+faqSchema: true
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""

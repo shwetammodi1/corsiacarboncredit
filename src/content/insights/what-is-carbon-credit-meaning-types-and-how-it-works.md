@@ -153,10 +153,6 @@ If you are thinking of buying credits, cut your direct emissions wherever feasib
 A carbon credit is a tradable unit that represents one tonne of CO₂e reduced, avoided or removed under a specific crediting framework. It is issued only after the relevant rules and checks are met.
 :::
 
-::: accordion How much CO₂ does one carbon credit represent?
-One credit commonly represents one metric tonne of CO₂e. Some programmes and units are defined differently, so check the rules of the scheme that issued it.
-:::
-
 ::: accordion What is 1 carbon credit equal to?
 One carbon credit is commonly equal to one metric tonne of carbon dioxide equivalent (CO₂e) reduced, avoided or removed from the atmosphere. When a buyer uses it, the credit is retired so that tonne cannot be used or claimed again.
 :::
