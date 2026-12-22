@@ -1,5 +1,6 @@
 ---
 title: "Retirement Certificates Explained: Serials, Beneficiary, Checks"
+metaTitle: "Retirement Certificates: Serials, Beneficiary and Checks"
 excerpt: "What retiring a carbon credit means, what a retirement certificate contains, why serial numbers and the beneficiary name matter, and how to confirm a retirement on the public registry."
 section: "Buying Credits"
 order: 8

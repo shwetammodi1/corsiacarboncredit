@@ -1,5 +1,6 @@
 ---
 title: "Registry Accounts for Buyers: Own Account or Retire on Behalf?"
+metaTitle: "Registry Accounts: Own Account or Retire on Your Behalf"
 excerpt: "Whether to open your own carbon registry account or have credits retired in your name, with the trade-offs of each and what account opening generally involves."
 section: "Buying Credits"
 order: 7

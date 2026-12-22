@@ -1,5 +1,6 @@
 ---
 title: "Industrial Efficiency Credits: Waste Heat, Fuel Switch and Retrofits"
+metaTitle: "Industrial Efficiency Credits: Waste Heat and Fuel Switch"
 excerpt: "How factories earn credits from waste-heat recovery, cleaner fuels and efficiency upgrades, why baselines and metering decide quality, and how India's CCTS affects these projects."
 section: "Project Types"
 order: 21

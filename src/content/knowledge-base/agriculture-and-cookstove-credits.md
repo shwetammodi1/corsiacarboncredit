@@ -1,5 +1,6 @@
 ---
 title: "Cookstove and Agriculture Carbon Credits: What Buyers Should Check"
+metaTitle: "Cookstove and Agriculture Carbon Credits: Buyer Checks"
 excerpt: "Improved cookstoves, rice methane reduction and solar irrigation: how these household and farm projects earn credits, why usage monitoring and fNRB matter, and what to ask."
 section: "Project Types"
 order: 19

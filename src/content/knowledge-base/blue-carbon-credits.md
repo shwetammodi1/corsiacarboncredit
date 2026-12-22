@@ -1,5 +1,6 @@
 ---
 title: "Blue Carbon Credits: Mangroves, Seagrass and Coastal Wetlands"
+metaTitle: "Blue Carbon Credits: Mangroves, Seagrass and Wetlands"
 excerpt: "What blue carbon projects are, how carbon in coastal soils is measured, why permanence and community rights need extra care, and the questions to put to a seller."
 section: "Project Types"
 order: 18

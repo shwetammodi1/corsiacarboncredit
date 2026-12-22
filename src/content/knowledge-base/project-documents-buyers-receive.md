@@ -1,5 +1,6 @@
 ---
 title: "Carbon Project Documents Buyers Receive and How to Check Them"
+metaTitle: "Carbon Project Documents: What Buyers Receive and Check"
 excerpt: "The four documents we share before any contract: the Project Design Document, validation report, verification report and registry issuance record. What each one is, what to look for and the warning signs."
 section: "Marketplace Basics"
 order: 5

@@ -112,6 +112,18 @@ const covers = new Map();
   }
   if (made) console.log(`  Made ${made} WebP cover files`);
 }
+// A post whose canonical points at another URL is a duplicate kept for its links; it is left out of card lists.
+const ownCanonical = (a) => !a.canonical || a.canonical === `${site.url}/blog/${a.slug}/`;
+const cardInsights = insights.filter(ownCanonical);
+// A card thumbnail: the 600w WebP of a local cover (with the original as fallback), or the 600w CDN copy.
+const cardImg = (a) => {
+  const c = covers.get(a.image);
+  const size = c?.width ? `width="600" height="${Math.round((600 * c.height) / c.width)}"` : `width="1200" height="630"`;
+  const attrs = `alt="${esc(a.title)}" ${size} loading="lazy" decoding="async"`;
+  const at600 = c?.srcset.split(", ")[0].split(" ")[0];
+  if (c?.type) return `<picture><source type="${c.type}" srcset="${at600}"><img src="${a.image}" ${attrs}></picture>`;
+  return `<img src="${at600 || a.image}" ${attrs}>`;
+};
 // The cover as a <picture>, and the matching preload for the page head. Both use the same srcset,
 // so the browser reuses the preloaded file. The cover is above the fold, so it is never lazy.
 const coverImg = (a) => {
@@ -233,6 +245,9 @@ function emit(urlPath, html) {
   // The sitemap lists indexable pages that are their own canonical.
   const canonical = html.match(/<link rel="canonical" href="([^"]*)">/)?.[1];
   if (urlPath.endsWith("/") && !html.includes('<meta name="robots" content="noindex">') && (!canonical || canonical === site.url + urlPath)) pages.push(urlPath);
+  // Search results cut titles at about 60 characters; report any page that goes over.
+  const title = html.match(/<title>([^<]*)<\/title>/)?.[1]?.replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+  if (title && title.length > 60) console.warn(`  Title over 60 characters (${title.length}) on ${urlPath}: ${title}`);
 }
 const dateLong = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 const dateFull = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
@@ -272,7 +287,7 @@ const projectCard = (p, i = 0, eager = false) => `<a class="pcard" href="/market
 </a>`;
 
 const articleCard = (a, base) => `<a class="acard" href="/${base}/${a.slug}/" data-topic="${esc(a.topic || a.section)}">
-  <div class="acard__img"><img src="${a.image}" alt="" loading="lazy" decoding="async" width="1200" height="630"></div>
+  <div class="acard__img">${base === "blog" ? cardImg(a) : `<img src="${a.image}" alt="" loading="lazy" decoding="async" width="1200" height="630">`}</div>
   <div class="acard__meta"><span class="t">${esc(a.topic || a.section)}</span>${a.date ? `<span>${dateLong(a.date)}</span>` : ""}</div>
   <h3>${esc(a.title)}</h3>
   <p>${esc(a.excerpt)}</p>
@@ -346,7 +361,7 @@ function home() {
     .map((s) => projects.find((p) => p.slug === s)).filter(Boolean);
   const board = projects.slice(0, 7);
   const catCount = (c) => projects.filter((p) => p.category === c).length;
-  const latest = insights.slice(0, 3);
+  const latest = cardInsights.slice(0, 3);
 
   const body = `
 <section class="hero hero--photo">
@@ -783,7 +798,10 @@ function projectPage(p) {
 ${ctaBand()}`;
   emit(`/marketplace/${p.slug}/`, page({
     path: `/marketplace/${p.slug}/`,
-    title: `${p.name} — ${p.category} Carbon Credits`,
+    // Long project names get a shorter pattern so the title stays within 60 characters.
+    ...(`${p.name} — ${p.category} Carbon Credits`.length <= 60
+      ? { title: `${p.name} — ${p.category} Carbon Credits` }
+      : { fullTitle: [`${p.name} Carbon Credits | ${p.category}`, `${p.name} | CORSIA Carbon Credit`].find((t) => t.length <= 60) || p.name }),
     description: `${p.name} by ${p.developer}, ${p.country}. ${p.summary} ${p.registry}, vintage ${p.vintage}, $${p.price.toFixed(2)}/tCO₂e.`,
     ogImage: p.image,
     breadcrumbs: [{ name: "Marketplace", url: "/marketplace/" }, { name: p.name, url: `/marketplace/${p.slug}/` }],
@@ -986,7 +1004,7 @@ ${phead({
 </div></section>
 <section class="section section--rule section--paper2"><div class="wrap">
   <div class="sec-head"><div><p class="eyebrow">Go further</p><h2 class="h2">Latest from the blog</h2><p class="lede">Longer pieces on buying, selling and compliance.</p></div><a class="btn btn--ghost" href="/blog/">Read the blog ${arrow}</a></div>
-  <div class="acards">${insights.slice(0, 3).map((a) => articleCard(a, "blog")).join("")}</div>
+  <div class="acards">${cardInsights.slice(0, 3).map((a) => articleCard(a, "blog")).join("")}</div>
 </div></section>
 ${ctaBand()}`;
   emit("/knowledge-base/", page({ path: "/knowledge-base/", breadcrumbs: [{ name: "Knowledge Base", url: "/knowledge-base/" }], title: "CORSIA Knowledge Base", description: `A ${kb.length}-article reference on CORSIA: scope, phases, growth factors, MRV, eligible emissions units, corresponding adjustments, registries, eligible fuels, pricing and India.`, body }));
@@ -1108,7 +1126,7 @@ ${ctaBand()}`;
 
   insights.forEach((a) => {
     const r = renderMarkdown(a.body);
-    const related = insights.filter((x) => x.topic === a.topic && x.slug !== a.slug).slice(0, 3);
+    const related = cardInsights.filter((x) => x.topic === a.topic && x.slug !== a.slug).slice(0, 3);
     for (const [k, id] of [["author", a.author], ["reviewedBy", a.reviewedBy]]) if (id && !authorById.has(id)) console.warn(`  Post "${a.slug}": ${k} "${id}" is not in src/data/authors.js`);
     const person = postAuthor(a);
     const reviewer = postReviewer(a);

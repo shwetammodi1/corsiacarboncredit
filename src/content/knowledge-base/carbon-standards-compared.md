@@ -1,5 +1,6 @@
 ---
 title: "Carbon Standards Compared: Verra, Gold Standard, GCC and Others"
+metaTitle: "Carbon Standards Compared: Verra, Gold Standard and GCC"
 excerpt: "What a carbon standard actually does, how Verra VCS, Gold Standard and the Global Carbon Council differ in day-to-day practice, and what the standard on a listing should tell you."
 section: "Quality & Registries"
 order: 27

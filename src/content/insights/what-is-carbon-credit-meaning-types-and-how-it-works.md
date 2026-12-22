@@ -2,7 +2,8 @@
 title: "What Is Carbon Credit? Meaning, Types and How It Works"
 excerpt: "What is a carbon credit? Learn the meaning, how credits are created, verified and retired, key project types, and how to judge quality, including for CORSIA."
 date: "2026-10-20"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-22"
+faqSchema: true
 author: "todo-author"
 reviewedBy: "todo-reviewer"
 reviewedDate: ""
@@ -148,8 +149,14 @@ If you are thinking of buying credits, cut your direct emissions wherever feasib
 
 ### Frequently Asked Questions
 
-**1. What is a carbon credit in simple words?**
+::: accordion What is a carbon credit in simple words?
 A carbon credit is a tradable unit that represents one tonne of CO₂e reduced, avoided or removed under a specific crediting framework. It is issued only after the relevant rules and checks are met.
+:::
 
-**2. How much CO₂ does one carbon credit represent?**
+::: accordion How much CO₂ does one carbon credit represent?
 One credit commonly represents one metric tonne of CO₂e. Some programmes and units are defined differently, so check the rules of the scheme that issued it.
+:::
+
+::: accordion What is 1 carbon credit equal to?
+One carbon credit is commonly equal to one metric tonne of carbon dioxide equivalent (CO₂e) reduced, avoided or removed from the atmosphere. When a buyer uses it, the credit is retired so that tonne cannot be used or claimed again.
+:::

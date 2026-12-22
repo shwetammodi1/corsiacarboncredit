@@ -20,7 +20,7 @@ export const seo = {
     description: "CORSIA support for airlines and project developers: monitoring plans, offsetting calculations, eligible unit sourcing, corresponding adjustments and cancellation.",
   },
   "/calculator/": {
-    title: "CORSIA Offsetting Requirement Calculator",
+    fullTitle: "CORSIA Offsetting Calculator | CORSIA Carbon Credit",
     description: "Estimate your CORSIA offsetting requirement from fuel burned or CO₂, the growth factor and eligible-fuel claims, with an indicative cost in USD and INR.",
   },
   "/knowledge-base/": {
@@ -41,7 +41,7 @@ export const seo = {
   },
   "/privacy/": {
     title: "Privacy Policy",
-    description: "How the CORSIA Carbon Credit website handles enquiries, third-party services and browser storage.",
+    description: "How the CORSIA Carbon Credit website handles enquiries, Google Fonts, Unsplash and Maps requests, and browser storage. No tracking cookies are set.",
   },
   "/terms/": {
     title: "Terms of Use",

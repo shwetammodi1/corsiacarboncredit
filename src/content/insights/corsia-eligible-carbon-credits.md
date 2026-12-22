@@ -2,7 +2,8 @@
 title: "CORSIA Eligible Credits and CORSIA Carbon Offset Units: A Complete Guide"
 excerpt: "What CORSIA eligible credits and carbon offset units are, how they work from issuance to cancellation, what makes a credit eligible, which programmes supply them, how eligibility differs by compliance period, and how to verify units."
 date: "2026-11-27"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-22"
+faqSchema: true
 author: "todo-author"
 reviewedBy: "todo-reviewer"
 reviewedDate: ""
@@ -295,16 +296,16 @@ Whichever compliance period you are buying for, treat each unit as unproven unti
 
 ## Frequently Asked Questions
 
+::: accordion Which carbon removal credits are eligible for CORSIA?
+A removal credit is eligible only if it meets the same conditions as any other unit. It must come from an ICAO-approved programme, such as Isometric, which focuses on carbon removal, and fall within that programme's approved scope. For the First Phase it also needs a vintage from 2021 to 2026, host-country authorisation with a corresponding adjustment, and the programme's First Phase label. For credits that store carbon, such as forests, the programme must also manage the risk that the carbon is released again.
+:::
+
 ::: accordion What are CORSIA eligible credits?
 They are carbon credits, officially called CORSIA Eligible Emissions Units, that meet ICAO's rules for a specific compliance period. Airlines cancel them to meet their CORSIA offsetting requirements.
 :::
 
 ::: accordion What is the difference between a carbon credit and a CORSIA eligible emissions unit?
 A carbon credit meets its programme's rules. A CORSIA eligible emissions unit also meets ICAO's programme approval and unit-level conditions for a compliance period and can be used for airline compliance.
-:::
-
-::: accordion Can airlines purchase CORSIA carbon offset units directly?
-Yes. Airlines can buy directly from project developers or through traders, brokers and trading platforms. They must then cancel the units in the registry for CORSIA.
 :::
 
 ::: accordion Why are vintage restrictions important for CORSIA credits?

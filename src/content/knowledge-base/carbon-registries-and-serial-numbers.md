@@ -1,5 +1,6 @@
 ---
 title: "Carbon Registries and Serial Numbers: Checking a Credit Yourself"
+metaTitle: "Carbon Registries and Serial Numbers: How to Check a Credit"
 excerpt: "What a carbon registry records, how issuance, transfer and retirement work, and how a serial number lets you confirm that a listed credit is real and unused."
 section: "Quality & Registries"
 order: 26

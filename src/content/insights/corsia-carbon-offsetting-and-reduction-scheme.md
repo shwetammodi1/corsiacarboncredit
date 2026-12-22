@@ -2,7 +2,7 @@
 title: "CORSIA Scheme Timeline: Pilot, First and Second Phases Explained"
 excerpt: "CORSIA explained from basics to rules: its full form, why ICAO created it, how it works, who implements it, the three phases, airline requirements, eligible carbon credits, benefits, limitations and what comes next."
 date: "2026-11-13"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-22"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -120,6 +120,10 @@ CORSIA runs from 2021 to 2035.
 **What changed between phases.** The pandemic forced the main change. ICAO first moved the pilot-phase baseline to 2019 alone. The 41st ICAO Assembly in 2022 then set the baseline from 2024 onwards at 85% of 2019 emissions. Unit eligibility rules have also tightened for each phase, as the carbon credits section below explains.
 
 **Which routes are covered.** Each year ICAO publishes the *CORSIA States for Chapter 3 State Pairs* document, listing the State pairs subject to offsetting. If you want to check how this applies to your own operation, use our [five-test check of whether your airline is covered by CORSIA](/knowledge-base/is-your-airline-covered-by-corsia/).
+
+### Which countries participate in CORSIA?
+
+Participation depends on the phase. Until the end of 2026, States take part voluntarily. From 2027, States above ICAO's aviation-activity thresholds must take part, while least developed countries, small island developing States and landlocked developing countries are exempt unless they volunteer. Because the list changes each year, check ICAO's official [CORSIA States for Chapter 3 State Pairs](https://www.icao.int/corsia-states-chapter-3-state-pairs) page. It names the participating States and the routes subject to offsetting for each year.
 
 ## What Are CORSIA Requirements for Airlines?
 

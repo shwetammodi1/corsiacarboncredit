@@ -1,5 +1,6 @@
 ---
 title: "Carbon Credit Glossary: Terms for Buyers, Sellers and Airlines"
+metaTitle: "Carbon Credit Glossary for Buyers, Sellers and Airlines"
 excerpt: "Short, plain definitions of around fifty terms you will meet on our listings, in project documents and in CORSIA work, grouped by theme with links to the fuller guides."
 section: "Reference"
 order: 31

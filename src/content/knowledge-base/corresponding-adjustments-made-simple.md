@@ -1,5 +1,6 @@
 ---
 title: "Corresponding Adjustments Made Simple: Authorisation and Claims"
+metaTitle: "Corresponding Adjustments: Authorisation and Claims"
 excerpt: "Why the same tonne can be counted twice, how host-country authorisation and corresponding adjustments prevent it, and what that means when you buy for CORSIA or a voluntary claim."
 section: "Quality & Registries"
 order: 29
