@@ -2,7 +2,7 @@
 title: "ICAO's Emissions Unit Criteria: Each CORSIA Criterion Explained"
 excerpt: "CORSIA carbon credit eligibility criteria explained: ICAO's programme design elements and integrity criteria, how TAB and the ICAO Council approve programmes, and the unit-level conditions on dates, scope, registries and authorisation."
 date: "2026-12-01"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-24"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -161,7 +161,7 @@ Eligibility is decided **per compliance period**. A programme approved for one p
 
 - **Pilot Phase (2021–2023):** units generally came from activities starting on or after 1 January 2016, with vintages from 2016 to 2020. No host-country authorisation was required. A separate programme list applied.
 - **First Phase (2024–2026):** units need vintages from 2021 to 2026, activities starting on or after 1 January 2016, host-country authorisation with corresponding adjustment arrangements and the programme's CORSIA label. ICAO's April 2026 document lists **ten approved programmes** for this phase, with the Paris Agreement Crediting Mechanism approved conditionally.
-- **Second Phase (2027–2035):** assessed period by period. For the first period, **2027–2029**, ICAO material from October 2026 reports **four** programmes approved so far. Eligible dates for this period are set in the ICAO document and should be checked there.
+- **Second Phase (2027–2035):** assessed period by period. For the first period, **2027–2029**, ICAO lists **eight** approved programmes as of November 2026: ACR, ART TREES, Gold Standard, Verra's VCS, ISFL, FCPF, Isometric and Premium T-VER ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)). Eligible dates for this period are set in the ICAO document and should be checked there.
 
 Always verify the latest ICAO document and each programme's **eligibility timeframe** before relying on it. Our guide to [CORSIA approved carbon credit programmes and registries](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) describes the programmes in more detail.
 
@@ -259,6 +259,8 @@ No. Each compliance period is assessed separately. A programme needs approval fo
 
 ### Sources
 
+- [ICAO – Approved emissions unit programmes expanded (November 2026)](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)
+- [ICAO – CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)
 - [ICAO – CORSIA](https://www.icao.int/CORSIA)
 - [ICAO – CORSIA Eligible Emissions Units](https://www.icao.int/CORSIA/corsia-eligible-emissions-units)
 - [ICAO – CORSIA Eligible Emissions Units document (April 2026)](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf)

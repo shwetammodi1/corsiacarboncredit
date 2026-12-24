@@ -48,6 +48,14 @@ export const FORMS = {
   },
 };
 
+// Reference numbers look like CQ-20261224-7KQ4: form prefix, date (UTC) and 4 characters that cannot be misread.
+// main.js makes the same shape in the browser when the server cannot be reached.
+export const REF_CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+export function makeRef(prefix, now, bytes) {
+  const tail = [...bytes].slice(0, 4).map((b) => REF_CHARS[b % REF_CHARS.length]).join("");
+  return `${prefix}-${now.toISOString().slice(0, 10).replace(/-/g, "")}-${tail}`;
+}
+
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PHONE = /^\+?[0-9 ()-]{7,24}$/;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;

@@ -2,7 +2,7 @@
 title: "Why CORSIA Eligible Supply Is Short: Authorisation, Vintage and Project Pipeline Limits"
 excerpt: "Why so few carbon credits qualify for CORSIA: Letters of Authorisation, corresponding adjustments, vintage and start-date limits, a slow project pipeline, and what this means for Indian project developers."
 date: "2026-11-19"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-24"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -200,7 +200,7 @@ Offsetting is only **one part** of aviation's decarbonisation strategy. It canno
 
 - first-phase units must be cancelled after the 2024–2026 period ends, with industry reporting citing 31 January 2028
 - the second phase starts on 1 January 2027, with participation required for most large aviation States and 134 States listed for 2027
-- the ICAO Council has approved programmes for the 2027–2029 period and conditionally approved the Paris Agreement Crediting Mechanism (PACM)
+- the ICAO Council has approved eight programmes for the 2027–2029 period as of November 2026 and conditionally approved the Paris Agreement Crediting Mechanism (PACM)
 - authorised supply grew from about 40 million to 72 million units during 2026, according to IATA
 
 **Forecasts and expectations:**
@@ -237,6 +237,8 @@ It depends on new authorisations, programme approvals and project issuance, as w
 
 ### Sources
 
+- [ICAO – Approved emissions unit programmes expanded (November 2026)](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)
+- [ICAO – CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)
 - [IATA / EuropaWire – ICAO joins IATA-backed alliance to address CORSIA emissions-unit supply shortfall (13 October 2026)](https://news.europawire.eu/icao-joins-iata-backed-alliance-to-address-corsia-emissions-unit-supply-shortfall/eu-press-release/2026/10/13/18/41/08/182827/)
 - [IATA – Industry urges governments to expedite release of CORSIA eligible emissions units (29 September 2025)](https://www.iata.org/en/pressroom/2025-releases/2025-09-29-01/)
 - [ICAO – CORSIA Newsletter, August–September 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_August-September-2026_Final.pdf)

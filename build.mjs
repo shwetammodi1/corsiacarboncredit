@@ -9,6 +9,10 @@ import { execFileSync } from "node:child_process";
 import { renderMarkdown, inline, parseFrontmatter } from "./src/lib/markdown.mjs";
 import { loadSanityContent, sanityEnabled, sanityConfig } from "./src/lib/sanity.mjs";
 import { FORMS } from "./src/lib/enquiry-schema.mjs";
+import { listingErrors, showDeveloper } from "./src/lib/listing-check.mjs";
+// Turnstile loads only when a site key is set: the PUBLIC_TURNSTILE_SITE_KEY build variable, or turnstileSiteKey in
+// src/data/site.js. With no key, no widget and no Cloudflare script are added to any page.
+const TURNSTILE_KEY = (process.env.PUBLIC_TURNSTILE_SITE_KEY || site.turnstileSiteKey || "").trim();
 import { ddChecks } from "./src/data/due-diligence.js";
 import { topicHubs } from "./src/data/topic-hubs.js";
 
@@ -309,7 +313,7 @@ const projectCard = (p, i = 0, eager = false) => `<a class="pcard" href="/market
     <div class="pcard__meta"><span>${esc(p.country)}</span><span>${esc(p.registry)}</span></div>
     ${isSample(p) ? sampleBadge : ""}
     <h3>${esc(p.name)}</h3>
-    <p class="pcard__dev">${isSample(p) ? "" : `${esc(p.developer)} · `}${esc(p.projectType)}</p>
+    <p class="pcard__dev">${showDeveloper(p) ? `${esc(p.developer)} · ` : ""}${esc(p.projectType)}</p>
     <p class="pcard__corsia">CORSIA Phase 1: <b>${CORSIA_LABEL[p.corsiaLabel] || NC}</b></p>
     ${sdgTiles(p.sdgs)}
     <div class="pcard__foot">
@@ -337,13 +341,11 @@ const phead = ({ crumbs, eyebrow, title, lede, extra = "", img }) => `<section c
 
 // Every listing is "sample" (shows our listing format; names, volumes and prices are illustrative),
 // "verified" (availability confirmed) or "sold". Only verified listings count as stock in totals.
-// A listing can be verified only once its registry record and availability check are filled in.
-const LISTING_STATES = ["sample", "verified", "sold"];
-const VERIFIED_FIELDS = ["registry", "registryId", "registryUrl", "vintage", "volume", "checkedDate", "confirmedBy"];
+// A listing can be verified only once its registry record, availability check and price are filled in
+// (src/lib/listing-check.mjs). The developer's name shows only with written permission (developerPermission).
 for (const p of projects) {
-  if (!LISTING_STATES.includes(p.listing)) throw new Error(`Listing "${p.slug}": "listing" must be one of ${LISTING_STATES.join(", ")}`);
-  const missing = p.listing === "verified" ? VERIFIED_FIELDS.filter((k) => p[k] === undefined || p[k] === "") : [];
-  if (missing.length) throw new Error(`Listing "${p.slug}" is marked verified but is missing: ${missing.join(", ")}`);
+  const errs = listingErrors(p);
+  if (errs.length) throw new Error(`Listing "${p.slug}": ${errs.join("; ")}`);
 }
 // CORSIA and deal fields. Each takes one of a fixed set of values; an empty value shows "Not confirmed".
 const NC = "Not confirmed";
@@ -396,8 +398,8 @@ const verifiedProjects = projects.filter((p) => p.listing === "verified");
 const totalVolume = verifiedProjects.reduce((s, p) => s + p.volume, 0);
 const registries = [...new Set(projects.map((p) => p.registry))];
 const sampleBadge = `<span class="pill pill--sample">Sample listing</span>`;
-// Search text for a card or table row; a sample's developer name is hidden, so it is not searchable either.
-const searchText = (p) => esc([p.name, isSample(p) ? "" : p.developer, p.country, p.registry, p.category, p.methodology, p.projectType].join(" ").toLowerCase());
+// Search text for a card or table row; a hidden developer name is not searchable either.
+const searchText = (p) => esc([p.name, showDeveloper(p) ? p.developer : "", p.country, p.registry, p.category, p.methodology, p.projectType].join(" ").toLowerCase());
 
 
 // Topographic contour lines behind the hero (deterministic, generated at build time).
@@ -796,13 +798,13 @@ ${phead({
   </div></div>
   <div class="wrap">
     <div class="mk-summary"><span>Showing <b id="mk-count">${projects.length}</b> listings</span><span>${verifiedProjects.length ? "Prices in USD per tCO₂e" : "Sample listings · example prices in USD per tCO₂e"}</span></div>
-    ${verifiedCorsia ? "" : `<div class="mk-corsia-note"><p><b>No verified CORSIA Phase 1 listings right now.</b> We source CORSIA Phase 1 units on request: tell us the volume, first lot and date you need.</p><a class="btn btn--sm" href="/quote/">Get a CORSIA quote ${arrow}</a></div>`}
+    ${verifiedCorsia ? "" : `<div class="mk-corsia-note"><p><b>We source CORSIA Phase 1 units on request.</b> ${verifiedProjects.length ? "None of the verified listings below is CORSIA labelled yet." : "Every listing below is a sample that shows our format, not stock."} Tell us the volume, first lot and date you need, and we confirm real, eligible lots in writing.</p><a class="btn btn--sm" href="/quote/">Get a CORSIA quote ${arrow}</a></div>`}
     <h2 class="sr-only">All projects</h2>
     <div class="grid-cards">${projects.map((p, i) => `<div class="pitem">${projectCard(p, i, i < 3)}<div class="pitem__act"><button type="button" class="cmp-toggle" data-slug="${p.slug}" aria-pressed="false">Compare</button><a class="pitem__quote" href="/quote/?listing=${p.slug}">Get a CORSIA quote</a></div></div>`).join("")}</div>
     <div class="table-scroll"><table class="mk-table">
       <thead><tr><th>Project</th><th>Category</th><th>Registry</th><th>Methodology</th><th>Vintage</th><th>Delivery</th><th>CORSIA label</th><th class="num">Volume</th><th class="num">$/tCO₂e</th><th><span class="sr-only">Compare</span></th></tr></thead>
       <tbody>${projects.map((p, i) => `<tr data-href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-vintages="${lotsOf(p).map((l) => l.vintage).join(" ")}" data-corsia="${corsiaKey(p)}" data-loa="${loaKey(p)}" data-country="${esc(p.country)}" data-slug="${p.slug}" data-name="${esc(p.name)}" data-search="${searchText(p)}">
-        <td><a href="/marketplace/${p.slug}/">${esc(p.name)}</a><span class="sub">${isSample(p) ? "Sample listing" : esc(p.developer)} · ${esc(p.country)}</span></td>
+        <td><a href="/marketplace/${p.slug}/">${esc(p.name)}</a><span class="sub">${isSample(p) ? "Sample listing" : showDeveloper(p) ? esc(p.developer) : "Verified listing"} · ${esc(p.country)}</span></td>
         <td>${esc(p.category)}</td><td>${esc(p.registry)}</td><td class="mono small">${esc(p.methodology)}</td><td class="mono">${p.vintage}</td>
         <td><span class="pill pill--${p.status}">${p.status}</span></td><td class="small">${CORSIA_LABEL[p.corsiaLabel] || NC}</td><td class="num">${fmt(p.volume)}</td><td class="num">${p.price.toFixed(2)}</td><td><button type="button" class="cmp-toggle cmp-toggle--sm" data-slug="${p.slug}" aria-pressed="false">Compare</button></td></tr>`).join("")}</tbody>
     </table></div>
@@ -856,7 +858,7 @@ function projectPage(p) {
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/marketplace/">Marketplace</a><span>/</span><a href="/marketplace/?category=${encodeURIComponent(p.category)}">${esc(p.category)}</a></nav>
       ${sample ? sampleBadge : ""}
       <h1 class="h1">${esc(p.name)}</h1>
-      <div class="pd-tags"><span>${esc(p.country)}</span><span class="sep">/</span>${sample ? "" : `<span>${esc(p.developer)}</span><span class="sep">/</span>`}<span>Vintage ${p.vintage}</span><span class="sep">/</span><span class="pill pill--${p.status}">${p.status}</span></div>
+      <div class="pd-tags"><span>${esc(p.country)}</span><span class="sep">/</span>${showDeveloper(p) ? `<span>${esc(p.developer)}</span><span class="sep">/</span>` : ""}<span>Vintage ${p.vintage}</span><span class="sep">/</span><span class="pill pill--${p.status}">${p.status}</span></div>
       ${sample ? `<p class="sample-note">This is a sample listing that shows how we present a project. The name, volume and price are illustrative and are not an offer to sell. <a href="${similarHref}">Ask us for similar credits</a> and we will confirm what is currently available.</p>` : ""}
     </div>
     <div class="pd-block">
@@ -930,7 +932,7 @@ ${ctaBand()}`;
       : { fullTitle: [`${p.name} Carbon Credits | ${p.category}`, `${p.name} | CORSIA Carbon Credit`].find((t) => t.length <= 60) || p.name }),
     description: sample
       ? `Sample ${p.category.toLowerCase()} listing (${p.country}) showing how we present a project. Illustrative, not an offer to sell. Ask us for similar credits.`
-      : `${p.name} by ${p.developer}, ${p.country}. ${p.summary} ${p.registry}, vintage ${p.vintage}, ${p.price.toFixed(2)}/tCO₂e.`,
+      : `${p.name}${showDeveloper(p) ? ` by ${p.developer}` : ""}, ${p.country}. ${p.summary} ${p.registry}, vintage ${p.vintage}, ${p.price.toFixed(2)}/tCO₂e.`,
     // Sample listings stay live but are kept out of search results and the sitemap.
     noindex: sample,
     ogImage: p.image,
@@ -1410,7 +1412,7 @@ ${phead({
     <h2 class="h2" style="margin-top:18px">Carbon markets experience</h2>
   </div>
   <div>
-    <div class="prose"><p>Our carbon markets work draws on the environmental science and data skills of the wider DSTechnoverse team. We support developers preparing projects for programmes such as Verra and Gold Standard, and we help buyers check whether specific units can be used for CORSIA, which depends on ICAO's list of eligible programmes and on each unit's label and authorisation.</p></div>
+    <div class="prose"><p>Our carbon desk works with environmental science and carbon market specialists on each lot, and draws on the data skills of the wider DSTechnoverse team. We support developers preparing projects for programmes such as Verra and Gold Standard, and we help buyers check whether specific units can be used for CORSIA, which depends on ICAO's list of eligible programmes and on each unit's label and authorisation.</p></div>
     <ul class="xp-cards">
       <li><span class="xp-cards__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON.leaf}</svg></span>Verra (VCS) registration support</li>
       <li><span class="xp-cards__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON.mark}</svg></span>Gold Standard registration support</li>
@@ -1439,7 +1441,7 @@ ${phead({
 
 <section class="section section--rule section--paper2"><div class="wrap">
   <div class="sec-head"><div><p class="eyebrow"><span class="n">04</span> People</p><h2 class="h2">The team</h2></div><a class="btn btn--ghost" href="${site.parent.url}/team" target="_blank" rel="noopener">Full DSTechnoverse team ↗</a></div>
-  <p class="lede team-intro">The people below work on the carbon markets desk. We add a profile, with qualification, role and LinkedIn link, once each person's details are confirmed.</p>
+  <p class="lede team-intro">Carbon desk profiles, each with qualification, role and LinkedIn link, are added here once the person's details are confirmed.</p>
   <div class="team">${authors.filter((p) => liveAuthor(p.id)).map((p) => `<div class="member"><img src="${p.photo}" alt="${esc(p.name)}" loading="lazy"><div><h3>${esc(p.name)}</h3><p class="role">${esc(p.jobTitle)}</p><p>${esc(p.credentials)}</p><div class="links"><a class="link" href="${p.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="link" href="${authorPath(p)}">Articles</a></div></div></div>`).join("")}${site.team.map((m) => `<div class="member"><img src="${m.image}" alt="${esc(m.name)}" loading="lazy"><div><h3>${esc(m.name)}</h3><p class="role">${esc(m.role)}</p><p>${esc(m.bio)}</p><div class="links">${m.links.map((l) => `<a class="link" href="${l.url}" target="_blank" rel="noopener">${l.name}</a>`).join("")}</div></div></div>`).join("")}</div>
 </div></section>
 
@@ -1578,28 +1580,29 @@ function enquiryField(f) {
 function enquiryForm(kind, { submit, second }) {
   const form = FORMS[kind];
   const projMap = Object.fromEntries(projects.map((p) => [p.slug, p.name]));
-  return `<form class="form qform" id="qform" data-kind="${kind}" data-wa="${site.whatsapp}" data-projects="${esc(JSON.stringify(projMap))}" novalidate>
+  return `<form class="form qform" id="qform" data-kind="${kind}" data-wa="${site.whatsapp}" data-email="${site.email}" data-projects="${esc(JSON.stringify(projMap))}" novalidate>
     <p class="qform__about" hidden></p>
     <div class="qform__grid">${form.fields.map((f) => enquiryField({ ...f, hint: f.required ? f.hint : (f.hint || "").replace(/^Optional\.\s*/, "") || undefined })).join("")}</div>
     <div class="hp" aria-hidden="true"><label for="q-website">Leave this empty</label><input id="q-website" name="website" tabindex="-1" autocomplete="off"></div>
-    ${site.turnstileSiteKey ? `<div class="cf-turnstile" data-sitekey="${site.turnstileSiteKey}" data-size="flexible"></div>` : ""}
+    ${TURNSTILE_KEY ? `<div class="cf-turnstile" data-sitekey="${esc(TURNSTILE_KEY)}" data-size="flexible"></div>` : ""}
     <div class="fgroup qform__consent"><label class="check"><input type="checkbox" name="consent" id="q-consent" required aria-describedby="q-consent-err"> <span>I agree that DSTechnoverse may store these details and contact me about this ${kind === "quote" ? "request" : "offer"}, as set out in the <a href="/privacy/#forms">privacy note</a>.</span></label><p class="ferr" id="q-consent-err"></p></div>
     <p class="qform__err" role="alert" hidden></p>
     <div class="form__actions"><button class="btn" type="submit">${submit} ${arrow}</button></div>
     <p class="small muted" style="margin:14px 0 0">No payment is taken on this site.${kind === "quote" ? " A quote is not a contract; we confirm units, documents and terms in writing first." : ""}</p>
   </form>
   <div class="qdone" id="qdone" hidden tabindex="-1">
-    <p class="eyebrow">Received</p>
+    <p class="eyebrow">Thank you</p>
     <h2 class="h2">Thank you. Your reference is <span class="mono" id="qdone-ref"></span>.</h2>
-    <p>We have saved your ${kind === "quote" ? "request" : "offer"} and will reply by email within one working day. Quote this reference in any message to us.</p>
-    <div class="form__actions"><a class="btn" id="qdone-wa" href="#" target="_blank" rel="noopener"><span class="btn-wa-ico">${waIcon}</span>Continue on WhatsApp</a></div>
-    <p class="small muted" style="margin-top:14px">WhatsApp opens with your details filled in, so you can add documents or questions.</p>
+    <p id="qdone-ok">We have received your ${kind === "quote" ? "request" : "offer"} and will reply by email within one working day. Quote this reference in any message to us.</p>
+    <p id="qdone-send" hidden><b>One more step, please.</b> We could not send the form online just now. Send it to us with one of the buttons below: your details and this reference are already filled in. We reply within one working day.</p>
+    <div class="form__actions"><a class="btn" id="qdone-wa" href="#" target="_blank" rel="noopener"><span class="btn-wa-ico">${waIcon}</span><span id="qdone-wa-l">Continue on WhatsApp</span></a><a class="btn btn--ghost" id="qdone-mail" href="#">Send by email</a></div>
+    <p class="small muted" style="margin-top:14px">WhatsApp and email open with your details and reference filled in, so you can add documents or questions.</p>
     <div class="qdone__next"><h3 class="h3">Next step</h3><p>${second}</p></div>
   </div>`;
 }
 
 function enquiryPages() {
-  const turnstile = site.turnstileSiteKey ? `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>` : "";
+  const turnstile = TURNSTILE_KEY ? `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>` : "";
   const pages = [
     {
       kind: "quote", path: "/quote/", title: "Get a CORSIA quote",
@@ -1743,7 +1746,7 @@ ${phead({ crumbs: [{ label: pg.title }], img: pg.img, eyebrow: pg.eyebrow, title
   </article>
   <aside class="toc" aria-label="On this page">${r.toc.length ? `<p class="side-label">On this page</p>${r.toc.filter((t) => t.depth === 2).map((t) => `<a href="#${t.id}" class="lvl2">${esc(t.text)}</a>`).join("")}` : ""}</aside>
 </div></div></section>
-${hasForm && site.turnstileSiteKey ? `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>` : ""}`;
+${hasForm && TURNSTILE_KEY ? `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>` : ""}`;
     emit(`/${pg.slug}/`, page({
       path: `/${pg.slug}/`, breadcrumbs: [{ name: pg.title, url: `/${pg.slug}/` }], title: pg.title, fullTitle: pg.fullTitle, description: pg.description, body,
       noindex: pg.slug === "buy-requirements" && !liveReqs.length,
@@ -1758,9 +1761,9 @@ ${phead({ crumbs: [{ label: "Privacy" }], title: "Privacy note" })}
 <section class="section section--tight"><div class="wrap"><div class="prose legal">
 <p>This website is operated by DSTechnoverse, ${site.address.line1}, ${site.address.line2}, ${site.address.city} ${site.address.postcode}, India.</p>
 <h2 id="forms">Enquiry forms</h2><p>The contact form does not send data to our servers. When you press send, it opens WhatsApp or your email app with your message pre-filled; nothing is transmitted until you send it there.</p>
-<p>The <a href="/quote/">Get a CORSIA quote</a> and <a href="/offer-units/">Offer CORSIA units</a> forms are different: when you send one, we store what you entered (your name, company, email, optional WhatsApp number and the details of your request or offer) together with the time and the page you sent it from. It is stored in a database run for us by Cloudflare, and a copy is emailed to our business inbox through Google (Gmail and Google Sheets). We use a one-way code made from your IP address, not the address itself, to limit how many forms one connection can send in an hour; that code is deleted after about an hour.</p>
+<p>The <a href="/quote/">Get a CORSIA quote</a> and <a href="/offer-units/">Offer CORSIA units</a> forms are different: when you send one, we store what you entered (your name, company, email, optional WhatsApp number and the details of your request or offer) together with the time and the page you sent it from. It is stored in a database run for us by Cloudflare, and a copy is emailed to our business inbox through Google (Gmail and Google Sheets). We use a one-way code made from your IP address, not the address itself, to limit how many forms one connection can send in an hour; that code is deleted after about an hour. In the same way, a one-way code made from your email address limits how many forms one address can send in ten minutes, and is deleted after ten minutes.</p>
 <p>We use these details only to answer you and to carry out any work you ask for. We do not sell them or use them for advertising. We keep them while we need them for your enquiry and any deal that follows, and we delete them sooner if you ask.</p>
-<h2 id="third-parties">Third-party services</h2><p>Fonts are served from this website. Pages load project photographs from Unsplash, which receives your IP address when your browser requests them. The quote and offer forms may use Cloudflare Turnstile, a check that tells people from automated spam; Cloudflare processes your IP address and basic browser information for it. Links to directions open Google Maps only when you click them. The buyer and seller intake forms run on a separate platform at ${site.intake.home.replace(/^https:\/\//, "").replace(/\/$/, "")}, which has its own terms.</p>
+<h2 id="third-parties">Third-party services</h2><p>Fonts are served from this website. Pages load project photographs from Unsplash, which receives your IP address when your browser requests them.${TURNSTILE_KEY ? " The quote and offer forms use Cloudflare Turnstile, a check that tells people from automated spam; Cloudflare processes your IP address and basic browser information for it." : ""} Links to directions open Google Maps only when you click them. The buyer and seller intake forms run on a separate platform at ${site.intake.home.replace(/^https:\/\//, "").replace(/\/$/, "")}, which has its own terms.</p>
 <h2 id="storage">Browser storage</h2><p>The marketplace remembers whether you prefer grid or table view in your browser’s local storage. No tracking cookies are set by this site.</p>
 <h2 id="contact">Contact</h2><p>For any request about your data, email <a href="mailto:${site.email}">${site.email}</a>.</p>
 </div></div></section>`;

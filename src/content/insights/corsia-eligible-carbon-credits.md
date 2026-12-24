@@ -182,7 +182,7 @@ For all of them, First Phase units must:
 ### Second Phase, first compliance period (2027–2029)
 
 - The **Second Phase** runs from 2027 to 2035. Its first compliance period covers **2027–2029**.
-- ICAO's November 2026 edition of *CORSIA Eligible Emissions Units* (dated 4 November 2026) raised the number of programmes approved for the first compliance period of the Second Phase to **eight**: ACR, ART, Gold Standard and Verra's VCS, approved in October 2025, plus the BioCarbon Fund ISFL, the Forest Carbon Partnership Facility (FCPF), Isometric and Premium T-VER, approved in November 2026 ([Climate Decode](https://climate-decode.com/insights/corsia-series/corsia-phase-2-eligible-programmes-icao-council); [decarbonisation.expert](https://www.decarbonisation.expert/insights/corsia-2027-2029)). PACM has conditional approval.
+- As of November 2026, ICAO lists **eight** programmes: the American Carbon Registry (ACR), Architecture for REDD+ Transactions (ART TREES), Gold Standard and Verra's VCS (including Jurisdictional and Nested REDD+), approved in November 2025, plus the BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL), the World Bank's Forest Carbon Partnership Facility (FCPF), Isometric and Thailand's Premium T-VER, added in November 2026 for 2027–2029, the first compliance period of the Second Phase ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation); [ICAO CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)). The Paris Agreement Crediting Mechanism (PACM) is conditionally approved for 2024–2026 and 2027–2029, but its registry is not yet operating. For each programme's scope and eligible dates, check ICAO's [CORSIA Eligible Emissions Units](https://www.icao.int/corsia/corsia-eligible-emissions-units) page.
 - The ICAO Council extended the vintage window for 2027–2029 in October 2025. Check ICAO's latest document for the exact eligible dates.
 
 **Always check ICAO's document for the compliance period you are buying for, before you buy or cancel units.**
@@ -318,6 +318,8 @@ The units are transferred to the airline's registry account or held for it. The 
 
 ### Sources
 
+- [ICAO – Approved emissions unit programmes expanded (November 2026)](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)
+- [ICAO – CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)
 - [ICAO – CORSIA Eligible Emissions Units](https://www.icao.int/CORSIA/corsia-eligible-emissions-units)
 - [ICAO – CORSIA Eligible Emissions Units document (April 2026)](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf)
 - [ICAO – Technical Advisory Body](https://www.icao.int/CORSIA/ICAO-corsia-tab)

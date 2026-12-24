@@ -2,7 +2,7 @@
 title: "CORSIA Phase 1 vs Phase 2: Key Differences and Requirements"
 excerpt: "CORSIA Phase 1 vs Phase 2 explained: timelines, voluntary and criteria-based State participation, exemptions, the 85% of 2019 baseline, MRV, offsetting calculations, eligible units and how airlines can prepare for 2027."
 date: "2026-12-01"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-24"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -131,7 +131,7 @@ CORSIA uses a **sectoral approach**, with operator-level calculations:
 The same principle applies in both phases: only units that meet ICAO's conditions for the **specific compliance period** count. Airlines must check:
 
 - **ICAO-approved programmes** in the latest *CORSIA Eligible Emissions Units* document.
-- **Period-specific approval.** ICAO's April 2026 document lists **ten programmes** for the First Phase, and ICAO material from October 2026 reports **four** approved for 2027–2029 so far.
+- **Period-specific approval.** ICAO's April 2026 document lists **ten programmes** for the First Phase, and as of November 2026 ICAO lists **eight** for 2027–2029: ACR, ART TREES, Gold Standard, Verra's VCS, ISFL, FCPF, Isometric and Premium T-VER ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)).
 - **Eligible unit dates and vintage.** First Phase units need vintages from 2021 to 2026. Dates for 2027–2029 are set in the ICAO document and must be checked there.
 - **Programme scope and exclusions,** such as excluded methodologies.
 - **Registry documentation,** including the CORSIA label for the period.
@@ -241,6 +241,8 @@ The principles are the same, but approval is period-specific. Fewer programmes a
 
 ### Sources
 
+- [ICAO – Approved emissions unit programmes expanded (November 2026)](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)
+- [ICAO – CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)
 - [ICAO – CORSIA](https://www.icao.int/CORSIA)
 - [ICAO – CORSIA FAQ](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/CORSIA-FAQ.html)
 - [ICAO – CORSIA States for Chapter 3 State Pairs](https://www.icao.int/CORSIA/corsia-states-chapter-3-state-pairs)

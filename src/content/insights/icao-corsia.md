@@ -2,7 +2,7 @@
 title: "ICAO's Role in CORSIA: Annex 16, the TAB and Eligible Units"
 excerpt: "How ICAO built and runs CORSIA: the organisation behind the scheme, how its Assembly, Council, CAEP and TAB make the rules, the implementation documents, how the scheme works, eligible units, phases and what ICAO does and does not do."
 date: "2026-11-25"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-24"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -224,7 +224,7 @@ Our guide to [CORSIA aviation](https://corsiacarboncredit.in/blog/corsia-aviatio
 **Confirmed updates:**
 
 - The **second phase begins on 1 January 2027**.
-- ICAO has approved emissions unit programmes for **2027–2029** and the Council has conditionally approved the **Paris Agreement Crediting Mechanism**.
+- ICAO has approved **eight** emissions unit programmes for **2027–2029** as of November 2026, and the Council has conditionally approved the **Paris Agreement Crediting Mechanism**.
 - ICAO members adopted a **long-term aspirational goal of net-zero carbon emissions from international aviation by 2050** in 2022.
 - In 2023, ICAO's CAAF/3 conference agreed to aim for a **5% reduction in the carbon intensity** of international aviation fuel by 2030.
 
@@ -260,6 +260,8 @@ It addresses emissions growth while cleaner fuels and aircraft develop, and redu
 
 ### Sources
 
+- [ICAO – Approved emissions unit programmes expanded (November 2026)](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)
+- [ICAO – CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)
 - [ICAO – CORSIA Eligible Emissions Units](https://www.icao.int/CORSIA/corsia-eligible-emissions-units)
 - [ICAO – CORSIA Eligible Emissions Units document (April 2026)](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf)
 - [ICAO – TAB recommendations, September 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/TAB/2026/SECTION-4_TAB-RECOMMENDATIONS_SEPTEMBER-2026.pdf)

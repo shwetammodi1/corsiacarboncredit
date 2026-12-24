@@ -159,8 +159,8 @@ ICAO's April 2026 CORSIA Eligible Emissions Units document lists the following t
 
 ### Conditional approvals and other compliance periods
 
-- **Paris Agreement Crediting Mechanism (PACM):** the UN mechanism under Article 6.4 has **conditional** approval for the First Phase and for 2027–2029. Conditional means some requirements must still be met before its units can be used.
-- **2027–2029:** ICAO's November 2026 edition of *CORSIA Eligible Emissions Units* (dated 4 November 2026) raised the number of programmes approved for the first compliance period of the Second Phase to **eight**: ACR, ART, Gold Standard and Verra's VCS, approved in October 2025, plus the BioCarbon Fund ISFL, the Forest Carbon Partnership Facility (FCPF), Isometric and Premium T-VER, approved in November 2026 ([Climate Decode](https://climate-decode.com/insights/corsia-series/corsia-phase-2-eligible-programmes-icao-council); [decarbonisation.expert](https://www.decarbonisation.expert/insights/corsia-2027-2029)). PACM has conditional approval, and further applications are due to be decided in spring 2027. Check ICAO's latest document for each programme's conditions.
+- **Paris Agreement Crediting Mechanism (PACM):** the UN mechanism under Article 6.4 has **conditional** approval for the First Phase and for 2027–2029. Conditional means some requirements must still be met before its units can be used, and its registry is not yet operating.
+- **2027–2029:** as of November 2026, ICAO lists **eight** programmes: the American Carbon Registry (ACR), Architecture for REDD+ Transactions (ART TREES), Gold Standard and Verra's VCS (including Jurisdictional and Nested REDD+), approved in November 2025, plus the BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL), the World Bank's Forest Carbon Partnership Facility (FCPF), Isometric and Thailand's Premium T-VER, added in November 2026 ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation); [ICAO CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)). Further applications are still being assessed. For each programme's scope and eligible dates, check ICAO's [CORSIA Eligible Emissions Units](https://www.icao.int/corsia/corsia-eligible-emissions-units) page.
 - **Pending decisions:** the TAB made new recommendations in September 2026, and the ICAO Council is expected to consider them. **Recommendations are not approvals** until the Council decides.
 - **Pilot Phase (2021–2023):** a different list of programmes applied, with vintages from 2016 to 2020. Pilot Phase approvals do not carry over automatically.
 
@@ -337,6 +337,8 @@ Download the latest CORSIA Eligible Emissions Units document from ICAO's website
 
 ### Sources
 
+- [ICAO – Approved emissions unit programmes expanded (November 2026)](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)
+- [ICAO – CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)
 - [ICAO – CORSIA Eligible Emissions Units](https://www.icao.int/CORSIA/corsia-eligible-emissions-units)
 - [ICAO – CORSIA Eligible Emissions Units document (April 2026)](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf)
 - [ICAO – TAB recommendations, September 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/TAB/2026/SECTION-4_TAB-RECOMMENDATIONS_SEPTEMBER-2026.pdf)

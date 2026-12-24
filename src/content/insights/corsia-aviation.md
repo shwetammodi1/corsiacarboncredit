@@ -2,7 +2,7 @@
 title: "CORSIA and Aviation's Basket of Measures: From SAF to Offsets"
 excerpt: "CORSIA from the aviation industry's side: where airline emissions come from, how the scheme works for operators, who is covered, how emissions are measured, eligible carbon credits, the phases, and how CORSIA compares with SAF, efficiency and new aircraft."
 date: "2026-11-25"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-24"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -210,7 +210,7 @@ Our guide to the [CORSIA carbon credit market](/blog/corsia-carbon-credit-market
 **Confirmed developments:**
 
 - The **second phase begins on 1 January 2027**, with mandatory participation for most States with significant international aviation.
-- ICAO has approved emissions unit programmes for **2027–2029** and continues to assess others.
+- ICAO has approved **eight** emissions unit programmes for **2027–2029** as of November 2026 and continues to assess others.
 - ICAO members adopted a **long-term aspirational goal of net-zero carbon emissions from international aviation by 2050** in 2022.
 - The **42nd ICAO Assembly** in 2025 reaffirmed CORSIA as the only global market-based measure for international aviation.
 
@@ -243,6 +243,8 @@ It addresses emissions growth while cleaner fuels and aircraft develop, and it r
 
 ### Sources
 
+- [ICAO – Approved emissions unit programmes expanded (November 2026)](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)
+- [ICAO – CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)
 - [ICAO – CORSIA Eligible Emissions Units](https://www.icao.int/CORSIA/corsia-eligible-emissions-units)
 - [ICAO – CORSIA Eligible Emissions Units document (April 2026)](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf)
 - [EASA – ICAO Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA)](https://www.easa.europa.eu/en/domains/environment/icao-carbon-offsetting-and-reduction-scheme-international-aviation-corsia)

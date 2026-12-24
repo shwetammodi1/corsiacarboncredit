@@ -286,7 +286,7 @@ If you need units, our guide to the [channels to buy CORSIA eligible credits](ht
 - **Route coverage:** more routes will be subject to offsetting as more States participate. ICAO lists **134 States** for 2027. **Routes to and from exempt States are not subject to offsetting** unless those States volunteer.
 - **MRV continues:** monitoring, reporting and verification continue unchanged for all operators above the thresholds.
 - **Growth factor:** fully sectoral until 2032, then 85% sectoral and 15% individual from 2033 to 2035.
-- **Eligible units:** the first compliance period of the Second Phase runs from 2027 to 2029, with its own approved programmes and conditions. As of ICAO's November 2026 edition, eight programmes were approved for it, compared with ten for the First Phase.
+- **Eligible units:** the first compliance period of the Second Phase runs from 2027 to 2029, with its own approved programmes and conditions. As of November 2026, ICAO lists eight programmes for it (ACR, ART TREES, Gold Standard, Verra's VCS, ISFL, FCPF, Isometric and Premium T-VER), compared with ten for the First Phase. See [ICAO's eligible units page](https://www.icao.int/corsia/corsia-eligible-emissions-units) for each programme's scope.
 
 For airlines in India, offsetting obligations are expected to start in 2027.
 
@@ -320,6 +320,8 @@ The mandatory Second Phase starts on 1 January 2027, with more participating Sta
 
 ### Sources
 
+- [ICAO – Approved emissions unit programmes expanded (November 2026)](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)
+- [ICAO – CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)
 - [ICAO – CORSIA Eligible Emissions Units](https://www.icao.int/CORSIA/corsia-eligible-emissions-units)
 - [ICAO – CORSIA Eligible Emissions Units document (April 2026)](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf)
 - [ICAO – CORSIA States and State pairs](https://www.icao.int/corsia-states-chapter-3-state-pairs)

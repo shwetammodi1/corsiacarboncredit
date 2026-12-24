@@ -51,3 +51,11 @@ test("summary shows option labels, not codes", () => {
   assert.equal(s["You are"], "An airline (aircraft operator)");
   assert.equal(s["Units needed (tCO₂e)"], "50,000");
 });
+
+import { makeRef } from "../src/lib/enquiry-schema.mjs";
+
+test("reference numbers look like CQ-20261224-XXXX", () => {
+  const ref = makeRef("CQ", new Date("2026-12-24T10:00:00Z"), [0, 1, 31, 255]);
+  assert.match(ref, /^CQ-20261224-[A-HJ-NP-Z2-9]{4}$/);
+  assert.equal(ref, "CQ-20261224-AB9" + "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"[255 % 32]);
+});

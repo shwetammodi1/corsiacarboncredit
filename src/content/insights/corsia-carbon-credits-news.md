@@ -40,7 +40,7 @@ A decision announced one month can change what an airline can buy the next.
 
 ### October–November 2026: market and industry
 
-- **4 November 2026 (reported):** ICAO published a new edition of *CORSIA Eligible Emissions Units* after the Council approved four more programmes for **2027–2029**: the BioCarbon Fund ISFL, the Forest Carbon Partnership Facility, Isometric and Premium T-VER. That brings the total for the period to **eight**, alongside ACR, ART, Gold Standard and Verra's VCS. Seven more applications are due to be decided in spring 2027. *Sources: [Climate Decode](https://climate-decode.com/insights/corsia-series/corsia-phase-2-eligible-programmes-icao-council); [decarbonisation.expert](https://www.decarbonisation.expert/insights/corsia-2027-2029).*
+- **November 2026 (confirmed):** ICAO approved four more programmes for **2027–2029**: the BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL), the World Bank's Forest Carbon Partnership Facility (FCPF), Isometric and Thailand's Premium T-VER. With ACR, ART TREES, Gold Standard and Verra's VCS (including Jurisdictional and Nested REDD+), approved in November 2025, that makes **eight** for the period. The Paris Agreement Crediting Mechanism (PACM) is conditionally approved for 2024–2026 and 2027–2029, but its registry is not yet operating. *Sources: [ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation); [ICAO CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf); [ICAO eligible units page](https://www.icao.int/corsia/corsia-eligible-emissions-units).*
 - **24 November 2026 (reported):** carbon markets company **Karbon-X announced it had joined IATA's Supporting Alliance for CORSIA Eligible Emissions Unit Supply**, one of a number of companies joining the alliance. *Source: company press release.*
 - **18 November 2026 (reported):** **Fastmarkets assessed CORSIA Phase 1 spot units at US$13.00 per tonne**, with bids at US$12.50–12.95. It said more than **55 million tonnes** had been tagged as Phase 1 eligible, still well below forecast demand. *Source: Fastmarkets.*
 - **2 November 2026 (reported):** **S&P Global launched separate price assessments for CORSIA Phase 2 units**, reflecting the move towards the second phase. *Source: market reporting on S&P Global.*
@@ -81,7 +81,7 @@ ICAO's **April 2026** document lists **ten programmes** for the first phase (202
 - Premium T-VER (Thailand)
 - Verra's Verified Carbon Standard
 
-For **2027–2029**, a smaller number of programmes had been approved by September 2026, with more under assessment.
+For **2027–2029**, ICAO lists **eight** approved programmes as of November 2026, with more under assessment.
 
 ### Eligibility requirements
 
@@ -198,7 +198,7 @@ Supply is the story to follow: airlines need far more eligible units than host c
 ## Frequently Asked Questions
 
 ::: accordion Has ICAO updated its CORSIA requirements?
-Yes. ICAO updated its eligible units document in April 2026, and the Council was expected to consider TAB recommendations for 2027–2029 in November 2026. Check ICAO's site for the latest decision.
+Yes. ICAO updated its eligible units document in April 2026, and in November 2026 it approved four more programmes for 2027–2029, bringing the total for that period to eight. Check [ICAO's eligible units page](https://www.icao.int/corsia/corsia-eligible-emissions-units) for the latest list.
 :::
 
 ::: accordion Is demand for CORSIA carbon credits increasing?
@@ -215,6 +215,8 @@ New supply tends to lower prices, while tight supply and approaching deadlines t
 
 ### Sources
 
+- [ICAO – Approved emissions unit programmes expanded (November 2026)](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)
+- [ICAO – CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)
 - [ICAO – CORSIA Eligible Emissions Units](https://www.icao.int/CORSIA/corsia-eligible-emissions-units)
 - [ICAO – CORSIA Eligible Emissions Units document (April 2026)](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf)
 - [ICAO – TAB recommendations, September 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/TAB/2026/SECTION-4_TAB-RECOMMENDATIONS_SEPTEMBER-2026.pdf)

@@ -2,7 +2,7 @@
 title: "CORSIA Requirements Checklist: Who Is Covered, Who Is Exempt and What to File"
 excerpt: "Every CORSIA requirement explained by compliance area: who must comply, monitoring plans and fuel methods, annual reporting, verification, offsetting and eligible units, phase rules, enforcement and common mistakes."
 date: "2026-11-25"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-24"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -302,7 +302,7 @@ Running these steps as a continuous cycle, rather than as a once-a-year exercise
 **Confirmed developments:**
 
 - The **second phase begins on 1 January 2027**, with mandatory participation for most States with significant international aviation.
-- ICAO has approved emissions unit programmes for the **2027–2029** compliance period and continues to assess others.
+- ICAO has approved **eight** emissions unit programmes for the **2027–2029** compliance period as of November 2026 and continues to assess others.
 - ICAO members adopted a **long-term aspirational goal of net-zero carbon emissions from international aviation by 2050**.
 
 **Possible future developments:**
@@ -348,6 +348,8 @@ No. Monitoring and reporting apply to operators above the thresholds. Offsetting
 
 ### Sources
 
+- [ICAO – Approved emissions unit programmes expanded (November 2026)](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)
+- [ICAO – CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)
 - [ICAO – CORSIA Eligible Emissions Units](https://www.icao.int/CORSIA/corsia-eligible-emissions-units)
 - [ICAO – CORSIA Eligible Emissions Units document (April 2026)](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf)
 - [ICAO – CORSIA States for Chapter 3 State Pairs](https://www.icao.int/corsia-states-chapter-3-state-pairs)

@@ -2,7 +2,7 @@
 title: "How CORSIA Credits Trade: Primary Market, Secondary Market, OTC Brokers and Exchanges"
 excerpt: "How the CORSIA carbon market works: who takes part, where eligible units come from, why demand exceeds supply, what drives prices, and what may shape its future."
 date: "2026-11-14"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-24"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -183,7 +183,7 @@ Many voluntary credits come from the same programmes as CORSIA units, but **not 
 Several confirmed developments will shape the market:
 
 - **Second phase from 1 January 2027.** Participation becomes required for most large aviation States.
-- **Changing eligibility.** The ICAO Council continues to approve programmes for the 2027–2029 period. It has conditionally approved the Paris Agreement Crediting Mechanism (PACM).
+- **Changing eligibility.** The ICAO Council had approved eight programmes for the 2027–2029 period as of November 2026 and continues to assess more. It has conditionally approved the Paris Agreement Crediting Mechanism (PACM).
 - **ICAO's commitment.** The 42nd ICAO Assembly in 2025 reaffirmed CORSIA as the only global market-based measure for international aviation.
 - **Article 6.** Host-country authorisations and corresponding adjustments now link CORSIA supply to Paris Agreement accounting.
 
@@ -213,6 +213,8 @@ The balance of eligible supply and demand, authorisation status, vintage, method
 
 ### Sources
 
+- [ICAO – Approved emissions unit programmes expanded (November 2026)](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)
+- [ICAO – CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)
 - [ICAO – CORSIA Eligible Emissions Units document (April 2026)](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf)
 - [ICAO – CORSIA Newsletter, August–September 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_August-September-2026_Final.pdf)
 - [ICAO – CORSIA Newsletter, January 2026 (participating States)](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_January-2026.pdf)

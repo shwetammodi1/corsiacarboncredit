@@ -393,7 +393,7 @@
     run();
   }
 
-  /* quote and offer forms: saved through /api/enquiry, then a reference number and a WhatsApp next step */
+  /* quote and offer forms: sent to /api/enquiry; the thank-you screen always gives a reference, WhatsApp and email */
   const qf = $("#qform");
   if (qf) {
     const started = Date.now();
@@ -424,16 +424,31 @@
       const v = el.tagName === "SELECT" ? el.selectedOptions[0].text : el.value.trim();
       return `${label}: ${v}`;
     }).filter(Boolean);
+    const what = kind === "quote" ? "CORSIA quote request" : "CORSIA units offer";
     const waHref = (head) => `https://wa.me/${qf.dataset.wa}?text=${encodeURIComponent([head, ...lines()].join("\n"))}`;
-    const showError = (msg, withWa) => {
-      errBox.innerHTML = "";
-      errBox.append(msg);
-      if (withWa) {
-        const a = document.createElement("a");
-        a.href = waHref(kind === "quote" ? "Hi, I'd like a CORSIA quote." : "Hi, I'd like to offer CORSIA units.");
-        a.target = "_blank"; a.rel = "noopener"; a.textContent = "Send these details on WhatsApp instead";
-        errBox.append(" ", a, ".");
-      }
+    const mailHref = (ref) => `mailto:${qf.dataset.email}?subject=${encodeURIComponent(`${what} ${ref}`)}&body=${encodeURIComponent([`${what} from corsiacarboncredit.in`, `Reference: ${ref}`, "", ...lines()].join("\n"))}`;
+    // Same shape as the server's reference (src/lib/enquiry-schema.mjs), for when the server cannot be reached.
+    const localRef = () => {
+      const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789", b = new Uint8Array(4);
+      (window.crypto || {}).getRandomValues ? crypto.getRandomValues(b) : b.forEach((_, i) => (b[i] = Math.random() * 256));
+      return `${kind === "quote" ? "CQ" : "CO"}-${new Date().toISOString().slice(0, 10).replace(/-/g, "")}-${[...b].map((x) => chars[x % chars.length]).join("")}`;
+    };
+    // The thank-you screen. delivered: the desk already has it; otherwise ask the visitor to send it by WhatsApp or email.
+    const showDone = (ref, delivered) => {
+      const done = $("#qdone");
+      $("#qdone-ref").textContent = ref;
+      $("#qdone-ok").hidden = !delivered;
+      $("#qdone-send").hidden = delivered;
+      $("#qdone-wa-l").textContent = delivered ? "Continue on WhatsApp" : "Send on WhatsApp";
+      $("#qdone-wa").href = waHref(delivered ? `Hi, I just sent a ${what} on corsiacarboncredit.in. Reference: ${ref}` : `Hi, here is my ${what} from corsiacarboncredit.in. Reference: ${ref}`);
+      $("#qdone-mail").href = mailHref(ref);
+      qf.hidden = true;
+      done.hidden = false;
+      done.focus();
+      done.scrollIntoView({ block: "start" });
+    };
+    const showError = (msg) => {
+      errBox.textContent = msg;
       errBox.hidden = false;
     };
     qf.addEventListener("input", (e) => { if (e.target.name) fieldErr(e.target.name, ""); });
@@ -447,8 +462,11 @@
         bad[0].focus();
         return;
       }
+      const elapsed = Date.now() - started;
+      // Time trap: people do not finish this form within 3 seconds of the page loading.
+      if (elapsed < 3000) { showError("That was very quick. Please check your details and send again."); return; }
       const data = Object.fromEntries(new FormData(qf));
-      const payload = { ...data, kind, consent: qf.consent.checked, turnstile: data["cf-turnstile-response"] || "", page: location.pathname + location.search, elapsed: Date.now() - started };
+      const payload = { ...data, kind, consent: qf.consent.checked, turnstile: data["cf-turnstile-response"] || "", page: location.pathname + location.search, elapsed };
       delete payload["cf-turnstile-response"];
       const btn = $("button[type=submit]", qf);
       btn.disabled = true;
@@ -458,23 +476,17 @@
         out = await res.json().catch(() => ({}));
       } catch (err) {}
       btn.disabled = false;
-      if (out.ok && out.ref) {
-        const done = $("#qdone");
-        $("#qdone-ref").textContent = out.ref;
-        $("#qdone-wa").href = waHref(`Hi, I just sent a ${kind === "quote" ? "CORSIA quote request" : "CORSIA units offer"} on corsiacarboncredit.in. Reference: ${out.ref}`);
-        qf.hidden = true;
-        done.hidden = false;
-        done.focus();
-        done.scrollIntoView({ block: "start" });
-        return;
-      }
+      if (out.ok && out.ref) return showDone(out.ref, out.delivered === true);
       if (out.errors) {
         const names = Object.keys(out.errors);
         names.forEach((n) => fieldErr(n, out.errors[n]));
         qf.elements[names[0]]?.focus?.();
-        showError("Please check the highlighted fields.", false);
+        showError("Please check the highlighted fields.");
+      } else if (res && res.status === 400 && out.error) {
+        showError(out.error);
       } else {
-        showError(out.error || "We could not send the form just now.", true);
+        // The server is unreachable or busy: give the visitor a reference and the WhatsApp and email buttons anyway.
+        return showDone(localRef(), false);
       }
       if (window.turnstile) try { window.turnstile.reset(); } catch (err) {}
     });

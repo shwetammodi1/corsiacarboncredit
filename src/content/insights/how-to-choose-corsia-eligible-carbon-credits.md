@@ -2,7 +2,7 @@
 title: "Choosing Between CORSIA Eligible Carbon Credits: Quality, Risk and Price"
 excerpt: "How airlines can choose the right CORSIA eligible carbon credits: programme approval, compliance period, vintage, host-country authorisation, project quality, registry checks, suppliers, prices and a due diligence checklist."
 date: "2026-12-01"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-24"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -58,7 +58,7 @@ For a fuller explanation, read our guide to [CORSIA eligible carbon credits](/bl
 
 The first check is whether the credit was issued by a programme that ICAO has approved. ICAO publishes this in the document titled **"CORSIA Eligible Emissions Units"**, which lists approved programmes, the compliance periods they are approved for and any conditions or exclusions.
 
-As of 1 December 2026, the latest edition we could confirm was published in **April 2026**. It lists **ten programmes** approved for the First Phase (2024–2026), with the Paris Agreement Crediting Mechanism approved conditionally. ICAO material from October 2026 states that **four** of those programmes were also approved for the 2027–2029 compliance period. Check the current document for the names and conditions, because the list changes.
+ICAO's **April 2026** edition lists **ten programmes** approved for the First Phase (2024–2026), with the Paris Agreement Crediting Mechanism approved conditionally. For the 2027–2029 compliance period, ICAO lists **eight** programmes as of November 2026: ACR, ART TREES, Gold Standard, Verra's VCS, ISFL, FCPF, Isometric and Premium T-VER ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)). Check the current document for the names and conditions, because the list changes.
 
 An approved programme can still issue credits that fall outside the approved scope, for example under an excluded methodology or with the wrong vintage. Our guide to [CORSIA approved carbon credit programmes and registries](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) explains how the programme list works.
 
@@ -243,6 +243,8 @@ Yes. Many airlines buy using their own estimates before their State notifies the
 
 ### Sources
 
+- [ICAO – Approved emissions unit programmes expanded (November 2026)](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)
+- [ICAO – CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)
 - [ICAO – CORSIA](https://www.icao.int/CORSIA)
 - [ICAO – CORSIA Eligible Emissions Units](https://www.icao.int/CORSIA/corsia-eligible-emissions-units)
 - [ICAO – CORSIA Eligible Emissions Units document (April 2026)](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf)

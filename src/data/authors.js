@@ -10,7 +10,7 @@
 //                    front matter (`author: "<id>"`, `reviewedBy: "<id>"`), so change it there too.
 //   role             "author" or "reviewer". Posts without an `author` field use the first "author".
 //   name, jobTitle   Shown in the byline and on the author page.
-//   credentials      e.g. "PhD, Environmental Science, <University>, Germany"
+//   credentials      Qualification as the person confirms it, e.g. "MSc, Environmental Science, <University>"
 //   yearsExperience  Number of years, e.g. 12.
 //   bio_short        1–2 sentences, shown in the "About the author" box under each post.
 //   bio_long         100–150 words, shown on the author page.

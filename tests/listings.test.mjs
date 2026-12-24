@@ -35,3 +35,32 @@ test("a sample listing claims no CORSIA label, LoA or adjustment cover", () => {
     for (const k of ["corsiaLabel", "loaStatus", "adjustmentCover"]) assert.ok(!p[k], `${p.slug}: sample listing has ${k} set`);
   }
 });
+
+import { listingErrors, showDeveloper } from "../src/lib/listing-check.mjs";
+
+const realLot = {
+  slug: "x", listing: "verified", developer: "Dev Co", registry: "Verra (VCS)", registryId: "VCS 1234",
+  registryUrl: "https://registry.verra.org/app/projectDetail/VCS/1234", vintage: "2022", volume: 10000,
+  checkedDate: "2026-12-20", confirmedBy: "Seller email, 20 Dec 2026", price: 14, priceType: "indicative", priceDate: "2026-12-20",
+};
+
+test("every listing in projects.json passes the publish check", () => {
+  for (const p of projects) assert.deepEqual(listingErrors(p), [], p.slug);
+});
+
+test("a complete verified listing passes; gaps and bad values are refused", () => {
+  assert.deepEqual(listingErrors(realLot, "2026-12-24"), []);
+  assert.match(listingErrors({ ...realLot, registryId: "", confirmedBy: "" }, "2026-12-24")[0], /missing: registryId, confirmedBy/);
+  assert.ok(listingErrors({ ...realLot, registryUrl: "registry.verra.org/1234" }, "2026-12-24").some((e) => /registryUrl/.test(e)));
+  assert.ok(listingErrors({ ...realLot, volume: 0 }, "2026-12-24").some((e) => /volume/.test(e)));
+  assert.ok(listingErrors({ ...realLot, checkedDate: "2027-01-05" }, "2026-12-24").some((e) => /future/.test(e)));
+  assert.ok(listingErrors({ ...realLot, vintage: "22" }, "2026-12-24").some((e) => /vintage/.test(e)));
+  assert.ok(listingErrors({ ...realLot, listing: "live" }).length);
+});
+
+test("a developer name is shown only on a real listing with written permission", () => {
+  assert.equal(showDeveloper(realLot), false);
+  assert.equal(showDeveloper({ ...realLot, developerPermission: true }), true);
+  assert.equal(showDeveloper({ ...realLot, listing: "sample", developerPermission: true }), false);
+  assert.ok(listingErrors({ ...realLot, listing: "sample", developerPermission: true }).length);
+});

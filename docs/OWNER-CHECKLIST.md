@@ -1,20 +1,23 @@
 # Needed from the owner
 
 Everything the site is waiting for. Nothing below has been invented or filled in with a guess.
-Each item says what to send and where it goes. Last updated 24 December 2026.
+Each item says what to send and where it goes. Last updated 24 December 2026 (after the owner's answers).
 
 ## Listings
 
-- [ ] Which of the 24 sample listings are real. For each real one, send: registry, registry ID and link, vintage and volume per vintage, date checked, and who confirmed availability. Without these the listing stays "sample" (`src/data/projects.json`).
-- [ ] For real listings, also send: CORSIA label, Letter of Authorization (status, country, date), adjustment cover, minimum lot, price type and date, delivery method, and the status of each document.
-- [ ] Are the developer names on the listings real, and do you have permission to show them?
-- [ ] Photos of the actual projects, if you have them. All listing photos are stock images and are now labelled "Illustrative photo, not of this project". Set `photoIsProject: true` only for a real photo.
+Owner decision, 24 Dec 2026: no listing is verified yet. All 24 stay "sample", no developer names are shown, sample pages stay noindex and out of the sitemap, and the marketplace banner says "We source CORSIA Phase 1 units on request" with a link to the quote form.
+
+- [ ] When a lot is real, send for it: registry, registry ID and https link, vintage and volume, date checked, who confirmed availability, price, price type (firm / indicative / on request) and price date. Then in `src/data/projects.json` set `"listing": "verified"` and fill those fields. The build refuses a verified listing with any of them missing or invalid (`src/lib/listing-check.mjs`).
+- [ ] Optional for a real lot: CORSIA label, Letter of Authorization (status, country, date), adjustment cover, minimum lot, delivery method, document status. Empty fields show "Not confirmed".
+- [ ] Developer name: shown only if you have written permission. Then set `"developerPermission": true` on that listing.
+- [ ] Photos of the actual projects, if you have them. All listing photos are stock images labelled "Illustrative photo, not of this project". Set `photoIsProject: true` only for a real photo.
 
 ## Forms and alerts (docs/ENQUIRY-FORMS.md)
 
-- [ ] Set up the Google Apps Script email alert and save its URL as the `ALERT_WEBHOOK_URL` secret. Until then enquiries are saved but no email is sent.
-- [ ] Create the Turnstile widget in the Cloudflare dashboard and send the site key and secret key.
-- [ ] Confirm that alerts should go to dstechnoverse@gmail.com.
+Alert address confirmed: dstechnoverse@gmail.com. Until the step below is done, every form still works: the visitor gets a reference number and WhatsApp + email buttons with all details filled in.
+
+- [ ] Deploy the Google Apps Script (5 steps in Hinglish in `docs/ENQUIRY-FORMS.md`) and save its URL as the Pages secret `PUBLIC_ENQUIRY_ENDPOINT`. The `TOKEN` script property is the same value as the `ALERT_WEBHOOK_TOKEN` secret that is already set.
+- [x] Turnstile: not used for now (owner decision). Honeypot, 3-second time trap, server-side validation and rate limits are on. The Turnstile code loads only if `PUBLIC_TURNSTILE_SITE_KEY` is set.
 - [ ] How long to keep enquiries. The privacy note currently says "while we need them … and we delete them sooner if you ask".
 
 ## Buy requirements and prices
@@ -24,18 +27,17 @@ Each item says what to send and where it goes. Last updated 24 December 2026.
 
 ## Facts that could not be checked
 
-- [x] ICAO programme list, checked 24 Dec 2026 through secondary sources (ICAO's own PDFs return 403): Climate Decode (15 Nov 2026), decarbonisation.expert (28 Nov 2026), The Planet Brief (18 Dec 2026) and ICE's eligible-registries list (25 Nov 2026) agree.
-  - First phase: 10 programmes. The site was already correct.
-  - 2027–2029: now **8** programmes (ACR, ART, Gold Standard and VCS, plus ISFL, FCPF, Isometric and Premium T-VER from November 2026). Five posts that still said "four" were updated.
-  - [ ] Still worth a 2-minute check in a browser: ICAO's November 2026 PDF, to confirm the eight names and the biochar scope wording.
+- [x] ICAO 2027–2029 programmes, verified by the owner on 24 Dec 2026: eight (ACR, ART TREES, Gold Standard, Verra VCS including JNR, approved Nov 2025; ISFL, FCPF, Isometric, Premium T-VER, added Nov 2026). PACM conditionally approved for 2024–2026 and 2027–2029, registry not yet operating. Updated on 14 posts with "as of November 2026" and ICAO links.
+  - [ ] The two Sanity-only backlink pages were not touched and still say **four** programmes for 2027–2029: `/blog/corsia-approved-carbon-credits-eligible-programmes-rules/` ("ten programmes are approved for the first phase … and four of them are also approved for 2027–2029"; "Four are approved for 2027–2029: ACR, ART, Gold Standard and Verra VCS") and `/blog/corsia-carbon-credits-demand/` ("ICAO has approved four programmes for 2027–2029 units"). Decide whether to update them in Sanity.
+  - [ ] First phase (2024–2026) was only checked, not changed. No wrong statement found: the site says ten programmes (April 2026 edition) with PACM conditional. One sentence in `/blog/corsia-eligible-carbon-credits/` says the November 2026 edition "still lists ten First Phase programmes"; that came from secondary sources. Worth a glance in the November 2026 PDF.
   - Not resolved by any source: Global Carbon Council and Climate Action Reserve for 2027–2029 (probably pending); Puro and Global C-Sink outcomes.
 - [ ] Conflicting figures in the sources: IATA about 200 million units (Aviation Week) vs 192 million (Renewable Matter); 43 million tagged vs 62,703,054 issued (an ICAO page dated 30.11.2026, quoted second-hand).
-- [ ] Older conflicts on the site: the IATA estimate date (September vs 13 October 2026), and "4 programmes 2027–29".
+- [ ] Older conflict on the site: the IATA estimate date (September vs 13 October 2026).
 - [ ] Artisanal biochar: the site quotes the Global Artisan C-Sink v1.0 guidelines. Projects now use v2.1. Send the current guidelines if you want version-specific detail.
 
 ## People and claims (About page)
 
-- [ ] Profiles for the carbon team: name, qualification, role, LinkedIn link and a square photo (`src/data/authors.js`). Until then the About page no longer says "PhD holders who studied in Germany" or "led by environmental scientists".
+- [ ] Profiles for the carbon team: name, qualification, role, LinkedIn link and a square photo (`src/data/authors.js`). Until then no carbon-team card is published (the template stays in code as "draft"), and the About page says "Our carbon desk works with environmental science and carbon market specialists on each lot." No page uses the word "PhD".
   - Checked dstechnoverse.com/team on 24 Dec 2026. It lists Shwetam Modi, Satyam Modi (Senior Software Developer), Mohit Patidar (Developer), Abhishek Patidar (SEO Manager) and Manish Rathor (SEO Executive). None of them is described as working on carbon, environment or CORSIA, and none has a PhD or a Germany link. So the carbon team's details have to come from you.
 - [ ] Confirm or correct each experience claim:
   - "10+ years in carbon markets". dstechnoverse.com says "10+ Years of Excellence, Since 2015" about the firm, not about carbon markets. Now hidden, because the firm was founded in 2015 as a software and digital agency. Set `carbonMarketsYears` in `src/data/site.js` once confirmed.
@@ -70,7 +72,7 @@ Lighthouse mobile, live site, 24 December 2026 (performance / accessibility / be
 | Contact | 86 / 100 / 82 / 100 | 76 / 100 / 82 / 100 |
 
 - Accessibility is 100 everywhere. SEO is 100 except sample listings, which are noindex on purpose.
-- [ ] **Best practices is stuck at 82** (the wrangler login cannot even read this setting) because Cloudflare injects `/cdn-cgi/challenge-platform/scripts/jsd/main.js` (Bot Fight Mode / JavaScript detections), which uses deprecated browser APIs. It also adds main-thread work. This is a Cloudflare dashboard setting (Security → Bots). It was not changed, because the brief says not to touch deployment settings. If you turn it off, best practices should reach 100.
+- [x] **Best practices 82 is accepted** (owner decision, 24 Dec 2026): Bot Fight Mode stays on for security. Cloudflare's injected `/cdn-cgi/challenge-platform/` script causes the 82. The site's own code logs no console errors or warnings (checked on 13 pages).
 - [ ] Cloudflare Web Analytics also injects a beacon script. Keep it if you use the analytics.
 - [ ] Performance has not reached the 90 target on mobile. The biggest fix found (removing `body:has()` selectors) is live. What remains is mostly style and layout work on the large home page and image download time on slow mobile connections.
 
