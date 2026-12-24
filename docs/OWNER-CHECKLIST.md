@@ -37,7 +37,6 @@ Each item says what to send and where it goes. Last updated 24 December 2026.
 
 - [ ] Profiles for the carbon team: name, qualification, role, LinkedIn link and a square photo (`src/data/authors.js`). Until then the About page no longer says "PhD holders who studied in Germany" or "led by environmental scientists".
   - Checked dstechnoverse.com/team on 24 Dec 2026. It lists Shwetam Modi, Satyam Modi (Senior Software Developer), Mohit Patidar (Developer), Abhishek Patidar (SEO Manager) and Manish Rathor (SEO Executive). None of them is described as working on carbon, environment or CORSIA, and none has a PhD or a Germany link. So the carbon team's details have to come from you.
-- [ ] Shwetam Modi's title. dstechnoverse.com/team uses **both**: "Senior Project Manager" on the team card and "Founder & Lead Developer" in the Founder Spotlight on the same page. Pick one for both sites.
 - [ ] Confirm or correct each experience claim:
   - "10+ years in carbon markets". dstechnoverse.com says "10+ Years of Excellence, Since 2015" about the firm, not about carbon markets. Now hidden, because the firm was founded in 2015 as a software and digital agency. Set `carbonMarketsYears` in `src/data/site.js` once confirmed.
   - "1,200+ clients across the wider firm". dstechnoverse.com also says "1200+ Companies Trusting DSTechnoverse".
