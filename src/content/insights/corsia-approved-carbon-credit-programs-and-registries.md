@@ -2,7 +2,7 @@
 title: "How ICAO Approves Carbon Credit Programmes for CORSIA"
 excerpt: "Which carbon credit programmes ICAO has approved for CORSIA in 2026, how the TAB and Council approve them, what each programme's registry does, the ICAO CORSIA Central Registry, and how to verify an eligible unit."
 date: "2026-11-27"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-24"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -160,7 +160,7 @@ ICAO's April 2026 CORSIA Eligible Emissions Units document lists the following t
 ### Conditional approvals and other compliance periods
 
 - **Paris Agreement Crediting Mechanism (PACM):** the UN mechanism under Article 6.4 has **conditional** approval for the First Phase and for 2027–2029. Conditional means some requirements must still be met before its units can be used.
-- **2027–2029:** ICAO's August–September 2026 newsletter reported that **four programmes** had been approved for the first compliance period of the Second Phase. Check ICAO's latest document for their names and conditions.
+- **2027–2029:** ICAO's November 2026 edition of *CORSIA Eligible Emissions Units* (dated 4 November 2026) raised the number of programmes approved for the first compliance period of the Second Phase to **eight**: ACR, ART, Gold Standard and Verra's VCS, approved in October 2025, plus the BioCarbon Fund ISFL, the Forest Carbon Partnership Facility (FCPF), Isometric and Premium T-VER, approved in November 2026 ([Climate Decode](https://climate-decode.com/insights/corsia-series/corsia-phase-2-eligible-programmes-icao-council); [decarbonisation.expert](https://www.decarbonisation.expert/insights/corsia-2027-2029)). PACM has conditional approval, and further applications are due to be decided in spring 2027. Check ICAO's latest document for each programme's conditions.
 - **Pending decisions:** the TAB made new recommendations in September 2026, and the ICAO Council is expected to consider them. **Recommendations are not approvals** until the Council decides.
 - **Pilot Phase (2021–2023):** a different list of programmes applied, with vintages from 2016 to 2020. Pilot Phase approvals do not carry over automatically.
 

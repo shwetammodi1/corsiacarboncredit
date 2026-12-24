@@ -2,7 +2,7 @@
 title: "CORSIA Carbon Credits News: Latest Updates and Developments"
 excerpt: "A dated roundup of CORSIA carbon credit news to November 2026: ICAO decisions and TAB recommendations, eligible unit programmes, the supply shortfall and IATA alliance, prices, insurance, India and what to watch next."
 date: "2026-11-26"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-24"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -40,6 +40,7 @@ A decision announced one month can change what an airline can buy the next.
 
 ### October–November 2026: market and industry
 
+- **4 November 2026 (reported):** ICAO published a new edition of *CORSIA Eligible Emissions Units* after the Council approved four more programmes for **2027–2029**: the BioCarbon Fund ISFL, the Forest Carbon Partnership Facility, Isometric and Premium T-VER. That brings the total for the period to **eight**, alongside ACR, ART, Gold Standard and Verra's VCS. Seven more applications are due to be decided in spring 2027. *Sources: [Climate Decode](https://climate-decode.com/insights/corsia-series/corsia-phase-2-eligible-programmes-icao-council); [decarbonisation.expert](https://www.decarbonisation.expert/insights/corsia-2027-2029).*
 - **24 November 2026 (reported):** carbon markets company **Karbon-X announced it had joined IATA's Supporting Alliance for CORSIA Eligible Emissions Unit Supply**, one of a number of companies joining the alliance. *Source: company press release.*
 - **18 November 2026 (reported):** **Fastmarkets assessed CORSIA Phase 1 spot units at US$13.00 per tonne**, with bids at US$12.50–12.95. It said more than **55 million tonnes** had been tagged as Phase 1 eligible, still well below forecast demand. *Source: Fastmarkets.*
 - **2 November 2026 (reported):** **S&P Global launched separate price assessments for CORSIA Phase 2 units**, reflecting the move towards the second phase. *Source: market reporting on S&P Global.*

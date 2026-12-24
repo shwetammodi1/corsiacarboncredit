@@ -2,7 +2,7 @@
 title: "CORSIA Eligible Credits and CORSIA Carbon Offset Units: A Complete Guide"
 excerpt: "What CORSIA eligible credits and carbon offset units are, how they work from issuance to cancellation, what makes a credit eligible, which programmes supply them, how eligibility differs by compliance period, and how to verify units."
 date: "2026-11-27"
-lastUpdated: "2026-12-22"
+lastUpdated: "2026-12-24"
 faqSchema: true
 author: "todo-author"
 reviewedBy: "todo-reviewer"
@@ -182,7 +182,7 @@ For all of them, First Phase units must:
 ### Second Phase, first compliance period (2027–2029)
 
 - The **Second Phase** runs from 2027 to 2035. Its first compliance period covers **2027–2029**.
-- ICAO's August–September 2026 newsletter reported that **four programmes** had been approved for this period, and PACM has conditional approval.
+- ICAO's November 2026 edition of *CORSIA Eligible Emissions Units* (dated 4 November 2026) raised the number of programmes approved for the first compliance period of the Second Phase to **eight**: ACR, ART, Gold Standard and Verra's VCS, approved in October 2025, plus the BioCarbon Fund ISFL, the Forest Carbon Partnership Facility (FCPF), Isometric and Premium T-VER, approved in November 2026 ([Climate Decode](https://climate-decode.com/insights/corsia-series/corsia-phase-2-eligible-programmes-icao-council); [decarbonisation.expert](https://www.decarbonisation.expert/insights/corsia-2027-2029)). PACM has conditional approval.
 - The ICAO Council extended the vintage window for 2027–2029 in October 2025. Check ICAO's latest document for the exact eligible dates.
 
 **Always check ICAO's document for the compliance period you are buying for, before you buy or cancel units.**

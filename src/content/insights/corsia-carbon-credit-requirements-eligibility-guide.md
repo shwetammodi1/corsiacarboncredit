@@ -2,7 +2,7 @@
 title: "CORSIA Carbon Credit Requirements: Eligibility Guide"
 excerpt: "Learn CORSIA carbon credit requirements: ICAO eligibility rules, Phase 1 vintages, approved programmes, documentation and steps to verify units before buying."
 date: "2026-10-22"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-24"
 author: "todo-author"
 reviewedBy: "todo-reviewer"
 reviewedDate: ""
@@ -126,7 +126,7 @@ Unit eligibility follows compliance periods, which are different from airline ob
 
 - **Pilot (2021–2023):** eligible reductions run to 2023 for some programmes and to 2020 for others, with different rules on host-country attestation.
 - **First phase (2024–2026):** reductions from 2021 to 2026, plus the conditions described above.
-- **2027–2029:** ICAO’s April 2026 edition lists four programmes (ACR, ART, Gold Standard and VCS), with additional exclusions, including a requirement to demonstrate baselines set below business-as-usual. TAB has also invited programmes to apply in its 2026 assessment cycle, so this may change.
+- **2027–2029:** ICAO's November 2026 edition of *CORSIA Eligible Emissions Units* (dated 4 November 2026) raised the number of programmes approved for the first compliance period of the Second Phase to **eight**: ACR, ART, Gold Standard and Verra's VCS, approved in October 2025, plus the BioCarbon Fund ISFL, the Forest Carbon Partnership Facility (FCPF), Isometric and Premium T-VER, approved in November 2026 ([Climate Decode](https://climate-decode.com/insights/corsia-series/corsia-phase-2-eligible-programmes-icao-council); [decarbonisation.expert](https://www.decarbonisation.expert/insights/corsia-2027-2029)). ICAO's April 2026 edition had already added exclusions for this period, including a requirement to demonstrate baselines set below business-as-usual. More applications are due to be decided in spring 2027.
 
 Requirements change over time. Not every airline has the same obligations, because they depend on routes and the participating States. Monitoring and reporting duties differ from unit eligibility rules. A credit that looks suitable in a general marketplace must still be checked against the rules for its intended use. To see how coverage works, use this self-check on whether your airline is covered by CORSIA.
 

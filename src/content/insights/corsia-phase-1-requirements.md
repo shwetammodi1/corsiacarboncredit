@@ -2,7 +2,7 @@
 title: "CORSIA Phase 1 Requirements: Everything Airlines Need to Know"
 excerpt: "A practical guide to CORSIA's First Phase (2024–2026): who is covered, monitoring, reporting and verification, the 85% of 2019 baseline, offsetting calculations, eligible emissions units, deadlines and what changes in 2027."
 date: "2026-11-27"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-24"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -286,7 +286,7 @@ If you need units, our guide to the [channels to buy CORSIA eligible credits](ht
 - **Route coverage:** more routes will be subject to offsetting as more States participate. ICAO lists **134 States** for 2027. **Routes to and from exempt States are not subject to offsetting** unless those States volunteer.
 - **MRV continues:** monitoring, reporting and verification continue unchanged for all operators above the thresholds.
 - **Growth factor:** fully sectoral until 2032, then 85% sectoral and 15% individual from 2033 to 2035.
-- **Eligible units:** the first compliance period of the Second Phase runs from 2027 to 2029, with its own approved programmes and conditions. Fewer programmes had been approved for it as of September 2026.
+- **Eligible units:** the first compliance period of the Second Phase runs from 2027 to 2029, with its own approved programmes and conditions. As of ICAO's November 2026 edition, eight programmes were approved for it, compared with ten for the First Phase.
 
 For airlines in India, offsetting obligations are expected to start in 2027.
 

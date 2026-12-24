@@ -24,7 +24,11 @@ Each item says what to send and where it goes. Last updated 24 December 2026.
 
 ## Facts that could not be checked
 
-- [ ] ICAO's November 2026 programme eligibility table, and the November 2026 CORSIA Eligible Emissions Units document. Both return 403 to automated checks. Please open them in a browser and confirm the programme statements on the site, especially the biochar scope on /biochar-carbon-credits/.
+- [x] ICAO programme list, checked 24 Dec 2026 through secondary sources (ICAO's own PDFs return 403): Climate Decode (15 Nov 2026), decarbonisation.expert (28 Nov 2026), The Planet Brief (18 Dec 2026) and ICE's eligible-registries list (25 Nov 2026) agree.
+  - First phase: 10 programmes. The site was already correct.
+  - 2027–2029: now **8** programmes (ACR, ART, Gold Standard and VCS, plus ISFL, FCPF, Isometric and Premium T-VER from November 2026). Five posts that still said "four" were updated.
+  - [ ] Still worth a 2-minute check in a browser: ICAO's November 2026 PDF, to confirm the eight names and the biochar scope wording.
+  - Not resolved by any source: Global Carbon Council and Climate Action Reserve for 2027–2029 (probably pending); Puro and Global C-Sink outcomes.
 - [ ] Conflicting figures in the sources: IATA about 200 million units (Aviation Week) vs 192 million (Renewable Matter); 43 million tagged vs 62,703,054 issued (an ICAO page dated 30.11.2026, quoted second-hand).
 - [ ] Older conflicts on the site: the IATA estimate date (September vs 13 October 2026), and "4 programmes 2027–29".
 - [ ] Artisanal biochar: the site quotes the Global Artisan C-Sink v1.0 guidelines. Projects now use v2.1. Send the current guidelines if you want version-specific detail.
@@ -32,10 +36,11 @@ Each item says what to send and where it goes. Last updated 24 December 2026.
 ## People and claims (About page)
 
 - [ ] Profiles for the carbon team: name, qualification, role, LinkedIn link and a square photo (`src/data/authors.js`). Until then the About page no longer says "PhD holders who studied in Germany" or "led by environmental scientists".
-- [ ] Shwetam Modi's title. This site says "Founder & Lead Developer"; dstechnoverse.com says "Senior Project Manager". Which one?
+  - Checked dstechnoverse.com/team on 24 Dec 2026. It lists Shwetam Modi, Satyam Modi (Senior Software Developer), Mohit Patidar (Developer), Abhishek Patidar (SEO Manager) and Manish Rathor (SEO Executive). None of them is described as working on carbon, environment or CORSIA, and none has a PhD or a Germany link. So the carbon team's details have to come from you.
+- [ ] Shwetam Modi's title. dstechnoverse.com/team uses **both**: "Senior Project Manager" on the team card and "Founder & Lead Developer" in the Founder Spotlight on the same page. Pick one for both sites.
 - [ ] Confirm or correct each experience claim:
-  - "10+ years in carbon markets". Now hidden, because the firm was founded in 2015 as a software and digital agency. Set `carbonMarketsYears` in `src/data/site.js` once confirmed.
-  - "1,200+ clients across the wider firm".
+  - "10+ years in carbon markets". dstechnoverse.com says "10+ Years of Excellence, Since 2015" about the firm, not about carbon markets. Now hidden, because the firm was founded in 2015 as a software and digital agency. Set `carbonMarketsYears` in `src/data/site.js` once confirmed.
+  - "1,200+ clients across the wider firm". dstechnoverse.com also says "1200+ Companies Trusting DSTechnoverse".
   - "DSTechnoverse founded in 2015".
   - "Over the last decade DSTechnoverse has grown from a software and digital agency into an environmental data and analytics consultancy".
   - Support for Verra and Gold Standard registration (About page service cards).
@@ -66,7 +71,7 @@ Lighthouse mobile, live site, 24 December 2026 (performance / accessibility / be
 | Contact | 86 / 100 / 82 / 100 | 76 / 100 / 82 / 100 |
 
 - Accessibility is 100 everywhere. SEO is 100 except sample listings, which are noindex on purpose.
-- [ ] **Best practices is stuck at 82** because Cloudflare injects `/cdn-cgi/challenge-platform/scripts/jsd/main.js` (Bot Fight Mode / JavaScript detections), which uses deprecated browser APIs. It also adds main-thread work. This is a Cloudflare dashboard setting (Security → Bots). It was not changed, because the brief says not to touch deployment settings. If you turn it off, best practices should reach 100.
+- [ ] **Best practices is stuck at 82** (the wrangler login cannot even read this setting) because Cloudflare injects `/cdn-cgi/challenge-platform/scripts/jsd/main.js` (Bot Fight Mode / JavaScript detections), which uses deprecated browser APIs. It also adds main-thread work. This is a Cloudflare dashboard setting (Security → Bots). It was not changed, because the brief says not to touch deployment settings. If you turn it off, best practices should reach 100.
 - [ ] Cloudflare Web Analytics also injects a beacon script. Keep it if you use the analytics.
 - [ ] Performance has not reached the 90 target on mobile. The biggest fix found (removing `body:has()` selectors) is live. What remains is mostly style and layout work on the large home page and image download time on slow mobile connections.
 
