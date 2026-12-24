@@ -1,0 +1,54 @@
+# Needed from the owner
+
+Everything the site is waiting for. Nothing below has been invented or filled in with a guess.
+Each item says what to send and where it goes. Last updated 24 December 2026.
+
+## Listings
+
+- [ ] Which of the 24 sample listings are real. For each real one, send: registry, registry ID and link, vintage and volume per vintage, date checked, and who confirmed availability. Without these the listing stays "sample" (`src/data/projects.json`).
+- [ ] For real listings, also send: CORSIA label, Letter of Authorization (status, country, date), adjustment cover, minimum lot, price type and date, delivery method, and the status of each document.
+- [ ] Are the developer names on the listings real, and do you have permission to show them?
+- [ ] Photos of the actual projects, if you have them. All listing photos are stock images and are now labelled "Illustrative photo, not of this project". Set `photoIsProject: true` only for a real photo.
+
+## Forms and alerts (docs/ENQUIRY-FORMS.md)
+
+- [ ] Set up the Google Apps Script email alert and save its URL as the `ALERT_WEBHOOK_URL` secret. Until then enquiries are saved but no email is sent.
+- [ ] Create the Turnstile widget in the Cloudflare dashboard and send the site key and secret key.
+- [ ] Confirm that alerts should go to dstechnoverse@gmail.com.
+- [ ] How long to keep enquiries. The privacy note currently says "while we need them … and we delete them sooner if you ask".
+
+## Buy requirements and prices
+
+- [ ] Real buy requirements you approve for /buy-requirements/, each with an expiry date. The page is noindex while it is empty (`src/data/buy-requirements.json`).
+- [ ] New price rows for /corsia-price/ as you see published, linkable assessments (`src/data/corsia-prices.json`). Not used because they could not be verified: the S&P Global Platts US$9.45 low on 1 July 2026 (the source page returns 403).
+
+## Facts that could not be checked
+
+- [ ] ICAO's November 2026 programme eligibility table, and the November 2026 CORSIA Eligible Emissions Units document. Both return 403 to automated checks. Please open them in a browser and confirm the programme statements on the site, especially the biochar scope on /biochar-carbon-credits/.
+- [ ] Conflicting figures in the sources: IATA about 200 million units (Aviation Week) vs 192 million (Renewable Matter); 43 million tagged vs 62,703,054 issued (an ICAO page dated 30.11.2026, quoted second-hand).
+- [ ] Older conflicts on the site: the IATA estimate date (September vs 13 October 2026), and "4 programmes 2027–29".
+- [ ] Artisanal biochar: the site quotes the Global Artisan C-Sink v1.0 guidelines. Projects now use v2.1. Send the current guidelines if you want version-specific detail.
+
+## People and claims (About page)
+
+- [ ] Profiles for the carbon team: name, qualification, role, LinkedIn link and a square photo (`src/data/authors.js`). Until then the About page no longer says "PhD holders who studied in Germany" or "led by environmental scientists".
+- [ ] Shwetam Modi's title. This site says "Founder & Lead Developer"; dstechnoverse.com says "Senior Project Manager". Which one?
+- [ ] Confirm or correct each experience claim:
+  - "10+ years in carbon markets". Now hidden, because the firm was founded in 2015 as a software and digital agency. Set `carbonMarketsYears` in `src/data/site.js` once confirmed.
+  - "1,200+ clients across the wider firm".
+  - "DSTechnoverse founded in 2015".
+  - "Over the last decade DSTechnoverse has grown from a software and digital agency into an environmental data and analytics consultancy".
+  - Support for Verra and Gold Standard registration (About page service cards).
+- [ ] Blog authors and reviewers, so posts can show a named author and reviewer (`src/data/authors.js`).
+
+## Legal
+
+- [ ] Have a lawyer review `docs/drafts/our-role-terms-draft.md` ("our role in a deal") and confirm the points marked [CONFIRM]. It is not published.
+- [ ] A real case study, with written permission from every party named (template: `docs/templates/case-study-template.md`). Not published.
+
+## Other
+
+- [ ] The intake portal at carboncredit.dstechnoverse.com shows the name "Verdex" and, on its sell page, "VPA India · SOW 52 · Intake workbook v1.1". It is not in this project, so it has not been changed. Who owns it, and should the text change?
+- [ ] The Search Console "Not found (404)" list from 24 December 2026. A check of all internal links and the sitemap found no broken URLs. The only links that do not resolve locally are the two Sanity-only pages that work live.
+- [ ] The photographer's name for the CCP post cover.
+- [ ] Blog merges suggested in `docs/SEO-OVERLAP.md` (six pairs). Nothing has been merged, redirected or re-canonicalised.

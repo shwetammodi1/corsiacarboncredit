@@ -43,7 +43,9 @@ export const site = {
   },
   // About page stats. clients is the wider DSTechnoverse firm; the other figures are counted at build time.
   clients: "1,200+",
-  carbonMarketsYears: "10+",
+  // Shown on /about/ only when filled in. Left empty until the owner confirms the figure, because the
+  // firm was founded in 2015 as a software and digital agency (docs/OWNER-CHECKLIST.md).
+  carbonMarketsYears: "",
   // Offices shown on /about/ and in the Organization schema. phoneSchema is the format used in JSON-LD.
   offices: [
     {

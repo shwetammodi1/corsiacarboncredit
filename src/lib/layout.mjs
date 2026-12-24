@@ -87,9 +87,15 @@ function footer() {
       <li><a href="/marketplace/?category=Forestry">Forestry</a></li>
       <li><a href="/marketplace/?category=Renewable">Renewable</a></li>
       <li><a href="/marketplace/?category=Blue%20Carbon">Blue carbon</a></li>
-      <li><a href="${site.intake.sell}" target="_blank" rel="noopener">List your project</a></li>
+      <li><a href="/sell-corsia-credits/">Sell CORSIA credits</a></li>
+      <li><a href="/buy-requirements/">Buy requirements</a></li>
+      <li><a href="/corsia-price/">Price tracker</a></li>
+      <li><a href="/biochar-carbon-credits/">Biochar credits</a></li>
     </ul></div>
     <div><h2 class="footer__h">CORSIA</h2><ul>
+      <li><a href="/corsia-phase-1-credits/">Phase 1 credits</a></li>
+      <li><a href="/how-a-deal-works/">How a deal works</a></li>
+      <li><a href="/due-diligence/">Due diligence</a></li>
       <li><a href="/services/">Advisory services</a></li>
       <li><a href="/calculator/">Offsetting estimator</a></li>
       <li><a href="/knowledge-base/corsia-explained-for-airlines/">CORSIA for airlines</a></li>

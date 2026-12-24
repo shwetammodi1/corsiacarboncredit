@@ -9,6 +9,8 @@ import { execFileSync } from "node:child_process";
 import { renderMarkdown, inline, parseFrontmatter } from "./src/lib/markdown.mjs";
 import { loadSanityContent, sanityEnabled, sanityConfig } from "./src/lib/sanity.mjs";
 import { FORMS } from "./src/lib/enquiry-schema.mjs";
+import { ddChecks } from "./src/data/due-diligence.js";
+import { topicHubs } from "./src/data/topic-hubs.js";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.join(ROOT, "src");
@@ -233,8 +235,8 @@ function articleLd(a, path, type, section) {
     image: [absUrl(a.image)],
     datePublished: published,
     dateModified: modified,
-    author: person ? personLd(person) : { "@type": "Organization", "@id": ORG_ID, name: site.name, url: site.url + "/" },
-    publisher: { "@type": "Organization", "@id": ORG_ID, name: site.name, logo: { "@type": "ImageObject", url: site.url + "/brand/logo-512.png" } },
+    author: person ? personLd(person) : { "@id": ORG_ID },
+    publisher: { "@id": ORG_ID },
     mainEntityOfPage: { "@type": "WebPage", "@id": site.url + path },
     url: site.url + path,
     inLanguage: "en-IN",
@@ -297,7 +299,7 @@ const sdgTiles = (list) => `<div class="sdgs" role="list" aria-label="Sustainabl
 // `eager` is set only for the first cards of the marketplace grid; every other card image is lazy.
 const projectCard = (p, i = 0, eager = false) => `<a class="pcard" href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-vintages="${lotsOf(p).map((l) => l.vintage).join(" ")}" data-corsia="${corsiaKey(p)}" data-loa="${loaKey(p)}" data-country="${esc(p.country)}" data-slug="${p.slug}" data-name="${esc(p.name)}" data-search="${searchText(p)}">
   <div class="pcard__img">
-    <img src="${atW(p.image, 700)}" srcset="${srcset(p.image, [400, 700])}" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" alt="${esc(`${p.name}, ${p.category.toLowerCase()} project`)}"${eager ? ` fetchpriority="low"` : ` loading="lazy"`} decoding="async">
+    <img src="${atW(p.image, 700)}" srcset="${srcset(p.image, [400, 700])}" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" alt="${esc(photoAlt(p))}"${eager ? ` fetchpriority="low"` : ` loading="lazy"`} decoding="async">
     <span class="pcard__cat">${esc(p.category)}</span>
     <span class="pcard__status pill pill--${p.status}">${p.status}</span>
   </div>
@@ -385,6 +387,8 @@ const dealRows = (p) => {
 // Values used by the marketplace filters.
 const corsiaKey = (p) => p.corsiaLabel || "unconfirmed";
 const loaKey = (p) => p.loaStatus || "unconfirmed";
+// Listing photos are stock images unless photoIsProject is true (a photo of the actual project, supplied by the owner).
+const photoAlt = (p) => (p.photoIsProject ? `${p.name}, ${p.category.toLowerCase()} project` : `Illustrative ${p.category.toLowerCase()} photo, not of this project`);
 const isSample = (p) => p.listing === "sample";
 const verifiedProjects = projects.filter((p) => p.listing === "verified");
 const totalVolume = verifiedProjects.reduce((s, p) => s + p.volume, 0);
@@ -843,7 +847,7 @@ function projectPage(p) {
     : [["Available volume", `${fmt(p.volume)} tCO₂e`], ["Issued to date", `${fmt(p.issued)} tCO₂e`], ["Est. annual reductions", `${fmt(p.estAnnual)} tCO₂e`]];
   const similarHref = `/contact/?topic=buy&similar=${p.slug}`;
   const body = `
-<div class="pd-hero"><img src="${atW(p.image, 1600)}" srcset="${srcset(p.image, [800, 1200, 1600, 2000])}" sizes="100vw" alt="${esc(p.name)}" fetchpriority="high"></div>
+<div class="pd-hero"><img src="${atW(p.image, 1600)}" srcset="${srcset(p.image, [800, 1200, 1600, 2000])}" sizes="100vw" alt="${esc(photoAlt(p))}" fetchpriority="high">${p.photoIsProject ? "" : `<span class="pd-hero__note">Illustrative photo, not of this project</span>`}</div>
 <div class="wrap pd-grid">
   <div>
     <div class="pd-head">
@@ -1219,6 +1223,21 @@ ${ctaBand()}`;
   });
 }
 
+// Topic hubs (src/data/topic-hubs.js): members link up to their hub; the hub lists its members.
+const postBySlug = (slug) => insights.find((x) => x.slug === slug && !x.canonical);
+const hubOf = (slug) => topicHubs.find((h) => h.members.includes(slug));
+const hubNote = (a) => { const h = hubOf(a.slug); return h ? `<p class="hub-note">Main guide on this topic: <a href="${h.hub}">${esc(h.label)}</a></p>` : ""; };
+const hubList = (a) => {
+  const h = topicHubs.find((x) => x.hub === `/blog/${a.slug}/`);
+  const items = h ? h.members.map(postBySlug).filter(Boolean) : [];
+  return items.length ? `<nav class="hub-list" aria-label="More on ${esc(h.topic)}"><h2 class="h3">More guides on ${esc(h.topic.toLowerCase())}</h2><ul>${items.map((x) => `<li><a href="/blog/${x.slug}/">${esc(x.title)}</a></li>`).join("")}</ul></nav>` : "";
+};
+for (const h of topicHubs) {
+  const hubSlug = h.hub.replace(/^\/blog\/|\/$/g, "");
+  if (!insights.some((x) => x.slug === hubSlug)) console.warn(`  Topic hub ${h.hub} is not a blog post`);
+  for (const m of h.members) if (!insights.some((x) => x.slug === m)) console.warn(`  Topic hub member ${m} is not a blog post`);
+}
+
 // ---------------------------------------------------------------- insights
 function insightsPages() {
   const tc = (t) => insights.filter((a) => a.topic === t).length;
@@ -1287,7 +1306,9 @@ ${ctaBand()}`;
   <div class="doc-grid doc-grid--2">
     <article>
       <div class="art-cover">${coverImg(a)}</div>
+      ${hubNote(a)}
       <div class="prose">${prose}</div>
+      ${hubList(a)}
       ${a.tags?.length ? `<div class="tags">${a.tags.map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
     </article>
     <aside class="toc" aria-label="On this page">${tocLinks(r.toc)}</aside>
@@ -1387,7 +1408,7 @@ ${phead({
     <h2 class="h2" style="margin-top:18px">Carbon markets experience</h2>
   </div>
   <div>
-    <div class="prose"><p>Our carbon markets team brings together qualified environmental science and carbon credit professionals, including PhD holders who studied in Germany. The team has worked in carbon markets for around ten years and has helped companies register projects with Verra, Gold Standard and CORSIA.</p></div>
+    <div class="prose"><p>Our carbon markets work draws on the environmental science and data skills of the wider DSTechnoverse team. We support developers preparing projects for programmes such as Verra and Gold Standard, and we help buyers check whether specific units can be used for CORSIA, which depends on ICAO's list of eligible programmes and on each unit's label and authorisation.</p></div>
     <ul class="xp-cards">
       <li><span class="xp-cards__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON.leaf}</svg></span>Verra (VCS) registration support</li>
       <li><span class="xp-cards__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON.mark}</svg></span>Gold Standard registration support</li>
@@ -1396,9 +1417,9 @@ ${phead({
   </div>
 </div></section>
 
-<div class="wrap"><div class="figures${verifiedProjects.length ? " figures--5" : ""}" style="border-top:1px solid var(--line)">
+<div class="wrap"><div class="figures figures--${3 + (site.carbonMarketsYears ? 1 : 0) + (verifiedProjects.length ? 1 : 0)}" style="border-top:1px solid var(--line)">
   <div class="figure"><div class="figure__n">${site.parent.founded}</div><div class="figure__l">DSTechnoverse founded, Indore</div></div>
-  <div class="figure"><div class="figure__n">${site.carbonMarketsYears}</div><div class="figure__l">Years in carbon markets</div></div>
+  ${site.carbonMarketsYears ? `<div class="figure"><div class="figure__n">${site.carbonMarketsYears}</div><div class="figure__l">Years in carbon markets</div></div>` : ""}
   <div class="figure"><div class="figure__n">${site.clients}</div><div class="figure__l">Clients across the wider firm</div></div>
   ${verifiedProjects.length ? `<div class="figure"><div class="figure__n">${verifiedProjects.length}</div><div class="figure__l">Verified listings on the marketplace</div></div>` : ""}
   <div class="figure"><div class="figure__n">${guideCount}</div><div class="figure__l">Published guides on carbon markets</div></div>
@@ -1416,7 +1437,7 @@ ${phead({
 
 <section class="section section--rule section--paper2"><div class="wrap">
   <div class="sec-head"><div><p class="eyebrow"><span class="n">04</span> People</p><h2 class="h2">The team</h2></div><a class="btn btn--ghost" href="${site.parent.url}/team" target="_blank" rel="noopener">Full DSTechnoverse team ↗</a></div>
-  <p class="lede team-intro">Our carbon markets work is led by environmental scientists and carbon credit specialists, supported by our data and software team.</p>
+  <p class="lede team-intro">The people below work on the carbon markets desk. We add a profile, with qualification, role and LinkedIn link, once each person's details are confirmed.</p>
   <div class="team">${authors.filter((p) => liveAuthor(p.id)).map((p) => `<div class="member"><img src="${p.photo}" alt="${esc(p.name)}" loading="lazy"><div><h3>${esc(p.name)}</h3><p class="role">${esc(p.jobTitle)}</p><p>${esc(p.credentials)}</p><div class="links"><a class="link" href="${p.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="link" href="${authorPath(p)}">Articles</a></div></div></div>`).join("")}${site.team.map((m) => `<div class="member"><img src="${m.image}" alt="${esc(m.name)}" loading="lazy"><div><h3>${esc(m.name)}</h3><p class="role">${esc(m.role)}</p><p>${esc(m.bio)}</p><div class="links">${m.links.map((l) => `<a class="link" href="${l.url}" target="_blank" rel="noopener">${l.name}</a>`).join("")}</div></div></div>`).join("")}</div>
 </div></section>
 
@@ -1620,6 +1641,114 @@ ${turnstile}`;
   }
 }
 
+// ---------------------------------------------------------------- business pages (Phase 4)
+// Body text lives in src/content/pages/<slug>.md. A paragraph that is only {{form:quote}}, {{form:offer}},
+// {{checklist}}, {{prices}} or {{requirements}} is replaced with that block.
+const BUSINESS_PAGES = [
+  { slug: "corsia-phase-1-credits", title: "CORSIA Phase 1 credits", fullTitle: "Buy CORSIA Phase 1 Credits | CORSIA Carbon Credit",
+    description: "Buy CORSIA Phase 1 eligible units with the label, Letter of Authorization and adjustment cover checked for each lot. See how a deal runs, then ask for a quote.",
+    eyebrow: "For airlines and buyers", heading: "CORSIA Phase 1 credits, checked lot by lot.",
+    lede: "What a Phase 1 unit is, what we check before we quote, how a deal runs and which documents you receive.", checked: "2026-12-24", img: PHOTOS.services },
+  { slug: "sell-corsia-credits", title: "Sell CORSIA credits", fullTitle: "Sell CORSIA Credits to Airline Buyers | CORSIA Carbon Credit",
+    description: "Sell CORSIA eligible units through our desk: what we need, how we match lots to buyer requirements and how we keep your details confidential.",
+    eyebrow: "For project owners and brokers", heading: "Sell CORSIA credits to buyers who need them.",
+    lede: "Tell us the registry, vintage, volume, label and authorisation status. We match lots to real requirements and share your details only under NDA.", img: PHOTOS.marketplace },
+  { slug: "buy-requirements", title: "Open buy requirements", fullTitle: "Open CORSIA Buy Requirements | CORSIA Carbon Credit",
+    description: "Open requirements from buyers of CORSIA eligible units: volume, first lot, date and registry preference. Buyer names are never shown.",
+    eyebrow: "For sellers", heading: "Open buy requirements.", lede: "What buyers are looking for right now, without their names. Each requirement comes down on its expiry date.", img: PHOTOS.marketplace },
+  { slug: "corsia-price", title: "CORSIA price tracker", fullTitle: "CORSIA Phase 1 Price Tracker | CORSIA Carbon Credit",
+    description: "Published CORSIA Phase 1 price assessments with dates and source links, and a simple chart. A record of published figures, not an offer.",
+    eyebrow: "Prices", heading: "CORSIA Phase 1 price tracker.", lede: "Published assessments for first-phase units, each with its date and a link to the source.", checked: "2026-12-24", img: PHOTOS.calculator },
+  { slug: "how-a-deal-works", title: "How a deal works", fullTitle: "How a CORSIA Credit Deal Works | CORSIA Carbon Credit",
+    description: "The nine steps of a CORSIA credit deal, from enquiry and NDA to KYC, contract, payment, registry transfer or cancellation and proof, with who does each.",
+    eyebrow: "Process", heading: "How a deal works.", lede: "Nine steps from first enquiry to proof of cancellation, and who is responsible for each one.", img: PHOTOS.services },
+  { slug: "due-diligence", title: "Due diligence", fullTitle: "CORSIA Unit Due Diligence Checklist | CORSIA Carbon Credit",
+    description: "The checks we run on every lot of CORSIA units: registry record, label, Letter of Authorization, adjustment cover, documents and seller. Download the checklist.",
+    eyebrow: "Checks", heading: "The checks we run on every lot.", lede: "Registry record, eligibility, authorisation, documents, seller and delivery. Download the checklist and use it yourself.", img: PHOTOS.kb },
+  { slug: "biochar-carbon-credits", title: "Biochar carbon credits", fullTitle: "Biochar Carbon Removal Credits | CORSIA Carbon Credit",
+    description: "Biochar carbon removal credits, not physical biochar: the standards that issue them, artisanal biochar, CORSIA eligibility, prices and a quote form.",
+    eyebrow: "Carbon removal", heading: "Biochar carbon removal credits.", lede: "The standards behind biochar credits, artisanal production, when they count for CORSIA, and what they cost. Credits only: we do not sell physical biochar.", checked: "2026-12-24", img: PHOTOS.impact },
+];
+
+const shortDate = (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+
+function priceBlock() {
+  const { rows } = JSON.parse(fs.readFileSync(path.join(SRC, "data/corsia-prices.json"), "utf8"));
+  const data = [...rows].sort((a, b) => a.date.localeCompare(b.date));
+  const table = `<div class="table-scroll"><table class="ptrack"><thead><tr><th scope="col">Date</th><th scope="col" class="num">US$ per tCO₂e</th><th scope="col">Assessor</th><th scope="col">What</th><th scope="col">Source</th></tr></thead><tbody>${[...data].reverse().map((r) => `<tr><td>${shortDate(r.date)}</td><td class="num mono">${r.price.toFixed(2)}</td><td>${esc(r.assessor)}</td><td>${esc(r.what)}</td><td><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.source)}</a><br><span class="small muted">Published ${shortDate(r.published)} · checked ${shortDate(r.checked)}</span></td></tr>`).join("")}</tbody></table></div>`;
+  if (data.length < 2) return table;
+  // Line chart: time on x, price on y from 0, one series, so no legend; first and last points labelled.
+  const W = 720, H = 300, L = 48, R = 24, T = 24, B = 40;
+  const t0 = Date.parse(data[0].date), t1 = Date.parse(data[data.length - 1].date);
+  const yMax = Math.ceil(Math.max(...data.map((r) => r.price)) / 5) * 5 + 5;
+  const x = (d) => L + ((Date.parse(d) - t0) / (t1 - t0 || 1)) * (W - L - R);
+  const y = (v) => T + (1 - v / yMax) * (H - T - B);
+  const ticks = []; for (let v = 0; v <= yMax; v += 5) ticks.push(v);
+  const months = []; for (let d = new Date(t0); d <= new Date(t1); d = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1))) months.push(new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1)));
+  const pts = data.map((r) => [x(r.date), y(r.price), r]);
+  const svg = `<figure class="pchart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="pchart-t"><title id="pchart-t">CORSIA Phase 1 published assessments, US$ per tCO₂e: ${data.map((r) => `${shortDate(r.date)} ${r.price.toFixed(2)}`).join("; ")}</title>
+  ${ticks.map((v) => `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" class="pchart__grid"/><text x="${L - 8}" y="${y(v) + 4}" class="pchart__ax" text-anchor="end">${v}</text>`).join("")}
+  ${months.filter((m) => m.getTime() >= t0 - 31 * 864e5).filter((_, i, a) => a.length <= 7 || i % 2 === 0).map((m) => { const mx = Math.max(L, x(m.toISOString().slice(0, 10))); return `<text x="${mx}" y="${H - B + 20}" class="pchart__ax" text-anchor="middle">${m.toLocaleDateString("en-GB", { month: "short", timeZone: "UTC" })}${m.getUTCMonth() === 0 ? ` ${m.getUTCFullYear()}` : ""}</text>`; }).join("")}
+  <polyline points="${pts.map(([px, py]) => `${px.toFixed(1)},${py.toFixed(1)}`).join(" ")}" class="pchart__line"/>
+  ${pts.map(([px, py, r], i) => `<g class="pchart__pt"><circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="5"/><circle cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="16" class="pchart__hit"><title>${shortDate(r.date)}: US${r.price.toFixed(2)} (${esc(r.assessor)})</title></circle>${i === 0 || i === pts.length - 1 ? `<text x="${px.toFixed(1)}" y="${(py - 12).toFixed(1)}" text-anchor="${i === 0 ? "start" : "end"}" class="pchart__lbl">${r.price.toFixed(2)}</text>` : ""}</g>`).join("")}
+</svg><figcaption>US$ per tCO₂e, published assessments only. Points are joined for readability; prices between them were not assessed here.</figcaption></figure>`;
+  return svg + table;
+}
+
+function checklistBlock() {
+  return `<div class="ddl">${ddChecks.map((g) => `<h3>${esc(g.group)}</h3><ul class="ddl__list">${g.items.map(([k, v]) => `<li><b>${esc(k)}</b><span>${esc(v)}</span></li>`).join("")}</ul>`).join("")}</div>
+<div class="form__actions ddl__act"><a class="btn" href="/downloads/corsia-due-diligence-checklist.csv" download>Download the checklist (CSV) ${arrow}</a><button type="button" class="btn btn--ghost" onclick="window.print()">Print this page</button></div>`;
+}
+
+function requirementsBlock(live) {
+  if (!live.length) return `<div class="mk-corsia-note"><p><b>No open requirements are published right now.</b> Sellers can still send units through the offer form, and we match them against requirements we cannot publish.</p><a class="btn btn--sm" href="/offer-units/">Offer CORSIA units ${arrow}</a></div>`;
+  return `<div class="table-scroll"><table class="breq"><thead><tr><th scope="col">ID</th><th scope="col" class="num">Units</th><th scope="col" class="num">First lot</th><th scope="col">Needed by</th><th scope="col">Registry</th><th scope="col">CORSIA label</th><th scope="col">Delivery</th><th scope="col">Expires</th></tr></thead><tbody>${live.map((r) => `<tr data-expires="${esc(r.expires)}"><td class="mono">${esc(r.id)}</td><td class="num">${fmt(r.units)}</td><td class="num">${fmt(r.firstLot)}</td><td>${shortDate(r.neededBy)}</td><td>${esc(r.registry || "No preference")}</td><td>${esc(r.corsiaLabel || "")}</td><td>${esc(r.delivery || "")}${r.notes ? `<br><span class="small muted">${esc(r.notes)}</span>` : ""}</td><td>${shortDate(r.expires)}</td></tr>`).join("")}</tbody></table></div>
+<p class="breq__none" hidden>All published requirements have expired. Sellers can still send units through the <a href="/offer-units/">offer form</a>.</p>`;
+}
+
+function businessPages() {
+  const today = new Date().toISOString().slice(0, 10);
+  const { rows: reqs } = JSON.parse(fs.readFileSync(path.join(SRC, "data/buy-requirements.json"), "utf8"));
+  for (const r of reqs) for (const k of ["id", "units", "firstLot", "neededBy", "expires"]) if (!r[k]) throw new Error(`buy-requirements.json: ${r.id || "a row"} is missing ${k}`);
+  const liveReqs = reqs.filter((r) => r.approved === true && r.expires >= today);
+
+  // Downloadable checklist.
+  const csvCell = (s) => `"${String(s).replace(/"/g, '""')}"`;
+  const csv = [["Group", "Check", "What to look for", "Result (yes / no / open)", "Source link", "Date checked"], ...ddChecks.flatMap((g) => g.items.map(([k, v]) => [g.group, k, v, "", "", ""]))].map((r) => r.map(csvCell).join(",")).join("\r\n");
+  fs.mkdirSync(path.join(OUT, "downloads"), { recursive: true });
+  fs.writeFileSync(path.join(OUT, "downloads/corsia-due-diligence-checklist.csv"), "\uFEFF" + csv);
+
+  for (const pg of BUSINESS_PAGES) {
+    const md = fs.readFileSync(path.join(SRC, "content/pages", `${pg.slug}.md`), "utf8");
+    const r = renderMarkdown(md);
+    let hasForm = false;
+    const html = r.html.replace(/<p>\{\{(form:quote|form:offer|checklist|prices|requirements)\}\}<\/p>/g, (_, k) => {
+      if (k.startsWith("form:")) {
+        hasForm = true;
+        const kind = k.slice(5);
+        return `</div>${enquiryForm(kind, kind === "quote"
+          ? { submit: "Send quote request", second: `For a firm offer we need more detail about your account, KYC and contract terms. When you are ready, <a href="${site.intake.buy}" target="_blank" rel="noopener">complete the full buyer form ↗</a>.` }
+          : { submit: "Send offer", second: `To list a full project with documents, <a href="${site.intake.sell}" target="_blank" rel="noopener">use the full seller form ↗</a> after we have reviewed your offer.` })}<div class="prose">`;
+      }
+      return `</div>${{ checklist: checklistBlock, prices: priceBlock, requirements: () => requirementsBlock(liveReqs) }[k]()}<div class="prose">`;
+    });
+    const body = `
+${phead({ crumbs: [{ label: pg.title }], img: pg.img, eyebrow: pg.eyebrow, title: pg.heading, lede: pg.lede })}
+<section class="section section--tight"><div class="wrap"><div class="doc-grid doc-grid--2 lp">
+  <article>
+    ${pg.checked ? `<p class="small muted lp__checked">Facts and sources checked ${dateFull(pg.checked)}.</p>` : ""}
+    <div class="prose">${html}</div>
+  </article>
+  <aside class="toc" aria-label="On this page">${r.toc.length ? `<p class="side-label">On this page</p>${r.toc.filter((t) => t.depth === 2).map((t) => `<a href="#${t.id}" class="lvl2">${esc(t.text)}</a>`).join("")}` : ""}</aside>
+</div></div></section>
+${hasForm && site.turnstileSiteKey ? `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>` : ""}`;
+    emit(`/${pg.slug}/`, page({
+      path: `/${pg.slug}/`, breadcrumbs: [{ name: pg.title, url: `/${pg.slug}/` }], title: pg.title, fullTitle: pg.fullTitle, description: pg.description, body,
+      noindex: pg.slug === "buy-requirements" && !liveReqs.length,
+    }));
+  }
+}
+
 // ---------------------------------------------------------------- legal + 404
 function legal() {
   const privacy = `
@@ -1714,6 +1843,7 @@ authorPages();
 about();
 contact();
 enquiryPages();
+businessPages();
 legal();
 assets();
 console.log(`Built ${pages.length} pages → dist/`);

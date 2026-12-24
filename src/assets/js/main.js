@@ -479,6 +479,14 @@
     });
   }
 
+  /* buy requirements: hide rows past their expiry date even before the next build */
+  const breq = $(".breq");
+  if (breq) {
+    const today = new Date().toISOString().slice(0, 10);
+    const rowsLeft = $("tbody tr", breq).filter((tr) => { const gone = tr.dataset.expires < today; tr.hidden = gone; return !gone; }).length;
+    if (!rowsLeft) { breq.closest(".table-scroll").hidden = true; $(".breq__none").hidden = false; }
+  }
+
   /* contact form: hands off to WhatsApp or email */
   const form = $("#enquiry");
   if (form) {

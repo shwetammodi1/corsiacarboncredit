@@ -1,0 +1,35 @@
+{
+  "_help": "CORSIA Phase 1 price tracker (/corsia-price/). Add one row per published, dated assessment. Every row needs date (YYYY-MM-DD, the day the price refers to), price (USD per tCO2e), assessor, what was assessed, source (publication name), url (a page anyone can open), published (date of that page) and checked (the day you opened the page and saw the figure). Never copy figures from paid services you cannot link to, and never add a row without a source.",
+  "rows": [
+    {
+      "date": "2026-01-28",
+      "price": 19.0,
+      "assessor": "Fastmarkets",
+      "what": "CORSIA Phase 1 spot assessment",
+      "source": "Fastmarkets: CORSIA spot prices continue to slide, all eyes still on supply",
+      "url": "https://www.fastmarkets.com/insights/corsia-spot-prices-continue-to-slide-all-eyes-still-on-supply/",
+      "published": "2026-02-04",
+      "checked": "2026-12-24"
+    },
+    {
+      "date": "2026-11-18",
+      "price": 13.0,
+      "assessor": "Fastmarkets",
+      "what": "CORSIA Phase 1 spot assessment",
+      "source": "Fastmarkets: CORSIA prices tick higher on increased buyer inquiries",
+      "url": "https://www.fastmarkets.com/insights/corsia-prices-tick-higher-on-increased-buyer-inquiries-despite-overall-airline-buying-remaining-measured/",
+      "published": "2026-11-20",
+      "checked": "2026-12-24"
+    },
+    {
+      "date": "2026-12-09",
+      "price": 13.05,
+      "assessor": "Fastmarkets",
+      "what": "CORSIA Phase 1 assessment, as quoted in an opinion article",
+      "source": "Renewable Matter: What are we missing in the aviation carbon market?",
+      "url": "https://www.renewablematter.eu/en/what-are-we-missing-in-the-aviation-carbon-market",
+      "published": "2026-12-21",
+      "checked": "2026-12-24"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "_help": "Open buy requirements shown on /buy-requirements/. Add a row only for a real requirement the owner has approved for publishing. Never put the buyer's name, company or anything that identifies them. A row shows only while approved is true and today is on or before expires (YYYY-MM-DD); the page also hides expired rows in the visitor's browser, so old rows disappear even before the next build. Fields: id (short code, e.g. BR-2027-01), units, firstLot, neededBy (YYYY-MM-DD), registry (Verra / Gold Standard / No preference), corsiaLabel (required label status, e.g. 'Labelled'), delivery (Transfer / Cancellation on behalf of the buyer), notes (optional, no names), approved (true/false), expires (YYYY-MM-DD).",
+  "rows": []
+}
