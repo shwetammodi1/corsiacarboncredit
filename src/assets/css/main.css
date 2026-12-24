@@ -630,7 +630,7 @@ em.it, .it { font-style: italic; }
   .mbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: var(--card); border-top: 1px solid var(--line); padding: 10px var(--gutter); box-shadow: 0 -12px 24px -18px rgba(16, 38, 31, 0.4); }
   .mbar b { font-size: 1.15rem; font-weight: 500; }
   .mbar + .section { padding-bottom: 100px; }
-  body:has(.mbar) .footer { padding-bottom: 88px; }
+  body.has-mbar .footer { padding-bottom: 88px; }
 }
 
 /* ---------- header on scroll ---------- */
@@ -695,7 +695,7 @@ em.it, .it { font-style: italic; }
 .wa-float:hover .wa-float__label, .wa-float:focus-visible .wa-float__label { max-width: 160px; }
 .wa-float::before { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 2px solid #1f8f4e; opacity: 0; animation: wa-ring 3.2s ease-out 2s 3; pointer-events: none; }
 @keyframes wa-ring { 0% { opacity: .6; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(1.35); } }
-@media (max-width: 960px) { body:has(.mbar) .wa-float { bottom: 78px; } }
+@media (max-width: 960px) { body.has-mbar .wa-float { bottom: 78px; } }
 @media (max-width: 520px) { .wa-float { right: 16px; bottom: 16px; height: 52px; min-width: 52px; padding: 0 13px; } }
 @media print { .wa-float { display: none; } }
 .btn-wa-ico { display: inline-flex; }
@@ -1094,7 +1094,7 @@ em.it, .it { font-style: italic; }
 .deal dt { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); padding-top: 3px; }
 .deal dd { margin: 0; font-size: 0.95rem; }
 @media (max-width: 560px) { .deal > div { grid-template-columns: 1fr; gap: 4px; } }
-body:has(.cmp-bar:not([hidden])) .wa-float { bottom: 84px; }
+body.cmp-open .wa-float { bottom: 84px; }
 
 /* Phase 3: quote and offer forms */
 .header__link { align-self: center; font-size: 0.92rem; text-decoration: none; color: var(--ink-2, var(--ink)); padding: 8px 10px; }

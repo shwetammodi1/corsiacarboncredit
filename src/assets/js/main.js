@@ -228,6 +228,7 @@
       });
       $("#cmp-n").textContent = picked.length;
       bar.hidden = !picked.length;
+      document.body.classList.toggle("cmp-open", picked.length > 0);
       $("#cmp-open").disabled = picked.length < 2;
       writeUrl();
     }

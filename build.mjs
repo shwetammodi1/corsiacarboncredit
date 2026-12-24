@@ -269,6 +269,8 @@ const topics = [...new Set(insights.map((a) => a.topic))];
 
 const pages = [];
 function emit(urlPath, html) {
+  // A class instead of body:has(.mbar) in CSS: :has() on <body> made every style recalculation check the whole page.
+  if (html.includes('<div class="mbar">')) html = html.replace("<body ", '<body class="has-mbar" ');
   const file = urlPath.endsWith("/") ? path.join(OUT, urlPath, "index.html") : path.join(OUT, urlPath);
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
