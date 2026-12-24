@@ -294,7 +294,7 @@ const sdgTiles = (list) => `<div class="sdgs" role="list" aria-label="Sustainabl
   .map((n) => `<span class="sdg" role="listitem" style="${sdgStyle(n)}" title="SDG ${n}: ${esc(sdgs[n][0])}" aria-label="SDG ${n}: ${esc(sdgs[n][0])}">${n}</span>`).join("")}</div>`;
 
 // `eager` is set only for the first cards of the marketplace grid; every other card image is lazy.
-const projectCard = (p, i = 0, eager = false) => `<a class="pcard" href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-name="${esc(p.name)}" data-search="${esc([p.name, p.developer, p.country, p.registry, p.category, p.methodology, p.projectType].join(" ").toLowerCase())}">
+const projectCard = (p, i = 0, eager = false) => `<a class="pcard" href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-name="${esc(p.name)}" data-search="${searchText(p)}">
   <div class="pcard__img">
     <img src="${atW(p.image, 700)}" srcset="${srcset(p.image, [400, 700])}" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" alt="${esc(`${p.name}, ${p.category.toLowerCase()} project`)}"${eager ? ` fetchpriority="low"` : ` loading="lazy"`} decoding="async">
     <span class="pcard__cat">${esc(p.category)}</span>
@@ -302,13 +302,14 @@ const projectCard = (p, i = 0, eager = false) => `<a class="pcard" href="/market
   </div>
   <div class="pcard__body">
     <div class="pcard__meta"><span>${esc(p.country)}</span><span>${esc(p.registry)}</span></div>
+    ${isSample(p) ? sampleBadge : ""}
     <h3>${esc(p.name)}</h3>
-    <p class="pcard__dev">${esc(p.developer)} · ${esc(p.projectType)}</p>
+    <p class="pcard__dev">${isSample(p) ? "" : `${esc(p.developer)} · `}${esc(p.projectType)}</p>
     ${sdgTiles(p.sdgs)}
     <div class="pcard__foot">
       <div><span class="kv__k">Volume</span><span class="kv__v">${fmt(p.volume)}</span></div>
       <div><span class="kv__k">Vintage</span><span class="kv__v">${p.vintage}</span></div>
-      <div class="price"><b>$${p.price.toFixed(2)}</b><span>per tCO₂e</span></div>
+      <div class="price"><b>$${p.price.toFixed(2)}</b><span>${isSample(p) ? "example price" : "per tCO₂e"}</span></div>
     </div>
   </div>
 </a>`;
@@ -328,8 +329,23 @@ const phead = ({ crumbs, eyebrow, title, lede, extra = "", img }) => `<section c
   ${extra}
 </div></section>`;
 
-const totalVolume = projects.reduce((s, p) => s + p.volume, 0);
+// Every listing is "sample" (shows our listing format; names, volumes and prices are illustrative),
+// "verified" (availability confirmed) or "sold". Only verified listings count as stock in totals.
+// A listing can be verified only once its registry record and availability check are filled in.
+const LISTING_STATES = ["sample", "verified", "sold"];
+const VERIFIED_FIELDS = ["registry", "registryId", "registryUrl", "vintage", "volume", "checkedDate", "confirmedBy"];
+for (const p of projects) {
+  if (!LISTING_STATES.includes(p.listing)) throw new Error(`Listing "${p.slug}": "listing" must be one of ${LISTING_STATES.join(", ")}`);
+  const missing = p.listing === "verified" ? VERIFIED_FIELDS.filter((k) => p[k] === undefined || p[k] === "") : [];
+  if (missing.length) throw new Error(`Listing "${p.slug}" is marked verified but is missing: ${missing.join(", ")}`);
+}
+const isSample = (p) => p.listing === "sample";
+const verifiedProjects = projects.filter((p) => p.listing === "verified");
+const totalVolume = verifiedProjects.reduce((s, p) => s + p.volume, 0);
 const registries = [...new Set(projects.map((p) => p.registry))];
+const sampleBadge = `<span class="pill pill--sample">Sample listing</span>`;
+// Search text for a card or table row; a sample's developer name is hidden, so it is not searchable either.
+const searchText = (p) => esc([p.name, isSample(p) ? "" : p.developer, p.country, p.registry, p.category, p.methodology, p.projectType].join(" ").toLowerCase());
 
 
 // Topographic contour lines behind the hero (deterministic, generated at build time).
@@ -367,8 +383,8 @@ function priceRanges() {
   for (let t = 0; t <= top; t += 5) ticks.push(t);
   return `<figure class="pr" aria-labelledby="pr-cap">
   <div class="pr__axis" aria-hidden="true"><span></span><div class="pr__scale">${ticks.map((t) => `<span style="left:${pct(t)}%">$${t}</span>`).join("")}</div></div>
-  ${rows.map((r) => `<a class="pr__row" href="/marketplace/?category=${encodeURIComponent(r.c)}" data-tip="${esc(r.c)} · ${r.n} projects · $${r.min.toFixed(2)}–$${r.max.toFixed(2)} · median $${r.mid.toFixed(2)} · ${fmt(r.vol)} tCO₂e">
-    <span class="pr__name">${esc(r.c)}<small>${r.n} projects</small></span>
+  ${rows.map((r) => `<a class="pr__row" href="/marketplace/?category=${encodeURIComponent(r.c)}" data-tip="${esc(r.c)} · ${r.n} sample listings · ${r.min.toFixed(2)}–${r.max.toFixed(2)} · median ${r.mid.toFixed(2)}">
+    <span class="pr__name">${esc(r.c)}<small>${r.n} samples</small></span>
     <span class="pr__track">
       ${ticks.map((t) => `<i class="pr__grid" style="left:${pct(t)}%"></i>`).join("")}
       <span class="pr__bar" style="left:${pct(r.min)}%;width:max(8px,${(pct(r.max) - pct(r.min)).toFixed(2)}%)"></span>
@@ -377,7 +393,7 @@ function priceRanges() {
       <span class="pr__lab pr__lab--max" style="left:${pct(r.max)}%">$${r.max.toFixed(2)}</span>
     </span>
   </a>`).join("")}
-  <figcaption id="pr-cap" class="pr__cap"><span class="pr__key"><i class="k-bar"></i>Price range</span><span class="pr__key"><i class="k-mid"></i>Median</span><span>USD per tCO₂e · listed inventory as of ${asOf}</span></figcaption>
+  <figcaption id="pr-cap" class="pr__cap"><span class="pr__key"><i class="k-bar"></i>Price range</span><span class="pr__key"><i class="k-mid"></i>Median</span><span>USD per tCO₂e · example prices from sample listings, for illustration only</span></figcaption>
   <div class="pr__tip" role="tooltip" hidden></div>
 </figure>`;
 }
@@ -401,15 +417,15 @@ function home() {
   <div>
     <p class="eyebrow"><span class="n">CORSIA</span> · Voluntary · Article 6</p>
     <h1 class="display">Carbon credits that <em>clear the bar</em> — not just the brochure.</h1>
-    <p class="lede">A marketplace and advisory desk for aircraft operators, companies and project developers. Registry-issued inventory, unit-level due diligence, and cancellation handled in your name.</p>
+    <p class="lede">A marketplace and advisory desk for aircraft operators, companies and project developers. Unit-level due diligence, sourcing on request, and cancellation handled in your name.</p>
     <div class="hero__actions">
       <a class="btn" href="/marketplace/">Browse the marketplace ${arrow}</a>
       <a class="btn btn--ghost" href="/services/">CORSIA compliance support</a>
     </div>
     <div class="hero__note"><span>Verra, Gold Standard &amp; GCC projects</span><span>Retirement certificate on every purchase</span><span>Based in Indore, India</span></div>
   </div>
-  <div class="board" aria-label="Current inventory">
-    <div class="board__head"><span class="board__title"><span class="board__dot"></span>Inventory</span><span class="board__date">As of ${asOf}</span></div>
+  <div class="board" aria-label="Sample listings">
+    <div class="board__head"><span class="board__title"><span class="board__dot"></span>Sample listings</span><span class="board__date">Illustrative</span></div>
     <table>
       <thead><tr><th>Project</th><th class="hide-xs">Registry</th><th>Vint.</th><th class="num">$/t</th></tr></thead>
       <tbody>${board.map((p) => `<tr data-href="/marketplace/${p.slug}/">
@@ -418,14 +434,16 @@ function home() {
         <td class="mono">${p.vintage}</td>
         <td class="num">${p.price.toFixed(2)}</td></tr>`).join("")}</tbody>
     </table>
-    <div class="board__foot"><span class="muted">${projects.length} projects · ${fmt(totalVolume)} tCO₂e</span><a class="link" href="/marketplace/">Full list ${arrow}</a></div>
+    <div class="board__foot"><span class="muted">${verifiedProjects.length ? `${verifiedProjects.length} verified · ${fmt(totalVolume)} tCO₂e` : "Example prices · not an offer to sell"}</span><a class="link" href="/marketplace/">Full list ${arrow}</a></div>
   </div>
 </div></section>
 
 <div class="wrap figures-wrap"><div class="figures">
-  <div class="figure"><div class="figure__n"><span data-count="${projects.length}">${projects.length}</span></div><div class="figure__l">Projects listed across ${Object.keys(categories).length} categories</div></div>
-  <div class="figure"><div class="figure__n"><span data-count="${Math.round(totalVolume / 1000)}">${fmt(Math.round(totalVolume / 1000))}</span>k<small>tCO₂e</small></div><div class="figure__l">Volume available to buyers</div></div>
-  <div class="figure"><div class="figure__n"><span data-count="${kb.length + insights.length}">${kb.length + insights.length}</span></div><div class="figure__l">Guides in the knowledge base and blog</div></div>
+${verifiedProjects.length ? `<div class="figure"><div class="figure__n"><span data-count="${verifiedProjects.length}">${verifiedProjects.length}</span></div><div class="figure__l">Verified listings</div></div>
+  <div class="figure"><div class="figure__n"><span data-count="${Math.round(totalVolume / 1000)}">${fmt(Math.round(totalVolume / 1000))}</span>k<small>tCO₂e</small></div><div class="figure__l">Volume confirmed available</div></div>
+  <div class="figure"><div class="figure__n"><span data-count="${kb.length + insights.length}">${kb.length + insights.length}</span></div><div class="figure__l">Guides in the knowledge base and blog</div></div>` : `<div class="figure"><div class="figure__n"><span data-count="${kb.length}">${kb.length}</span></div><div class="figure__l">Knowledge base articles</div></div>
+  <div class="figure"><div class="figure__n"><span data-count="${insights.length}">${insights.length}</span></div><div class="figure__l">Blog guides on carbon markets</div></div>
+  <div class="figure"><div class="figure__n"><span data-count="${Object.keys(categories).length}">${Object.keys(categories).length}</span></div><div class="figure__l">Project types explained</div></div>`}
   <div class="figure"><div class="figure__n"><span data-count="${new Date().getFullYear() - site.parent.founded}">${new Date().getFullYear() - site.parent.founded}</span>+<small>yrs</small></div><div class="figure__l">DSTechnoverse, environmental data &amp; analytics since ${site.parent.founded}</div></div>
 </div></div>
 ${programmeStrip()}
@@ -446,7 +464,7 @@ ${programmeStrip()}
         <li>Registry transfer, cancellation and retirement certificate</li>
         <li>Emissions Monitoring Plan and annual report support</li>
       </ul>
-      <div class="actions"><a class="btn" href="${site.intake.buy}" target="_blank" rel="noopener">Post a buy requirement ${arrow}</a><a class="btn btn--ghost" href="/marketplace/">See inventory</a></div>
+      <div class="actions"><a class="btn" href="${site.intake.buy}" target="_blank" rel="noopener">Post a buy requirement ${arrow}</a><a class="btn btn--ghost" href="/marketplace/">See sample listings</a></div>
     </div>
     <div class="side">
       <p class="eyebrow">For sellers</p>
@@ -466,7 +484,7 @@ ${programmeStrip()}
 <section class="section section--rule section--tight"><div class="wrap split" style="align-items:center">
   <div>
     <p class="eyebrow">Market snapshot</p>
-    <h2 class="h2" style="margin-top:18px">What a tonne costs, by project type.</h2>
+    <h2 class="h2" style="margin-top:18px">How prices differ by project type.</h2>
     <p class="lede" style="margin-top:18px">Removals and blue carbon price well above renewable energy avoidance credits. The spread inside each category is driven by vintage, co-benefits and whether a unit can carry a corresponding adjustment.</p>
     <p style="margin-top:24px"><a class="link" href="/knowledge-base/how-carbon-credit-prices-are-quoted/">How carbon credit prices are quoted ${arrow}</a></p>
   </div>
@@ -474,8 +492,8 @@ ${programmeStrip()}
 </div></section>
 <section class="section section--rule section--paper2"><div class="wrap">
   <div class="sec-head">
-    <div><p class="eyebrow"><span class="n">02</span> Marketplace</p><h2 class="h2">Selected projects</h2><p class="lede">Every listing names its registry, methodology and vintage. Documentation is released to verified buyers.</p></div>
-    <a class="btn btn--ghost" href="/marketplace/">All ${projects.length} projects ${arrow}</a>
+    <div><p class="eyebrow"><span class="n">02</span> Marketplace</p><h2 class="h2">Sample listings</h2><p class="lede">These samples show how we present a project: registry, methodology and vintage up front. Names, volumes and prices are illustrative and not an offer to sell. Ask us for current availability.</p></div>
+    <a class="btn btn--ghost" href="/marketplace/">All sample listings ${arrow}</a>
   </div>
   <div class="grid-cards">${featured.map((p, i) => projectCard(p, i)).join("")}</div>
 </div></section>
@@ -515,7 +533,7 @@ ${programmeStrip()}
   <div class="sec-head"><div><p class="eyebrow"><span class="n">05</span> Browse by type</p><h2 class="h2">Project categories</h2></div></div>
   <div class="cat-tiles">${Object.entries(categories).map(([c, v]) => `<a class="cat-tile reveal" href="/marketplace/?category=${encodeURIComponent(c)}">
     <img src="${atW(v.image, 900)}" srcset="${srcset(v.image, [500, 900, 1200])}" sizes="(max-width: 520px) 100vw, (max-width: 960px) 50vw, 40vw" alt="" loading="lazy">
-    <span class="cat-tile__n">${catCount(c)} PROJECTS</span><span class="cat-tile__go" aria-hidden="true">→</span>
+    <span class="cat-tile__n">${catCount(c)} SAMPLES</span><span class="cat-tile__go" aria-hidden="true">→</span>
     <h3>${esc(c)}</h3><p>${esc(v.blurb)}</p></a>`).join("")}</div>
 </div></section>
 
@@ -524,11 +542,11 @@ ${programmeStrip()}
   <div class="wrap">
     <p class="eyebrow" style="color:rgba(255,255,255,.7)">Why it matters</p>
     <blockquote style="margin-top:20px">Every tonne we sell is <em>traceable to a registry serial</em> — and retired in your name.</blockquote>
-    <div class="impact__nums">
-      <div><b><span data-count="${Math.round(totalVolume / 1000)}">${Math.round(totalVolume / 1000)}</span>k</b><span>tonnes of CO₂e ready to retire</span></div>
-      <div><b><span data-count="${new Set(projects.flatMap((p) => p.sdgs)).size}">${new Set(projects.flatMap((p) => p.sdgs)).size}</span> of 17</b><span>UN Sustainable Development Goals supported</span></div>
-      <div><b><span data-count="${new Set(projects.map((p) => p.country)).size}">${new Set(projects.map((p) => p.country)).size}</span> countries</b><span>where listed projects operate</span></div>
-    </div>
+    ${verifiedProjects.length ? `<div class="impact__nums">
+      <div><b><span data-count="${Math.round(totalVolume / 1000)}">${Math.round(totalVolume / 1000)}</span>k</b><span>tonnes of CO₂e confirmed available</span></div>
+      <div><b><span data-count="${new Set(verifiedProjects.flatMap((p) => p.sdgs)).size}">${new Set(verifiedProjects.flatMap((p) => p.sdgs)).size}</span> of 17</b><span>UN Sustainable Development Goals supported</span></div>
+      <div><b><span data-count="${new Set(verifiedProjects.map((p) => p.country)).size}">${new Set(verifiedProjects.map((p) => p.country)).size}</span> countries</b><span>where verified projects operate</span></div>
+    </div>` : ""}
   </div>
 </section>
 
@@ -694,9 +712,9 @@ function marketplace() {
 ${phead({
   crumbs: [{ label: "Marketplace" }],
   img: PHOTOS.marketplace,
-  eyebrow: `<span class="n">${projects.length}</span> projects · ${fmt(totalVolume)} tCO₂e available`,
+  eyebrow: verifiedProjects.length ? `<span class="n">${verifiedProjects.length}</span> verified listings · ${fmt(totalVolume)} tCO₂e available` : "Sample listings · ask us for current availability",
   title: "Carbon credits you can <em class=\"it\">check before you buy.</em>",
-  lede: "Each project shows its registry, methodology and vintage up front. Prices are per tonne and become firm only once we confirm availability and eligibility in writing.",
+  lede: "These sample listings show the format we use: registry, methodology and vintage up front. Names, volumes and prices are illustrative and are not an offer to sell. Ask us for similar credits and we confirm current availability and eligibility in writing.",
 })}
 <div id="market" data-view="grid">
   <div class="mk-bar"><div class="wrap">
@@ -713,13 +731,13 @@ ${phead({
     </div>
   </div></div>
   <div class="wrap">
-    <div class="mk-summary"><span>Showing <b id="mk-count">${projects.length}</b> projects · <b id="mk-vol">${fmt(totalVolume)}</b> tCO₂e</span><span>Prices in USD per tCO₂e · inventory as of ${asOf}</span></div>
+    <div class="mk-summary"><span>Showing <b id="mk-count">${projects.length}</b> listings</span><span>${verifiedProjects.length ? "Prices in USD per tCO₂e" : "Sample listings · example prices in USD per tCO₂e"}</span></div>
     <h2 class="sr-only">All projects</h2>
     <div class="grid-cards">${projects.map((p, i) => projectCard(p, i, i < 3)).join("")}</div>
     <div class="table-scroll"><table class="mk-table">
       <thead><tr><th>Project</th><th>Category</th><th>Registry</th><th>Methodology</th><th>Vintage</th><th>Delivery</th><th class="num">Volume</th><th class="num">$/tCO₂e</th></tr></thead>
-      <tbody>${projects.map((p, i) => `<tr data-href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-name="${esc(p.name)}" data-search="${esc([p.name, p.developer, p.country, p.registry, p.category, p.methodology, p.projectType].join(" ").toLowerCase())}">
-        <td><a href="/marketplace/${p.slug}/">${esc(p.name)}</a><span class="sub">${esc(p.developer)} · ${esc(p.country)}</span></td>
+      <tbody>${projects.map((p, i) => `<tr data-href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-name="${esc(p.name)}" data-search="${searchText(p)}">
+        <td><a href="/marketplace/${p.slug}/">${esc(p.name)}</a><span class="sub">${isSample(p) ? "Sample listing" : esc(p.developer)} · ${esc(p.country)}</span></td>
         <td>${esc(p.category)}</td><td>${esc(p.registry)}</td><td class="mono small">${esc(p.methodology)}</td><td class="mono">${p.vintage}</td>
         <td><span class="pill pill--${p.status}">${p.status}</span></td><td class="num">${fmt(p.volume)}</td><td class="num">${p.price.toFixed(2)}</td></tr>`).join("")}</tbody>
     </table></div>
@@ -744,7 +762,7 @@ ${phead({
   </div>
 </div></section>
 ${ctaBand()}`;
-  emit("/marketplace/", page({ path: "/marketplace/", breadcrumbs: [{ name: "Marketplace", url: "/marketplace/" }], title: "Carbon Credit Marketplace", description: `Browse ${projects.length} verified carbon credit projects — forestry, renewable, blue carbon, agriculture, waste and industrial. Transparent per-tonne pricing, registry details and retirement support.`, body }));
+  emit("/marketplace/", page({ path: "/marketplace/", breadcrumbs: [{ name: "Marketplace", url: "/marketplace/" }], title: "Carbon Credit Marketplace", description: "Sample carbon credit listings showing how we present forestry, renewable, blue carbon, agriculture, waste and industrial projects. Ask us for current availability.", body }));
 
   projects.forEach((p) => projectPage(p));
 }
@@ -752,19 +770,26 @@ ${ctaBand()}`;
 function projectPage(p) {
   const similar = projects.filter((x) => x.slug !== p.slug && x.category === p.category).slice(0, 3);
   const more = similar.length < 3 ? projects.filter((x) => x.slug !== p.slug && !similar.includes(x)).slice(0, 3 - similar.length) : [];
+  // A sample listing hides its registry ID, developer, issued-to-date figure and buy button.
+  const sample = isSample(p);
   const facts = [
-    ["Registry", p.registry], ["Registry ID", p.registryId], ["Methodology", p.methodology],
+    ["Registry", p.registry], ...(sample ? [] : [["Registry ID", p.registryId]]), ["Methodology", p.methodology],
     ["Project type", p.projectType], ["Delivery", p.delivery], ["Listing ref.", p.projectId],
   ];
-  const stats = [["Available volume", `${fmt(p.volume)} tCO₂e`], ["Issued to date", `${fmt(p.issued)} tCO₂e`], ["Est. annual reductions", `${fmt(p.estAnnual)} tCO₂e`]];
+  const stats = sample
+    ? [["Example volume", `${fmt(p.volume)} tCO₂e`], ["Est. annual reductions", `${fmt(p.estAnnual)} tCO₂e`]]
+    : [["Available volume", `${fmt(p.volume)} tCO₂e`], ["Issued to date", `${fmt(p.issued)} tCO₂e`], ["Est. annual reductions", `${fmt(p.estAnnual)} tCO₂e`]];
+  const similarHref = `/contact/?topic=buy&similar=${p.slug}`;
   const body = `
 <div class="pd-hero"><img src="${atW(p.image, 1600)}" srcset="${srcset(p.image, [800, 1200, 1600, 2000])}" sizes="100vw" alt="${esc(p.name)}" fetchpriority="high"></div>
 <div class="wrap pd-grid">
   <div>
     <div class="pd-head">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/marketplace/">Marketplace</a><span>/</span><a href="/marketplace/?category=${encodeURIComponent(p.category)}">${esc(p.category)}</a></nav>
+      ${sample ? sampleBadge : ""}
       <h1 class="h1">${esc(p.name)}</h1>
-      <div class="pd-tags"><span>${esc(p.country)}</span><span class="sep">/</span><span>${esc(p.developer)}</span><span class="sep">/</span><span>Vintage ${p.vintage}</span><span class="sep">/</span><span class="pill pill--${p.status}">${p.status}</span></div>
+      <div class="pd-tags"><span>${esc(p.country)}</span><span class="sep">/</span>${sample ? "" : `<span>${esc(p.developer)}</span><span class="sep">/</span>`}<span>Vintage ${p.vintage}</span><span class="sep">/</span><span class="pill pill--${p.status}">${p.status}</span></div>
+      ${sample ? `<p class="sample-note">This is a sample listing that shows how we present a project. The name, volume and price are illustrative and are not an offer to sell. <a href="${similarHref}">Ask us for similar credits</a> and we will confirm what is currently available.</p>` : ""}
     </div>
     <div class="pd-block">
       <h2>About this project</h2>
@@ -781,12 +806,12 @@ function projectPage(p) {
     </div>
     <div class="pd-block">
       <h2>Registry documentation</h2>
-      <p>Shared with qualified buyers before any contract is signed. The ${esc(p.registry)} registry, not this desk, is the official record of issuance and retirement.</p>
+      <p>${sample ? "For a real lot, these documents are shared with qualified buyers before any contract is signed." : "Shared with qualified buyers before any contract is signed."} The ${esc(p.registry)} registry, not this desk, is the official record of issuance and retirement.</p>
       <ul class="docs">${["Project Design Document (PDD)", "Validation report", "Verification report", "Registry issuance record"].map((d) => `<li>${d}<span>On request</span></li>`).join("")}</ul>
     </div>
     <div class="pd-block">
       <h2>CORSIA eligibility</h2>
-      <p>Being issued by ${esc(p.registry)} is a necessary condition for CORSIA use, not a sufficient one. Eligibility for a given compliance period also depends on the vintage window and on whether the host State has authorised the units with a corresponding adjustment. We confirm the position for this lot in writing before you commit.</p>
+      <p>Being issued by ${esc(p.registry)} is a necessary condition for CORSIA use, not a sufficient one. Eligibility for a given compliance period also depends on the vintage window and on whether the host State has authorised the units with a corresponding adjustment. We confirm the position for ${sample ? "any lot we offer" : "this lot"} in writing before you commit.</p>
       <p><a class="link" href="/knowledge-base/corresponding-adjustments-made-simple/">Corresponding adjustments, made simple ${arrow}</a></p>
     </div>
     <div class="pd-block">
@@ -795,29 +820,29 @@ function projectPage(p) {
     </div>
   </div>
   <aside id="buy">
-    <div class="buybox" data-price="${p.price}" data-max="${p.volume}" data-name="${esc(p.name)}" data-slug="${p.slug}" data-registry="${esc(p.registry)}" data-vintage="${p.vintage}">
-      <div class="buybox__top"><span class="kv__k">Indicative price</span><div class="buybox__price">$${p.price.toFixed(2)}<small>/ tCO₂e</small></div></div>
+    <div class="buybox" data-price="${p.price}" data-max="${p.volume}" data-name="${esc(p.name)}" data-slug="${p.slug}" data-registry="${esc(p.registry)}" data-vintage="${p.vintage}"${sample ? " data-sample" : ""}>
+      <div class="buybox__top"><span class="kv__k">${sample ? "Example price" : "Indicative price"}</span><div class="buybox__price">$${p.price.toFixed(2)}<small>/ tCO₂e</small></div></div>
       <dl class="buybox__rows">
-        <div><dt>Available</dt><dd>${fmt(p.volume)} t</dd></div>
+        <div><dt>${sample ? "Example volume" : "Available"}</dt><dd>${fmt(p.volume)} t</dd></div>
         <div><dt>Vintage</dt><dd>${p.vintage}</dd></div>
         <div><dt>Registry</dt><dd>${esc(p.registry)}</dd></div>
         <div><dt>Delivery</dt><dd>${esc(p.delivery)}</dd></div>
       </dl>
-      <div class="buybox__calc">
+      ${sample ? "" : `<div class="buybox__calc">
         <label for="bb-qty">Quantity (tCO₂e)</label>
         <input id="bb-qty" class="field" type="number" min="1" max="${p.volume}" step="100" value="${Math.min(1000, p.volume)}">
         <div class="buybox__total"><span class="muted">Estimated total</span><b id="bb-total">—</b></div>
-      </div>
+      </div>`}
       <div class="buybox__act">
-        <a id="bb-enquire" class="btn btn--block" href="/contact/?topic=buy&project=${p.slug}">Request to buy ${arrow}</a>
-        <a id="bb-wa" class="btn btn--ghost btn--block" href="${waLink(`Hi, I'm interested in ${p.name}.`)}" target="_blank" rel="noopener"><span class="btn-wa-ico">${waIcon}</span>Ask on WhatsApp</a>
+        ${sample ? `<a id="bb-enquire" class="btn btn--block" href="${similarHref}">Ask for similar credits ${arrow}</a>` : `<a id="bb-enquire" class="btn btn--block" href="/contact/?topic=buy&project=${p.slug}">Request to buy ${arrow}</a>`}
+        <a id="bb-wa" class="btn btn--ghost btn--block" href="${waLink(sample ? `Hi, I'm looking for credits similar to the ${p.name} sample listing.` : `Hi, I'm interested in ${p.name}.`)}" target="_blank" rel="noopener"><span class="btn-wa-ico">${waIcon}</span>Ask on WhatsApp</a>
         <p class="buybox__note">No payment is taken on this site. We confirm availability and share documentation before any contract.</p>
       </div>
     </div>
   </aside>
 </div>
 
-<div class="mbar"><div><span class="kv__k">${esc(p.registry)} · ${p.vintage}</span><b class="mono">${p.price.toFixed(2)}</b><small class="muted"> / tCO₂e</small></div><a class="btn btn--sm" href="#buy">Request to buy</a></div>
+<div class="mbar"><div><span class="kv__k">${esc(p.registry)} · ${p.vintage}</span><b class="mono">${p.price.toFixed(2)}</b><small class="muted"> / tCO₂e${sample ? " example" : ""}</small></div><a class="btn btn--sm" href="${sample ? similarHref : "#buy"}">${sample ? "Ask for similar credits" : "Request to buy"}</a></div>
 <section class="section section--rule section--paper2"><div class="wrap">
   <div class="sec-head"><div><p class="eyebrow">Similar projects</p><h2 class="h2">Also in ${esc(p.category)}</h2></div><a class="btn btn--ghost" href="/marketplace/">Back to marketplace</a></div>
   <div class="grid-cards">${[...similar, ...more].map((x) => projectCard(x)).join("")}</div>
@@ -829,7 +854,11 @@ ${ctaBand()}`;
     ...(`${p.name} — ${p.category} Carbon Credits`.length <= 60
       ? { title: `${p.name} — ${p.category} Carbon Credits` }
       : { fullTitle: [`${p.name} Carbon Credits | ${p.category}`, `${p.name} | CORSIA Carbon Credit`].find((t) => t.length <= 60) || p.name }),
-    description: `${p.name} by ${p.developer}, ${p.country}. ${p.summary} ${p.registry}, vintage ${p.vintage}, $${p.price.toFixed(2)}/tCO₂e.`,
+    description: sample
+      ? `Sample ${p.category.toLowerCase()} listing (${p.country}) showing how we present a project. Illustrative, not an offer to sell. Ask us for similar credits.`
+      : `${p.name} by ${p.developer}, ${p.country}. ${p.summary} ${p.registry}, vintage ${p.vintage}, ${p.price.toFixed(2)}/tCO₂e.`,
+    // Sample listings stay live but are kept out of search results and the sitemap.
+    noindex: sample,
     ogImage: p.image,
     breadcrumbs: [{ name: "Marketplace", url: "/marketplace/" }, { name: p.name, url: `/marketplace/${p.slug}/` }],
     body,
@@ -1299,11 +1328,11 @@ ${phead({
   </div>
 </div></section>
 
-<div class="wrap"><div class="figures figures--5" style="border-top:1px solid var(--line)">
+<div class="wrap"><div class="figures${verifiedProjects.length ? " figures--5" : ""}" style="border-top:1px solid var(--line)">
   <div class="figure"><div class="figure__n">${site.parent.founded}</div><div class="figure__l">DSTechnoverse founded, Indore</div></div>
   <div class="figure"><div class="figure__n">${site.carbonMarketsYears}</div><div class="figure__l">Years in carbon markets</div></div>
   <div class="figure"><div class="figure__n">${site.clients}</div><div class="figure__l">Clients across the wider firm</div></div>
-  <div class="figure"><div class="figure__n">${projects.length}</div><div class="figure__l">Projects on the marketplace</div></div>
+  ${verifiedProjects.length ? `<div class="figure"><div class="figure__n">${verifiedProjects.length}</div><div class="figure__l">Verified listings on the marketplace</div></div>` : ""}
   <div class="figure"><div class="figure__n">${guideCount}</div><div class="figure__l">Published guides on carbon markets</div></div>
 </div></div>
 

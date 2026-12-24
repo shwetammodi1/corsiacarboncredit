@@ -9,11 +9,11 @@
 export const seo = {
   "/": {
     fullTitle: "CORSIA Carbon Credits India — Marketplace & Compliance Desk",
-    description: "Buy CORSIA-eligible and voluntary carbon credits, list your project, or get CORSIA compliance support for airlines. Registry-issued projects, from Indore, India.",
+    description: "Buy CORSIA-eligible and voluntary carbon credits, list your project, or get CORSIA compliance support for airlines. Unit-level checks, from Indore, India.",
   },
   "/marketplace/": {
     title: "Carbon Credit Marketplace",
-    description: "Browse registry-issued carbon credit projects: forestry, renewable, blue carbon, agriculture, waste and industrial. Per-tonne prices, vintages and registry details.",
+    description: "Sample carbon credit listings: forestry, renewable, blue carbon, agriculture, waste and industrial. See what we check, then ask us for current availability.",
   },
   "/services/": {
     title: "CORSIA Compliance & Carbon Credit Services",

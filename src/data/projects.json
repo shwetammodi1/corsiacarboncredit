@@ -1,6 +1,7 @@
 [
   {
     "slug": "western-ghats-reforestation",
+    "listing": "sample",
     "name": "Western Ghats Reforestation",
     "developer": "GreenRoots Collective",
     "country": "India",
@@ -28,10 +29,14 @@
       "Work for 600+ farmers and forest-fringe households",
       "Biodiversity co-benefits checked by a third party"
     ],
-    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "rajasthan-solar-grid",
+    "listing": "sample",
     "name": "Rajasthan Grid-Connected Solar",
     "developer": "SunAxis Energy",
     "country": "India",
@@ -59,10 +64,14 @@
       "Additionality shown using the grid emission factor",
       "Steady record of past deliveries"
     ],
-    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "sundarbans-mangrove-blue-carbon",
+    "listing": "sample",
     "name": "Sundarbans Mangrove Restoration",
     "developer": "TidalRoots",
     "country": "Bangladesh",
@@ -90,10 +99,14 @@
       "Shelter for coastal villages from storm surge and erosion",
       "Support for fisheries and local livelihoods"
     ],
-    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "east-africa-cookstoves",
+    "listing": "sample",
     "name": "Efficient Cookstoves Programme",
     "developer": "Hearth Impact",
     "country": "Kenya",
@@ -121,10 +134,14 @@
       "Less indoor smoke, with health gains for women and children",
       "Monitoring rooted in the local community"
     ],
-    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "punjab-biogas-digesters",
+    "listing": "sample",
     "name": "Punjab Agricultural Biogas",
     "developer": "AgriCycle",
     "country": "India",
@@ -152,10 +169,14 @@
       "Cooking gas plus digestate for use as fertiliser",
       "Less stubble burning each season"
     ],
-    "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "cement-waste-heat-recovery",
+    "listing": "sample",
     "name": "Cement Plant Waste-Heat Recovery",
     "developer": "ThermaLoop Industrial",
     "country": "India",
@@ -183,10 +204,14 @@
       "Lower emissions in a hard-to-abate sector",
       "Energy savings metered and verified"
     ],
-    "image": "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "assam-agroforestry",
+    "listing": "sample",
     "name": "Assam Smallholder Agroforestry",
     "developer": "GreenRoots Collective",
     "country": "India",
@@ -214,10 +239,14 @@
       "Fruit and timber species add a second income",
       "Benefits shared directly with farming households"
     ],
-    "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "tamil-nadu-wind",
+    "listing": "sample",
     "name": "Tamil Nadu Onshore Wind",
     "developer": "GaleWorks Renewables",
     "country": "India",
@@ -245,10 +274,14 @@
       "Consistent, carefully documented output records",
       "Operations and maintenance jobs for local people"
     ],
-    "image": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "indonesia-peatland-conservation",
+    "listing": "sample",
     "name": "Peatland Conservation & Rewetting",
     "developer": "CarbonPeat",
     "country": "Indonesia",
@@ -276,10 +309,14 @@
       "Lower fire risk across the wider area",
       "Community patrols and monitoring"
     ],
-    "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "india-municipal-waste-to-energy",
+    "listing": "sample",
     "name": "Municipal Solid Waste-to-Energy",
     "developer": "UrbanLoop Energy",
     "country": "India",
@@ -307,10 +344,14 @@
       "Less waste for cities to manage",
       "Power generated from non-recyclable waste"
     ],
-    "image": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "india-organic-waste-composting",
+    "listing": "sample",
     "name": "Organic Waste Composting Programme",
     "developer": "GreenCycle",
     "country": "India",
@@ -338,10 +379,14 @@
       "Compost supplied to farms",
       "Encourages waste segregation by municipalities"
     ],
-    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "india-dairy-cluster-biogas",
+    "listing": "sample",
     "name": "Dairy Cluster Biogas Programme",
     "developer": "AgriCycle",
     "country": "India",
@@ -369,10 +414,14 @@
       "Cooking gas for rural homes",
       "Slurry used in place of chemical fertiliser"
     ],
-    "image": "https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "india-rice-alternate-wetting-drying",
+    "listing": "sample",
     "name": "Rice — Alternate Wetting & Drying",
     "developer": "PaddyClimate",
     "country": "India",
@@ -400,10 +449,14 @@
       "Meaningful savings in irrigation water",
       "Farmer training and MRV support for smallholders"
     ],
-    "image": "https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "india-rural-cookstoves",
+    "listing": "sample",
     "name": "Rural Clean Cookstoves — India",
     "developer": "Hearth Impact",
     "country": "India",
@@ -431,10 +484,14 @@
       "Cleaner indoor air for women and children",
       "Stoves distributed and monitored through communities"
     ],
-    "image": "https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "india-solar-irrigation-pumps",
+    "listing": "sample",
     "name": "Solar Irrigation Pumps",
     "developer": "SunAxis Energy",
     "country": "India",
@@ -462,10 +519,14 @@
       "Cheaper pumping for farmers",
       "Dependable pumping in daylight hours"
     ],
-    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "india-steel-waste-heat-recovery",
+    "listing": "sample",
     "name": "Steel Plant Waste-Heat Recovery",
     "developer": "ThermaLoop Industrial",
     "country": "India",
@@ -493,10 +554,14 @@
       "Smaller footprint for heavy industry",
       "Savings metered and independently verified"
     ],
-    "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "india-industrial-energy-efficiency",
+    "listing": "sample",
     "name": "Industrial Energy-Efficiency Retrofit",
     "developer": "EfficioTech",
     "country": "India",
@@ -524,10 +589,14 @@
       "Smaller energy bills and lower emissions",
       "Savings measured by an independent party"
     ],
-    "image": "https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "india-biomass-boiler-fuel-switch",
+    "listing": "sample",
     "name": "Biomass Boiler Fuel Switch",
     "developer": "BioThermal",
     "country": "India",
@@ -555,10 +624,14 @@
       "Coal removed from boiler operations",
       "Fuel drawn from local agricultural residue"
     ],
-    "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "central-india-afforestation",
+    "listing": "sample",
     "name": "Central India Afforestation",
     "developer": "GreenRoots Collective",
     "country": "India",
@@ -586,10 +659,14 @@
       "Jobs and benefit-sharing for rural communities",
       "Carbon removal over the long term"
     ],
-    "image": "https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "india-bamboo-restoration",
+    "listing": "sample",
     "name": "Bamboo Plantation & Restoration",
     "developer": "BambooRoots",
     "country": "India",
@@ -617,10 +694,14 @@
       "Income from sustainably harvested bamboo products",
       "Soil restoration and erosion control"
     ],
-    "image": "https://images.unsplash.com/photo-1520962880247-cfaf541c8724?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1520962880247-cfaf541c8724?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "india-rooftop-solar-aggregation",
+    "listing": "sample",
     "name": "Rooftop Solar Aggregation",
     "developer": "GaleWorks Renewables",
     "country": "India",
@@ -648,10 +729,14 @@
       "Less reliance on the grid and on diesel",
       "Monitoring aggregated across all sites"
     ],
-    "image": "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "india-small-hydro-power",
+    "listing": "sample",
     "name": "Small Hydro Power",
     "developer": "HydroValley",
     "country": "India",
@@ -679,10 +764,14 @@
       "Run-of-river design with a light ecological footprint",
       "Replaces fossil-generated grid power"
     ],
-    "image": "https://images.unsplash.com/photo-1467533003447-e295ff1b0435?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1467533003447-e295ff1b0435?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "gujarat-mangrove-afforestation",
+    "listing": "sample",
     "name": "Gujarat Mangrove Afforestation",
     "developer": "TidalRoots",
     "country": "India",
@@ -710,10 +799,14 @@
       "Shoreline protection for coastal communities",
       "Gains for fisheries and biodiversity"
     ],
-    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   },
   {
     "slug": "india-coastal-wetland-restoration",
+    "listing": "sample",
     "name": "Coastal Wetland Restoration",
     "developer": "CarbonPeat",
     "country": "India",
@@ -741,6 +834,9 @@
       "Better water quality and habitat",
       "Local communities involved in stewardship and monitoring"
     ],
-    "image": "https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&w=1200&q=70"
+    "image": "https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?auto=format&fit=crop&w=1200&q=70",
+    "registryUrl": "",
+    "checkedDate": "",
+    "confirmedBy": ""
   }
 ]

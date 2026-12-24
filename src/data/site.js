@@ -10,7 +10,7 @@ export const site = {
     founded: 2015,
   },
   description:
-    "Marketplace and advisory desk for CORSIA-eligible and voluntary carbon credits. Registry-issued projects, unit-level due diligence and cancellation for aircraft operators, corporates and project developers. Operated by DSTechnoverse, Indore.",
+    "Marketplace and advisory desk for CORSIA-eligible and voluntary carbon credits. Unit-level due diligence, sourcing on request and cancellation for aircraft operators, corporates and project developers. Operated by DSTechnoverse, Indore.",
   phone: "+91 80857 78977",
   phoneHref: "tel:+918085778977",
   whatsapp: "918085778977",

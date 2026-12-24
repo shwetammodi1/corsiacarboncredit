@@ -244,6 +244,11 @@ em.it, .it { font-style: italic; }
 .pill--Spot::before { background: var(--moss); }
 .pill--Issued::before { background: #3d6f8e; }
 .pill--Forward::before { background: var(--brass); }
+/* Sample listings: a badge near the title and a short notice on the detail page. */
+.pill--sample { background: var(--brass-soft); color: #5a3d0c; font-weight: 500; align-self: flex-start; margin-top: 10px; }
+.pill--sample::before { background: var(--brass); }
+.pcard .pill--sample + h3 { margin-top: 8px; }
+.sample-note { margin: 16px 0 0; padding: 12px 14px; border-left: 3px solid var(--brass); background: var(--brass-soft); color: var(--ink); font-size: 0.92rem; line-height: 1.5; border-radius: 2px; }
 
 .sdgs { display: flex; gap: 4px; flex-wrap: wrap; margin-bottom: 14px; }
 .sdg { width: 26px; height: 26px; border-radius: 2px; color: #fff; font-family: var(--mono); font-size: 0.72rem; font-weight: 500; display: inline-grid; place-items: center; }

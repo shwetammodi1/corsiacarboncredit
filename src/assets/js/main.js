@@ -158,7 +158,7 @@
       });
       [...rows].sort(cmp).forEach((r) => { r.classList.toggle("hidden", !match(r)); tbody.appendChild(r); });
       count.textContent = n;
-      vol.textContent = fmt(v);
+      if (vol) vol.textContent = fmt(v);
       empty.style.display = n ? "none" : "block";
       $$(".chip[data-cat]", mk).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.cat === state.cat)));
       const url = new URL(location);
@@ -191,8 +191,9 @@
   }
 
   /* project buy box */
+  // Sample listings have no quantity calculator, so their buy box needs no script.
   const bb = $(".buybox");
-  if (bb) {
+  if (bb && $("#bb-qty")) {
     const price = +bb.dataset.price, max = +bb.dataset.max;
     const inp = $("#bb-qty"), tot = $("#bb-total");
     const upd = () => {
@@ -337,6 +338,12 @@
     if (proj) {
       const title = form.dataset.projects ? JSON.parse(form.dataset.projects)[proj] : null;
       if (title) form.message.value = `I'm interested in buying ${p.get("qty") ? fmt(+p.get("qty")) + " tCO2e of " : ""}"${title}". Please share availability and next steps.`;
+    }
+    // From a sample listing's "Ask for similar credits" button.
+    const similar = p.get("similar");
+    if (similar) {
+      const title = form.dataset.projects ? JSON.parse(form.dataset.projects)[similar] : null;
+      if (title) form.message.value = `I'm looking for credits similar to the "${title}" sample listing. Please share what is currently available.`;
     }
     if (p.get("q")) form.message.value = `Question: ${p.get("q")}`;
     const compose = () => {
