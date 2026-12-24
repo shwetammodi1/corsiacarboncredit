@@ -52,3 +52,24 @@ Each item says what to send and where it goes. Last updated 24 December 2026.
 - [ ] The Search Console "Not found (404)" list from 24 December 2026. A check of all internal links and the sitemap found no broken URLs. The only links that do not resolve locally are the two Sanity-only pages that work live.
 - [ ] The photographer's name for the CCP post cover.
 - [ ] Blog merges suggested in `docs/SEO-OVERLAP.md` (six pairs). Nothing has been merged, redirected or re-canonicalised.
+
+## Speed (Phase 7)
+
+Lighthouse mobile, live site, 24 December 2026 (performance / accessibility / best practices / SEO):
+
+| Page | Before | After |
+|---|---|---|
+| Home | 61 / 100 / 82 / 100 | 64 / 100 / 82 / 100 |
+| Marketplace | 57 / 100 / 82 / 100 | 81 / 100 / 82 / 100 |
+| Listing | 72 / 100 / 82 / 69 | 70 / 100 / 82 / 69 |
+| Article | 73 / 100 / 82 / 100 | 60–62 / 100 / 82 / 100 (cover image took 5.9 s on a cold Cloudflare cache right after deploy; same file size as before) |
+| Contact | 86 / 100 / 82 / 100 | 76 / 100 / 82 / 100 |
+
+- Accessibility is 100 everywhere. SEO is 100 except sample listings, which are noindex on purpose.
+- [ ] **Best practices is stuck at 82** because Cloudflare injects `/cdn-cgi/challenge-platform/scripts/jsd/main.js` (Bot Fight Mode / JavaScript detections), which uses deprecated browser APIs. It also adds main-thread work. This is a Cloudflare dashboard setting (Security → Bots). It was not changed, because the brief says not to touch deployment settings. If you turn it off, best practices should reach 100.
+- [ ] Cloudflare Web Analytics also injects a beacon script. Keep it if you use the analytics.
+- [ ] Performance has not reached the 90 target on mobile. The biggest fix found (removing `body:has()` selectors) is live. What remains is mostly style and layout work on the large home page and image download time on slow mobile connections.
+
+## Email links
+
+Cloudflare email protection is on. Checked live: mailto links are rewritten and decoded by Cloudflare's script, the contact form's `data-email` is untouched, the JSON-LD email is intact, and `tel:` links work. Without JavaScript, visitors see "[email protected]" instead of the address. That is how the feature works.
