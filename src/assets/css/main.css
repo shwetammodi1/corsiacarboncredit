@@ -1054,3 +1054,44 @@ em.it, .it { font-style: italic; }
 .kbt-terms { margin-bottom: 28px; }
 .kbt-terms h2 { margin-bottom: 12px; }
 .byline-review a { color: var(--ink-2); }
+
+/* Phase 2: CORSIA fields, extra filters, compare view */
+.pcard__corsia { font-size: 0.8rem; color: var(--ink-3); margin: 0 0 12px; font-family: var(--mono); letter-spacing: 0.02em; }
+.pcard__corsia b { color: var(--ink); font-weight: 500; }
+.mk-tools--more { flex-basis: 100%; margin-left: 0; justify-content: flex-end; }
+.mk-minvol { display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; color: var(--ink-3); }
+.mk-minvol .field { width: 120px; }
+@media (max-width: 760px) { .mk-tools--more { justify-content: flex-start; } .mk-tools--more .field { flex: 1 1 45%; } }
+.mk-corsia-note { margin: 0 0 28px; padding: 18px 20px; border: 1px solid var(--line); border-left: 3px solid var(--brass); background: var(--card); border-radius: var(--radius-lg); display: flex; gap: 16px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.mk-corsia-note p { margin: 0; max-width: 62ch; font-size: 0.95rem; }
+.pitem { display: flex; flex-direction: column; gap: 8px; }
+.pitem .pcard { flex: 1; }
+.cmp-toggle { align-self: flex-start; background: transparent; border: 1px solid var(--line-2); border-radius: 999px; padding: 6px 14px; font-size: 0.8rem; cursor: pointer; color: var(--ink); }
+.cmp-toggle:hover:not(:disabled) { border-color: var(--ink); }
+.cmp-toggle[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.cmp-toggle:disabled { opacity: 0.45; cursor: not-allowed; }
+.cmp-toggle--sm { padding: 4px 10px; font-size: 0.74rem; white-space: nowrap; }
+.cmp-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: var(--forest); color: var(--on-forest); padding: 12px 0; }
+.cmp-bar[hidden] { display: none; }
+.cmp-bar .wrap { display: flex; gap: 16px; align-items: center; justify-content: flex-end; }
+.cmp-bar .btn { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.cmp-bar .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.cmp-bar .link { color: var(--on-forest); border-color: var(--forest-line); }
+.cmp { width: min(1000px, calc(100vw - 32px)); max-height: calc(100vh - 48px); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 0; background: var(--paper); color: var(--ink); }
+.cmp::backdrop { background: rgba(16, 38, 31, 0.55); }
+.cmp__head { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--paper); }
+.cmp__head h2 { margin: 0; }
+.cmp__close { background: none; border: 1px solid var(--line-2); border-radius: 999px; width: 34px; height: 34px; font-size: 1.2rem; cursor: pointer; }
+.cmp__body { overflow-x: auto; padding: 0 20px 20px; }
+.cmp__table { width: 100%; border-collapse: collapse; font-size: 0.9rem; min-width: 560px; }
+.cmp__table th, .cmp__table td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.cmp__table thead th { font-family: var(--serif); font-size: 1.05rem; font-weight: 500; }
+.cmp__table thead th .pill { display: table; margin-top: 6px; }
+.cmp__table tbody th { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); font-weight: 500; width: 22%; }
+.deal { margin: 0; border: 1px solid var(--line); background: var(--card); border-radius: var(--radius-lg); overflow: hidden; }
+.deal > div { display: grid; grid-template-columns: minmax(160px, 34%) 1fr; gap: 12px; padding: 12px 18px; border-bottom: 1px solid var(--line); }
+.deal > div:last-child { border-bottom: 0; }
+.deal dt { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); padding-top: 3px; }
+.deal dd { margin: 0; font-size: 0.95rem; }
+@media (max-width: 560px) { .deal > div { grid-template-columns: 1fr; gap: 4px; } }
+body:has(.cmp-bar:not([hidden])) .wa-float { bottom: 84px; }

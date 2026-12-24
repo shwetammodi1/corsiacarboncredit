@@ -294,7 +294,7 @@ const sdgTiles = (list) => `<div class="sdgs" role="list" aria-label="Sustainabl
   .map((n) => `<span class="sdg" role="listitem" style="${sdgStyle(n)}" title="SDG ${n}: ${esc(sdgs[n][0])}" aria-label="SDG ${n}: ${esc(sdgs[n][0])}">${n}</span>`).join("")}</div>`;
 
 // `eager` is set only for the first cards of the marketplace grid; every other card image is lazy.
-const projectCard = (p, i = 0, eager = false) => `<a class="pcard" href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-name="${esc(p.name)}" data-search="${searchText(p)}">
+const projectCard = (p, i = 0, eager = false) => `<a class="pcard" href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-vintages="${lotsOf(p).map((l) => l.vintage).join(" ")}" data-corsia="${corsiaKey(p)}" data-loa="${loaKey(p)}" data-country="${esc(p.country)}" data-slug="${p.slug}" data-name="${esc(p.name)}" data-search="${searchText(p)}">
   <div class="pcard__img">
     <img src="${atW(p.image, 700)}" srcset="${srcset(p.image, [400, 700])}" sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 400px" alt="${esc(`${p.name}, ${p.category.toLowerCase()} project`)}"${eager ? ` fetchpriority="low"` : ` loading="lazy"`} decoding="async">
     <span class="pcard__cat">${esc(p.category)}</span>
@@ -305,6 +305,7 @@ const projectCard = (p, i = 0, eager = false) => `<a class="pcard" href="/market
     ${isSample(p) ? sampleBadge : ""}
     <h3>${esc(p.name)}</h3>
     <p class="pcard__dev">${isSample(p) ? "" : `${esc(p.developer)} · `}${esc(p.projectType)}</p>
+    <p class="pcard__corsia">CORSIA Phase 1: <b>${CORSIA_LABEL[p.corsiaLabel] || NC}</b></p>
     ${sdgTiles(p.sdgs)}
     <div class="pcard__foot">
       <div><span class="kv__k">Volume</span><span class="kv__v">${fmt(p.volume)}</span></div>
@@ -339,6 +340,50 @@ for (const p of projects) {
   const missing = p.listing === "verified" ? VERIFIED_FIELDS.filter((k) => p[k] === undefined || p[k] === "") : [];
   if (missing.length) throw new Error(`Listing "${p.slug}" is marked verified but is missing: ${missing.join(", ")}`);
 }
+// CORSIA and deal fields. Each takes one of a fixed set of values; an empty value shows "Not confirmed".
+const NC = "Not confirmed";
+const CORSIA_LABEL = { labelled: "Labelled", applied: "Applied", "not-labelled": "Not labelled" };
+const LOA_STATUS = { received: "Received", pending: "Pending" };
+const ADJ_COVER = { adjustment: "Adjustment made", insurance: "Insurance", guarantee: "Guarantee" };
+const PRICE_TYPE = { firm: "Firm", indicative: "Indicative", "on-request": "On request" };
+const DELIVERY_METHOD = { transfer: "Registry transfer", cancellation: "Cancellation on behalf of the buyer" };
+const DOC_STATE = { available: "Available", "on-request": "On request" };
+const DOC_NAMES = ["Project Design Document (PDD)", "Validation report", "Verification report", "Registry issuance record", "Letter of Authorization"];
+for (const p of projects) {
+  for (const [k, allowed] of [["corsiaLabel", CORSIA_LABEL], ["loaStatus", LOA_STATUS], ["adjustmentCover", ADJ_COVER], ["priceType", PRICE_TYPE], ["deliveryMethod", DELIVERY_METHOD]]) {
+    if (p[k] && !allowed[p[k]]) throw new Error(`Listing "${p.slug}": ${k} "${p[k]}" must be one of ${Object.keys(allowed).join(", ")} or empty`);
+  }
+  for (const [d, v] of Object.entries(p.documents || {})) if (v && !DOC_STATE[v]) throw new Error(`Listing "${p.slug}": document "${d}" must be available or on-request`);
+}
+// One row per vintage; a listing without lots uses its single vintage and volume.
+const lotsOf = (p) => (p.lots?.length ? p.lots : [{ vintage: p.vintage, volume: p.volume }]);
+const dateText = (d) => (d ? dateFull(d) : "");
+// The display value of every CORSIA and deal field, in the order the detail page and compare view show them.
+const dealRows = (p) => {
+  const sample = p.listing === "sample";
+  const loa = LOA_STATUS[p.loaStatus] ? [LOA_STATUS[p.loaStatus], p.loaCountry, dateText(p.loaDate)].filter(Boolean).join(" · ") : NC;
+  const registry = [p.registry, sample ? "" : p.registryId].filter(Boolean).join(" · ");
+  const forward = p.delivery === "Forward";
+  const price = p.priceType === "firm" ? `Firm${p.priceDate ? `, valid until ${dateText(p.priceDate)}` : ""}`
+    : p.priceType === "indicative" ? `Indicative${p.priceDate ? `, as of ${dateText(p.priceDate)}` : ""}`
+    : p.priceType === "on-request" ? "On request" : sample ? "Example price (sample listing)" : NC;
+  return [
+    ["CORSIA Phase 1 label", CORSIA_LABEL[p.corsiaLabel] || NC],
+    ["Letter of Authorization", loa],
+    ["Corresponding adjustment cover", ADJ_COVER[p.adjustmentCover] || NC],
+    ["Registry", registry ? esc(registry) : NC],
+    ["Registry record", p.registryUrl ? `<a href="${esc(p.registryUrl)}" target="_blank" rel="noopener">Public registry page</a>` : NC],
+    ["Vintage and volume", lotsOf(p).map((l) => `${esc(String(l.vintage))}: ${fmt(l.volume)} tCO₂e${sample ? " (example)" : ""}`).join("<br>")],
+    ["Minimum lot", p.minimumLot ? `${fmt(p.minimumLot)} units` : NC],
+    ["Delivery", forward ? `Forward${p.expectedDelivery ? `, expected ${esc(p.expectedDelivery)}` : ", expected date not confirmed"}` : "Issued now"],
+    ["Price", price],
+    ["Delivery method", DELIVERY_METHOD[p.deliveryMethod] || NC],
+    ["Last checked", p.checkedDate ? dateText(p.checkedDate) : NC],
+  ];
+};
+// Values used by the marketplace filters.
+const corsiaKey = (p) => p.corsiaLabel || "unconfirmed";
+const loaKey = (p) => p.loaStatus || "unconfirmed";
 const isSample = (p) => p.listing === "sample";
 const verifiedProjects = projects.filter((p) => p.listing === "verified");
 const totalVolume = verifiedProjects.reduce((s, p) => s + p.volume, 0);
@@ -708,6 +753,11 @@ function topicCard(t, i) {
 function marketplace() {
   const cats = ["All", ...Object.keys(categories)];
   const count = (c) => (c === "All" ? projects.length : projects.filter((p) => p.category === c).length);
+  const countries = [...new Set(projects.map((p) => p.country))].sort();
+  const vintages = [...new Set(projects.flatMap((p) => lotsOf(p).map((l) => String(l.vintage))))].sort().reverse();
+  const verifiedCorsia = verifiedProjects.filter((p) => p.corsiaLabel === "labelled").length;
+  // What the compare view shows for each listing; read by main.js.
+  const compareData = Object.fromEntries(projects.map((p) => [p.slug, { name: p.name, url: `/marketplace/${p.slug}/`, sample: isSample(p), rows: [["Category", esc(p.category)], ["Host country", esc(p.country)], ["Methodology", esc(p.methodology)], ...dealRows(p)] }]));
   const body = `
 ${phead({
   crumbs: [{ label: "Marketplace" }],
@@ -729,20 +779,31 @@ ${phead({
       </select>
       <div class="viewtoggle" role="group" aria-label="View"><button data-view="grid" aria-pressed="true">Grid</button><button data-view="list" aria-pressed="false">Table</button></div>
     </div>
+    <div class="mk-tools mk-tools--more">
+      <select id="mk-corsia" class="field" aria-label="CORSIA Phase 1 label"><option value="">Any CORSIA status</option>${Object.entries(CORSIA_LABEL).map(([k, v]) => `<option value="${k}">CORSIA: ${v}</option>`).join("")}<option value="unconfirmed">CORSIA: ${NC}</option></select>
+      <select id="mk-loa" class="field" aria-label="Letter of Authorization"><option value="">Any LoA status</option>${Object.entries(LOA_STATUS).map(([k, v]) => `<option value="${k}">LoA: ${v}</option>`).join("")}<option value="unconfirmed">LoA: ${NC}</option></select>
+      <select id="mk-country" class="field" aria-label="Host country"><option value="">All host countries</option>${countries.map((c) => `<option>${esc(c)}</option>`).join("")}</select>
+      <select id="mk-vintage" class="field" aria-label="Vintage"><option value="">Any vintage</option>${vintages.map((v) => `<option>${v}</option>`).join("")}</select>
+      <label class="mk-minvol"><span>Min. volume</span><input id="mk-minvol" class="field" type="number" min="0" step="1000" inputmode="numeric" placeholder="tCO₂e"></label>
+    </div>
   </div></div>
   <div class="wrap">
     <div class="mk-summary"><span>Showing <b id="mk-count">${projects.length}</b> listings</span><span>${verifiedProjects.length ? "Prices in USD per tCO₂e" : "Sample listings · example prices in USD per tCO₂e"}</span></div>
+    ${verifiedCorsia ? "" : `<div class="mk-corsia-note"><p><b>No verified CORSIA Phase 1 listings right now.</b> We source CORSIA Phase 1 units on request: tell us the volume, first lot and date you need.</p><a class="btn btn--sm" href="/contact/?topic=corsia">Ask for a CORSIA quote ${arrow}</a></div>`}
     <h2 class="sr-only">All projects</h2>
-    <div class="grid-cards">${projects.map((p, i) => projectCard(p, i, i < 3)).join("")}</div>
+    <div class="grid-cards">${projects.map((p, i) => `<div class="pitem">${projectCard(p, i, i < 3)}<button type="button" class="cmp-toggle" data-slug="${p.slug}" aria-pressed="false">Compare</button></div>`).join("")}</div>
     <div class="table-scroll"><table class="mk-table">
-      <thead><tr><th>Project</th><th>Category</th><th>Registry</th><th>Methodology</th><th>Vintage</th><th>Delivery</th><th class="num">Volume</th><th class="num">$/tCO₂e</th></tr></thead>
-      <tbody>${projects.map((p, i) => `<tr data-href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-name="${esc(p.name)}" data-search="${searchText(p)}">
+      <thead><tr><th>Project</th><th>Category</th><th>Registry</th><th>Methodology</th><th>Vintage</th><th>Delivery</th><th>CORSIA label</th><th class="num">Volume</th><th class="num">$/tCO₂e</th><th><span class="sr-only">Compare</span></th></tr></thead>
+      <tbody>${projects.map((p, i) => `<tr data-href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-vintages="${lotsOf(p).map((l) => l.vintage).join(" ")}" data-corsia="${corsiaKey(p)}" data-loa="${loaKey(p)}" data-country="${esc(p.country)}" data-slug="${p.slug}" data-name="${esc(p.name)}" data-search="${searchText(p)}">
         <td><a href="/marketplace/${p.slug}/">${esc(p.name)}</a><span class="sub">${isSample(p) ? "Sample listing" : esc(p.developer)} · ${esc(p.country)}</span></td>
         <td>${esc(p.category)}</td><td>${esc(p.registry)}</td><td class="mono small">${esc(p.methodology)}</td><td class="mono">${p.vintage}</td>
-        <td><span class="pill pill--${p.status}">${p.status}</span></td><td class="num">${fmt(p.volume)}</td><td class="num">${p.price.toFixed(2)}</td></tr>`).join("")}</tbody>
+        <td><span class="pill pill--${p.status}">${p.status}</span></td><td class="small">${CORSIA_LABEL[p.corsiaLabel] || NC}</td><td class="num">${fmt(p.volume)}</td><td class="num">${p.price.toFixed(2)}</td><td><button type="button" class="cmp-toggle cmp-toggle--sm" data-slug="${p.slug}" aria-pressed="false">Compare</button></td></tr>`).join("")}</tbody>
     </table></div>
-    <div class="empty"><p class="h3">No projects match those filters</p><p>Try another category, or <button id="mk-reset" class="link" style="background:none;border:0;cursor:pointer">clear all filters</button>.</p></div>
+    <div class="empty"><p class="h3">No listings match those filters</p><p>Try another filter, or <button id="mk-reset" class="link" style="background:none;border:0;cursor:pointer">clear all filters</button>.</p><p class="empty__corsia" hidden>We source CORSIA Phase 1 units on request. <a href="/contact/?topic=corsia">Ask for a CORSIA quote</a>.</p></div>
   </div>
+  <div class="cmp-bar" hidden><div class="wrap"><span><b id="cmp-n">0</b> of 3 selected</span><button type="button" class="btn btn--sm" id="cmp-open">Compare</button><button type="button" class="link" id="cmp-clear" style="background:none;border:0;cursor:pointer">Clear</button></div></div>
+  <dialog class="cmp" id="cmp" aria-labelledby="cmp-title"><div class="cmp__head"><h2 class="h3" id="cmp-title">Compare listings</h2><button type="button" class="cmp__close" id="cmp-close" aria-label="Close">×</button></div><div class="cmp__body" id="cmp-body"></div></dialog>
+  <script type="application/json" id="mk-data">${JSON.stringify(compareData).replace(/</g, "\\u003c")}</script>
 </div>
 
 <section class="section"><div class="wrap">
@@ -801,13 +862,18 @@ function projectPage(p) {
       <div class="facts">${facts.map(([k, v]) => `<div><span class="kv__k">${k}</span><span class="kv__v">${esc(v)}</span></div>`).join("")}</div>
     </div>
     <div class="pd-block">
+      <h2>CORSIA and deal details</h2>
+      <p class="small">${sample ? "Fields for a real lot. On a sample listing they stay “Not confirmed” until we confirm a specific lot with you in writing." : "Anything marked “Not confirmed” has not yet been checked for this lot."}</p>
+      <dl class="deal">${dealRows(p).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
+    </div>
+    <div class="pd-block">
       <h2>Project statistics</h2>
       <div class="facts">${stats.map(([k, v]) => `<div><span class="kv__k">${k}</span><span class="kv__v">${v}</span></div>`).join("")}</div>
     </div>
     <div class="pd-block">
       <h2>Registry documentation</h2>
       <p>${sample ? "For a real lot, these documents are shared with qualified buyers before any contract is signed." : "Shared with qualified buyers before any contract is signed."} The ${esc(p.registry)} registry, not this desk, is the official record of issuance and retirement.</p>
-      <ul class="docs">${["Project Design Document (PDD)", "Validation report", "Verification report", "Registry issuance record"].map((d) => `<li>${d}<span>On request</span></li>`).join("")}</ul>
+      <ul class="docs">${DOC_NAMES.map((d) => `<li>${d}<span>${DOC_STATE[(p.documents || {})[d]] || NC}</span></li>`).join("")}</ul>
     </div>
     <div class="pd-block">
       <h2>CORSIA eligibility</h2>

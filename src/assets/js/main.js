@@ -114,32 +114,62 @@
 
   /* clickable table rows */
   $$("tr[data-href]").forEach((tr) => tr.addEventListener("click", (e) => {
-    if (e.target.closest("a")) return;
+    if (e.target.closest("a, button")) return;
     location.href = tr.dataset.href;
   }));
 
-  /* marketplace */
+  /* marketplace: filters kept in the URL so a filtered view can be shared, plus a compare view for up to 3 listings */
   const mk = $("#market");
   if (mk) {
     const cards = $$(".pcard", mk);
     const rows = $$(".mk-table tbody tr", mk);
-    const state = { cat: "All", q: "", reg: "", status: "", sort: "featured" };
+    // URL parameter -> state key, select id and default value.
+    const FIELDS = [
+      ["category", "cat", null, "All"], ["q", "q", "#mk-q", ""], ["registry", "reg", "#mk-reg", ""],
+      ["delivery", "status", "#mk-status", ""], ["sort", "sort", "#mk-sort", "featured"],
+      ["corsia", "corsia", "#mk-corsia", ""], ["loa", "loa", "#mk-loa", ""], ["country", "country", "#mk-country", ""],
+      ["vintage", "vintage", "#mk-vintage", ""], ["minvol", "minvol", "#mk-minvol", ""],
+    ];
+    const state = {};
     const params = new URLSearchParams(location.search);
-    if (params.get("category")) state.cat = params.get("category");
-    if (params.get("q")) state.q = params.get("q");
+    FIELDS.forEach(([p, k, sel, def]) => {
+      let v = params.get(p) || def;
+      const el = sel && $(sel);
+      // Ignore a value the select does not offer (an old or hand-edited link).
+      if (el && el.tagName === "SELECT" && ![...el.options].some((o) => o.value === v)) v = def;
+      if (k === "minvol" && !(+v > 0)) v = "";
+      state[k] = v;
+      if (el) el.value = v;
+    });
+    let data = {};
+    try { data = JSON.parse($("#mk-data").textContent); } catch (e) {}
+    let picked = (params.get("compare") || "").split(",").filter((x) => data[x]).slice(0, 3);
 
     const grid = $(".grid-cards", mk);
     const tbody = $(".mk-table tbody", mk);
     const count = $("#mk-count");
-    const vol = $("#mk-vol");
     const empty = $(".empty", mk);
+    const emptyCorsia = $(".empty__corsia", mk);
+
+    function writeUrl() {
+      const url = new URL(location);
+      FIELDS.forEach(([p, k, , def]) => (state[k] && state[k] !== def ? url.searchParams.set(p, state[k]) : url.searchParams.delete(p)));
+      picked.length ? url.searchParams.set("compare", picked.join(",")) : url.searchParams.delete("compare");
+      history.replaceState(null, "", url);
+    }
 
     function apply() {
       const q = state.q.trim().toLowerCase();
+      const min = +state.minvol || 0;
       const match = (el) =>
         (state.cat === "All" || el.dataset.cat === state.cat) &&
         (!state.reg || el.dataset.reg === state.reg) &&
         (!state.status || el.dataset.status === state.status) &&
+        (!state.corsia || el.dataset.corsia === state.corsia) &&
+        (!state.loa || el.dataset.loa === state.loa) &&
+        (!state.country || el.dataset.country === state.country) &&
+        (!state.vintage || el.dataset.vintages.split(" ").includes(state.vintage)) &&
+        (!min || +el.dataset.vol >= min) &&
         (!q || el.dataset.search.includes(q));
       const cmp = {
         featured: (a, b) => a.dataset.i - b.dataset.i,
@@ -148,31 +178,28 @@
         "volume-desc": (a, b) => b.dataset.vol - a.dataset.vol,
         vintage: (a, b) => b.dataset.vintage - a.dataset.vintage || a.dataset.i - b.dataset.i,
         name: (a, b) => a.dataset.name.localeCompare(b.dataset.name),
-      }[state.sort];
-      let n = 0, v = 0;
+      }[state.sort] || ((a, b) => a.dataset.i - b.dataset.i);
+      let n = 0;
       [...cards].sort(cmp).forEach((c) => {
         const ok = match(c);
-        c.classList.toggle("hidden", !ok);
-        if (ok) { n++; v += +c.dataset.vol; }
-        grid.appendChild(c);
+        const item = c.closest(".pitem") || c;
+        item.classList.toggle("hidden", !ok);
+        if (ok) n++;
+        grid.appendChild(item);
       });
       [...rows].sort(cmp).forEach((r) => { r.classList.toggle("hidden", !match(r)); tbody.appendChild(r); });
       count.textContent = n;
-      if (vol) vol.textContent = fmt(v);
       empty.style.display = n ? "none" : "block";
+      if (emptyCorsia) emptyCorsia.hidden = !(state.corsia || state.loa);
       $$(".chip[data-cat]", mk).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.cat === state.cat)));
-      const url = new URL(location);
-      state.cat === "All" ? url.searchParams.delete("category") : url.searchParams.set("category", state.cat);
-      state.q ? url.searchParams.set("q", state.q) : url.searchParams.delete("q");
-      history.replaceState(null, "", url);
+      writeUrl();
     }
     $$(".chip[data-cat]", mk).forEach((b) => b.addEventListener("click", () => { state.cat = b.dataset.cat; apply(); }));
-    const qi = $("#mk-q");
-    qi.value = state.q;
-    qi.addEventListener("input", () => { state.q = qi.value; apply(); });
-    $("#mk-reg").addEventListener("change", (e) => { state.reg = e.target.value; apply(); });
-    $("#mk-status").addEventListener("change", (e) => { state.status = e.target.value; apply(); });
-    $("#mk-sort").addEventListener("change", (e) => { state.sort = e.target.value; apply(); });
+    FIELDS.forEach(([, k, sel]) => {
+      const el = sel && $(sel);
+      if (!el) return;
+      el.addEventListener(el.tagName === "SELECT" ? "change" : "input", () => { state[k] = el.value; apply(); });
+    });
     $$(".viewtoggle button", mk).forEach((b) => b.addEventListener("click", () => {
       mk.dataset.view = b.dataset.view;
       $$(".viewtoggle button", mk).forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
@@ -183,11 +210,48 @@
       if (v) $(`.viewtoggle button[data-view="${v}"]`, mk)?.click();
     } catch (e) {}
     $("#mk-reset")?.addEventListener("click", () => {
-      Object.assign(state, { cat: "All", q: "", reg: "", status: "" });
-      qi.value = ""; $("#mk-reg").value = ""; $("#mk-status").value = "";
+      FIELDS.forEach(([, k, sel, def]) => { if (k === "sort") return; state[k] = def; if (sel) $(sel).value = def; });
       apply();
     });
+
+    /* compare */
+    const bar = $(".cmp-bar", mk);
+    const dlg = $("#cmp");
+    const toggles = $$(".cmp-toggle", mk);
+    const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+    function syncCompare() {
+      toggles.forEach((b) => {
+        const on = picked.includes(b.dataset.slug);
+        b.setAttribute("aria-pressed", String(on));
+        b.textContent = on ? "Added to compare" : "Compare";
+        b.disabled = !on && picked.length >= 3;
+      });
+      $("#cmp-n").textContent = picked.length;
+      bar.hidden = !picked.length;
+      $("#cmp-open").disabled = picked.length < 2;
+      writeUrl();
+    }
+    function openCompare() {
+      const items = picked.map((x) => data[x]);
+      if (items.length < 2) return;
+      const labels = items[0].rows.map((r) => r[0]);
+      $("#cmp-body").innerHTML = `<table class="cmp__table"><thead><tr><th scope="col"><span class="sr-only">Field</span></th>${items.map((it) => `<th scope="col"><a href="${esc(it.url)}">${esc(it.name)}</a>${it.sample ? '<span class="pill pill--sample">Sample listing</span>' : ""}</th>`).join("")}</tr></thead><tbody>${labels.map((l, i) => `<tr><th scope="row">${esc(l)}</th>${items.map((it) => `<td>${it.rows[i][1]}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+      if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", "");
+    }
+    toggles.forEach((b) => b.addEventListener("click", (e) => {
+      e.preventDefault(); e.stopPropagation();
+      const slug = b.dataset.slug;
+      picked = picked.includes(slug) ? picked.filter((x) => x !== slug) : picked.length < 3 ? [...picked, slug] : picked;
+      syncCompare();
+    }));
+    $("#cmp-open").addEventListener("click", openCompare);
+    $("#cmp-clear").addEventListener("click", () => { picked = []; syncCompare(); });
+    $("#cmp-close").addEventListener("click", () => dlg.close ? dlg.close() : dlg.removeAttribute("open"));
+    dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+
     apply();
+    syncCompare();
+    if (picked.length >= 2) openCompare();
   }
 
   /* project buy box */
