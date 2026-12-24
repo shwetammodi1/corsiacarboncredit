@@ -32,6 +32,9 @@ export const site = {
     { name: "Instagram", url: "https://www.instagram.com/dstechnoverse/" },
     { name: "YouTube", url: "https://www.youtube.com/@DSTECHNOVERSEOFFICIAL" },
   ],
+  // Cloudflare Turnstile site key for the quote and offer forms. Leave empty until the widget exists;
+  // the matching secret is the TURNSTILE_SECRET secret of the Pages project (docs/ENQUIRY-FORMS.md).
+  turnstileSiteKey: "",
   // Buyer / seller intake runs on the Verdex platform.
   intake: {
     buy: "https://carboncredit.dstechnoverse.com/buy/new",

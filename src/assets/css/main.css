@@ -1095,3 +1095,34 @@ em.it, .it { font-style: italic; }
 .deal dd { margin: 0; font-size: 0.95rem; }
 @media (max-width: 560px) { .deal > div { grid-template-columns: 1fr; gap: 4px; } }
 body:has(.cmp-bar:not([hidden])) .wa-float { bottom: 84px; }
+
+/* Phase 3: quote and offer forms */
+.header__link { align-self: center; font-size: 0.92rem; text-decoration: none; color: var(--ink-2, var(--ink)); padding: 8px 10px; }
+.header__link:hover, .header__link[aria-current="page"] { color: var(--ink); box-shadow: inset 0 -2px 0 var(--brass); }
+.qform__grid { display: grid; grid-template-columns: 1fr 1fr; column-gap: 16px; }
+.qform__grid .fgroup--wide { grid-column: 1 / -1; }
+@media (max-width: 560px) { .qform__grid { grid-template-columns: 1fr; } }
+.qform textarea { min-height: 110px; }
+.qform__about { margin: 0 0 20px; padding: 12px 14px; border-left: 3px solid var(--brass); background: var(--brass-soft); font-size: 0.92rem; }
+.ferr { color: #9b2c1f; font-size: 0.8rem; margin: 6px 0 0; }
+.ferr:empty { display: none; }
+.field[aria-invalid="true"] { border-color: #9b2c1f; }
+.check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400 !important; font-size: 0.9rem !important; }
+.check input { margin-top: 3px; width: 18px; height: 18px; flex: none; accent-color: var(--forest); }
+.qform__err { margin: 0 0 14px; padding: 12px 14px; border-left: 3px solid #9b2c1f; background: #f6e3dd; font-size: 0.92rem; }
+.qform__err[hidden] { display: none; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.cf-turnstile { margin: 0 0 18px; }
+.qdone { border: 1px solid var(--line); background: var(--card); padding: clamp(22px, 3.5vw, 36px); border-radius: var(--radius-lg); }
+.qdone:focus { outline: none; }
+.qdone .h2 { margin: 6px 0 12px; }
+.qdone__next { margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--line); }
+.qdone__next .h3 { margin: 0 0 6px; }
+.qaside .next-steps { margin-top: 12px; }
+.pitem__act { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.pitem__quote { font-size: 0.8rem; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line-2); }
+.pitem__quote:hover { border-color: var(--ink); }
+@media (max-width: 1240px) and (min-width: 1081px) { .header__link { display: none; } }
+.contact-grid.qpage { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: start; }
+@media (max-width: 900px) { .contact-grid.qpage { grid-template-columns: 1fr; } }
+.qdone .h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); }

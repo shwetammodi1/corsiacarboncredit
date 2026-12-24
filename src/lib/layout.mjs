@@ -39,11 +39,13 @@ function header(path) {
 <header class="header"><div class="wrap">
   ${brand()}
   <nav class="nav" aria-label="Main">${nav.map((n) => `<a href="${n.href}"${cur(n.href)}>${n.label}</a>`).join("")}</nav>
-  <div class="header__cta"><a class="btn btn--sm" href="/contact/">Talk to the desk</a></div>
+  <div class="header__cta"><a class="header__link" href="/contact/"${cur("/contact/")}>Contact</a><a class="btn btn--sm" href="/quote/">Get a CORSIA quote</a></div>
   <button class="menu-btn" aria-expanded="false" aria-controls="mnav">Menu</button>
 </div>
 <nav class="mobile-nav" id="mnav" data-open="false" aria-label="Mobile">
   ${nav.map((n) => `<a href="${n.href}">${n.label}</a>`).join("")}
+  <a href="/contact/">Contact</a>
+  <a href="/quote/">Get a CORSIA quote</a>
   <a href="/contact/">Contact</a>
   <div class="mobile-nav__cta"><a class="btn" href="/marketplace/">Browse credits</a><a class="btn btn--ghost" href="${site.phoneHref}">Call</a></div>
 </nav>

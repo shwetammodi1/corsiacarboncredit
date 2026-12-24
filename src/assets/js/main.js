@@ -392,6 +392,93 @@
     run();
   }
 
+  /* quote and offer forms: saved through /api/enquiry, then a reference number and a WhatsApp next step */
+  const qf = $("#qform");
+  if (qf) {
+    const started = Date.now();
+    const kind = qf.dataset.kind;
+    const qp = new URLSearchParams(location.search);
+    const listing = qp.get("listing");
+    if (listing && qf.listing) {
+      let names = {};
+      try { names = JSON.parse(qf.dataset.projects); } catch (e) {}
+      if (names[listing]) {
+        qf.listing.value = listing;
+        const about = $(".qform__about", qf);
+        about.textContent = `About the listing: ${names[listing]}. Tell us what you need and we will check what is currently available.`;
+        about.hidden = false;
+      }
+    }
+    const errBox = $(".qform__err", qf);
+    const fieldErr = (name, msg) => {
+      const el = qf.elements[name], out = $(`#q-${name}-err`);
+      if (el && el.setAttribute) el.setAttribute("aria-invalid", msg ? "true" : "false");
+      if (out) out.textContent = msg || "";
+    };
+    // Label and shown value of each filled-in field, for the WhatsApp message.
+    const lines = () => [...qf.querySelectorAll(".qform__grid .fgroup")].map((g) => {
+      const el = g.querySelector("input, select, textarea");
+      if (!el || !el.value.trim()) return "";
+      const label = g.querySelector("label").childNodes[0].textContent.trim();
+      const v = el.tagName === "SELECT" ? el.selectedOptions[0].text : el.value.trim();
+      return `${label}: ${v}`;
+    }).filter(Boolean);
+    const waHref = (head) => `https://wa.me/${qf.dataset.wa}?text=${encodeURIComponent([head, ...lines()].join("\n"))}`;
+    const showError = (msg, withWa) => {
+      errBox.innerHTML = "";
+      errBox.append(msg);
+      if (withWa) {
+        const a = document.createElement("a");
+        a.href = waHref(kind === "quote" ? "Hi, I'd like a CORSIA quote." : "Hi, I'd like to offer CORSIA units.");
+        a.target = "_blank"; a.rel = "noopener"; a.textContent = "Send these details on WhatsApp instead";
+        errBox.append(" ", a, ".");
+      }
+      errBox.hidden = false;
+    };
+    qf.addEventListener("input", (e) => { if (e.target.name) fieldErr(e.target.name, ""); });
+    qf.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      errBox.hidden = true;
+      [...qf.elements].forEach((el) => el.name && fieldErr(el.name, ""));
+      const bad = [...qf.querySelectorAll("input, select, textarea")].filter((el) => el.name && !el.checkValidity());
+      if (bad.length) {
+        bad.forEach((el) => fieldErr(el.name, el.validationMessage));
+        bad[0].focus();
+        return;
+      }
+      const data = Object.fromEntries(new FormData(qf));
+      const payload = { ...data, kind, consent: qf.consent.checked, turnstile: data["cf-turnstile-response"] || "", page: location.pathname + location.search, elapsed: Date.now() - started };
+      delete payload["cf-turnstile-response"];
+      const btn = $("button[type=submit]", qf);
+      btn.disabled = true;
+      let res, out = {};
+      try {
+        res = await fetch("/api/enquiry", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(payload) });
+        out = await res.json().catch(() => ({}));
+      } catch (err) {}
+      btn.disabled = false;
+      if (out.ok && out.ref) {
+        const done = $("#qdone");
+        $("#qdone-ref").textContent = out.ref;
+        $("#qdone-wa").href = waHref(`Hi, I just sent a ${kind === "quote" ? "CORSIA quote request" : "CORSIA units offer"} on corsiacarboncredit.in. Reference: ${out.ref}`);
+        qf.hidden = true;
+        done.hidden = false;
+        done.focus();
+        done.scrollIntoView({ block: "start" });
+        return;
+      }
+      if (out.errors) {
+        const names = Object.keys(out.errors);
+        names.forEach((n) => fieldErr(n, out.errors[n]));
+        qf.elements[names[0]]?.focus?.();
+        showError("Please check the highlighted fields.", false);
+      } else {
+        showError(out.error || "We could not send the form just now.", true);
+      }
+      if (window.turnstile) try { window.turnstile.reset(); } catch (err) {}
+    });
+  }
+
   /* contact form: hands off to WhatsApp or email */
   const form = $("#enquiry");
   if (form) {

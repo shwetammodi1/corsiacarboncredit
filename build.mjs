@@ -8,6 +8,7 @@ import { page, esc, fmt, arrow, ctaBand, waLink, waIcon, searchIcon, mark, ORG_I
 import { execFileSync } from "node:child_process";
 import { renderMarkdown, inline, parseFrontmatter } from "./src/lib/markdown.mjs";
 import { loadSanityContent, sanityEnabled, sanityConfig } from "./src/lib/sanity.mjs";
+import { FORMS } from "./src/lib/enquiry-schema.mjs";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.join(ROOT, "src");
@@ -789,9 +790,9 @@ ${phead({
   </div></div>
   <div class="wrap">
     <div class="mk-summary"><span>Showing <b id="mk-count">${projects.length}</b> listings</span><span>${verifiedProjects.length ? "Prices in USD per tCO₂e" : "Sample listings · example prices in USD per tCO₂e"}</span></div>
-    ${verifiedCorsia ? "" : `<div class="mk-corsia-note"><p><b>No verified CORSIA Phase 1 listings right now.</b> We source CORSIA Phase 1 units on request: tell us the volume, first lot and date you need.</p><a class="btn btn--sm" href="/contact/?topic=corsia">Ask for a CORSIA quote ${arrow}</a></div>`}
+    ${verifiedCorsia ? "" : `<div class="mk-corsia-note"><p><b>No verified CORSIA Phase 1 listings right now.</b> We source CORSIA Phase 1 units on request: tell us the volume, first lot and date you need.</p><a class="btn btn--sm" href="/quote/">Get a CORSIA quote ${arrow}</a></div>`}
     <h2 class="sr-only">All projects</h2>
-    <div class="grid-cards">${projects.map((p, i) => `<div class="pitem">${projectCard(p, i, i < 3)}<button type="button" class="cmp-toggle" data-slug="${p.slug}" aria-pressed="false">Compare</button></div>`).join("")}</div>
+    <div class="grid-cards">${projects.map((p, i) => `<div class="pitem">${projectCard(p, i, i < 3)}<div class="pitem__act"><button type="button" class="cmp-toggle" data-slug="${p.slug}" aria-pressed="false">Compare</button><a class="pitem__quote" href="/quote/?listing=${p.slug}">Get a CORSIA quote</a></div></div>`).join("")}</div>
     <div class="table-scroll"><table class="mk-table">
       <thead><tr><th>Project</th><th>Category</th><th>Registry</th><th>Methodology</th><th>Vintage</th><th>Delivery</th><th>CORSIA label</th><th class="num">Volume</th><th class="num">$/tCO₂e</th><th><span class="sr-only">Compare</span></th></tr></thead>
       <tbody>${projects.map((p, i) => `<tr data-href="/marketplace/${p.slug}/" data-i="${i}" data-cat="${esc(p.category)}" data-reg="${esc(p.registry)}" data-status="${p.status}" data-price="${p.price}" data-vol="${p.volume}" data-vintage="${p.vintage}" data-vintages="${lotsOf(p).map((l) => l.vintage).join(" ")}" data-corsia="${corsiaKey(p)}" data-loa="${loaKey(p)}" data-country="${esc(p.country)}" data-slug="${p.slug}" data-name="${esc(p.name)}" data-search="${searchText(p)}">
@@ -799,7 +800,7 @@ ${phead({
         <td>${esc(p.category)}</td><td>${esc(p.registry)}</td><td class="mono small">${esc(p.methodology)}</td><td class="mono">${p.vintage}</td>
         <td><span class="pill pill--${p.status}">${p.status}</span></td><td class="small">${CORSIA_LABEL[p.corsiaLabel] || NC}</td><td class="num">${fmt(p.volume)}</td><td class="num">${p.price.toFixed(2)}</td><td><button type="button" class="cmp-toggle cmp-toggle--sm" data-slug="${p.slug}" aria-pressed="false">Compare</button></td></tr>`).join("")}</tbody>
     </table></div>
-    <div class="empty"><p class="h3">No listings match those filters</p><p>Try another filter, or <button id="mk-reset" class="link" style="background:none;border:0;cursor:pointer">clear all filters</button>.</p><p class="empty__corsia" hidden>We source CORSIA Phase 1 units on request. <a href="/contact/?topic=corsia">Ask for a CORSIA quote</a>.</p></div>
+    <div class="empty"><p class="h3">No listings match those filters</p><p>Try another filter, or <button id="mk-reset" class="link" style="background:none;border:0;cursor:pointer">clear all filters</button>.</p><p class="empty__corsia" hidden>We source CORSIA Phase 1 units on request. <a href="/quote/">Get a CORSIA quote</a>.</p></div>
   </div>
   <div class="cmp-bar" hidden><div class="wrap"><span><b id="cmp-n">0</b> of 3 selected</span><button type="button" class="btn btn--sm" id="cmp-open">Compare</button><button type="button" class="link" id="cmp-clear" style="background:none;border:0;cursor:pointer">Clear</button></div></div>
   <dialog class="cmp" id="cmp" aria-labelledby="cmp-title"><div class="cmp__head"><h2 class="h3" id="cmp-title">Compare listings</h2><button type="button" class="cmp__close" id="cmp-close" aria-label="Close">×</button></div><div class="cmp__body" id="cmp-body"></div></dialog>
@@ -901,6 +902,7 @@ function projectPage(p) {
       </div>`}
       <div class="buybox__act">
         ${sample ? `<a id="bb-enquire" class="btn btn--block" href="${similarHref}">Ask for similar credits ${arrow}</a>` : `<a id="bb-enquire" class="btn btn--block" href="/contact/?topic=buy&project=${p.slug}">Request to buy ${arrow}</a>`}
+        <a class="btn btn--ghost btn--block" href="/quote/?listing=${p.slug}">Get a CORSIA quote</a>
         <a id="bb-wa" class="btn btn--ghost btn--block" href="${waLink(sample ? `Hi, I'm looking for credits similar to the ${p.name} sample listing.` : `Hi, I'm interested in ${p.name}.`)}" target="_blank" rel="noopener"><span class="btn-wa-ico">${waIcon}</span>Ask on WhatsApp</a>
         <p class="buybox__note">No payment is taken on this site. We confirm availability and share documentation before any contract.</p>
       </div>
@@ -1468,6 +1470,7 @@ ${phead({
   <div>
     <h2 class="h2">Send us your requirement</h2>
     <ul class="cinfo" style="margin-top:24px">
+      <li><span class="k">CORSIA units</span><a href="/quote/">Get a CORSIA quote</a><br><a href="/offer-units/">Offer CORSIA units</a></li>
       <li><span class="k">Structured intake</span><a href="${site.intake.buy}" target="_blank" rel="noopener">Post a buy requirement ↗</a><br><a href="${site.intake.sell}" target="_blank" rel="noopener">List inventory ↗</a></li>
     </ul>
   </div>
@@ -1495,7 +1498,7 @@ ${phead({
       <button class="btn btn--ghost" type="submit" value="email">Send by email</button>
     </div>
     <p class="form__ok">Your message is ready in WhatsApp or your email app — press send there and we’ll reply within one working day.</p>
-    <p class="small muted" style="margin:16px 0 0">Nothing you type here is stored on this website. See our <a href="/privacy/">privacy note</a>.</p>
+    <p class="small muted" style="margin:16px 0 0">This form is not stored on this website: it opens WhatsApp or your email app. The <a href="/quote/">quote</a> and <a href="/offer-units/">offer</a> forms are saved and give you a reference number. See our <a href="/privacy/">privacy note</a>.</p>
   </form>
 </div></section>
 
@@ -1530,14 +1533,103 @@ ${phead({
   }));
 }
 
+// ---------------------------------------------------------------- enquiry forms (quote + offer)
+// Fields come from src/lib/enquiry-schema.mjs, which functions/api/enquiry.js also validates against.
+function enquiryField(f) {
+  if (f.type === "hidden") return `<input type="hidden" name="${f.name}" id="q-${f.name}">`;
+  const id = `q-${f.name}`, req = f.required ? " required" : "";
+  const hint = f.hint ? `<p class="hint" id="${id}-hint">${esc(f.hint)}</p>` : "";
+  const desc = ` aria-describedby="${f.hint ? `${id}-hint ` : ""}${id}-err"`;
+  let input;
+  if (f.type === "select") input = `<select id="${id}" name="${f.name}" class="field"${req}${desc}><option value="">Choose…</option>${Object.entries(f.options).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join("")}</select>`;
+  else if (f.type === "textarea") input = `<textarea id="${id}" name="${f.name}" class="field" maxlength="${f.max}"${req}${desc}></textarea>`;
+  else {
+    const t = { int: "number", money: "number", date: "date" }[f.type] || f.type;
+    const extra = f.type === "int" ? ` min="${f.min}" max="${f.max}" step="1" inputmode="numeric"` : f.type === "money" ? ` min="${f.min}" max="${f.max}" step="0.01" inputmode="decimal"` : f.max ? ` maxlength="${f.max}"` : "";
+    input = `<input id="${id}" name="${f.name}" type="${t}" class="field"${extra}${f.autocomplete ? ` autocomplete="${f.autocomplete}"` : ""}${req}${desc}>`;
+  }
+  const wide = f.type === "textarea" || f.name === "signer" ? " fgroup--wide" : "";
+  return `<div class="fgroup${wide}"><label for="${id}">${esc(f.label)}${f.required ? "" : ' <span class="muted">(optional)</span>'}</label>${input}${hint}<p class="ferr" id="${id}-err"></p></div>`;
+}
+
+function enquiryForm(kind, { submit, second }) {
+  const form = FORMS[kind];
+  const projMap = Object.fromEntries(projects.map((p) => [p.slug, p.name]));
+  return `<form class="form qform" id="qform" data-kind="${kind}" data-wa="${site.whatsapp}" data-projects="${esc(JSON.stringify(projMap))}" novalidate>
+    <p class="qform__about" hidden></p>
+    <div class="qform__grid">${form.fields.map((f) => enquiryField({ ...f, hint: f.required ? f.hint : (f.hint || "").replace(/^Optional\.\s*/, "") || undefined })).join("")}</div>
+    <div class="hp" aria-hidden="true"><label for="q-website">Leave this empty</label><input id="q-website" name="website" tabindex="-1" autocomplete="off"></div>
+    ${site.turnstileSiteKey ? `<div class="cf-turnstile" data-sitekey="${site.turnstileSiteKey}" data-size="flexible"></div>` : ""}
+    <div class="fgroup qform__consent"><label class="check"><input type="checkbox" name="consent" id="q-consent" required aria-describedby="q-consent-err"> <span>I agree that DSTechnoverse may store these details and contact me about this ${kind === "quote" ? "request" : "offer"}, as set out in the <a href="/privacy/#forms">privacy note</a>.</span></label><p class="ferr" id="q-consent-err"></p></div>
+    <p class="qform__err" role="alert" hidden></p>
+    <div class="form__actions"><button class="btn" type="submit">${submit} ${arrow}</button></div>
+    <p class="small muted" style="margin:14px 0 0">No payment is taken on this site.${kind === "quote" ? " A quote is not a contract; we confirm units, documents and terms in writing first." : ""}</p>
+  </form>
+  <div class="qdone" id="qdone" hidden tabindex="-1">
+    <p class="eyebrow">Received</p>
+    <h2 class="h2">Thank you. Your reference is <span class="mono" id="qdone-ref"></span>.</h2>
+    <p>We have saved your ${kind === "quote" ? "request" : "offer"} and will reply by email within one working day. Quote this reference in any message to us.</p>
+    <div class="form__actions"><a class="btn" id="qdone-wa" href="#" target="_blank" rel="noopener"><span class="btn-wa-ico">${waIcon}</span>Continue on WhatsApp</a></div>
+    <p class="small muted" style="margin-top:14px">WhatsApp opens with your details filled in, so you can add documents or questions.</p>
+    <div class="qdone__next"><h3 class="h3">Next step</h3><p>${second}</p></div>
+  </div>`;
+}
+
+function enquiryPages() {
+  const turnstile = site.turnstileSiteKey ? `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>` : "";
+  const pages = [
+    {
+      kind: "quote", path: "/quote/", title: "Get a CORSIA quote",
+      fullTitle: "Get a CORSIA Quote | CORSIA Carbon Credit",
+      description: "Ask for a CORSIA Phase 1 quote: units, first lot, date, registry and delivery. We save your request, give you a reference and reply within one working day.",
+      eyebrow: "CORSIA quote", heading: "Get a CORSIA quote.",
+      lede: "Tell us how many units you need, the size of the first lot and the date. We check what we can source and reply by email within one working day.",
+      submit: "Send quote request",
+      second: `For a firm offer we need more detail about your account, KYC and contract terms. When you are ready, <a href="${site.intake.buy}" target="_blank" rel="noopener">complete the full buyer form ↗</a>. It takes longer, so do it after we have spoken.`,
+      aside: `<h2 class="h3">What happens next</h2>
+      <ol class="next-steps"><li>You get a reference number as soon as you send the form.</li><li>We check CORSIA label, Letter of Authorization and adjustment cover for units that match.</li><li>We reply with what we can source, the documents behind it and the next step.</li></ol>
+      <p class="small"><a class="link" href="/offer-units/">Selling units? Offer CORSIA units ${arrow}</a></p>`,
+    },
+    {
+      kind: "offer", path: "/offer-units/", title: "Offer CORSIA units",
+      fullTitle: "Offer CORSIA Units for Sale | CORSIA Carbon Credit",
+      description: "Offer CORSIA units to our desk: project ID, registry, vintage, volume, label and authorization status, price and validity. You get a reference straight away.",
+      eyebrow: "For sellers", heading: "Offer CORSIA units.",
+      lede: "Owners and brokers can send us units for buyers who need CORSIA Phase 1 supply. Give us the registry details and your price; we check the public record before we reply.",
+      submit: "Send offer",
+      second: `To list a full project with documents, <a href="${site.intake.sell}" target="_blank" rel="noopener">use the full seller form ↗</a> after we have reviewed your offer.`,
+      aside: `<h2 class="h3">What we check</h2>
+      <ol class="next-steps"><li>The project and units on the public registry.</li><li>CORSIA Phase 1 label and Letter of Authorization status.</li><li>That you own the units, or act for the owner.</li></ol>
+      <p class="small"><a class="link" href="/quote/">Buying instead? Get a CORSIA quote ${arrow}</a></p>`,
+    },
+  ];
+  for (const pg of pages) {
+    const body = `
+${phead({ crumbs: [{ label: pg.title }], img: PHOTOS.contact, eyebrow: pg.eyebrow, title: pg.heading, lede: pg.lede })}
+<section class="section section--tight"><div class="wrap contact-grid qpage">
+  <div>${enquiryForm(pg.kind, pg)}</div>
+  <aside class="qaside">${pg.aside}
+    <p class="small muted" style="margin-top:22px">Prefer to talk? <a href="${waLink(`Hi, I'm contacting you from corsiacarboncredit.in about ${pg.kind === "quote" ? "a CORSIA quote" : "selling CORSIA units"}.`)}" target="_blank" rel="noopener">WhatsApp ${esc(site.phone)}</a> or <a href="mailto:${site.email}">${esc(site.email)}</a>.</p>
+  </aside>
+</div></section>
+${turnstile}`;
+    emit(pg.path, page({
+      path: pg.path, breadcrumbs: [{ name: pg.title, url: pg.path }], title: pg.title, fullTitle: pg.fullTitle, description: pg.description, body,
+      jsonld: { "@context": "https://schema.org", "@type": "ContactPage", "@id": `${site.url}${pg.path}#webpage`, url: `${site.url}${pg.path}`, name: pg.title, mainEntity: { "@id": ORG_ID } },
+    }));
+  }
+}
+
 // ---------------------------------------------------------------- legal + 404
 function legal() {
   const privacy = `
 ${phead({ crumbs: [{ label: "Privacy" }], title: "Privacy note" })}
 <section class="section section--tight"><div class="wrap"><div class="prose legal">
 <p>This website is operated by DSTechnoverse, ${site.address.line1}, ${site.address.line2}, ${site.address.city} ${site.address.postcode}, India.</p>
-<h2 id="forms">Enquiry forms</h2><p>The contact form does not send data to our servers. When you press send, it opens WhatsApp or your email app with your message pre-filled; nothing is transmitted until you send it there. We then hold your message and contact details only to respond to you and to carry out any work you ask for.</p>
-<h2 id="third-parties">Third-party services</h2><p>Pages load fonts from Google Fonts, project photographs from Unsplash and, on the contact page, a Google Maps embed. These providers receive your IP address when your browser requests their content. The buyer and seller intake forms run on a separate platform at ${site.intake.home.replace(/^https:\/\//, "").replace(/\/$/, "")}, which has its own terms.</p>
+<h2 id="forms">Enquiry forms</h2><p>The contact form does not send data to our servers. When you press send, it opens WhatsApp or your email app with your message pre-filled; nothing is transmitted until you send it there.</p>
+<p>The <a href="/quote/">Get a CORSIA quote</a> and <a href="/offer-units/">Offer CORSIA units</a> forms are different: when you send one, we store what you entered (your name, company, email, optional WhatsApp number and the details of your request or offer) together with the time and the page you sent it from. It is stored in a database run for us by Cloudflare, and a copy is emailed to our business inbox through Google (Gmail and Google Sheets). We use a one-way code made from your IP address, not the address itself, to limit how many forms one connection can send in an hour; that code is deleted after about an hour.</p>
+<p>We use these details only to answer you and to carry out any work you ask for. We do not sell them or use them for advertising. We keep them while we need them for your enquiry and any deal that follows, and we delete them sooner if you ask.</p>
+<h2 id="third-parties">Third-party services</h2><p>Fonts are served from this website. Pages load project photographs from Unsplash, which receives your IP address when your browser requests them. The quote and offer forms may use Cloudflare Turnstile, a check that tells people from automated spam; Cloudflare processes your IP address and basic browser information for it. Links to directions open Google Maps only when you click them. The buyer and seller intake forms run on a separate platform at ${site.intake.home.replace(/^https:\/\//, "").replace(/\/$/, "")}, which has its own terms.</p>
 <h2 id="storage">Browser storage</h2><p>The marketplace remembers whether you prefer grid or table view in your browser’s local storage. No tracking cookies are set by this site.</p>
 <h2 id="contact">Contact</h2><p>For any request about your data, email <a href="mailto:${site.email}">${site.email}</a>.</p>
 </div></div></section>`;
@@ -1621,6 +1713,7 @@ insightsPages();
 authorPages();
 about();
 contact();
+enquiryPages();
 legal();
 assets();
 console.log(`Built ${pages.length} pages → dist/`);
