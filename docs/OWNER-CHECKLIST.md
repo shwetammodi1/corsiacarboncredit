@@ -23,7 +23,7 @@ Only what the owner alone can give. Nothing on the live site is invented: dummy 
 ## Left open, not blocking
 
 - The intake portal at carboncredit.dstechnoverse.com shows "Verdex" and "VPA India · SOW 52 · Intake workbook v1.1". Its code is not on this computer (searched this workspace and the sibling folders), so it was not changed.
-- The backlink page `/blog/corsia-approved-carbon-credits-eligible-programmes-rules/` still says "Four are approved for 2027–2029" in one FAQ answer, and lists four programmes under "Approved for 2024–2026 and also for 2027–2029". Left alone because the brief allowed only one sentence on that page.
+- Backlink page `/blog/corsia-approved-carbon-credits-eligible-programmes-rules/`: the FAQ answer and the two list headings now say eight programmes for 2027–2029 (owner approved, 25 Dec 2026).
 - Conflicting source figures: IATA about 200 million units (Aviation Week) vs 192 million (Renewable Matter); 43 million tagged vs 62,703,054 issued (an ICAO page dated 30.11.2026, quoted second-hand). Artisanal biochar guidelines: the site quotes v1.0; projects now use v2.1.
 - Experience claims on the About page that only the owner can confirm: "1,200+ clients across the wider firm", "founded in 2015", the decade of growth into environmental data work, Verra and Gold Standard registration support. `carbonMarketsYears` stays hidden until confirmed.
 
@@ -42,7 +42,7 @@ Lighthouse mobile, live site, 24 December 2026 (performance / accessibility / be
 - Accessibility is 100 everywhere. SEO is 100 except sample listings, which are noindex on purpose.
 - [x] **Best practices 82 is accepted** (owner decision, 24 Dec 2026): Bot Fight Mode stays on for security. Cloudflare's injected `/cdn-cgi/challenge-platform/` script causes the 82. The site's own code logs no console errors or warnings (checked on 13 pages).
 - [ ] Cloudflare Web Analytics also injects a beacon script. Keep it if you use the analytics.
-- [ ] Performance has not reached the 90 target on mobile. The biggest fix found (removing `body:has()` selectors) is live. What remains is mostly style and layout work on the large home page and image download time on slow mobile connections.
+- [ ] Performance has not reached the 90 target on mobile. The biggest fix found (removing `body:has()` selectors) is live. 25 Dec 2026: fonts trimmed to the weights used (about 95 KB less on first load), a 720 px header image size, and `content-visibility` below the fold on the home page. Local Lighthouse on this computer is unreliable (benchmark index 441, scores swing 35–85 on the same page); check pagespeed.web.dev for the real figure. What remains is mostly style and layout work on the large home page and image download time on slow mobile connections.
 
 ## Email links
 
