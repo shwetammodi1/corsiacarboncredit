@@ -5,15 +5,14 @@ Only what the owner alone can give. Nothing on the live site is invented: dummy 
 ## Still needed
 
 - [ ] **Real listings**, when a lot is confirmed: registry, registry ID and https link, vintage and volume, date checked, who confirmed availability, price, price type and price date (optional: CORSIA label, LoA, adjustment cover, minimum lot, delivery method, documents). Then in `src/data/projects.json` set `"listing": "verified"`, fill the fields and remove `"dummy": true`. The build refuses a verified lot with gaps (`src/lib/listing-check.mjs`). Developer names only with written permission (`"developerPermission": true`). Real project photos, if any (`photoIsProject: true`).
-- [ ] **Carbon team profiles** (real people only): name, qualification, role, LinkedIn link, square photo, in `src/data/authors.js`. Replace a placeholder, set `status: "published"` and remove `dummy: true`.
+- [ ] **Carbon team profiles** (real people only): name, qualification, role, LinkedIn link, square photo, in `src/data/authors.js`. Replace a placeholder, set `status: "published"` and remove `dummy: true`. Until then the About page shows three role cards with "Profile coming soon" (`src/data/desk-roles.js`); set a role's `filledBy` to the author id and its card is replaced by the person.
 - [ ] **Search Console 404 list.** The site's own internal links and sitemap have 0 broken URLs (checked 25 Dec 2026, with Sanity content). `/cdn-cgi/l/email-protection` is Cloudflare's and is ignored.
-- [ ] **Email alert confirmation**: say whether the test alerts (name "TEST – please ignore") reached dstechnoverse@gmail.com. Setup and status: `docs/ENQUIRY-FORMS.md`.
 
 ## Owner decisions on record (24–25 Dec 2026)
 
 - All 24 listings stay "sample" (`"dummy": true`), noindex and out of the sitemap; marketplace banner "We source CORSIA Phase 1 units on request".
 - Turnstile is off; honeypot, 3-second time trap, server-side validation and rate limits are on. Turnstile loads only if `PUBLIC_TURNSTILE_SITE_KEY` is set.
-- Alerts go to dstechnoverse@gmail.com. Enquiries are kept 12 months, then deleted automatically (KV expiry; monthly Sheet cleanup).
+- Alerts go to dstechnoverse@gmail.com. Live since 25 Dec 2026: Apps Script web app bound to the "CORSIA Enquiries" Sheet, endpoint in the Pages secret `PUBLIC_ENQUIRY_ENDPOINT`; owner confirmed both test alert emails arrived (test rows deleted). Enquiries are kept 12 months, then deleted automatically (KV expiry; monthly Sheet cleanup).
 - Bot Fight Mode stays on; best practices 82 is accepted. The site's own code logs no console errors or warnings.
 - ICAO 2027–2029: eight programmes as of November 2026 (owner-verified), on 14 posts plus one sentence on each of the two backlink pages. First Phase: ten programmes (ICAO newsletter Aug–Sep 2026, ICAO webinar 21 Oct 2026); PACM conditional, registry not yet operating.
 - Buy requirements: none published; the page stays noindex with its empty state.
