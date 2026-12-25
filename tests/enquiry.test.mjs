@@ -3,10 +3,12 @@ import assert from "node:assert/strict";
 import { FORMS, validate, summary } from "../src/lib/enquiry-schema.mjs";
 
 const TODAY = "2026-12-24";
+// DUMMY – test fixture only, never published.
 const quote = {
   name: "A Buyer", company: "Example Air", email: "ops@example.com", role: "airline",
   units: "50,000", firstLot: "10000", neededBy: "2027-03-31", registry: "verra", delivery: "cancellation", signer: "us",
 };
+// DUMMY – test fixture only, never published.
 const offer = {
   name: "A Seller", company: "Example Projects", email: "desk@example.com", sellerType: "owner", projectId: "VCS 1234",
   registry: "verra", vintage: "2021", volume: "20000", corsiaLabel: "applied", loaStatus: "pending", price: "18.5", priceValidUntil: "2027-01-31",
