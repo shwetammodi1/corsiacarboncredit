@@ -344,7 +344,7 @@ const articleCard = (a, base, { noStock = false } = {}) => `<a class="acard" hre
   <p>${esc(a.excerpt)}</p>
 </a>`;
 
-const phead = ({ crumbs, eyebrow, title, lede, extra = "", img }) => `<section class="phead${img ? " phead--img" : ""}">${img ? `<div class="phead__img"><img src="${atW(img, 1400)}" srcset="${srcset(img, [600, 900, 1400])}" sizes="(max-width: 900px) calc(100vw - 32px), 46vw" alt="" fetchpriority="high"></div>` : ""}<div class="wrap">
+const phead = ({ crumbs, eyebrow, title, lede, extra = "", img }) => `<section class="phead${img ? " phead--img" : ""}">${img ? `<div class="phead__img"><img src="${atW(img, 1400)}" srcset="${srcset(img, [600, 720, 900, 1400])}" sizes="(max-width: 900px) calc(100vw - 32px), 46vw" alt="" fetchpriority="high"></div>` : ""}<div class="wrap">
   ${crumbs ? `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a>${crumbs.map((c) => `<span>/</span>${c.href ? `<a href="${c.href}">${esc(c.label)}</a>` : `<span>${esc(c.label)}</span>`}`).join("")}</nav>` : ""}
   ${eyebrow ? `<p class="eyebrow" style="margin-top:28px">${eyebrow}</p>` : ""}
   <h1 class="h1">${title}</h1>

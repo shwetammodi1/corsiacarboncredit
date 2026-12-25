@@ -1181,3 +1181,6 @@ body.cmp-open .wa-float { bottom: 84px; }
 .member__ico { width: 96px; height: 96px; display: grid; place-items: center; border-radius: 2px; background: var(--forest); color: var(--brass-soft); }
 .member__ico svg { width: 44px; height: 44px; }
 @media (max-width: 460px) { .member--role { grid-template-columns: 72px 1fr; } .member__ico { width: 72px; height: 72px; } .member__ico svg { width: 34px; height: 34px; } }
+
+/* Home: skip layout and paint of sections below the programmes strip until they near the viewport (faster first render on slow phones) */
+.progs ~ section { content-visibility: auto; contain-intrinsic-size: auto 900px; }
