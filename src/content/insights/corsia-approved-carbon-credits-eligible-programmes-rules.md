@@ -37,14 +37,16 @@ Each approved programme has a “scope of eligibility” in ICAO’s document [*
 
 According to the 14th edition of the ICAO document (1 April 2026), ten programmes are approved for the first phase (2024–2026), and as of November 2026 ICAO lists **eight** programmes for 2027–2029: the American Carbon Registry (ACR), Architecture for REDD+ Transactions (ART TREES), Gold Standard and Verra's VCS (including Jurisdictional and Nested REDD+), approved in November 2025, plus the BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL), the World Bank's Forest Carbon Partnership Facility (FCPF), Isometric and Thailand's Premium T-VER, added in November 2026 ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)). In its 2026 cycle, TAB assessed further programmes for 2027–2029, and the Council will consider those recommendations, so this list can change. ICAO’s summary tables also flag some programmes as conditionally eligible. Treat any programme not listed below as **requires verification**.
 
-**Approved for 2024–2026 and also for 2027–2029**
+**Approved for 2024–2026 and, since November 2025, for 2027–2029**
 
 - **American Carbon Registry (ACR):** ERT units only. Excludes California and Washington offset credits, certain large REDD+-country land-use activities and units without host-country authorisation.
 - **Architecture for REDD+ Transactions (ART):** Excludes units without host-country authorisation. The 2027–2029 scope adds a condition on baseline demonstration.
 - **Gold Standard:** Requires host authorisation and a corresponding adjustment (or an approved guarantee). Several exclusions apply, including Planned Emission Reductions and engineered removals.
 - **Verra Verified Carbon Standard (VCS):** Requires host authorisation and a corresponding adjustment (or guarantee). Exclusions apply to some methodologies and to large REDD+ project-level activities.
 
-**Approved for 2024–2026 only**
+**Other programmes approved for 2024–2026**
+
+ISFL, FCPF, Isometric and Premium T-VER were also approved for 2027–2029 in November 2026 ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)). CAR and GCC are not on the 2027–2029 list. The scopes below are the 2024–2026 scopes.
 
 - **BioCarbon Fund ISFL:** Requires host authorisation, a corresponding adjustment or guarantee, and a reversal-management mechanism. Cancellation for CORSIA goes through the Verra Registry.
 - **Climate Action Reserve (CAR):** Excludes several categories, including units without sustainable-development reporting and units without a verified corresponding adjustment.
@@ -152,7 +154,7 @@ In short, CORSIA approved carbon credits are defined by ICAO’s rules, not by m
 They are emissions units from ICAO-approved programmes that meet the scope, date and authorisation conditions set by ICAO. ICAO’s official term is CORSIA Eligible Emissions Units. A credit is not eligible just because it is sold in a carbon market.
 
 **2. Which carbon credit programmes are eligible under CORSIA?**
-Under ICAO’s April 2026 document, ten programmes are approved for 2024–2026: ACR, ART, ISFL, CAR, FCPF, GCC, Gold Standard, Isometric, Premium T-VER and Verra VCS. Four are approved for 2027–2029: ACR, ART, Gold Standard and Verra VCS. The list can change, so check ICAO’s latest edition.
+Under ICAO’s April 2026 document, ten programmes are approved for 2024–2026: ACR, ART, ISFL, CAR, FCPF, GCC, Gold Standard, Isometric, Premium T-VER and Verra VCS. As of November 2026, eight are approved for 2027–2029: ACR, ART, Gold Standard, Verra VCS, ISFL, FCPF, Isometric and Premium T-VER. The list can change, so check ICAO’s latest edition.
 
 **3. Are all voluntary carbon credits approved for CORSIA?**
 No. A voluntary credit qualifies only if its programme is approved for the relevant period and the unit meets ICAO’s conditions, including scope, dates and host-country authorisation where required.
