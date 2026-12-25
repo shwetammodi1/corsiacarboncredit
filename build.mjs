@@ -15,6 +15,7 @@ import { listingErrors, showDeveloper } from "./src/lib/listing-check.mjs";
 const TURNSTILE_KEY = (process.env.PUBLIC_TURNSTILE_SITE_KEY || site.turnstileSiteKey || "").trim();
 import { ddChecks } from "./src/data/due-diligence.js";
 import { topicHubs } from "./src/data/topic-hubs.js";
+import { deskRoles } from "./src/data/desk-roles.js";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 const SRC = path.join(ROOT, "src");
@@ -1456,6 +1457,10 @@ ${phead({
   <div class="sec-head"><div><p class="eyebrow"><span class="n">04</span> People</p><h2 class="h2">The team</h2></div><a class="btn btn--ghost" href="${site.parent.url}/team" target="_blank" rel="noopener">Full DSTechnoverse team ↗</a></div>
   <p class="lede team-intro">Carbon desk profiles, each with qualification, role and LinkedIn link, are added here once the person's details are confirmed.</p>
   <div class="team">${authors.filter((p) => liveAuthor(p.id)).map((p) => `<div class="member"><img src="${p.photo}" alt="${esc(p.name)}" loading="lazy"><div><h3>${esc(p.name)}</h3><p class="role">${esc(p.jobTitle)}</p><p>${esc(p.credentials)}</p><div class="links"><a class="link" href="${p.linkedin}" target="_blank" rel="noopener">LinkedIn</a><a class="link" href="${authorPath(p)}">Articles</a></div></div></div>`).join("")}${site.team.map((m) => `<div class="member"><img src="${m.image}" alt="${esc(m.name)}" loading="lazy"><div><h3>${esc(m.name)}</h3><p class="role">${esc(m.role)}</p><p>${esc(m.bio)}</p><div class="links">${m.links.map((l) => `<a class="link" href="${l.url}" target="_blank" rel="noopener">${l.name}</a>`).join("")}</div></div></div>`).join("")}</div>
+
+  <h3 class="h3 roles-head">Roles on the carbon desk</h3>
+  <p class="roles-intro">Each enquiry is handled through these roles. Names, qualifications and photos are added once each person's profile is confirmed.</p>
+  <div class="team roles">${deskRoles.filter((r) => !(r.filledBy && liveAuthor(r.filledBy))).map((r) => `<div class="member member--role"><div class="member__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${ICON[r.icon] || ICON.leaf}</svg></div><div><h3>${esc(r.title)}</h3><p class="role">Profile coming soon</p><p>${esc(r.work)}</p></div></div>`).join("")}</div>
 </div></section>
 
 <section class="section section--rule"><div class="wrap">

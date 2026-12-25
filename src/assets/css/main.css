@@ -1173,3 +1173,11 @@ body.cmp-open .wa-float { bottom: 84px; }
 
 /* card without a stock photo (pages that carry no stock photos) */
 .acard__ph{aspect-ratio:1200/630;display:flex;align-items:flex-end;padding:16px;background:linear-gradient(135deg,var(--forest),#1f4a39);color:var(--brass-soft);font-family:var(--mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+
+/* About: role cards (no names or photos until a profile is confirmed) */
+.roles-head { margin: 40px 0 6px; }
+.roles-intro { color: var(--ink-2); margin: 0 0 18px; max-width: 70ch; }
+.member--role { grid-template-columns: 96px 1fr; align-items: start; }
+.member__ico { width: 96px; height: 96px; display: grid; place-items: center; border-radius: 2px; background: var(--forest); color: var(--brass-soft); }
+.member__ico svg { width: 44px; height: 44px; }
+@media (max-width: 460px) { .member--role { grid-template-columns: 72px 1fr; } .member__ico { width: 72px; height: 72px; } .member__ico svg { width: 34px; height: 34px; } }
