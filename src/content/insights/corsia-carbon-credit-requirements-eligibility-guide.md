@@ -2,7 +2,7 @@
 title: "CORSIA Carbon Credit Requirements: Eligibility Guide"
 excerpt: "Learn CORSIA carbon credit requirements: ICAO eligibility rules, Phase 1 vintages, approved programmes, documentation and steps to verify units before buying."
 date: "2026-10-22"
-lastUpdated: "2026-12-24"
+lastUpdated: "2026-12-25"
 author: "todo-author"
 reviewedBy: "todo-reviewer"
 reviewedDate: ""
@@ -19,6 +19,8 @@ sanityOverride: true
 ## CORSIA Carbon Credit Requirements: Eligibility, Rules and Compliance Guide
 
 [**CORSIA carbon credit requirements**](https://corsiacarboncredit.in/services/) are the conditions a carbon credit must meet before an airline can cancel it to meet its offsetting requirement under CORSIA, the Carbon Offsetting and Reduction Scheme for International Aviation. The International Civil Aviation Organization (ICAO) sets these conditions. They apply by compliance period and must be checked against current ICAO documents, not a seller’s description.
+
+For the wider picture of eligible units, programmes and compliance periods, see our main guide to [CORSIA eligible carbon credits](/blog/corsia-eligible-carbon-credits/).
 
 ### At a glance
 

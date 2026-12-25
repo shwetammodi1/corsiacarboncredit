@@ -20,6 +20,7 @@
 //   email            Optional.
 //   worksFor         Employer name.
 //   status           "draft" or "published".
+//   dummy            true on placeholder entries; the build never publishes an entry with dummy: true.
 export const authors = [
   {
     id: "todo-author",
@@ -36,6 +37,7 @@ export const authors = [
     email: "TODO",
     worksFor: "DS Technoverse",
     status: "draft",
+    dummy: true, // DUMMY – replace with real data (a dummy entry is never published)
   },
   {
     id: "todo-reviewer",
@@ -52,5 +54,6 @@ export const authors = [
     email: "TODO",
     worksFor: "DS Technoverse",
     status: "draft",
+    dummy: true, // DUMMY – replace with real data (a dummy entry is never published)
   },
 ];

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10261f"/><stop offset="1" stop-color="#1f4a39"/></linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M 48 0 L 0 0 0 48" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <rect x="80" y="80" width="8" height="56" fill="#e7d3a8"/>
+  <text x="108" y="120" font-family="IBM Plex Mono" font-weight="500" font-size="26" letter-spacing="3" fill="#e7d3a8">BUYING CREDITS · GUIDE</text>
+  <text font-family="Newsreader" font-size="112" fill="#ffffff" letter-spacing="-1">
+    <tspan x="80" y="380">What is the</tspan>
+    <tspan x="80" y="504" fill="#e7d3a8" font-style="italic">CCP label?</tspan>
+  </text>
+  <text x="84" y="594" font-family="IBM Plex Sans" font-size="36" fill="#cfe0d6">ICVCM's Core Carbon Principles, explained</text>
+  <g transform="translate(1080 250)">
+    <circle cx="210" cy="210" r="200" fill="none" stroke="#e7d3a8" stroke-width="6"/>
+    <circle cx="210" cy="210" r="168" fill="#e7d3a8" fill-opacity="0.08" stroke="#e7d3a8" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="6 10"/>
+    <text x="210" y="232" text-anchor="middle" font-family="Newsreader" font-size="96" fill="#ffffff">CCP</text>
+    <g font-family="IBM Plex Mono" font-size="24" fill="#e7d3a8">
+      <path d="M 96 292 l 14 14 l 26 -28" fill="none" stroke="#9fe0b5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="146" y="304">Programme</text>
+      <path d="M 96 338 l 14 14 l 26 -28" fill="none" stroke="#9fe0b5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="146" y="350">Methodology</text>
+    </g>
+  </g>
+  <line x1="80" y1="790" x2="1520" y2="790" stroke="#ffffff" stroke-opacity="0.18"/>
+  <text x="80" y="838" font-family="IBM Plex Mono" font-size="26" fill="#cfe0d6">corsiacarboncredit.in</text>
+  <text x="1520" y="838" text-anchor="end" font-family="IBM Plex Mono" font-size="26" fill="#cfe0d6">Two-tick test · 10 principles</text>
+</svg>

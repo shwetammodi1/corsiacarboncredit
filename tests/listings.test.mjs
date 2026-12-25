@@ -38,6 +38,7 @@ test("a sample listing claims no CORSIA label, LoA or adjustment cover", () => {
 
 import { listingErrors, showDeveloper } from "../src/lib/listing-check.mjs";
 
+// DUMMY – test fixture only, never published.
 const realLot = {
   slug: "x", listing: "verified", developer: "Dev Co", registry: "Verra (VCS)", registryId: "VCS 1234",
   registryUrl: "https://registry.verra.org/app/projectDetail/VCS/1234", vintage: "2022", volume: 10000,
@@ -63,4 +64,10 @@ test("a developer name is shown only on a real listing with written permission",
   assert.equal(showDeveloper({ ...realLot, developerPermission: true }), true);
   assert.equal(showDeveloper({ ...realLot, listing: "sample", developerPermission: true }), false);
   assert.ok(listingErrors({ ...realLot, listing: "sample", developerPermission: true }).length);
+});
+
+test("dummy data stays sample: a sample needs dummy: true, a verified lot must not have it", () => {
+  assert.ok(listingErrors({ ...realLot, dummy: true }, "2026-12-24").some((e) => /cannot be dummy/.test(e)));
+  assert.ok(listingErrors({ slug: "s", listing: "sample" }).some((e) => /must carry/.test(e)));
+  assert.deepEqual(listingErrors({ slug: "s", listing: "sample", dummy: true }), []);
 });

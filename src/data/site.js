@@ -35,7 +35,7 @@ export const site = {
   // Cloudflare Turnstile site key for the quote and offer forms. Leave empty until the widget exists;
   // the matching secret is the TURNSTILE_SECRET secret of the Pages project (docs/ENQUIRY-FORMS.md).
   turnstileSiteKey: "",
-  // Buyer / seller intake runs on the Verdex platform.
+  // Buyer / seller intake runs on a separate DS Technoverse platform (carboncredit.dstechnoverse.com).
   intake: {
     buy: "https://carboncredit.dstechnoverse.com/buy/new",
     sell: "https://carboncredit.dstechnoverse.com/sell",

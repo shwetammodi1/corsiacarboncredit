@@ -7,11 +7,12 @@ reviewedBy: ""
 reviewedDate: ""
 topic: "Buying Credits"
 tags: ["CCP label", "Core Carbon Principles", "ICVCM", "CCP-Eligible programmes", "CCP-Approved methodologies"]
-image: ""
-coverAlt: "Nature landscape photo for the guide to ICVCM's Core Carbon Principles label"
+image: "/media/ccp-label-core-carbon-principles.webp"
+coverAlt: "Branded cover: What is the CCP label? ICVCM's Core Carbon Principles explained, with the two-tick test for programme and methodology"
 metaTitle: "CCP Label Explained: ICVCM's Core Carbon Principles"
 metaDescription: "What the CCP label means, how credits earn it through ICVCM's two-tick test, which programmes qualify, and what it means for buyers and Indian developers."
 faqSchema: true
+noStockPhotos: true
 ---
 
 A **CCP label** on a carbon credit tells you that the credit passed a quality check set by the **Integrity Council for the Voluntary Carbon Market (ICVCM)**. The check is built on ICVCM's **Core Carbon Principles (CCPs)**, ten principles for identifying high-quality carbon credits. Not every credit can carry the label. Both the programme that issued it and the method used to count its tonnes must have been approved.

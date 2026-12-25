@@ -2,7 +2,8 @@
 // forwards it to the Google Apps Script that adds a Sheet row and emails the desk.
 //
 // Bindings, variables and secrets (see docs/ENQUIRY-FORMS.md). All are optional; the form never breaks:
-//   ENQUIRIES               KV namespace (wrangler.jsonc). Each enquiry is stored under enquiry:<ISO time>:<ref>;
+//   ENQUIRIES               KV namespace (wrangler.jsonc). Each enquiry is stored under enquiry:<ISO time>:<ref>
+//                           for 12 months;
 //                           rate:<ip hash>:<hour> keys count submissions and expire after an hour.
 //   PUBLIC_ENQUIRY_ENDPOINT The Apps Script web app URL (ends in /exec). Set it as a Pages secret. It is read
 //                           here on the server only and never sent to the browser. ALERT_WEBHOOK_URL is the
@@ -20,6 +21,7 @@ const MAX_BODY = 20000;
 const PER_HOUR = 5; // submissions per visitor (hashed IP) per hour
 const MIN_MS = 3000; // a form sent sooner than this after the page loaded is treated as a script
 const ALERT_TIMEOUT_MS = 9000;
+const KEEP_SECONDS = 365 * 24 * 3600; // enquiries are kept 12 months, then KV deletes them (privacy note)
 
 const json = (data, status = 200) =>
   new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
@@ -102,11 +104,11 @@ export async function onRequestPost({ request, env }) {
   const key = `enquiry:${now.toISOString()}:${ref}`;
   const record = { ref, kind, created_at: now.toISOString(), data: values, page: String(input.page || "").slice(0, 200), alert_status: "pending" };
   // Save first, so a failed email never loses an enquiry.
-  if (kv) await kv.put(key, JSON.stringify(record)).catch(() => {});
+  if (kv) await kv.put(key, JSON.stringify(record), { expirationTtl: KEEP_SECONDS }).catch(() => {});
 
   const row = { ref, kind, form: FORMS[kind].title, created: now.toISOString(), fields: summary(kind, values), data: values, email: values.email, name: values.name, elapsed: +input.elapsed };
   const status = await sendAlert(env, row);
-  if (kv) await kv.put(key, JSON.stringify({ ...record, alert_status: status })).catch(() => {});
+  if (kv) await kv.put(key, JSON.stringify({ ...record, alert_status: status }), { expirationTtl: KEEP_SECONDS }).catch(() => {});
   return json({ ok: true, ref, delivered: status === "sent" });
 }
 

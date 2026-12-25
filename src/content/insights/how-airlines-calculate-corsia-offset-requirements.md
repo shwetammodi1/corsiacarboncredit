@@ -2,7 +2,7 @@
 title: "How Do Airlines Calculate Their CORSIA Offset Requirements?"
 excerpt: "How CORSIA offset requirements are calculated: covered emissions, the 85% of 2019 baseline, the Sector's Growth Factor, the individual growth factor from 2033, eligible fuel deductions, worked examples and how airlines meet the final requirement."
 date: "2026-12-02"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-25"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -30,7 +30,7 @@ To do this, CORSIA uses a standard methodology built on five components:
 
 ## What Are CORSIA Offsetting Requirements?
 
-**A CORSIA offsetting requirement is the quantity of CO₂, in tonnes, that a covered aeroplane operator must offset for a compliance period by cancelling CORSIA eligible emissions units.**
+**A CORSIA offsetting requirement is the quantity of CO₂, in tonnes, that a covered aeroplane operator must offset for a compliance period by cancelling CORSIA eligible emissions units.** For how this fits into the whole scheme, from covered flights to cancelling units, see [how CORSIA works](/blog/how-does-corsia-work/).
 
 - **Why operators offset:** ICAO's goal is carbon-neutral growth of international aviation above the baseline. Emissions growth that cannot be avoided is compensated by reductions elsewhere.
 - **Sharing sector growth:** the sector's growth is shared among operators in proportion to their covered emissions, through the growth factor.

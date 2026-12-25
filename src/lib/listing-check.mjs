@@ -17,6 +17,9 @@ export function listingErrors(p, today = new Date().toISOString().slice(0, 10)) 
   const errs = [];
   if (!LISTING_STATES.includes(p.listing)) return [`"listing" must be one of ${LISTING_STATES.join(", ")}`];
   if (p.developerPermission !== undefined && typeof p.developerPermission !== "boolean") errs.push(`"developerPermission" must be true or false`);
+  // Sample listings carry "dummy": true (names, volumes and prices are illustrative). A real lot never does.
+  if (p.listing !== "sample" && p.dummy) errs.push(`a "${p.listing}" listing cannot be dummy data; remove "dummy": true only after replacing every field with real data`);
+  if (p.listing === "sample" && p.dummy !== true) errs.push('a sample listing must carry "dummy": true');
   if (p.listing === "sample") {
     if (p.developerPermission) errs.push("a sample listing never shows a developer name; remove developerPermission");
     return errs;

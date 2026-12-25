@@ -2,7 +2,7 @@
 title: "How CORSIA Offsetting Requirements Are Calculated for Airlines"
 excerpt: "How CORSIA carbon offsets work for international airlines: covered routes, the three phases, how offsetting requirements are calculated, eligible emissions units, buying and cancelling units, eligible fuels and compliance."
 date: "2026-11-28"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-25"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -106,7 +106,7 @@ Our guide to [CORSIA Phase 1 requirements](https://corsiacarboncredit.in/blog/co
 
 ## How Are CORSIA Carbon Offsetting Requirements Calculated?
 
-**An airline's offsetting requirement is its covered emissions multiplied by ICAO's growth factor for the year, added up over the compliance period, minus reductions from eligible fuels.**
+**An airline's offsetting requirement is its covered emissions multiplied by ICAO's growth factor for the year, added up over the compliance period, minus reductions from eligible fuels.** Our [guide to how airlines calculate CORSIA offset requirements](/blog/how-airlines-calculate-corsia-offset-requirements/) covers each factor with a worked example.
 
 ### The simplified formula
 

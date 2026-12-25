@@ -52,8 +52,8 @@ function header(path) {
 </header>`;
 }
 
-export function ctaBand({ title = `Tell us where you stand.<br><em class="it">We’ll tell you what’s achievable.</em>`, text } = {}) {
-  return `<section class="cta-band"><div class="cta-band__bg"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=70" srcset="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=70 1400w, https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2000&q=70 2000w" sizes="100vw" alt="" width="1400" height="933" loading="lazy" decoding="async"></div><div class="wrap">
+export function ctaBand({ title = `Tell us where you stand.<br><em class="it">We’ll tell you what’s achievable.</em>`, text, photo = true } = {}) {
+  return `<section class="cta-band">${photo ? `<div class="cta-band__bg"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=70" srcset="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=70 800w, https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=70 1400w, https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=2000&q=70 2000w" sizes="100vw" alt="" width="1400" height="933" loading="lazy" decoding="async"></div>` : ""}<div class="wrap">
   <div>
     <p class="eyebrow" style="color:var(--on-forest-2)">Start a conversation</p>
     <h2 style="margin-top:18px">${title}</h2>

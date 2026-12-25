@@ -3,6 +3,8 @@ title: "Carbon Credit Price Australia Chart: Historical Trends and Market Analys
 excerpt: "A sourced ACCU price chart and history, from early Emissions Reduction Fund auctions to the 2022 record and the latest 2026 spot prices, with price drivers, project types and comparisons with CORSIA and the EU ETS."
 date: "2026-11-23"
 lastUpdated: "2026-12-09"
+lastReviewed: "2026-12-09"
+priceTitle: "ACCU Price Chart: Carbon Credit Price Australia"
 author: "todo-author"
 reviewedBy: "todo-reviewer"
 reviewedDate: ""

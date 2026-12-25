@@ -193,7 +193,17 @@ const absUrl = (u) => (u.startsWith("http") ? u : site.url + u);
 // An article counts as modified only when its own lastUpdated (markdown) or updated (Sanity) field
 // says so; commits and rebuilds alone do not change it. Without that field it is the publish date.
 const publishedOf = (a) => a.date || datesOf(a).first;
-const modifiedOf = (a) => [publishedOf(a), a.lastUpdated || a.updated].filter(Boolean).sort().pop();
+const modifiedOf = (a) => [publishedOf(a), a.lastUpdated || a.updated, a.lastReviewed].filter(Boolean).sort().pop();
+// Price pages carry lastReviewed (the date their prices were last checked) and a short priceTitle. The <title>
+// becomes "<priceTitle> (Dec 2026)", built from lastReviewed, and a "Prices last reviewed" line sits under the H1.
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const reviewedMonth = (d, short) => { const m = MONTHS[+d.slice(5, 7) - 1]; return `${short ? m.slice(0, 3) : m} ${d.slice(0, 4)}`; };
+const priceFullTitle = (a) => {
+  if (!a.lastReviewed) return undefined;
+  const t = `${a.priceTitle || a.metaTitle || a.title} (${reviewedMonth(a.lastReviewed, true)})`;
+  if (t.length > 60) console.warn(`  ${a.slug}: price title is ${t.length} characters (max 60); shorten priceTitle`);
+  return t;
+};
 
 // ---------------------------------------------------------------- authors (src/data/authors.js)
 // A person is shown on the site only when published and complete; otherwise posts keep the desk
@@ -210,7 +220,7 @@ for (const p of authors) {
   const missing = p.status === "published" ? authorMissing(p) : [];
   if (missing.length) console.warn(`  Author "${p.id}" is published but incomplete (${missing.join(", ")}); the desk byline is used instead`);
 }
-const liveAuthor = (id) => { const p = authorById.get(id); return p && p.status === "published" && !authorMissing(p).length ? p : null; };
+const liveAuthor = (id) => { const p = authorById.get(id); return p && !p.dummy && p.status === "published" && !authorMissing(p).length ? p : null; };
 const DEFAULT_AUTHOR = authors.find((p) => p.role === "author")?.id;
 const postAuthor = (a) => liveAuthor(a.author || DEFAULT_AUTHOR);
 // A reviewer shows only when the post names one in `reviewedBy` and that person is published and complete.
@@ -324,8 +334,10 @@ const projectCard = (p, i = 0, eager = false) => `<a class="pcard" href="/market
   </div>
 </a>`;
 
-const articleCard = (a, base) => `<a class="acard" href="/${base}/${a.slug}/" data-topic="${esc(a.topic || a.section)}">
-  <div class="acard__img">${base === "blog" ? cardImg(a) : `<img src="${a.image}" alt="${esc(a.title)}" loading="lazy" decoding="async" width="1200" height="630">`}</div>
+// noStock: on pages that carry no stock photos at all, a card whose image is a stock photo shows a plain panel instead.
+const isStock = (img) => /^https:\/\/images\.unsplash\.com\//.test(img || "");
+const articleCard = (a, base, { noStock = false } = {}) => `<a class="acard" href="/${base}/${a.slug}/" data-topic="${esc(a.topic || a.section)}">
+  <div class="acard__img">${noStock && isStock(a.image) ? `<div class="acard__ph" aria-hidden="true">${esc(a.topic || a.section)}</div>` : base === "blog" ? cardImg(a) : `<img src="${a.image}" alt="${esc(a.title)}" loading="lazy" decoding="async" width="1200" height="630">`}</div>
   <div class="acard__meta"><span class="t">${esc(a.topic || a.section)}</span>${a.date ? `<span>${dateLong(a.date)}</span>` : ""}</div>
   <h3>${esc(a.title)}</h3>
   <p>${esc(a.excerpt)}</p>
@@ -840,11 +852,11 @@ ${ctaBand()}`;
 function projectPage(p) {
   const similar = projects.filter((x) => x.slug !== p.slug && x.category === p.category).slice(0, 3);
   const more = similar.length < 3 ? projects.filter((x) => x.slug !== p.slug && !similar.includes(x)).slice(0, 3 - similar.length) : [];
-  // A sample listing hides its registry ID, developer, issued-to-date figure and buy button.
+  // A sample listing hides its registry ID, listing ref., developer, issued-to-date figure and buy button.
   const sample = isSample(p);
   const facts = [
     ["Registry", p.registry], ...(sample ? [] : [["Registry ID", p.registryId]]), ["Methodology", p.methodology],
-    ["Project type", p.projectType], ["Delivery", p.delivery], ["Listing ref.", p.projectId],
+    ["Project type", p.projectType], ["Delivery", p.delivery], ...(sample ? [] : [["Listing ref.", p.projectId]]),
   ];
   const stats = sample
     ? [["Example volume", `${fmt(p.volume)} tCO₂e`], ["Est. annual reductions", `${fmt(p.estAnnual)} tCO₂e`]]
@@ -1304,6 +1316,7 @@ ${ctaBand()}`;
   <header class="art-head" style="max-width:1040px">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/blog/">Blog</a><span>/</span><a href="/blog/?topic=${encodeURIComponent(a.topic)}">${esc(a.topic)}</a></nav>
     <h1 class="h1">${esc(a.title)}</h1>
+    ${a.lastReviewed ? `<p class="price-reviewed">Prices last reviewed: <time datetime="${a.lastReviewed}">${reviewedMonth(a.lastReviewed)}</time></p>` : ""}
     <p class="lede">${esc(a.excerpt)}</p>
     <div class="art-meta"><span>${dateLong(a.date)}</span>${a.lastUpdated ? `<span>Last updated: ${dateFull(a.lastUpdated)}</span>` : ""}<span>${r.minutes} min read</span>${byline}${reviewLine}</div>
   </header>
@@ -1320,11 +1333,11 @@ ${ctaBand()}`;
 </div>
 ${related.length ? `<section class="section section--rule section--paper2" style="margin-top:80px"><div class="wrap">
   <div class="sec-head"><div><p class="eyebrow">Keep reading</p><h2 class="h2">More on ${esc(a.topic)}</h2></div><a class="btn btn--ghost" href="/blog/?topic=${encodeURIComponent(a.topic)}">All ${esc(a.topic)} ${arrow}</a></div>
-  <div class="acards">${related.map((x) => articleCard(x, "blog")).join("")}</div>
+  <div class="acards">${related.map((x) => articleCard(x, "blog", { noStock: a.noStockPhotos })).join("")}</div>
 </div></section>` : ""}
-${ctaBand()}`;
+${ctaBand({ photo: !a.noStockPhotos })}`;
     emit(`/blog/${a.slug}/`, page({
-      path: `/blog/${a.slug}/`, title: a.metaTitle || a.title, description: a.metaDescription || a.excerpt, body, ogType: "article", ogImage: ogCover(a), ogImageAlt: a.coverAlt || a.title, canonical: a.canonical, preload: coverPreload(a),
+      path: `/blog/${a.slug}/`, title: a.metaTitle || a.title, fullTitle: priceFullTitle(a), description: a.metaDescription || a.excerpt, body, ogType: "article", ogImage: ogCover(a), ogImageAlt: a.coverAlt || a.title, canonical: a.canonical, preload: coverPreload(a),
       breadcrumbs: [{ name: "Blog", url: "/blog/" }, { name: a.title, url: `/blog/${a.slug}/` }],
       jsonld: [
         articleLd(a, `/blog/${a.slug}/`, "BlogPosting", a.topic),
@@ -1762,7 +1775,7 @@ ${phead({ crumbs: [{ label: "Privacy" }], title: "Privacy note" })}
 <p>This website is operated by DSTechnoverse, ${site.address.line1}, ${site.address.line2}, ${site.address.city} ${site.address.postcode}, India.</p>
 <h2 id="forms">Enquiry forms</h2><p>The contact form does not send data to our servers. When you press send, it opens WhatsApp or your email app with your message pre-filled; nothing is transmitted until you send it there.</p>
 <p>The <a href="/quote/">Get a CORSIA quote</a> and <a href="/offer-units/">Offer CORSIA units</a> forms are different: when you send one, we store what you entered (your name, company, email, optional WhatsApp number and the details of your request or offer) together with the time and the page you sent it from. It is stored in a database run for us by Cloudflare, and a copy is emailed to our business inbox through Google (Gmail and Google Sheets). We use a one-way code made from your IP address, not the address itself, to limit how many forms one connection can send in an hour; that code is deleted after about an hour. In the same way, a one-way code made from your email address limits how many forms one address can send in ten minutes, and is deleted after ten minutes.</p>
-<p>We use these details only to answer you and to carry out any work you ask for. We do not sell them or use them for advertising. We keep them while we need them for your enquiry and any deal that follows, and we delete them sooner if you ask.</p>
+<p>We use these details only to answer you and to carry out any work you ask for. We do not sell them or use them for advertising. We keep quote and offer enquiries for 12 months from the day you send them; after that they are deleted automatically, from our database and from the Google Sheet. We delete them sooner if you ask.</p>
 <h2 id="third-parties">Third-party services</h2><p>Fonts are served from this website. Pages load project photographs from Unsplash, which receives your IP address when your browser requests them.${TURNSTILE_KEY ? " The quote and offer forms use Cloudflare Turnstile, a check that tells people from automated spam; Cloudflare processes your IP address and basic browser information for it." : ""} Links to directions open Google Maps only when you click them. The buyer and seller intake forms run on a separate platform at ${site.intake.home.replace(/^https:\/\//, "").replace(/\/$/, "")}, which has its own terms.</p>
 <h2 id="storage">Browser storage</h2><p>The marketplace remembers whether you prefer grid or table view in your browser’s local storage. No tracking cookies are set by this site.</p>
 <h2 id="contact">Contact</h2><p>For any request about your data, email <a href="mailto:${site.email}">${site.email}</a>.</p>

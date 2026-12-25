@@ -3,3 +3,8 @@ dist/
 .wrangler/
 studio/dist/
 studio/.sanity/
+
+# Local secrets and Apps Script project ids (never commit)
+.secrets/
+apps-script/.clasp.json
+apps-script/Secrets.gs

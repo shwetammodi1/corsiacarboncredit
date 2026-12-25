@@ -2,7 +2,7 @@
 title: "CORSIA Eligible Credits and CORSIA Carbon Offset Units: A Complete Guide"
 excerpt: "What CORSIA eligible credits and carbon offset units are, how they work from issuance to cancellation, what makes a credit eligible, which programmes supply them, how eligibility differs by compliance period, and how to verify units."
 date: "2026-11-27"
-lastUpdated: "2026-12-24"
+lastUpdated: "2026-12-25"
 faqSchema: true
 author: "todo-author"
 reviewedBy: "todo-reviewer"
@@ -81,7 +81,7 @@ Offsetting applies only to flights between **participating States**. An airline 
 
 ## What Makes a Carbon Credit Eligible Under CORSIA?
 
-**A carbon credit is eligible if its programme meets ICAO's Emissions Unit Eligibility Criteria and the unit meets every condition ICAO attached to that approval.** Eligibility is decided by ICAO's rules, not by the seller or the buyer.
+**A carbon credit is eligible if its programme meets ICAO's Emissions Unit Eligibility Criteria and the unit meets every condition ICAO attached to that approval.** Eligibility is decided by ICAO's rules, not by the seller or the buyer. Our [CORSIA carbon credit requirements guide](/blog/corsia-carbon-credit-requirements-eligibility-guide/) sets these rules out as a checklist for airlines and sellers.
 
 ### ICAO Emissions Unit Eligibility Criteria
 
@@ -136,7 +136,7 @@ A voluntary credit can be high quality and still be ineligible for CORSIA, for e
 
 ## Which Carbon Credit Programmes Supply CORSIA Eligible Units?
 
-**ICAO's April 2026 CORSIA Eligible Emissions Units document lists ten programmes approved for the First Phase (2024–2026).** ICAO's November 2026 edition, which also covers 2027–2029, still lists ten First Phase programmes. Check it for each programme's current scope. Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) explains the rules attached to each approval.
+**ICAO's April 2026 CORSIA Eligible Emissions Units document lists ten programmes approved for the First Phase (2024–2026).** ICAO's November 2026 edition, which also covers 2027–2029, still lists ten First Phase programmes, as ICAO's [CORSIA Newsletter, August–September 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_August-September-2026_Final.pdf) also reported. Check it for each programme's current scope. Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) explains the rules attached to each approval.
 
 | Programme | Common project types | Note |
 |---|---|---|

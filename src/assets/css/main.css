@@ -1167,3 +1167,9 @@ body.cmp-open .wa-float { bottom: 84px; }
 .hub-list ul { margin: 0; padding-left: 18px; columns: 2; column-gap: 32px; }
 .hub-list li { margin: 0 0 8px; break-inside: avoid; font-size: 0.93rem; }
 @media (max-width: 700px) { .hub-list ul { columns: 1; } }
+
+/* price pages: "Prices last reviewed" line under the H1 */
+.price-reviewed{margin:-6px 0 14px;font-size:.92rem;color:var(--muted,#5b6470)}
+
+/* card without a stock photo (pages that carry no stock photos) */
+.acard__ph{aspect-ratio:1200/630;display:flex;align-items:flex-end;padding:16px;background:linear-gradient(135deg,var(--forest),#1f4a39);color:var(--brass-soft);font-family:var(--mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
