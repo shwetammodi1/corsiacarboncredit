@@ -8,12 +8,14 @@
     "build": "node build.mjs",
     "dev": "node build.mjs && node serve.mjs",
     "serve": "node serve.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "author:publish": "node tools/author-publish.mjs"
   },
   "dependencies": {
     "marked": "^18.0.0"
   },
   "devDependencies": {
+    "sharp": "^0.35.4",
     "wrangler": "^4.142.0"
   }
 }

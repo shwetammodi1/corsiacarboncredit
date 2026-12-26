@@ -18,6 +18,7 @@ A **Claude Code scheduled task** (cloud routine) on the owner's existing Claude 
    - Commit, push the branch and open a pull request into `main` titled "Weekly CORSIA update, week of YYYY-MM-DD". The description has a short summary of each item and **all sources with dates**.
 5. If nothing is confirmed: write no post. Push the branch with one small note file `docs/weekly/YYYY-MM-DD.md` that says "No update this week" and lists what was checked, and open a pull request with the description "No update this week".
 6. Never merge the pull request. Never push to `main`.
+7. The workflow `.github/workflows/weekly-pr-check.yml` then reviews the PR and comments a ✅/⚠️/❌ checklist: build and tests, a source link on every line with a number or date, external links, source dates within 30 days, banned words, the two backlink pages untouched, and a new post of 300–900 words. Write the post to pass it.
 
 ## Rules the routine must keep
 

@@ -179,7 +179,9 @@ const breadcrumbGraph = (crumbs) => ({
 
 const ldScript = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`;
 
-// Cloudflare Web Analytics (cookie-less). Loads only when the build has PUBLIC_CF_ANALYTICS_TOKEN.
+// Cloudflare Web Analytics (cookie-less), manual route. Loads only when the build has PUBLIC_CF_ANALYTICS_TOKEN.
+// If Web Analytics is switched on in the Pages project (Metrics → Web Analytics), Cloudflare injects the
+// beacon itself: leave this variable unset then, or visits are counted twice.
 export const CF_ANALYTICS_TOKEN = (process.env.PUBLIC_CF_ANALYTICS_TOKEN || "").trim().replace(/[^A-Za-z0-9]/g, "");
 
 export function page({ path, title, fullTitle: exactTitle, description, body, jsonld, ogImage, ogImageAlt, ogType = "website", noindex, preload = "", breadcrumbs, canonical }) {

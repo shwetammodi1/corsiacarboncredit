@@ -1,0 +1,60 @@
+# Automatic review of weekly-update/* pull requests. It posts a ✅/⚠️/❌ checklist as a PR comment.
+# It never merges: the owner merges.
+name: Weekly PR check
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+jobs:
+  check:
+    if: startsWith(github.head_ref, 'weekly-update/')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Build
+        id: build
+        continue-on-error: true
+        run: node build.mjs
+      - name: Tests
+        id: tests
+        continue-on-error: true
+        run: npm test
+      - name: Review the changes
+        id: review
+        continue-on-error: true
+        env:
+          BUILD_OUTCOME: ${{ steps.build.outcome }}
+          TEST_OUTCOME: ${{ steps.tests.outcome }}
+          BLOCKED_NAMES: ${{ secrets.BLOCKED_NAMES }}
+        run: node tools/check-weekly-pr.mjs --base origin/${{ github.base_ref }} --out report.md
+      - name: Post the result as a PR comment
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          node -e '
+          const fs = require("fs");
+          const body = fs.existsSync("report.md") ? fs.readFileSync("report.md", "utf8") : "<!-- weekly-pr-check -->\n❌ The check could not run. See the workflow log.";
+          const api = (p, o = {}) => fetch("https://api.github.com/repos/" + process.env.REPO + p, { ...o, headers: { Authorization: "Bearer " + process.env.GH_TOKEN, Accept: "application/vnd.github+json", "Content-Type": "application/json" } }).then((r) => r.json());
+          (async () => {
+            const list = await api("/issues/" + process.env.PR + "/comments?per_page=100");
+            const old = Array.isArray(list) && list.find((c) => c.body && c.body.includes("<!-- weekly-pr-check -->"));
+            if (old) await api("/issues/comments/" + old.id, { method: "PATCH", body: JSON.stringify({ body }) });
+            else await api("/issues/" + process.env.PR + "/comments", { method: "POST", body: JSON.stringify({ body }) });
+          })();'
+          cat report.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Fail when a check failed
+        if: steps.review.outcome == 'failure'
+        run: exit 1

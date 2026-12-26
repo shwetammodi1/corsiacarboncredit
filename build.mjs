@@ -1307,7 +1307,7 @@ ${ctaBand()}`;
       ? `<span class="byline-review">Reviewed by <a href="${authorPath(reviewer)}">${esc(reviewer.name)}</a>, ${esc(reviewer.credentials)}</span>${a.reviewedDate ? `<span>Reviewed on ${dateFull(a.reviewedDate)}</span>` : ""}`
       : "";
     const byline = person
-      ? `<span class="byline"><img class="byline__photo" src="${person.photo}" alt="" width="32" height="32"><span>By <a href="${authorPath(person)}">${esc(person.name)}</a>, ${esc(person.jobTitle)}</span></span>`
+      ? `<span class="byline"><img class="byline__photo" src="${person.photoSmall || person.photo}" alt="" width="32" height="32"><span>By <a href="${authorPath(person)}">${esc(person.name)}</a>, ${esc(person.jobTitle)}</span></span>`
       : `<span>By the CORSIA Carbon Credit desk</span>`;
     // "About the author" sits just above the Sources heading, or at the end of the article.
     let prose = r.html;
@@ -1402,7 +1402,7 @@ ${ctaBand()}`;
     description: p.bio_short,
     body,
     ogType: "profile",
-    ogImage: site.url + p.photo,
+    ogImage: site.url + (p.photoOg || p.photo), // og:image stays JPG/PNG
     breadcrumbs: [{ name: "About", url: "/about/" }, { name: p.name, url: authorPath(p) }],
     jsonld: { "@context": "https://schema.org", "@type": "ProfilePage", url: site.url + authorPath(p), mainEntity: personLd(p) },
   }));
