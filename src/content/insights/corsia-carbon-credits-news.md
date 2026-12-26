@@ -2,8 +2,8 @@
 title: "CORSIA Carbon Credits News: Latest Updates and Developments"
 excerpt: "A dated roundup of CORSIA carbon credit news to November 2026: ICAO decisions and TAB recommendations, eligible unit programmes, the supply shortfall and IATA alliance, prices, insurance, India and what to watch next."
 date: "2026-11-26"
-lastUpdated: "2026-12-24"
-author: "todo-author"
+lastUpdated: "2026-12-26"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "CORSIA Fundamentals"
@@ -40,7 +40,7 @@ A decision announced one month can change what an airline can buy the next.
 
 ### October–November 2026: market and industry
 
-- **November 2026 (confirmed):** ICAO approved four more programmes for **2027–2029**: the BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL), the World Bank's Forest Carbon Partnership Facility (FCPF), Isometric and Thailand's Premium T-VER. With ACR, ART TREES, Gold Standard and Verra's VCS (including Jurisdictional and Nested REDD+), approved in November 2025, that makes **eight** for the period. The Paris Agreement Crediting Mechanism (PACM) is conditionally approved for 2024–2026 and 2027–2029, but its registry is not yet operating. *Sources: [ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation); [ICAO CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf); [ICAO eligible units page](https://www.icao.int/corsia/corsia-eligible-emissions-units).*
+- **November 2026 (confirmed):** ICAO approved four more programmes for **2027–2029**: the BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL), the World Bank's Forest Carbon Partnership Facility (FCPF), Isometric and Thailand's Premium T-VER. With ACR, ART TREES, Gold Standard and Verra's VCS (including Jurisdictional and Nested REDD+), approved in November 2025, that makes **eight** for the period. TAB recommended the Paris Agreement Crediting Mechanism (PACM) as conditionally eligible for 2024–2026 and 2027–2029 ([TAB report, September 2026, p. 4](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/TAB/2026/SECTION-4_TAB-RECOMMENDATIONS_SEPTEMBER-2026.pdf)). It is not listed in ICAO's 15th edition ([ICAO, 15th edition, 4 November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_November-2026.pdf)), and TAB found its registry was not yet operational. *Sources: [ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation); [ICAO CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf); [ICAO eligible units page](https://www.icao.int/corsia/corsia-eligible-emissions-units).*
 - **24 November 2026 (reported):** carbon markets company **Karbon-X announced it had joined IATA's Supporting Alliance for CORSIA Eligible Emissions Unit Supply**, one of a number of companies joining the alliance. *Source: company press release.*
 - **18 November 2026 (reported):** **Fastmarkets assessed CORSIA Phase 1 spot units at US$13.00 per tonne**, with bids at US$12.50–12.95. It said more than **55 million tonnes** had been tagged as Phase 1 eligible, still well below forecast demand. *Source: Fastmarkets.*
 - **2 November 2026 (reported):** **S&P Global launched separate price assessments for CORSIA Phase 2 units**, reflecting the move towards the second phase. *Source: market reporting on S&P Global.*
@@ -50,7 +50,7 @@ A decision announced one month can change what an airline can buy the next.
 
 - **September 2026 (confirmed):** IATA estimated that airlines could need **200–250 million units** for the first phase, while only about **72 million units** were covered by **42 compatible Letters of Authorisation** from host countries as of August 2026. *Source: IATA.*
 - **September 2026 (confirmed):** ICAO's **Technical Advisory Body (TAB)** published recommendations from its **2026 assessment cycle**, covering programmes applying to supply units for the **2027–2029 compliance period**. ICAO also published updated **TAB Procedures (version 9)**. *Source: ICAO TAB documents, September 2026.*
-- **August–September 2026 (confirmed):** ICAO's CORSIA newsletter reported that about **44 million units** had been labelled as CORSIA eligible for the first phase, that **four programmes** were approved for 2027–2029 at that point, and that the Council had **conditionally approved the Paris Agreement Crediting Mechanism (PACM)** for both the first phase and 2027–2029. *Source: ICAO CORSIA Newsletter, August–September 2026.*
+- **August–September 2026 (confirmed):** ICAO's CORSIA newsletter reported that about **44 million units** had been labelled as CORSIA eligible for the first phase and that **four programmes** were approved for 2027–2029 at that point. In its September 2026 report, TAB recommended the **Paris Agreement Crediting Mechanism (PACM)** to the Council as conditionally eligible for both periods ([TAB report, p. 4](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/TAB/2026/SECTION-4_TAB-RECOMMENDATIONS_SEPTEMBER-2026.pdf)). *Source: ICAO CORSIA Newsletter, August–September 2026.*
 
 The 72 million figure counts units **covered by government authorisations**, not units already bought and cancelled by airlines. Different sources count labelled supply differently, which explains the gap between ICAO's 44 million and Fastmarkets' 55 million at different dates.
 
@@ -156,7 +156,7 @@ Our guide to [CORSIA carbon credits trading in India](/blog/corsia-carbon-credit
 
 - the **second phase begins on 1 January 2027**, with the first compliance period running from 2027 to 2029
 - first-phase units must be cancelled by **January 2028**
-- the **PACM** is conditionally approved for both the first phase and 2027–2029
+- the **PACM** was recommended by TAB as conditionally eligible for both periods, but is not in ICAO's 15th edition list
 
 **Expected or pending:**
 

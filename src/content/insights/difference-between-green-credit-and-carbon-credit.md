@@ -3,7 +3,7 @@ title: "What Is the Difference Between Green Credit and Carbon Credit? Meaning, 
 excerpt: "Green credits reward specified environmental actions under India's Green Credit Programme. Carbon credits represent tonnes of greenhouse gas reduced or removed. Here is how they differ."
 date: "2026-11-14"
 lastUpdated: "2026-12-09"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "India Carbon Market"

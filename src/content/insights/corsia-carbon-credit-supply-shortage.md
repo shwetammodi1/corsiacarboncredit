@@ -2,8 +2,8 @@
 title: "Why CORSIA Eligible Supply Is Short: Authorisation, Vintage and Project Pipeline Limits"
 excerpt: "Why so few carbon credits qualify for CORSIA: Letters of Authorisation, corresponding adjustments, vintage and start-date limits, a slow project pipeline, and what this means for Indian project developers."
 date: "2026-11-19"
-lastUpdated: "2026-12-24"
-author: "todo-author"
+lastUpdated: "2026-12-26"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Airline Compliance"
@@ -200,7 +200,7 @@ Offsetting is only **one part** of aviation's decarbonisation strategy. It canno
 
 - first-phase units must be cancelled after the 2024–2026 period ends, with industry reporting citing 31 January 2028
 - the second phase starts on 1 January 2027, with participation required for most large aviation States and 134 States listed for 2027
-- the ICAO Council has approved eight programmes for the 2027–2029 period as of November 2026 and conditionally approved the Paris Agreement Crediting Mechanism (PACM)
+- ICAO lists eight programmes for the 2027–2029 period in its 15th edition ([ICAO, 15th edition, 4 November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_November-2026.pdf)); TAB recommended the Paris Agreement Crediting Mechanism (PACM) as conditionally eligible, but it is not on that list
 - authorised supply grew from about 40 million to 72 million units during 2026, according to IATA
 
 **Forecasts and expectations:**

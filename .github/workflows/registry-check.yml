@@ -1,0 +1,28 @@
+# Runs on the 1st of every month. Reports whether a draft project on /corsia-projects/
+# now lists a CORSIA deed on the Verra registry. Report only: it never changes the site.
+name: Monthly registry check
+on:
+  schedule:
+    - cron: "30 3 1 * *" # 09:00 IST on the 1st
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the registry
+        run: node tools/check-registry.mjs > report.md; cat report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Open an issue when a draft project has a CORSIA deed
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -q "DRAFT_WITH_DEED: yes" report.md; then
+            gh issue create --title "Registry check $(date +%Y-%m): a draft project lists a CORSIA deed" --body-file report.md
+          fi

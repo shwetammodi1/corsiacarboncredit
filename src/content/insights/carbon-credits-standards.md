@@ -3,7 +3,7 @@ title: "Carbon Credits Standards: A Complete Guide to Types, Certification and V
 excerpt: "How carbon credit standards work and how Verra, Gold Standard, ACR, Climate Action Reserve and Global Carbon Council compare, plus registries, ICVCM's Core Carbon Principles and CORSIA eligibility."
 date: "2026-11-20"
 lastUpdated: "2026-12-09"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Carbon Market Guides"

@@ -3,7 +3,7 @@ title: "How ICAO Approves Carbon Credit Programmes for CORSIA"
 excerpt: "Which carbon credit programmes ICAO has approved for CORSIA in 2026, how the TAB and Council approve them, what each programme's registry does, the ICAO CORSIA Central Registry, and how to verify an eligible unit."
 date: "2026-11-27"
 lastUpdated: "2026-12-26"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Carbon Market Guides"
@@ -159,7 +159,7 @@ ICAO's April 2026 CORSIA Eligible Emissions Units document lists the following t
 
 ### Conditional approvals and other compliance periods
 
-- **Paris Agreement Crediting Mechanism (PACM):** the UN mechanism under Article 6.4 has **conditional** approval for the First Phase and for 2027–2029. Conditional means some requirements must still be met before its units can be used, and its registry is not yet operating.
+- **Paris Agreement Crediting Mechanism (PACM):** the UN mechanism under Article 6.4. TAB recommended it as **conditionally eligible** for the First Phase and for 2027–2029 ([TAB report, September 2026, p. 4](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/TAB/2026/SECTION-4_TAB-RECOMMENDATIONS_SEPTEMBER-2026.pdf)). It is not listed in ICAO's 15th edition ([ICAO, 15th edition, 4 November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_November-2026.pdf)), and TAB found its registry was not yet operational, so its units cannot be used yet.
 - **2027–2029:** as of November 2026, ICAO lists **eight** programmes: the American Carbon Registry (ACR), Architecture for REDD+ Transactions (ART TREES), Gold Standard and Verra's VCS (including Jurisdictional and Nested REDD+), approved in November 2025, plus the BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL), the World Bank's Forest Carbon Partnership Facility (FCPF), Isometric and Thailand's Premium T-VER, added in November 2026 ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation); [ICAO CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)). Further applications are still being assessed. For each programme's scope and eligible dates, check ICAO's [CORSIA Eligible Emissions Units](https://www.icao.int/corsia/corsia-eligible-emissions-units) page.
 - **Pending decisions:** the TAB made new recommendations in September 2026, and the ICAO Council is expected to consider them. **Recommendations are not approvals** until the Council decides.
 - **Pilot Phase (2021–2023):** a different list of programmes applied, with vintages from 2016 to 2020. Pilot Phase approvals do not carry over automatically.
@@ -287,7 +287,7 @@ Our knowledge-base page on [corresponding adjustments made simple](https://corsi
 ### Confirmed developments
 
 - The TAB published updated procedures (v9) and new recommendations in September 2026.
-- PACM has conditional approval for the First Phase and 2027–2029.
+- PACM: recommended by TAB as conditionally eligible for both periods, but not in ICAO's 15th edition list.
 - ICAO joined the IATA-backed supply alliance in October 2026, which aims to help make 225–250 million units available by spring 2027.
 
 ### Pending or expected
@@ -316,7 +316,7 @@ These trends are expectations, not ICAO decisions.
 ## Frequently Asked Questions
 
 ::: accordion Which carbon credit programmes are approved by ICAO for CORSIA?
-For the First Phase (2024–2026), ICAO's April 2026 document lists ten: ACR, ART, ISFL, CAR, FCPF, the Global Carbon Council, Gold Standard, Isometric, Premium T-VER and Verra's VCS. PACM has conditional approval.
+For the First Phase (2024–2026), ICAO's 15th edition (4 November 2026, pp. 13–22) lists ten: ACR, ART, ISFL, CAR, FCPF, the Global Carbon Council, Gold Standard, Isometric, Premium T-VER and Verra's VCS. PACM is not listed; TAB recommended it as conditionally eligible.
 :::
 
 ::: accordion What role do registries play in CORSIA compliance?

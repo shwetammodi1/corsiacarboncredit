@@ -3,7 +3,7 @@ title: "Carbon Credit Certification: How Validation and Verification Audits Work
 excerpt: "How a carbon project moves from idea to issued credits: choosing a standard and methodology, the PDD, validation, registration, monitoring, verification and issuance."
 date: "2026-11-14"
 lastUpdated: "2026-12-09"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Carbon Market Guides"

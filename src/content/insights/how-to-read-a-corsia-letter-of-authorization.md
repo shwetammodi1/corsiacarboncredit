@@ -2,7 +2,7 @@
 title: "How to read a CORSIA letter of authorization, line by line"
 excerpt: "A plain-English walk through a CORSIA letter of authorization: who signs it, what it authorises, the first transfer clause, caps, vintages and compensation."
 date: "2026-12-26"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Buying Credits"

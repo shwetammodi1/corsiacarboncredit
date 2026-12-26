@@ -2,8 +2,8 @@
 title: "How to Buy CORSIA Eligible Carbon Credits: Buying Channels and Steps"
 excerpt: "A practical buyer's guide to CORSIA eligible carbon credits in 2026: confirming your requirement, checking eligibility, choosing a buying channel, due diligence, contracts, registry transfer, cancellation and reporting."
 date: "2026-11-27"
-lastUpdated: "2026-12-09"
-author: "todo-author"
+lastUpdated: "2026-12-26"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Buying Credits"
@@ -83,7 +83,7 @@ ICAO's April 2026 document on CORSIA eligible emissions units lists ten programm
 - Premium T-VER (Thailand)
 - Verra's Verified Carbon Standard (VCS)
 
-The Paris Agreement Crediting Mechanism has conditional approval. ICAO's Technical Advisory Body made new recommendations in September 2026, and the ICAO Council is expected to consider them, so the list may change. Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) sets out the rules that come with each approval.
+TAB recommended the Paris Agreement Crediting Mechanism as conditionally eligible (September 2026), but it is not listed in ICAO's 15th edition (4 November 2026). ICAO's Technical Advisory Body made new recommendations in September 2026, and the ICAO Council is expected to consider them, so the list may change. Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) sets out the rules that come with each approval.
 
 Two points catch buyers out:
 

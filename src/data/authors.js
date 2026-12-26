@@ -19,9 +19,30 @@
 //   linkedin         Full profile URL.
 //   email            Optional.
 //   worksFor         Employer name.
-//   status           "draft" or "published".
+//   published        true or false. The switch: false keeps the desk byline everywhere.
+//   status           Older switch, "draft" or "published"; used only when `published` is missing.
 //   dummy            true on placeholder entries; the build never publishes an entry with dummy: true.
 export const authors = [
+  {
+    // Real person. Name, role and city are confirmed by the owner. Qualification, years of
+    // experience, photo and LinkedIn come from the owner later: leave them empty, never invent them.
+    // To go live: fill credentials, yearsExperience, bio_short, bio_long, photo, linkedin, then set
+    // published: true. The byline, /author/shwetam-modi/ and Person schema then appear.
+    id: "shwetam-modi",
+    role: "author",
+    name: "Shwetam Modi",
+    jobTitle: "Founder, DS Technoverse",
+    city: "Indore, India",
+    credentials: "",
+    yearsExperience: "",
+    bio_short: "",
+    bio_long: "",
+    expertise: [],
+    photo: "",
+    linkedin: "",
+    worksFor: "DS Technoverse",
+    published: false,
+  },
   {
     id: "todo-author",
     role: "author",

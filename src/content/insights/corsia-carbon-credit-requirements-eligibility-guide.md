@@ -2,8 +2,8 @@
 title: "CORSIA Carbon Credit Requirements: Eligibility Guide"
 excerpt: "Learn CORSIA carbon credit requirements: ICAO eligibility rules, Phase 1 vintages, approved programmes, documentation and steps to verify units before buying."
 date: "2026-10-22"
-lastUpdated: "2026-12-25"
-author: "todo-author"
+lastUpdated: "2026-12-26"
+author: "shwetam-modi"
 reviewedBy: "todo-reviewer"
 reviewedDate: ""
 topic: "CORSIA Fundamentals"
@@ -128,7 +128,7 @@ Unit eligibility follows compliance periods, which are different from airline ob
 
 - **Pilot (2021–2023):** eligible reductions run to 2023 for some programmes and to 2020 for others, with different rules on host-country attestation.
 - **First phase (2024–2026):** reductions from 2021 to 2026, plus the conditions described above.
-- **2027–2029:** as of November 2026, ICAO lists **eight** programmes: the American Carbon Registry (ACR), Architecture for REDD+ Transactions (ART TREES), Gold Standard and Verra's VCS (including Jurisdictional and Nested REDD+), approved in November 2025, plus the BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL), the World Bank's Forest Carbon Partnership Facility (FCPF), Isometric and Thailand's Premium T-VER, added in November 2026 ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation); [ICAO CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)). ICAO's April 2026 edition had already added exclusions for this period, including a requirement to demonstrate baselines set below business-as-usual. The Paris Agreement Crediting Mechanism (PACM) is conditionally approved for 2024–2026 and 2027–2029, but its registry is not yet operating. For each programme's scope and eligible dates, check ICAO's [CORSIA Eligible Emissions Units](https://www.icao.int/corsia/corsia-eligible-emissions-units) page.
+- **2027–2029:** as of November 2026, ICAO lists **eight** programmes: the American Carbon Registry (ACR), Architecture for REDD+ Transactions (ART TREES), Gold Standard and Verra's VCS (including Jurisdictional and Nested REDD+), approved in November 2025, plus the BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL), the World Bank's Forest Carbon Partnership Facility (FCPF), Isometric and Thailand's Premium T-VER, added in November 2026 ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation); [ICAO CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)). ICAO's April 2026 edition had already added exclusions for this period, including a requirement to demonstrate baselines set below business-as-usual. TAB recommended the Paris Agreement Crediting Mechanism (PACM) as conditionally eligible for 2024–2026 and 2027–2029 ([TAB report, September 2026, p. 4](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/TAB/2026/SECTION-4_TAB-RECOMMENDATIONS_SEPTEMBER-2026.pdf)), but it is not listed in ICAO’s 15th edition (4 November 2026), and TAB found its registry was not yet operational. For each programme's scope and eligible dates, check ICAO's [CORSIA Eligible Emissions Units](https://www.icao.int/corsia/corsia-eligible-emissions-units) page.
 
 Requirements change over time. Not every airline has the same obligations, because they depend on routes and the participating States. Monitoring and reporting duties differ from unit eligibility rules. A credit that looks suitable in a general marketplace must still be checked against the rules for its intended use. To see how coverage works, use this self-check on whether your airline is covered by CORSIA.
 

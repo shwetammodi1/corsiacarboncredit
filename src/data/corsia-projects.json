@@ -149,7 +149,8 @@
         "s1",
         "s2",
         "s3"
-      ]
+      ],
+      "registryChecked": "2026-12-26"
     },
     {
       "id": "VCS 2749",
@@ -168,7 +169,8 @@
         "r2749",
         "s5",
         "s3"
-      ]
+      ],
+      "registryChecked": "2026-12-26"
     },
     {
       "id": "VCS 2794",
@@ -186,7 +188,8 @@
       "sources": [
         "r2794",
         "s6"
-      ]
+      ],
+      "registryChecked": "2026-12-26"
     },
     {
       "id": "VCS 4531",
@@ -199,14 +202,15 @@
       "proponent": "GasGreen Asia LLC",
       "registryStatus": "Registered",
       "corsiaLabelledVintages": [],
-      "labelNote": "The Verra registry lists Verra's assessment of the host-country letter of authorization and CORSIA accounting representation documents, one of them for 1,068,083 tonnes (January 2026). A news report (April 2026) says the project received a CORSIA First Phase label. The registry record does not say which vintages carry the label. Check the label on each unit before you buy.",
+      "labelNote": "The Verra registry lists Verra’s assessment of the host-country letter of authorization and CORSIA accounting representation documents filed in 2026. A news report (April 2026) says the project received a CORSIA First Phase label. The registry record does not say which vintages carry the label. Check the label on each unit before you buy.",
       "registryUrl": "https://registry.verra.org/app/projectDetail/VCS/4531",
       "sources": [
         "r4531",
         "s8",
         "s3"
       ],
-      "shortName": "Hududgaz gas leak reduction, Uzbekistan"
+      "shortName": "Hududgaz gas leak reduction, Uzbekistan",
+      "registryChecked": "2026-12-26"
     },
     {
       "id": "VCS 2984",
@@ -219,12 +223,13 @@
       "proponent": "Likano Project Development GmbH",
       "registryStatus": "Registered",
       "corsiaLabelledVintages": [],
-      "labelNote": "The Verra registry lists the host-country letter of authorization (Article 6), Verra's public assessment of it, and CORSIA accounting representation deeds for vintage 2022 (21,536 VCUs), 2023 (216,397 VCUs) and 2024 (246,793 VCUs). A deed is a step towards the label, not the label itself. Check the label on each unit before you buy.",
+      "labelNote": "The Verra registry lists the host-country letter of authorization (Article 6), Verra’s public assessment of it, and CORSIA accounting representation deeds for vintages 2022, 2023 and 2024. A deed is a step towards the label, not the label itself. Check the label on each unit before you buy.",
       "registryUrl": "https://registry.verra.org/app/projectDetail/VCS/2984",
       "sources": [
         "r2984",
         "s3"
-      ]
+      ],
+      "registryChecked": "2026-12-26"
     },
     {
       "id": "VCS 3654",
@@ -243,7 +248,8 @@
         "r3654",
         "s10",
         "s3"
-      ]
+      ],
+      "registryChecked": "2026-12-26"
     }
   ]
 }

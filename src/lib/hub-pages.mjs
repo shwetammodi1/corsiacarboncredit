@@ -132,13 +132,13 @@ ${sourceList({ ...d, sources: d.sources.filter((s) => new Set([...ANSWER_KEYS.fl
   function programmesPage() {
     if (!has.programmes) return;
     const d = D.programmes, sm = srcMap(d);
-    const ST = { approved: "Approved", "not-approved": "Not approved", pending: "Pending", conditional: "Conditional" };
-    const pill = (s) => `<span class="pill pill--${s === "approved" ? "ok" : s === "pending" || s === "conditional" ? "warn" : "muted"}">${ST[s] || esc(s || "—")}</span>`;
+    const ST = { approved: "Approved", "not-approved": "Not approved", pending: "Pending", conditional: "Conditional", recommended: "Recommended by TAB, not listed" };
+    const pill = (s) => `<span class="pill pill--${s === "approved" ? "ok" : s === "pending" || s === "conditional" || s === "recommended" ? "warn" : "muted"}">${ST[s] || esc(s || "—")}</span>`;
     const inner = `${checkedLine(d.checked)}
 ${d.document ? `<p>Taken from ICAO’s document <a href="${esc(d.document.url)}" target="_blank" rel="noopener"><i>${esc(d.document.title)}</i></a>${d.document.edition ? `, ${esc(d.document.edition)}` : ""}${d.document.date ? ` (${shortDate(d.document.date)})` : ""}, and ICAO’s later announcements listed under Sources.</p>` : ""}
 ${filterBox("prog-f", "Search programmes", "Search a programme or condition")}
 <div class="table-scroll"><table class="dtable" data-filter-table="prog-f"><thead><tr><th scope="col">Programme</th><th scope="col">2024–2026</th><th scope="col">2027–2029</th><th scope="col">Main conditions</th><th scope="col">Source</th></tr></thead><tbody>
-${d.programmes.map((p) => `<tr><th scope="row">${esc(p.name)}<br><span class="small muted">${esc(p.registry || "")}</span></th><td>${pill(p.phase1)}</td><td>${pill(p.phase2)}${p.phase2Since ? `<br><span class="small muted">since ${esc(p.phase2Since)}</span>` : ""}</td><td>${p.conditions?.length ? `<ul class="dlist">${p.conditions.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "—"}</td><td>${srcLinks(p.sources, sm)}</td></tr>`).join("\n")}
+${d.programmes.map((p) => `<tr><th scope="row">${esc(p.name)}<br><span class="small muted">${esc(p.registry || "")}</span></th><td>${pill(p.phase1)}</td><td>${pill(p.phase2)}${p.phase2Since ? `<br><span class="small muted">since ${esc(p.phase2Since)}</span>` : ""}</td><td>${p.conditions?.length ? `<ul class="dlist">${p.conditions.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "—"}</td><td>${srcLinks(p.sources, sm)}${p.pages ? `<br><span class="small muted">${esc(p.pages)}</span>` : ""}</td></tr>`).join("\n")}
 </tbody></table></div>
 ${d.pending?.length ? `<h2 class="h3" style="margin-top:36px" id="pending">Pending and conditional</h2><ul class="dlist">${d.pending.map((p) => `<li><b>${esc(p.name)}:</b> ${esc(p.status)} ${srcLinks(p.sources, sm)}</li>`).join("")}</ul>` : ""}
 <p class="small muted" style="margin-top:20px">Conditions are short summaries in our words. Always read the full scope in ICAO’s current document before you rely on it.</p>
@@ -234,7 +234,7 @@ ${sourceList(d)}${disclaimer}${hubBack}`;
       shell({ urlPath: `/corsia-projects/${p.slug}/`, title: `${p.shortName || p.name} (${p.id})`, description: `Public registry information on ${p.name} (${p.id}): country, type, registry owner and CORSIA documents on the registry. Not an offer to sell.`,
         eyebrow: "Project information", heading: `${p.name}`, lede: `${p.id}. Public registry information, checked ${dateFull(d.checked)}.`,
         crumbs: [{ name: "CORSIA projects", url: "/corsia-projects/" }, { name: p.id, url: `/corsia-projects/${p.slug}/` }],
-        inner: `${note}<dl class="kv">${kv.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl><p><a href="${esc(p.registryUrl)}" target="_blank" rel="noopener">Open the registry record ${arrow}</a></p><p class="small">Source: ${srcLinks(p.sources, sm)}</p>${disclaimer}${hubBack}` });
+        inner: `${note}<dl class="kv">${kv.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl><p class="small"><b>Last checked on registry:</b> ${dateFull(p.registryChecked || d.checked)}. <a href="${esc(p.registryUrl)}" target="_blank" rel="noopener">Open the registry record ${arrow}</a></p><p class="small">Source: ${srcLinks(p.sources, sm)}</p>${disclaimer}${hubBack}` });
     }
     shell({ urlPath: "/corsia-projects/", title: "CORSIA projects on the registry", description: "Public registry information on projects whose registry record lists CORSIA documents: letter of authorization and CORSIA deeds. Not offers to sell.", eyebrow: "Data", heading: "CORSIA projects on the registry.", lede: "Projects whose public registry record lists a letter of authorization and CORSIA accounting documents. Always check the label on each unit.",
       inner: `<p class="notebox"><b>Public information from the registry.</b> DS Technoverse does not own these projects, and these pages are not offers to sell.</p><ul class="dlist">${liveProjects.map((p) => `<li><a href="/corsia-projects/${p.slug}/">${esc(p.name)}</a> <span class="mono small">${esc(p.id)}</span>, ${esc(p.country || "")}</li>`).join("")}</ul>${hubBack}` });

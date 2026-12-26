@@ -3,7 +3,7 @@ title: "What Is the Difference Between CORSIA Eligible Credits and Regular Carbo
 excerpt: "The difference between CORSIA eligible credits and regular carbon credits: purpose, ICAO approval, unit conditions, vintage, host-country authorisation, corresponding adjustments, price factors and how to check eligibility."
 date: "2026-11-28"
 lastUpdated: "2026-12-26"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Buying Credits"
@@ -152,7 +152,7 @@ Both come from the same programme and project type. Only Credit A can be used fo
 - **ICAO Council decisions:** the Council decides which programmes to approve and under what conditions.
 - **Scopes and conditions:** each approval lists what is included and excluded.
 
-For the First Phase (2024–2026), ICAO's April 2026 document lists ten programmes: the American Carbon Registry, Architecture for REDD+ Transactions, the BioCarbon Fund ISFL, the Climate Action Reserve, the Forest Carbon Partnership Facility, the Global Carbon Council, Gold Standard, Isometric, Premium T-VER and Verra's VCS. The Paris Agreement Crediting Mechanism has conditional approval.
+For the First Phase (2024–2026), ICAO's April 2026 document lists ten programmes: the American Carbon Registry, Architecture for REDD+ Transactions, the BioCarbon Fund ISFL, the Climate Action Reserve, the Forest Carbon Partnership Facility, the Global Carbon Council, Gold Standard, Isometric, Premium T-VER and Verra's VCS. TAB recommended the Paris Agreement Crediting Mechanism as conditionally eligible (September 2026), but it is not listed in ICAO's 15th edition (4 November 2026).
 
 ### Standard, programme and registry
 

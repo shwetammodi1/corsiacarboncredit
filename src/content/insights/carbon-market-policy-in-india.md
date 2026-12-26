@@ -3,7 +3,7 @@ title: "India's Carbon Market Policy: Direction, Article 6 and What It Means for
 excerpt: "India's carbon market policy explained: why India chose a market-based approach, how it evolved from PAT to the CCTS, its objectives and institutions, and what the roadmap looks like."
 date: "2026-11-17"
 lastUpdated: "2026-12-09"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "India Carbon Market"

@@ -3,7 +3,7 @@ title: "CORSIA Phase 1 Requirements: Everything Airlines Need to Know"
 excerpt: "A practical guide to CORSIA's First Phase (2024–2026): who is covered, monitoring, reporting and verification, the 85% of 2019 baseline, offsetting calculations, eligible emissions units, deadlines and what changes in 2027."
 date: "2026-11-27"
 lastUpdated: "2026-12-26"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Airline Compliance"
@@ -218,7 +218,7 @@ ICAO's April 2026 document lists ten programmes approved for the First Phase:
 - Premium T-VER (Thailand)
 - Verra's Verified Carbon Standard (VCS)
 
-The Paris Agreement Crediting Mechanism has conditional approval.
+TAB recommended the Paris Agreement Crediting Mechanism as conditionally eligible (September 2026), but it is not listed in ICAO's 15th edition (4 November 2026).
 
 ### Programme approval is not unit approval
 

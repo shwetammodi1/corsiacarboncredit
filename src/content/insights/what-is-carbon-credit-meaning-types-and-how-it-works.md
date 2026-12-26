@@ -4,7 +4,7 @@ excerpt: "What is a carbon credit? Learn the meaning, how credits are created, v
 date: "2026-10-20"
 lastUpdated: "2026-12-22"
 faqSchema: true
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: "todo-reviewer"
 reviewedDate: ""
 topic: "CORSIA Fundamentals"

@@ -4,7 +4,7 @@ excerpt: "CORSIA explained from basics to rules: its full form, why ICAO created
 date: "2026-11-13"
 lastUpdated: "2026-12-22"
 faqSchema: true
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "CORSIA Fundamentals"

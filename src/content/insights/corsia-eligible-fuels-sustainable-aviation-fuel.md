@@ -3,7 +3,7 @@ title: "CORSIA Eligible Fuels: How Sustainable Aviation Fuel Reduces Airline Off
 excerpt: "How sustainable aviation fuel supports CORSIA compliance: CORSIA eligible fuels, the sustainability criteria, life cycle emissions, approved certification schemes, and how qualifying fuel reduces an airline's offsetting requirement."
 date: "2026-12-05"
 lastUpdated: "2026-12-09"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Airline Compliance"

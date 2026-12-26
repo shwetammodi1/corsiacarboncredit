@@ -4,7 +4,7 @@ excerpt: "What CORSIA eligible credits and carbon offset units are, how they wor
 date: "2026-11-27"
 lastUpdated: "2026-12-26"
 faqSchema: true
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: "todo-reviewer"
 reviewedDate: ""
 topic: "Buying Credits"
@@ -159,7 +159,7 @@ For all of them, First Phase units must:
 - fall within the programme's **approved scope**
 - carry the programme's **First Phase label**
 
-**Not every credit issued under these programmes is eligible.** The **Paris Agreement Crediting Mechanism (PACM)** has conditional approval. Our guide to [ICAO's eligible emissions units list](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/) profiles each programme in more detail.
+**Not every credit issued under these programmes is eligible.** The **Paris Agreement Crediting Mechanism (PACM)** is not on ICAO's list yet; TAB recommended it as conditionally eligible ([TAB report, September 2026, p. 4](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/TAB/2026/SECTION-4_TAB-RECOMMENDATIONS_SEPTEMBER-2026.pdf)). Our guide to [ICAO's eligible emissions units list](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/) profiles each programme in more detail.
 
 ## CORSIA Eligible Credits for Different Compliance Periods
 
@@ -182,7 +182,7 @@ For all of them, First Phase units must:
 ### Second Phase, first compliance period (2027–2029)
 
 - The **Second Phase** runs from 2027 to 2035. Its first compliance period covers **2027–2029**.
-- As of November 2026, ICAO lists **eight** programmes: the American Carbon Registry (ACR), Architecture for REDD+ Transactions (ART TREES), Gold Standard and Verra's VCS (including Jurisdictional and Nested REDD+), approved in November 2025, plus the BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL), the World Bank's Forest Carbon Partnership Facility (FCPF), Isometric and Thailand's Premium T-VER, added in November 2026 for 2027–2029, the first compliance period of the Second Phase ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation); [ICAO CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)). The Paris Agreement Crediting Mechanism (PACM) is conditionally approved for 2024–2026 and 2027–2029, but its registry is not yet operating. For each programme's scope and eligible dates, check ICAO's [CORSIA Eligible Emissions Units](https://www.icao.int/corsia/corsia-eligible-emissions-units) page.
+- As of November 2026, ICAO lists **eight** programmes: the American Carbon Registry (ACR), Architecture for REDD+ Transactions (ART TREES), Gold Standard and Verra's VCS (including Jurisdictional and Nested REDD+), approved in November 2025, plus the BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL), the World Bank's Forest Carbon Partnership Facility (FCPF), Isometric and Thailand's Premium T-VER, added in November 2026 for 2027–2029, the first compliance period of the Second Phase ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation); [ICAO CORSIA Newsletter, November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_November-2026.pdf)). TAB recommended the Paris Agreement Crediting Mechanism (PACM) as conditionally eligible for 2024–2026 and 2027–2029 ([TAB report, September 2026, p. 4](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/TAB/2026/SECTION-4_TAB-RECOMMENDATIONS_SEPTEMBER-2026.pdf)), but it is not listed in ICAO’s 15th edition (4 November 2026), and TAB found its registry was not yet operational. For each programme's scope and eligible dates, check ICAO's [CORSIA Eligible Emissions Units](https://www.icao.int/corsia/corsia-eligible-emissions-units) page.
 - The ICAO Council extended the vintage window for 2027–2029 in October 2025. Check ICAO's latest document for the exact eligible dates.
 
 **Always check ICAO's document for the compliance period you are buying for, before you buy or cancel units.**

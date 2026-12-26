@@ -3,7 +3,7 @@ title: "How a Project Can Make Its Carbon Credits CORSIA Eligible"
 excerpt: "What makes a carbon credit eligible under ICAO CORSIA standards: the Emissions Unit Eligibility Criteria, TAB and Council approval, unit-level conditions, a buyer's document checklist, reasons credits fail and common misconceptions."
 date: "2026-12-02"
 lastUpdated: "2026-12-26"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Buying Credits"
@@ -106,7 +106,7 @@ Buyers should always check the exact unit against the latest ICAO document.
 
 ### Conditional approvals
 
-ICAO sometimes approves a programme **conditionally**. The programme becomes eligible only once it has met specific requirements set by the Council, such as changes to its rules or procedures. For example, ICAO's April 2026 document lists the Paris Agreement Crediting Mechanism as conditionally approved. Until the conditions are confirmed as met, its units should not be treated as eligible. Buyers considering units from a conditionally approved programme should check the current status in the ICAO document and with the programme, and should make any contract depend on eligibility being confirmed. Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) explains how approvals and their conditions work.
+ICAO sometimes approves a programme **conditionally**. The programme becomes eligible only once it has met specific requirements set by the Council, such as changes to its rules or procedures. For example, in September 2026 TAB recommended the Paris Agreement Crediting Mechanism as conditionally eligible for both periods, and the Global Carbon Council for 2027–2029. Neither is on ICAO's 2027–2029 list in the 15th edition (4 November 2026). Until the conditions are confirmed as met, its units should not be treated as eligible. Buyers considering units from a conditionally approved programme should check the current status in the ICAO document and with the programme, and should make any contract depend on eligibility being confirmed. Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) explains how approvals and their conditions work.
 
 ### Illustrative example (hypothetical)
 

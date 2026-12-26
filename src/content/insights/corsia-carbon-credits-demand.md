@@ -2,7 +2,7 @@
 title: "CORSIA Carbon Credits Demand: Market Trends, Airline Needs and Future Outlook"
 excerpt: "Why airlines need CORSIA-eligible carbon credits, how ICAO rules set demand, what Phase 1 estimates and supply data show, and what buyers should watch next."
 date: "2026-10-23"
-lastUpdated: "2026-12-25"
+lastUpdated: "2026-12-26"
 topic: "Carbon Market Guides"
 tags: ["CORSIA","Carbon credit demand","Airline compliance","Carbon market trends"]
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/9a0f91480e1f794f003f642d95dd430dd8c224ad-1672x940.png?w=1200&auto=format"
@@ -97,7 +97,7 @@ Prices fell as new, lower-cost project types became deliverable, even while the 
 
 ## What Is the Future Outlook for CORSIA Carbon Credits Demand?
 
-Some points are confirmed policy. The first phase ends on 31 December 2026. The second phase (2027–2035) applies to all ICAO Contracting States, with exemptions, and the 85% baseline continues (EASA). As of November 2026, ICAO has approved **eight** programmes for 2027–2029 units: ACR, ART TREES, Gold Standard, Verra's VCS, ISFL, FCPF, Isometric and Premium T-VER ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)), with further applications under review.
+Some points are confirmed policy. The first phase ends on 31 December 2026. The second phase (2027–2035) applies to all ICAO Contracting States, with exemptions, and the 85% baseline continues (EASA). As of November 2026, ICAO has approved **eight** programmes for 2027–2029 units: ACR, ART TREES, Gold Standard, Verra's VCS, ISFL, FCPF, Isometric and Premium T-VER ([ICAO, 15th edition, 4 November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_November-2026.pdf), pp. 23–32), with further applications under review.
 
 Other points are forecasts. IATA has described cumulative requirements through 2035 as nearly 2 billion credits. Whether that happens depends on:
 

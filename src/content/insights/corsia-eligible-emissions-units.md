@@ -3,7 +3,7 @@ title: "How to Read ICAO's CORSIA Eligible Emissions Units List"
 excerpt: "What makes a carbon credit a CORSIA eligible emissions unit: how ICAO and the TAB approve programmes, the eligibility criteria, vintage and phase rules, host-country authorisation, a verification checklist and common mistakes."
 date: "2026-11-13"
 lastUpdated: "2026-12-26"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Buying Credits"
@@ -127,7 +127,7 @@ Some programmes' units must be cancelled in a specific associated registry to re
 
 ![Infographic titled What Are CORSIA Eligible Emissions Units, showing a globe, a CO₂ symbol and wooden blocks labelled carbon credits, emission reductions, avoided emissions and sustainable aviation](/media/what-are-corsia-eligible-emissions-units-1200x675.jpg)
 
-ICAO has also approved programmes for the **2027–2029 compliance period**: eight as of November 2026 ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)), with more applicants under assessment. The Council has conditionally approved the Paris Agreement Crediting Mechanism (PACM). ICAO reported in its August–September 2026 newsletter that about 44 million units were labelled CORSIA eligible for the first phase. Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) sets out the approved list and the rules attached to it.
+ICAO has also approved programmes for the **2027–2029 compliance period**: eight as of November 2026 ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)), with more applicants under assessment. TAB recommended the Paris Agreement Crediting Mechanism (PACM) as conditionally eligible (September 2026), but it is not listed in ICAO's 15th edition (4 November 2026). ICAO reported in its August–September 2026 newsletter that about 44 million units were labelled CORSIA eligible for the first phase. Our page on [CORSIA approved programmes](/blog/corsia-approved-carbon-credits-eligible-programmes-rules/) sets out the approved list and the rules attached to it.
 
 Lists change after every Council decision. A programme's reputation or popularity in the voluntary market does not make it CORSIA eligible. **Always check the latest ICAO document** for the compliance period you are buying for.
 
@@ -162,7 +162,7 @@ A 2019-vintage credit could have been used for the pilot phase, but **cannot be 
 
 - **Pilot phase (2021–2023):** units from activities starting from 2016, with vintages 2016–2020. No host-country authorisation requirement.
 - **First phase (2024–2026):** vintages 2021–2026, with **host-country authorisation** and a **corresponding adjustment** required. Airlines must cancel units for this period by **January 2028**.
-- **Second phase (2027–2035):** assessed **period by period**, starting with **2027–2029**. ICAO had approved eight programmes for 2027–2029 as of November 2026, and the Council has conditionally approved the Paris Agreement Crediting Mechanism.
+- **Second phase (2027–2035):** assessed **period by period**, starting with **2027–2029**. ICAO had approved eight programmes for 2027–2029 as of November 2026. TAB recommended the Paris Agreement Crediting Mechanism as conditionally eligible, but it is not listed in ICAO's 15th edition (4 November 2026).
 
 Conditions can change between phases, and a unit labelled for one phase does not automatically qualify for another. **Rely on the current ICAO document, not older lists or supplier summaries.**
 
@@ -247,7 +247,7 @@ Eligibility is always tied to a compliance period. A unit that qualified for the
 
 - The **second phase begins on 1 January 2027**, with the first compliance period running to 2029.
 - ICAO has approved **eight** programmes for **2027–2029** as of November 2026 and continues to assess new applicants.
-- The Council has conditionally approved the **Paris Agreement Crediting Mechanism**.
+- TAB recommended the **Paris Agreement Crediting Mechanism** as conditionally eligible (September 2026), but it is not listed in ICAO's 15th edition (4 November 2026).
 
 **Market trends and forecasts, not certainties:**
 

@@ -3,7 +3,7 @@ title: "Carbon Offset Providers and Registry Management for CORSIA-Eligible Cred
 excerpt: "How carbon offset providers, crediting programmes and registries differ, how CORSIA eligible credits are issued, transferred and cancelled, and how buyers check them."
 date: "2026-11-16"
 lastUpdated: "2026-12-09"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Buying Credits"

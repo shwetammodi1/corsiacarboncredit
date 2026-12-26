@@ -2,7 +2,7 @@
 title: "Transparency report route or insurance route: how double claiming is covered under CORSIA"
 excerpt: "Two ways programmes cover CORSIA double-claiming risk: proof of the adjustment in a host-country transparency report, or approved insurance until then."
 date: "2026-12-26"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "CORSIA Fundamentals"

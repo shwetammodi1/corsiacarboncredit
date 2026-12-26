@@ -18,7 +18,7 @@ A sole proprietorship is not a company, so it does not appear in the company reg
 
 **Udyam registration.** Many small businesses also register under Udyam, the government's registration for micro, small and medium enterprises. The Udyam portal lets you verify a registration number and see the enterprise name and basic details. Udyam shows that a business has registered. It does not show that it owns any carbon credits.
 
-Ask us for our registration details before you sign, and check them yourself on the official portal.
+Before you sign, ask any counterparty, including us, which business documents they can show, and check what you can yourself on the official portals.
 
 ## Names and numbers must match
 

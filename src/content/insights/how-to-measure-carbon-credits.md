@@ -3,7 +3,7 @@ title: "How Do You Measure Carbon Credits? A Complete Guide to Carbon Emission M
 excerpt: "How carbon credits are measured: CO₂e, baselines, project emissions, leakage, removals, MRV and verification, with worked examples showing how reductions become credits."
 date: "2026-11-17"
 lastUpdated: "2026-12-09"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Carbon Market Guides"

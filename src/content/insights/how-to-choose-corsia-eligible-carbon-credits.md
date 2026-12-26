@@ -3,7 +3,7 @@ title: "Choosing Between CORSIA Eligible Carbon Credits: Quality, Risk and Price
 excerpt: "How airlines can choose the right CORSIA eligible carbon credits: programme approval, compliance period, vintage, host-country authorisation, project quality, registry checks, suppliers, prices and a due diligence checklist."
 date: "2026-12-01"
 lastUpdated: "2026-12-26"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Buying Credits"
@@ -58,7 +58,7 @@ For a fuller explanation, read our guide to [CORSIA eligible carbon credits](/bl
 
 The first check is whether the credit was issued by a programme that ICAO has approved. ICAO publishes this in the document titled **"CORSIA Eligible Emissions Units"**, which lists approved programmes, the compliance periods they are approved for and any conditions or exclusions.
 
-ICAO's **April 2026** edition lists **ten programmes** approved for the First Phase (2024–2026), with the Paris Agreement Crediting Mechanism approved conditionally. For the 2027–2029 compliance period, ICAO lists **eight** programmes as of November 2026: ACR, ART TREES, Gold Standard, Verra's VCS, ISFL, FCPF, Isometric and Premium T-VER ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)). Check the current document for the names and conditions, because the list changes.
+ICAO's **April 2026** edition lists **ten programmes** approved for the First Phase (2024–2026). The Paris Agreement Crediting Mechanism is not listed in ICAO's 15th edition (4 November 2026); TAB recommended it as conditionally eligible. For the 2027–2029 compliance period, ICAO lists **eight** programmes as of November 2026: ACR, ART TREES, Gold Standard, Verra's VCS, ISFL, FCPF, Isometric and Premium T-VER ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)). Check the current document for the names and conditions, because the list changes.
 
 An approved programme can still issue credits that fall outside the approved scope, for example under an excluded methodology or with the wrong vintage. Our guide to [CORSIA approved carbon credit programmes and registries](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) explains how the programme list works.
 

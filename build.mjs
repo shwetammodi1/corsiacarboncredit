@@ -4,7 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { site, categories, sdgs } from "./src/data/site.js";
 import { authors } from "./src/data/authors.js";
-import { page, esc, fmt, arrow, ctaBand, waLink, waIcon, searchIcon, mark, ORG_ID } from "./src/lib/layout.mjs";
+import { page, esc, fmt, arrow, ctaBand, waLink, waIcon, searchIcon, mark, ORG_ID, CF_ANALYTICS_TOKEN } from "./src/lib/layout.mjs";
 import { execFileSync } from "node:child_process";
 import { renderMarkdown, inline, parseFrontmatter } from "./src/lib/markdown.mjs";
 import { loadSanityContent, sanityEnabled, sanityConfig } from "./src/lib/sanity.mjs";
@@ -43,11 +43,16 @@ const PHOTOS = {
 };
 const asOf =new Date().toLocaleDateString("en-GB", { month: "short", year: "numeric" });
 
-// Markdown articles. Files starting with "_" (like _template.md) are skipped.
+// Markdown articles. Files starting with "_" (like _template.md) and files with `status: "draft"` are skipped.
 function loadDir(dir) {
   return fs.readdirSync(path.join(SRC, dir)).filter((f) => f.endsWith(".md") && !f.startsWith("_")).map((f) => {
     const { data, body } = parseFrontmatter(fs.readFileSync(path.join(SRC, dir, f), "utf8").replace(/\r\n/g, "\n"));
     return { slug: f.replace(/\.md$/, ""), ...data, body, file: `src/${dir}/${f}`, source: "markdown" };
+  }).filter((a) => {
+    // `status: "draft"` keeps a post off the site (no page, sitemap, feed or listing) until it is set to "published" or removed.
+    if (String(a.status || "").toLowerCase() !== "draft") return true;
+    console.log(`  ${a.file}: draft, not published${a.plannedPublish ? ` (planned ${a.plannedPublish})` : ""}`);
+    return false;
   });
 }
 
@@ -214,15 +219,17 @@ const AUTHOR_REQUIRED = ["name", "jobTitle", "credentials", "bio_short", "photo"
 // The placeholder is the uppercase word "TODO" (ids such as "todo-author" are fine).
 const filled = (v) => v != null && String(v).trim() !== "" && !/\bTODO\b/.test(String(v));
 const authorById = new Map(authors.map((p) => [p.id, p]));
+// `published: true|false` is the switch; older entries use `status: "published"`.
+const isPublished = (p) => (typeof p.published === "boolean" ? p.published : p.status === "published");
 const authorMissing = (p) => [
   ...AUTHOR_REQUIRED.filter((k) => !filled(p[k])),
   ...(filled(p.photo) && !fs.existsSync(path.join(SRC, "public", p.photo)) ? [`photo file src/public${p.photo}`] : []),
 ];
 for (const p of authors) {
-  const missing = p.status === "published" ? authorMissing(p) : [];
+  const missing = isPublished(p) ? authorMissing(p) : [];
   if (missing.length) console.warn(`  Author "${p.id}" is published but incomplete (${missing.join(", ")}); the desk byline is used instead`);
 }
-const liveAuthor = (id) => { const p = authorById.get(id); return p && !p.dummy && p.status === "published" && !authorMissing(p).length ? p : null; };
+const liveAuthor = (id) => { const p = authorById.get(id); return p && !p.dummy && isPublished(p) && !authorMissing(p).length ? p : null; };
 const DEFAULT_AUTHOR = authors.find((p) => p.role === "author")?.id;
 const postAuthor = (a) => liveAuthor(a.author || DEFAULT_AUTHOR);
 // A reviewer shows only when the post names one in `reviewedBy` and that person is published and complete.
@@ -1800,7 +1807,7 @@ ${phead({ crumbs: [{ label: "Privacy" }], title: "Privacy note" })}
 <h2 id="forms">Enquiry forms</h2><p>The contact form does not send data to our servers. When you press send, it opens WhatsApp or your email app with your message pre-filled; nothing is transmitted until you send it there.</p>
 <p>The <a href="/quote/">Get a CORSIA quote</a> and <a href="/offer-units/">Offer CORSIA units</a> forms are different: when you send one, we store what you entered (your name, company, email, optional WhatsApp number and the details of your request or offer) together with the time and the page you sent it from. It is stored in a database run for us by Cloudflare, and a copy is emailed to our business inbox through Google (Gmail and Google Sheets). We use a one-way code made from your IP address, not the address itself, to limit how many forms one connection can send in an hour; that code is deleted after about an hour. In the same way, a one-way code made from your email address limits how many forms one address can send in ten minutes, and is deleted after ten minutes.</p>
 <p>We use these details only to answer you and to carry out any work you ask for. We do not sell them or use them for advertising. We keep quote and offer enquiries for 12 months from the day you send them; after that they are deleted automatically, from our database and from the Google Sheet. We delete them sooner if you ask.</p>
-<h2 id="third-parties">Third-party services</h2><p>Fonts are served from this website. Pages load project photographs from Unsplash, which receives your IP address when your browser requests them.${TURNSTILE_KEY ? " The quote and offer forms use Cloudflare Turnstile, a check that tells people from automated spam; Cloudflare processes your IP address and basic browser information for it." : ""} Links to directions open Google Maps only when you click them. The buyer and seller intake forms run on a separate platform at ${site.intake.home.replace(/^https:\/\//, "").replace(/\/$/, "")}, which has its own terms.</p>
+<h2 id="third-parties">Third-party services</h2><p>Fonts are served from this website. Pages load project photographs from Unsplash, which receives your IP address when your browser requests them.${TURNSTILE_KEY ? " The quote and offer forms use Cloudflare Turnstile, a check that tells people from automated spam; Cloudflare processes your IP address and basic browser information for it." : ""}${CF_ANALYTICS_TOKEN ? " We count visits with Cloudflare Web Analytics, which is cookie-less: it sets no cookies, does not track you across sites and does not build a profile of you." : ""} Links to directions open Google Maps only when you click them. The buyer and seller intake forms run on a separate platform at ${site.intake.home.replace(/^https:\/\//, "").replace(/\/$/, "")}, which has its own terms.</p>
 <h2 id="storage">Browser storage</h2><p>The marketplace remembers whether you prefer grid or table view in your browser’s local storage. No tracking cookies are set by this site.</p>
 <h2 id="contact">Contact</h2><p>For any request about your data, email <a href="mailto:${site.email}">${site.email}</a>.</p>
 </div></div></section>`;

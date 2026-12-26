@@ -3,7 +3,7 @@ title: "What Is the Difference Between Carbon Credit and Carbon Offset? Meaning,
 excerpt: "A carbon credit is a verified, tradable unit for one tonne of CO₂e. A carbon offset is the use of that unit to compensate for emissions. Here is how the two connect."
 date: "2026-11-14"
 lastUpdated: "2026-12-09"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Carbon Market Guides"

@@ -2,7 +2,7 @@
 title: "CORSIA Approved Carbon Credits: Eligible Programmes & Rules"
 excerpt: "Learn what CORSIA approved carbon credits are, which ICAO-approved programmes may qualify, key vintage rules and how to verify eligible emissions units."
 date: "2026-10-30"
-lastUpdated: "2026-12-25"
+lastUpdated: "2026-12-26"
 topic: "CORSIA Fundamentals"
 tags: []
 image: "https://cdn.sanity.io/images/gai5n7ff/corsia/dfcd23895bd65151185c2f7b611a5c6153a030f3-1672x941.png?w=1200&auto=format"
@@ -35,7 +35,7 @@ ICAO separates two questions: is the programme eligible, and is the individual u
 
 Each approved programme has a “scope of eligibility” in ICAO’s document [*CORSIA Eligible Emissions Units*](https://corsiacarboncredit.in/blog/corsia-carbon-credit-market/). That scope can exclude certain project types, methodologies, unit categories or programme elements. ICAO is explicit that not all units from an approved programme qualify.
 
-According to the 14th edition of the ICAO document (1 April 2026), ten programmes are approved for the first phase (2024–2026), and as of November 2026 ICAO lists **eight** programmes for 2027–2029: the American Carbon Registry (ACR), Architecture for REDD+ Transactions (ART TREES), Gold Standard and Verra's VCS (including Jurisdictional and Nested REDD+), approved in November 2025, plus the BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL), the World Bank's Forest Carbon Partnership Facility (FCPF), Isometric and Thailand's Premium T-VER, added in November 2026 ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)). In its 2026 cycle, TAB assessed further programmes for 2027–2029, and the Council will consider those recommendations, so this list can change. ICAO’s summary tables also flag some programmes as conditionally eligible. Treat any programme not listed below as **requires verification**.
+According to the 15th edition of the ICAO document ([ICAO, 15th edition, 4 November 2026](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_November-2026.pdf)), ten programmes are approved for the first phase (2024–2026, pp. 13–22), and **eight** for 2027–2029 (pp. 23–32): the American Carbon Registry (ACR), Architecture for REDD+ Transactions (ART TREES), Gold Standard and Verra's VCS, approved in November 2025, plus the BioCarbon Fund Initiative for Sustainable Forest Landscapes (ISFL), the World Bank's Forest Carbon Partnership Facility (FCPF), Isometric and Thailand's Premium T-VER, added in the 15th edition. TAB recommended the Global Carbon Council and the Paris Agreement Crediting Mechanism (PACM) as conditionally eligible, and is still assessing seven more programmes, including the Climate Action Reserve ([TAB report, September 2026, p. 4](https://www.icao.int/sites/default/files/environmental-protection/CORSIA/TAB/2026/SECTION-4_TAB-RECOMMENDATIONS_SEPTEMBER-2026.pdf)). None of these is on the 2027–2029 list yet, so this list can change. Treat any programme not listed below as **requires verification**.
 
 **Approved for 2024–2026 and, since November 2025, for 2027–2029**
 
@@ -48,14 +48,14 @@ According to the 14th edition of the ICAO document (1 April 2026), ten programme
 
 ISFL, FCPF, Isometric and Premium T-VER were also approved for 2027–2029 in November 2026 ([ICAO news](https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation)). CAR and GCC are not on the 2027–2029 list. The scopes below are the 2024–2026 scopes.
 
-- **BioCarbon Fund ISFL:** Requires host authorisation, a corresponding adjustment or guarantee, and a reversal-management mechanism. Cancellation for CORSIA goes through the Verra Registry.
+- **BioCarbon Fund ISFL:** Requires host authorisation, a corresponding adjustment or guarantee, and a reversal-management mechanism. Units are issued in the World Bank's CATS registry, and cancellation for CORSIA goes through the ART Registry.
 - **Climate Action Reserve (CAR):** Excludes several categories, including units without sustainable-development reporting and units without a verified corresponding adjustment.
 - **Forest Carbon Partnership Facility (FCPF):** Requires host authorisation, a corresponding adjustment or guarantee, and a reversal-management mechanism. Cancellation goes through the ART Registry.
 - **Global Carbon Council (GCC):** Excludes certain project types (such as REDD, afforestation and CCS), units without host authorisation and large grid-connected renewable projects.
 - **Isometric:** Requires host authorisation. Restrictions apply by protocol category.
 - **Premium T-VER (Thailand):** Premium T-VER Standard units only, with host authorisation and a verified corresponding adjustment.
 
-*Source for all of the above: ICAO, CORSIA Eligible Emissions Units, 14th edition, April 2026. These are summaries, so always read the full scope in ICAO’s document before relying on them.*
+*Source for all of the above: ICAO, CORSIA Eligible Emissions Units, 15th edition, 4 November 2026, pp. 13–32. These are summaries, so always read the full scope in ICAO’s document before relying on them.*
 
 ### What Are the Requirements for CORSIA Eligible Carbon Credits?
 

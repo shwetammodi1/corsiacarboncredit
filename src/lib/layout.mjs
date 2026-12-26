@@ -179,6 +179,9 @@ const breadcrumbGraph = (crumbs) => ({
 
 const ldScript = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, "\\u003c")}</script>`;
 
+// Cloudflare Web Analytics (cookie-less). Loads only when the build has PUBLIC_CF_ANALYTICS_TOKEN.
+export const CF_ANALYTICS_TOKEN = (process.env.PUBLIC_CF_ANALYTICS_TOKEN || "").trim().replace(/[^A-Za-z0-9]/g, "");
+
 export function page({ path, title, fullTitle: exactTitle, description, body, jsonld, ogImage, ogImageAlt, ogType = "website", noindex, preload = "", breadcrumbs, canonical }) {
   // Per-page overrides in src/data/seo.js win over the defaults passed in by the builder.
   const o = seo[path] || {};
@@ -232,7 +235,8 @@ ${body}
 </main>
 ${footer()}
 <a class="wa-float" href="${waLink(`Hi, I found you on ${site.name}${title ? ` (${title})` : ""}. I have a question about carbon credits.`)}" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">${waIcon}<span class="wa-float__label">Chat on WhatsApp</span></a>
-<script src="/assets/main.js?v=${BUILD_ID}" defer></script>
+<script src="/assets/main.js?v=${BUILD_ID}" defer></script>${CF_ANALYTICS_TOKEN ? `
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${esc(CF_ANALYTICS_TOKEN)}"}'></script>` : ""}
 </body>
 </html>
 `;

@@ -8,22 +8,19 @@ Only what the owner alone can give. Nothing on the live site is invented: dummy 
 - [ ] **Carbon team profiles** (real people only): name, qualification, role, LinkedIn link, square photo, in `src/data/authors.js`. Replace a placeholder, set `status: "published"` and remove `dummy: true`. Until then the About page shows three role cards with "Profile coming soon" (`src/data/desk-roles.js`); set a role's `filledBy` to the author id and its card is replaced by the person.
 - [ ] **Search Console 404 list.** The site's own internal links and sitemap have 0 broken URLs (checked 25 Dec 2026, with Sanity content). `/cdn-cgi/l/email-protection` is Cloudflare's and is ignored.
 
-## Needed from Shwetam (copilot prompt, 26 Dec 2026)
+## Needed from Shwetam (updated 26 Dec 2026, owner answers round 4)
 
-- [ ] **A real author** for articles: name, qualification, square photo, LinkedIn (`src/data/authors.js`). New posts show "By the CORSIA Carbon Credit desk" until then.
-- [ ] **About page role cards:** names and roles for the three "Profile coming soon" boxes, or say "hide them".
-- [ ] **Registration number** (GST, Udyam or other), only if you want it shown in Company details and on /verify-us/. None is shown now.
-- [ ] **Yes / no to the weekly market update** (`docs/WEEKLY-UPDATE.md`). It is ready and not switched on.
-- [ ] **Analytics tool for events.** Only Cloudflare Web Analytics is installed, and it cannot record custom events. The site already sends quote_sent, units_offered, questionnaire_finished, download, whatsapp_click, call_click and email_click to Zaraz, Google Analytics or Umami when one is present. Free options: Cloudflare Zaraz (free tier, set up in the Cloudflare dashboard), Google Analytics 4, or Umami Cloud (free hobby plan). Pick one.
-- [ ] **Newsletter sign-up:** say if you want one, and which free tool (e.g. Buttondown free plan, MailerLite free plan).
-- [ ] **ICAO pages could not be opened by our tools** (icao.int blocks automated access). Please check by hand:
-  - whether ICAO's *CORSIA Eligible Emissions Units* has a 15th edition (November 2026). /corsia-eligible-programmes/ cites the 14th edition (April 2026);
-  - the programmes TAB assessed in 2026 for 2027–2029. Search results named BioCarbon Standard, Cercarbono, Climate Action Reserve, COLCX, Puro, PV Climate and Rainbow; not published until confirmed;
-  - ~~whether ICAO lifted the first-phase exclusion of VMR0006 / AMS-II.G~~ **Done 26 Dec 2026:** Verra notice of 20 Nov 2025 says both are now eligible for the first and second phase; for 2027–2029, cookstove units using CDM TOOL 30 for fNRB are not. 12 posts corrected with that source. Confirm against the ICAO document when you can open it;
-  - exact letter dates on the UNFCCC CARP list for the LoA tracker (most rows show no date).
-- [x] **Project pages** checked on the official Verra registry data (26 Dec 2026). Published: VCS 3699, 4531, 2984 (registry lists the LoA, Verra LoA assessment and CORSIA accounting representation deeds). Kept as draft: 2749, 2794, 3654 (no CORSIA deed on the registry yet). Per-vintage labels are not shown on the project record, so the pages tell buyers to check each unit.
-- [ ] **/verify-us/:** check the lines on what the MCA, GST and Udyam searches show against the live portals.
-- [ ] **Articles 4–20** of the list: two or three a week, as the prompt says. Three are published now.
+- [ ] **Author profile:** `shwetam-modi` is in `src/data/authors.js` with name, "Founder, DS Technoverse" and Indore, India, behind `published: false`. All posts already point to it. To go live, send: square photo, short bio (1–2 sentences) and long bio (100–150 words), qualification, years of experience, LinkedIn URL. Then fill those fields and set `published: true`; the byline, /author/shwetam-modi/ and Person schema appear. Until then posts say "By the CORSIA Carbon Credit desk".
+- [ ] **Cloudflare Web Analytics token.** Our Cloudflare login has no Web Analytics permission, so the site could not be created by us. Clicks: Cloudflare dashboard → **Analytics & Logs → Web Analytics → Add a site** → hostname `corsiacarboncredit.in` → choose the manual JS snippet → copy the **token** from `data-cf-beacon={token:…}`. Then either send the token, or set it yourself: **Workers & Pages → corsiacarboncredit → Settings → Variables and secrets → Add → Production → name `PUBLIC_CF_ANALYTICS_TOKEN`**, value = token, save, and redeploy (any push). The beacon and the privacy-page line appear only when the token is set. GA4 and Umami are not used.
+- [ ] **Weekly update pull requests:** the cloud scheduled task runs every Monday 09:00 IST from 28 Dec 2026 and opens a PR on branch `weekly-update/YYYY-MM-DD` (never pushes to `main`). Review and merge; a post in it has `status: "draft"` until you set it live. Manage: https://claude.ai/code/routines/trig_01DsARVhmQ3dTVuzT4Dk6qwa
+- [x] About page role cards: stay "Profile coming soon" (owner, 26 Dec).
+- [x] GST / Udyam: not registered; no number or "GST registered" claim anywhere on the site (owner, 26 Dec).
+- [x] Newsletter: no (owner, 26 Dec). No sign-up form.
+- [x] ICAO documents: owner supplied the 15th edition (4 Nov 2026) and the TAB report (Sept 2026) in `docs/icao/`. /corsia-eligible-programmes/ and posts now follow them, with page numbers.
+- [x] Project pages checked on the Verra registry (26 Dec 2026): VCS 3699, 4531, 2984 published; 2749, 2794, 3654 draft. A GitHub workflow (`.github/workflows/registry-check.yml`, runs on the 1st of each month) reports, and opens an issue, if a draft project lists a CORSIA deed. It never publishes. No price, volume or "available" on any project page.
+- [ ] **Draft articles** (articles 4–20): drafts with `status: "draft"` in `src/content/insights/`. Publish from 12 Jan 2027, at most two a week, on the `plannedPublish` date: remove `status: "draft"`, set `date`/`lastUpdated` to the day, push.
+- [ ] /verify-us/: check the lines on what the MCA, GST and Udyam searches show against the live portals.
+- [ ] Exact letter dates on the UNFCCC CARP list for the LoA tracker (most rows show no date).
 
 ## Owner decisions on record (24–25 Dec 2026)
 
@@ -31,7 +28,7 @@ Only what the owner alone can give. Nothing on the live site is invented: dummy 
 - Turnstile is off; honeypot, 3-second time trap, server-side validation and rate limits are on. Turnstile loads only if `PUBLIC_TURNSTILE_SITE_KEY` is set.
 - Alerts go to dstechnoverse@gmail.com. Live since 25 Dec 2026: Apps Script web app bound to the "CORSIA Enquiries" Sheet, endpoint in the Pages secret `PUBLIC_ENQUIRY_ENDPOINT`; owner confirmed both test alert emails arrived (test rows deleted). Enquiries are kept 12 months, then deleted automatically (KV expiry; monthly Sheet cleanup).
 - Bot Fight Mode stays on; best practices 82 is accepted. The site's own code logs no console errors or warnings.
-- ICAO 2027–2029: eight programmes as of November 2026 (owner-verified), on 14 posts plus one sentence on each of the two backlink pages. First Phase: ten programmes (ICAO newsletter Aug–Sep 2026, ICAO webinar 21 Oct 2026); PACM conditional, registry not yet operating.
+- ICAO 2027–2029: eight programmes as of November 2026 (owner-verified), on 14 posts plus one sentence on each of the two backlink pages. First Phase: ten programmes. **Updated 26 Dec 2026 from ICAO 15th edition:** PACM is not in the ICAO list; TAB recommended it (Sept 2026) as conditionally eligible.
 - Buy requirements: none published; the page stays noindex with its empty state.
 - "Our role" terms: `docs/drafts/our-role-terms-draft.md`, draft for legal review, not on the site. Case study: template only (`docs/templates/case-study-template.md`).
 - Blog merges (`docs/SEO-OVERLAP.md`): no merge, redirect or canonical change until after 6 Jan 2027; the six pairs are interlinked.

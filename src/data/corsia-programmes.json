@@ -2,17 +2,25 @@
   "checked": "2026-12-26",
   "document": {
     "title": "CORSIA Eligible Emissions Units",
-    "edition": "14th edition",
-    "date": "2026-04-01",
-    "url": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf"
+    "edition": "15th edition",
+    "date": "2026-11-04",
+    "url": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_November-2026.pdf"
   },
   "sources": [
     {
       "id": "s2",
-      "title": "CORSIA Eligible Emissions Units (14th edition, April 2026)",
+      "title": "CORSIA Eligible Emissions Units (15th edition, 4 November 2026)",
       "publisher": "ICAO",
-      "url": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf",
-      "published": "2026-04-01",
+      "url": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_November-2026.pdf",
+      "published": "2026-11-04",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s7",
+      "title": "TAB Report, September 2026, Section 4: TAB recommendations",
+      "publisher": "ICAO Technical Advisory Body",
+      "url": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/TAB/2026/SECTION-4_TAB-RECOMMENDATIONS_SEPTEMBER-2026.pdf",
+      "published": "2026-09-17",
       "checked": "2026-12-26"
     },
     {
@@ -51,14 +59,16 @@
       "phase2Since": "2025-11",
       "conditions": [
         "Only ACR Emission Reduction Tonnes (ERTs) qualify.",
-        "California and Washington compliance offset credits are excluded.",
-        "Units need host-country authorisation for use in CORSIA.",
-        "Some large land-use activities in REDD+ countries are excluded."
+        "California and Washington offset credits and California Early Action credits are excluded.",
+        "Reductions from 2021 onward need host-country authorisation.",
+        "Land-use activities in REDD+ countries above 7,000 tonnes a year are excluded.",
+        "For 2027–2029, the baseline must be shown to be below business-as-usual."
       ],
       "sources": [
         "s2",
         "s6"
-      ]
+      ],
+      "pages": "ICAO doc p. 13 and 23"
     },
     {
       "slug": "art-trees",
@@ -75,26 +85,28 @@
       "sources": [
         "s2",
         "s6"
-      ]
+      ],
+      "pages": "ICAO doc p. 13–14 and 24"
     },
     {
       "slug": "isfl",
       "name": "BioCarbon Fund Initiative for Sustainable Forest Landscapes",
       "short": "BioCarbon Fund ISFL",
-      "registry": "Verra Registry (cancellation for CORSIA)",
+      "registry": "Issued in CATS (World Bank); cancelled for CORSIA in the ART Registry",
       "phase1": "approved",
       "phase2": "approved",
       "phase2Since": "2026-11",
       "conditions": [
         "Host-country authorisation is required.",
-        "A corresponding adjustment, or an approved guarantee, must cover the units.",
-        "A mechanism to manage reversals must be in place.",
-        "CORSIA cancellations go through the Verra Registry."
+        "A corresponding adjustment shown in the host country's BTR, or an approved guarantee, must cover the units.",
+        "A reversal management mechanism under World Bank supervision must run to at least 31 December 2037.",
+        "CORSIA cancellations go through the ART Registry."
       ],
       "sources": [
         "s2",
         "s3"
-      ]
+      ],
+      "pages": "ICAO doc p. 14–15 and 24–25"
     },
     {
       "slug": "climate-action-reserve",
@@ -107,17 +119,19 @@
       "conditions": [
         "Units without sustainable-development reporting are excluded.",
         "Units without a verified corresponding adjustment are excluded.",
-        "Still under TAB assessment for 2027–2029."
+        "Not in ICAO's 2027–2029 list. TAB plans to finish its assessment at its January 2027 meeting."
       ],
       "sources": [
-        "s2"
-      ]
+        "s2",
+        "s7"
+      ],
+      "pages": "ICAO doc p. 15–16; TAB report p. 4"
     },
     {
       "slug": "fcpf",
       "name": "Forest Carbon Partnership Facility (World Bank)",
       "short": "FCPF",
-      "registry": "ART Registry (cancellation for CORSIA)",
+      "registry": "Issued in CATS (World Bank); cancelled for CORSIA in the ART Registry",
       "phase1": "approved",
       "phase2": "approved",
       "phase2Since": "2026-11",
@@ -130,7 +144,8 @@
       "sources": [
         "s2",
         "s3"
-      ]
+      ],
+      "pages": "ICAO doc p. 16–17 and 26–27"
     },
     {
       "slug": "global-carbon-council",
@@ -141,14 +156,16 @@
       "phase2": "not-approved",
       "phase2Since": null,
       "conditions": [
-        "REDD, afforestation and carbon capture and storage projects are excluded.",
+        "Nuclear, HFC-23, REDD, afforestation and reforestation, and carbon capture and storage projects are excluded.",
         "Units without host-country authorisation are excluded.",
-        "Large grid-connected renewable energy projects are excluded.",
-        "Not on ICAO's eight-programme list for 2027–2029."
+        "Grid-connected renewable energy above 15 MW is excluded.",
+        "Not in ICAO's 2027–2029 list. TAB recommended it as conditionally eligible for 2027–2029 in September 2026."
       ],
       "sources": [
-        "s2"
-      ]
+        "s2",
+        "s7"
+      ],
+      "pages": "ICAO doc p. 17–18; TAB report p. 3"
     },
     {
       "slug": "gold-standard",
@@ -161,12 +178,14 @@
       "conditions": [
         "Host-country authorisation and a corresponding adjustment (or approved guarantee) are required.",
         "Planned Emission Reductions are excluded.",
-        "Engineered removals are excluded."
+        "Engineered removals and grid-connected renewable energy above 15 MW are excluded.",
+        "For 2027–2029, activities that calculate non-renewable biomass with CDM TOOL 30 are excluded."
       ],
       "sources": [
         "s2",
         "s6"
-      ]
+      ],
+      "pages": "ICAO doc p. 18–19 and 27–28"
     },
     {
       "slug": "isometric",
@@ -178,12 +197,14 @@
       "phase2Since": "2026-11",
       "conditions": [
         "Host-country authorisation is required.",
-        "Restrictions apply depending on the protocol category."
+        "Only some protocols qualify, such as biochar with agricultural or built-environment storage, and direct air capture with saline aquifer or carbonation storage.",
+        "Enhanced weathering, mineralization, marine and reforestation protocols are excluded."
       ],
       "sources": [
         "s2",
         "s3"
-      ]
+      ],
+      "pages": "ICAO doc p. 19–20 and 28–29"
     },
     {
       "slug": "premium-t-ver",
@@ -201,7 +222,8 @@
       "sources": [
         "s2",
         "s3"
-      ]
+      ],
+      "pages": "ICAO doc p. 20–21 and 29–31"
     },
     {
       "slug": "verra-vcs",
@@ -213,33 +235,37 @@
       "phase2Since": "2025-11",
       "conditions": [
         "Host-country authorisation and a corresponding adjustment (or approved guarantee) are required.",
-        "Some methodologies are excluded; check the current edition for which ones.",
-        "Large project-level REDD+ activities are excluded.",
-        "Jurisdictional and Nested REDD+ is covered for 2027–2029."
+        "Grid-connected renewable energy above 15 MW, and VM0052 with VMD0060, are excluded.",
+        "Carbon capture and storage is excluded, except VM0049 with direct air capture and saline or depleted-reservoir storage.",
+        "Project-level REDD+ above 7,000 VCUs a year is excluded, with exceptions for JNR Scenarios 2a and 3 and listed methodologies.",
+        "For 2027–2029, activities that calculate non-renewable biomass with CDM TOOL 30 are excluded."
       ],
       "sources": [
         "s2",
         "s6"
-      ]
+      ],
+      "pages": "ICAO doc p. 21–22 and 31–32"
     },
     {
       "slug": "pacm",
       "name": "Paris Agreement Crediting Mechanism (Article 6.4)",
       "short": "PACM",
-      "registry": "PACM mechanism registry (not yet operating)",
-      "phase1": "conditional",
-      "phase2": "conditional",
+      "registry": "PACM Registry (not yet operational during TAB's review)",
+      "phase1": "recommended",
+      "phase2": "recommended",
       "phase2Since": null,
       "conditions": [
-        "Conditionally approved for 2024–2026 and 2027–2029; further programme action is needed first.",
-        "Its registry is not yet operating, so no units can be labelled yet.",
-        "Not yet in the main programme list of the current edition."
+        "TAB recommended PACM to the Council as conditionally eligible for 2024–2026 and 2027–2029 (September 2026).",
+        "PACM is not listed in ICAO's 15th edition (4 November 2026).",
+        "TAB found the PACM Registry was not yet operational and its interim solution could not support CORSIA cancellations."
       ],
       "sources": [
-        "s5"
-      ]
+        "s7",
+        "s2"
+      ],
+      "pages": "TAB report p. 4 and 24"
     }
   ],
   "pending": [],
-  "note": "Approval status as of November 2026. Conditions summarise the 2024–2026 scope in ICAO’s 14th edition (April 2026); ICAO’s later editions may change them."
+  "note": "Approval status taken from ICAO's 15th edition (4 November 2026) and TAB's September 2026 recommendations. Page numbers are PDF page numbers as a PDF viewer shows them (the number printed on the page is one lower in the ICAO document)."
 }

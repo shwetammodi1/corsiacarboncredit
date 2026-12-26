@@ -2,7 +2,7 @@
 title: "What Is the CCP Label? ICVCM's Core Carbon Principles Explained"
 excerpt: "What the CCP label tells you about a carbon credit, the ten Core Carbon Principles, the two-tick test, which programmes and methodologies qualify, and what it means for buyers and Indian project developers."
 date: "2026-12-16"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Buying Credits"

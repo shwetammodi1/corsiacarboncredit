@@ -2,8 +2,8 @@
 title: "ICAO's Role in CORSIA: Annex 16, the TAB and Eligible Units"
 excerpt: "How ICAO built and runs CORSIA: the organisation behind the scheme, how its Assembly, Council, CAEP and TAB make the rules, the implementation documents, how the scheme works, eligible units, phases and what ICAO does and does not do."
 date: "2026-11-25"
-lastUpdated: "2026-12-24"
-author: "todo-author"
+lastUpdated: "2026-12-26"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "CORSIA Fundamentals"
@@ -224,7 +224,7 @@ Our guide to [CORSIA aviation](https://corsiacarboncredit.in/blog/corsia-aviatio
 **Confirmed updates:**
 
 - The **second phase begins on 1 January 2027**.
-- ICAO has approved **eight** emissions unit programmes for **2027–2029** as of November 2026, and the Council has conditionally approved the **Paris Agreement Crediting Mechanism**.
+- ICAO has approved **eight** emissions unit programmes for **2027–2029** as of November 2026. TAB recommended the **Paris Agreement Crediting Mechanism** as conditionally eligible, but it is not listed in ICAO's 15th edition (4 November 2026).
 - ICAO members adopted a **long-term aspirational goal of net-zero carbon emissions from international aviation by 2050** in 2022.
 - In 2023, ICAO's CAAF/3 conference agreed to aim for a **5% reduction in the carbon intensity** of international aviation fuel by 2030.
 

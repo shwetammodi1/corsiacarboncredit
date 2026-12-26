@@ -3,7 +3,7 @@ title: "Benefits of Carbon Credits for Businesses, Project Owners and Communitie
 excerpt: "What Are Carbon Credits? Learn the meaning, types, how they work, voluntary vs compliance markets, benefits, challenges and their role in business and aviation."
 date: "2026-11-09"
 lastUpdated: "2026-12-09"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "CORSIA Fundamentals"

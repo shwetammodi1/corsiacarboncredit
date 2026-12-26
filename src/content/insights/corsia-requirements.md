@@ -3,7 +3,7 @@ title: "CORSIA Requirements Checklist: Who Is Covered, Who Is Exempt and What to
 excerpt: "Every CORSIA requirement explained by compliance area: who must comply, monitoring plans and fuel methods, annual reporting, verification, offsetting and eligible units, phase rules, enforcement and common mistakes."
 date: "2026-11-25"
 lastUpdated: "2026-12-24"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Airline Compliance"

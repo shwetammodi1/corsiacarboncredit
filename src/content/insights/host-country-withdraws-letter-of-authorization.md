@@ -2,7 +2,7 @@
 title: "What happens if a host country withdraws its letter after you buy CORSIA units"
 excerpt: "If a host country withdraws its CORSIA letter, units already first transferred are protected by default. Others rely on programme compensation rules."
 date: "2026-12-26"
-author: "todo-author"
+author: "shwetam-modi"
 reviewedBy: ""
 reviewedDate: ""
 topic: "Buying Credits"
