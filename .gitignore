@@ -8,3 +8,6 @@ studio/.sanity/
 .secrets/
 apps-script/.clasp.json
 apps-script/Secrets.gs
+
+# ICAO documents supplied by the owner for reference; not kept in the repo
+docs/icao/

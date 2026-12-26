@@ -228,7 +228,7 @@ ${sourceList(d)}${disclaimer}${hubBack}`;
   function projectPages() {
     if (!liveProjects.length) return;
     const d = D.projects, sm = srcMap(d);
-    const note = `<p class="notebox"><b>Public information from the registry.</b> DS Technoverse does not own this project, and this page is not an offer to sell.</p>`;
+    const note = `<p class="notebox"><b>Public information from the registry.</b> DS Technoverse does not own this project, and this page is not an offer to sell.</p><p class="small">Project details are taken from the public Verra registry. DS Technoverse is not affiliated with these project owners and does not hold these units unless stated.</p>`;
     for (const p of liveProjects) {
       const kv = [["Registry ID", p.id], ["Country", p.country], ["Type", p.type], ["Methodology", p.methodology], ["Registry owner", p.proponent], ["Registry status", p.registryStatus], ["CORSIA-labelled vintages", p.corsiaLabelledVintages?.length ? p.corsiaLabelledVintages.join(", ") : null], ["Label and authorisation", p.labelNote]].filter(([, v]) => v);
       shell({ urlPath: `/corsia-projects/${p.slug}/`, title: `${p.shortName || p.name} (${p.id})`, description: `Public registry information on ${p.name} (${p.id}): country, type, registry owner and CORSIA documents on the registry. Not an offer to sell.`,
@@ -237,7 +237,7 @@ ${sourceList(d)}${disclaimer}${hubBack}`;
         inner: `${note}<dl class="kv">${kv.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl><p class="small"><b>Last checked on registry:</b> ${dateFull(p.registryChecked || d.checked)}. <a href="${esc(p.registryUrl)}" target="_blank" rel="noopener">Open the registry record ${arrow}</a></p><p class="small">Source: ${srcLinks(p.sources, sm)}</p>${disclaimer}${hubBack}` });
     }
     shell({ urlPath: "/corsia-projects/", title: "CORSIA projects on the registry", description: "Public registry information on projects whose registry record lists CORSIA documents: letter of authorization and CORSIA deeds. Not offers to sell.", eyebrow: "Data", heading: "CORSIA projects on the registry.", lede: "Projects whose public registry record lists a letter of authorization and CORSIA accounting documents. Always check the label on each unit.",
-      inner: `<p class="notebox"><b>Public information from the registry.</b> DS Technoverse does not own these projects, and these pages are not offers to sell.</p><ul class="dlist">${liveProjects.map((p) => `<li><a href="/corsia-projects/${p.slug}/">${esc(p.name)}</a> <span class="mono small">${esc(p.id)}</span>, ${esc(p.country || "")}</li>`).join("")}</ul>${hubBack}` });
+      inner: `<p class="notebox"><b>Public information from the registry.</b> DS Technoverse does not own these projects, and these pages are not offers to sell.</p><p class="small">Project details are taken from the public Verra registry. DS Technoverse is not affiliated with these project owners and does not hold these units unless stated.</p><ul class="dlist">${liveProjects.map((p) => `<li><a href="/corsia-projects/${p.slug}/">${esc(p.name)}</a> <span class="mono small">${esc(p.id)}</span>, ${esc(p.country || "")}</li>`).join("")}</ul>${hubBack}` });
   }
 
   // ------------------------------------------------------------ question hub
