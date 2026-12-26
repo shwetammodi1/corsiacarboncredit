@@ -19,6 +19,7 @@ A **Claude Code scheduled task** (cloud routine) on the owner's existing Claude 
 5. If nothing is confirmed: write no post. Push the branch with one small note file `docs/weekly/YYYY-MM-DD.md` that says "No update this week" and lists what was checked, and open a pull request with the description "No update this week".
 6. Never merge the pull request. Never push to `main`.
 7. The workflow `.github/workflows/weekly-pr-check.yml` then reviews the PR and comments a ✅/⚠️/❌ checklist: build and tests, a source link on every line with a number or date, external links, source dates within 30 days, banned words, the two backlink pages untouched, and a new post of 300–900 words. Write the post to pass it.
+8. Because GitHub Actions may not run (on 26 Dec 2026 the GitHub account showed "locked due to a billing issue"), the routine also runs the same check itself after opening the PR: `BUILD_OUTCOME=success TEST_OUTCOME=success node tools/check-weekly-pr.mjs --base origin/main --out report.md` (only after build and tests really passed), and posts `report.md` as a PR comment. If the check shows ❌, fix the branch and run it again.
 
 ## Rules the routine must keep
 
