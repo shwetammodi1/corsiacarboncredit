@@ -2,7 +2,7 @@
 title: "CORSIA Phase 1 Requirements: Everything Airlines Need to Know"
 excerpt: "A practical guide to CORSIA's First Phase (2024–2026): who is covered, monitoring, reporting and verification, the 85% of 2019 baseline, offsetting calculations, eligible emissions units, deadlines and what changes in 2027."
 date: "2026-11-27"
-lastUpdated: "2026-12-24"
+lastUpdated: "2026-12-26"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -222,7 +222,7 @@ The Paris Agreement Crediting Mechanism has conditional approval.
 
 ### Programme approval is not unit approval
 
-Some methodologies are excluded. For example, Verra methodologies VMR0006 and AMS-II.G are excluded for the First Phase. Units must also meet the vintage, authorisation and labelling conditions.
+Some methodologies can be excluded. ICAO first excluded Verra's cookstove methodologies VMR0006 and AMS-II.G for the First Phase, then lifted that exclusion ([Verra, 20 Nov 2025](https://verra.org/program-notice/icaos-approves-the-vcs-program-for-second-phase-of-corsia-the-details/)). Units must also meet the vintage, authorisation and labelling conditions.
 
 Our guide to [ICAO's eligible emissions units list](https://corsiacarboncredit.in/blog/corsia-eligible-emissions-units/) explains the programmes and conditions in more detail.
 

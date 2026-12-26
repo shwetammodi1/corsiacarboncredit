@@ -2,7 +2,7 @@
 title: "How to Read ICAO's CORSIA Eligible Emissions Units List"
 excerpt: "What makes a carbon credit a CORSIA eligible emissions unit: how ICAO and the TAB approve programmes, the eligibility criteria, vintage and phase rules, host-country authorisation, a verification checklist and common mistakes."
 date: "2026-11-13"
-lastUpdated: "2026-12-24"
+lastUpdated: "2026-12-26"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -121,7 +121,7 @@ According to ICAO's *CORSIA Eligible Emissions Units* document (April 2026 editi
 - **Premium T-VER (Thailand):** the premium tier of Thailand's voluntary emission reduction programme, run by the Thailand Greenhouse Gas Management Organization.
 - **Verra's Verified Carbon Standard (VCS):** the largest crediting programme by volume of credits issued.
 
-**Each approval has its own conditions.** For example, ICAO's first-phase conditions exclude some Verra methodologies, such as VMR0006 and AMS-II.G, so credits issued under them cannot be labelled for the first phase, even though Verra is an approved programme. Other conditions cover the eligible activity types, dates and the registry where units must be cancelled.
+**Each approval has its own conditions.** For example, Verra is an approved programme, but for 2027–2029 its cookstove units that calculate fNRB with CDM TOOL 30 cannot be labelled ([Verra, 20 Nov 2025](https://verra.org/program-notice/icaos-approves-the-vcs-program-for-second-phase-of-corsia-the-details/)). Other conditions cover the eligible activity types, dates and the registry where units must be cancelled.
 
 Some programmes' units must be cancelled in a specific associated registry to remain eligible.
 

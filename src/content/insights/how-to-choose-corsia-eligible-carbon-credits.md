@@ -2,7 +2,7 @@
 title: "Choosing Between CORSIA Eligible Carbon Credits: Quality, Risk and Price"
 excerpt: "How airlines can choose the right CORSIA eligible carbon credits: programme approval, compliance period, vintage, host-country authorisation, project quality, registry checks, suppliers, prices and a due diligence checklist."
 date: "2026-12-01"
-lastUpdated: "2026-12-24"
+lastUpdated: "2026-12-26"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -98,7 +98,7 @@ Two eligible units can come from very different projects. Review the project doc
 
 - **Project type and location:** for example landfill gas in one country or forest conservation in another.
 - **Activity:** whether the project **reduces** emissions, such as capturing methane, or **removes** CO₂, such as growing trees or storing carbon.
-- **Methodology:** the approved rulebook used to calculate reductions. Some methodologies are excluded from CORSIA. For example, ICAO excluded Verra's VMR0006 (cookstoves) and AMS-II.G methodologies for the First Phase.
+- **Methodology:** the approved rulebook used to calculate reductions. Some methodologies are excluded from CORSIA. For example, for 2027–2029 Verra cookstove units that calculate fNRB with CDM TOOL 30 are not eligible ([Verra, 20 Nov 2025](https://verra.org/program-notice/icaos-approves-the-vcs-program-for-second-phase-of-corsia-the-details/)).
 - **Baseline and additionality:** what would have happened without the project, and evidence that the project depends on carbon finance.
 - **Monitoring and verification:** how results are measured and whether an accredited third party verified them.
 - **Leakage and permanence, where relevant:** whether emissions could shift elsewhere, and how reversals, such as forest fires, are managed.

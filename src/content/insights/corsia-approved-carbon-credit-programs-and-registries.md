@@ -2,7 +2,7 @@
 title: "How ICAO Approves Carbon Credit Programmes for CORSIA"
 excerpt: "Which carbon credit programmes ICAO has approved for CORSIA in 2026, how the TAB and Council approve them, what each programme's registry does, the ICAO CORSIA Central Registry, and how to verify an eligible unit."
 date: "2026-11-27"
-lastUpdated: "2026-12-24"
+lastUpdated: "2026-12-26"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -155,7 +155,7 @@ ICAO's April 2026 CORSIA Eligible Emissions Units document lists the following t
 - **What it is:** the largest crediting programme by volume of credits issued.
 - **Framework:** issues Verified Carbon Units (VCUs) across many project types.
 - **Registry:** the Verra Registry.
-- **ICAO status:** approved for the First Phase, with exclusions. Under ICAO's conditions, methodologies including **VMR0006** and **AMS-II.G** are excluded for the First Phase.
+- **ICAO status:** approved for the First Phase and the 2027–2029 period, with conditions. ICAO first excluded the cookstove methodologies **VMR0006** and **AMS-II.G**, then lifted that exclusion for both phases. For 2027–2029, cookstove units that calculate fNRB with CDM TOOL 30 are not eligible ([Verra, 20 Nov 2025](https://verra.org/program-notice/icaos-approves-the-vcs-program-for-second-phase-of-corsia-the-details/)).
 
 ### Conditional approvals and other compliance periods
 

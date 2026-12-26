@@ -2,7 +2,7 @@
 title: "How Can Airlines Meet Their CORSIA Carbon Offset Obligations? A CORSIA Compliance Guide"
 excerpt: "How airlines meet their CORSIA carbon offset obligations step by step: who is covered, MRV, how obligations are calculated, eligible fuels, sourcing, buying and cancelling eligible units, roles, phases, challenges and a checklist."
 date: "2026-11-28"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-26"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -147,7 +147,7 @@ The airline reported 1.86 million tonnes of covered emissions over the period, s
 
 - **Eligibility criteria:** ICAO's **Emissions Unit Eligibility Criteria** cover additionality, quantification, verification, permanence and avoiding double counting.
 - **Approved programmes:** ICAO's April 2026 document lists ten programmes for the First Phase, including ACR, ART, the Climate Action Reserve, the Global Carbon Council, Gold Standard, Isometric and Verra's VCS.
-- **Programme conditions:** each approval has a scope and exclusions. For example, Verra's VMR0006 and AMS-II.G methodologies are excluded for the First Phase.
+- **Programme conditions:** each approval has a scope and exclusions. For example, for 2027–2029 Verra cookstove units that calculate fNRB with CDM TOOL 30 are not eligible ([Verra, 20 Nov 2025](https://verra.org/program-notice/icaos-approves-the-vcs-program-for-second-phase-of-corsia-the-details/)).
 - **Vintage:** First Phase units must have vintages from **2021 to 2026**, from activities starting on or after **1 January 2016**.
 - **Host-country authorisation:** First Phase units need a **Letter of Authorisation**.
 - **Corresponding adjustments:** the host country must apply one, or the programme must provide an approved compensation arrangement such as insurance.

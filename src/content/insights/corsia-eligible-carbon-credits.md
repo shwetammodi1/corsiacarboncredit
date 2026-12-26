@@ -2,7 +2,7 @@
 title: "CORSIA Eligible Credits and CORSIA Carbon Offset Units: A Complete Guide"
 excerpt: "What CORSIA eligible credits and carbon offset units are, how they work from issuance to cancellation, what makes a credit eligible, which programmes supply them, how eligibility differs by compliance period, and how to verify units."
 date: "2026-11-27"
-lastUpdated: "2026-12-25"
+lastUpdated: "2026-12-26"
 faqSchema: true
 author: "todo-author"
 reviewedBy: "todo-reviewer"
@@ -116,7 +116,7 @@ For the First Phase (2024–2026), units need a **Letter of Authorisation** from
 
 ### Programme-specific conditions and exclusions
 
-Each approval has its own **scope**. ICAO may exclude certain methodologies, activity types or dates. For example, Verra methodologies **VMR0006** and **AMS-II.G** are excluded for the First Phase.
+Each approval has its own **scope**. ICAO may exclude certain methodologies, activity types or dates. For example, ICAO first excluded Verra's cookstove methodologies **VMR0006** and **AMS-II.G**, then lifted that exclusion. For 2027–2029, cookstove units that calculate fNRB with CDM TOOL 30 are not eligible ([Verra, 20 Nov 2025](https://verra.org/program-notice/icaos-approves-the-vcs-program-for-second-phase-of-corsia-the-details/)).
 
 ## Difference Between CORSIA Eligible Credits and Regular Voluntary Carbon Credits
 
@@ -149,7 +149,7 @@ A voluntary credit can be high quality and still be ineligible for CORSIA, for e
 | Gold Standard | Projects with sustainable development benefits alongside climate impact | Focuses on co-benefits |
 | Isometric | Carbon removal | Removal-focused |
 | Premium T-VER | Projects in Thailand | Premium tier, run by the Thailand Greenhouse Gas Management Organization |
-| Verra's Verified Carbon Standard (VCS) | A wide range of project types | Largest by volume; some methodologies excluded for the First Phase |
+| Verra's Verified Carbon Standard (VCS) | A wide range of project types | Largest by volume; some project types excluded, such as large renewable energy above 15 MW in the First Phase |
 
 For all of them, First Phase units must:
 

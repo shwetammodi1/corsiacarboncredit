@@ -2,7 +2,7 @@
 title: "CORSIA Carbon Credit Verification: Standards, Process and Requirements"
 excerpt: "How CORSIA carbon credit verification works: validation and verification of projects, the standards and programme rules behind them, ICAO's programme assessment, required documents, the step-by-step process and buyer eligibility checks."
 date: "2026-11-28"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-26"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -203,7 +203,7 @@ Requirements vary because methodologies differ. For example, a forestry project 
 - **TAB recommendations:** the TAB recommends whether to approve each programme, for which period and with what conditions.
 - **ICAO Council decisions:** the Council decides.
 - **Publication:** ICAO publishes approved programmes and their conditions in its *CORSIA Eligible Emissions Units* document.
-- **Scopes and exclusions:** each approval lists what is covered. For example, Verra's VMR0006 and AMS-II.G methodologies are excluded for the First Phase.
+- **Scopes and exclusions:** each approval lists what is covered. For example, for 2027–2029 Verra cookstove units that calculate fNRB with CDM TOOL 30 are not eligible ([Verra, 20 Nov 2025](https://verra.org/program-notice/icaos-approves-the-vcs-program-for-second-phase-of-corsia-the-details/)).
 
 **Each unit must still meet** the approved scope, vintage, authorisation and labelling conditions. Our guide to [how ICAO approves carbon programmes](https://corsiacarboncredit.in/blog/corsia-approved-carbon-credit-programs-and-registries/) profiles each programme.
 

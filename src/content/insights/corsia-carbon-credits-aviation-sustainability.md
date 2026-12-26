@@ -2,7 +2,7 @@
 title: "Why Are CORSIA Eligible Carbon Credits Important for Aviation Sustainability?"
 excerpt: "Why CORSIA eligible carbon credits matter for aviation sustainability: addressing emissions that cannot yet be cut, funding verified projects, environmental integrity, co-benefits, how they work with sustainable aviation fuels and their limits."
 date: "2026-11-28"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-26"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -157,7 +157,7 @@ The practical chain:
 - **Examples:** efficient cookstoves, biochar and enhanced weathering. Isometric, approved for the First Phase, focuses on carbon removal.
 - **Integrity considerations:** each methodology has its own measurement and permanence challenges.
 
-**No project category qualifies for CORSIA automatically.** For example, Verra's VMR0006 (cookstoves) and AMS-II.G methodologies are excluded for the First Phase.
+**No project category qualifies for CORSIA automatically.** For example, for 2027–2029 Verra cookstove units that calculate fNRB with CDM TOOL 30 are not eligible ([Verra, 20 Nov 2025](https://verra.org/program-notice/icaos-approves-the-vcs-program-for-second-phase-of-corsia-the-details/)).
 
 ## How Does ICAO Ensure the Environmental Integrity of CORSIA Carbon Credits?
 

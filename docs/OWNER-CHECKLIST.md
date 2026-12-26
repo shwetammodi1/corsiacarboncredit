@@ -19,9 +19,9 @@ Only what the owner alone can give. Nothing on the live site is invented: dummy 
 - [ ] **ICAO pages could not be opened by our tools** (icao.int blocks automated access). Please check by hand:
   - whether ICAO's *CORSIA Eligible Emissions Units* has a 15th edition (November 2026). /corsia-eligible-programmes/ cites the 14th edition (April 2026);
   - the programmes TAB assessed in 2026 for 2027–2029. Search results named BioCarbon Standard, Cercarbono, Climate Action Reserve, COLCX, Puro, PV Climate and Rainbow; not published until confirmed;
-  - whether ICAO lifted the first-phase exclusion of VMR0006 / AMS-II.G (a Verra notice says so). Our eligibility posts may be out of date;
+  - ~~whether ICAO lifted the first-phase exclusion of VMR0006 / AMS-II.G~~ **Done 26 Dec 2026:** Verra notice of 20 Nov 2025 says both are now eligible for the first and second phase; for 2027–2029, cookstove units using CDM TOOL 30 for fNRB are not. 12 posts corrected with that source. Confirm against the ICAO document when you can open it;
   - exact letter dates on the UNFCCC CARP list for the LoA tracker (most rows show no date).
-- [ ] **Labelled project pages** (VCS 3699, 2749, 2794, 4531, 2984, 3654) are drafts in `src/data/corsia-projects.json`. The facts come from a third-party registry copy, because the Verra registry did not load for our tools. Check each on registry.verra.org, then set `"status": "published"`.
+- [x] **Project pages** checked on the official Verra registry data (26 Dec 2026). Published: VCS 3699, 4531, 2984 (registry lists the LoA, Verra LoA assessment and CORSIA accounting representation deeds). Kept as draft: 2749, 2794, 3654 (no CORSIA deed on the registry yet). Per-vintage labels are not shown on the project record, so the pages tell buyers to check each unit.
 - [ ] **/verify-us/:** check the lines on what the MCA, GST and Udyam searches show against the live portals.
 - [ ] **Articles 4–20** of the list: two or three a week, as the prompt says. Three are published now.
 

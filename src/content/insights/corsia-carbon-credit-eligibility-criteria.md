@@ -2,7 +2,7 @@
 title: "ICAO's Emissions Unit Criteria: Each CORSIA Criterion Explained"
 excerpt: "CORSIA carbon credit eligibility criteria explained: ICAO's programme design elements and integrity criteria, how TAB and the ICAO Council approve programmes, and the unit-level conditions on dates, scope, registries and authorisation."
 date: "2026-12-01"
-lastUpdated: "2026-12-24"
+lastUpdated: "2026-12-26"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -142,7 +142,7 @@ Programmes need a secure **registry** that records each unit's issuance, holder,
 - Its **activity type, methodology and unit type** must not be excluded.
 - **Registry and documentation requirements**, such as a CORSIA eligible label, must be met.
 
-**Programme approval alone does not guarantee that every credit issued under that programme can be used for CORSIA.** For example, ICAO excluded Verra's VMR0006 (cookstoves) and AMS-II.G methodologies for the First Phase, even though Verra's Verified Carbon Standard is an approved programme.
+**Programme approval alone does not guarantee that every credit issued under that programme can be used for CORSIA.** For example, Verra's Verified Carbon Standard is approved, but for 2027–2029 its cookstove units that calculate fNRB with CDM TOOL 30 are not eligible ([Verra, 20 Nov 2025](https://verra.org/program-notice/icaos-approves-the-vcs-program-for-second-phase-of-corsia-the-details/)).
 
 ### Illustrative example (hypothetical)
 

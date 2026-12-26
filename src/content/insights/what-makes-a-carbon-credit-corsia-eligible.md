@@ -2,7 +2,7 @@
 title: "How a Project Can Make Its Carbon Credits CORSIA Eligible"
 excerpt: "What makes a carbon credit eligible under ICAO CORSIA standards: the Emissions Unit Eligibility Criteria, TAB and Council approval, unit-level conditions, a buyer's document checklist, reasons credits fail and common misconceptions."
 date: "2026-12-02"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-26"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -95,7 +95,7 @@ How each criterion applies depends on the programme and the activity type. For e
 **No.** Programme approval is not approval of every unit. Eligibility also depends on:
 
 - **the approved scope:** which activities and unit types the approval covers,
-- **activity types and methodologies:** some can be excluded, such as Verra's VMR0006 (cookstoves) and AMS-II.G methodologies for the First Phase,
+- **activity types and methodologies:** some can be excluded, such as Verra cookstove units that calculate fNRB with CDM TOOL 30, for 2027–2029 ([Verra, 20 Nov 2025](https://verra.org/program-notice/icaos-approves-the-vcs-program-for-second-phase-of-corsia-the-details/)),
 - **unit type:** some unit categories may fall outside the approval,
 - **vintage and eligible unit dates:** for the First Phase, units generally need vintages from 2021 to 2026,
 - **crediting-period start dates:** First Phase units generally come from activities starting on or after 1 January 2016,
@@ -115,7 +115,7 @@ ICAO sometimes approves a programme **conditionally**. The programme becomes eli
 A buyer is offered two credits from the **same ICAO-approved programme**, for use in the First Phase:
 
 - **Credit A:** a landfill gas project, vintage 2023, using an approved methodology, with a host-country Letter of Authorisation and a CORSIA First Phase label in the registry. **Eligible.**
-- **Credit B:** a cookstove project, vintage 2020, under a methodology excluded for the First Phase, with no authorisation. **Not eligible**, on three separate grounds: vintage, methodology and authorisation.
+- **Credit B:** a cookstove project, vintage 2020, with no authorisation. **Not eligible**, on two separate grounds: vintage and authorisation.
 
 Both are validly issued by the programme, and both may be of good quality for voluntary use. Only Credit A meets the CORSIA conditions.
 

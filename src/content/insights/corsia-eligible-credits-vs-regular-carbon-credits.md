@@ -2,7 +2,7 @@
 title: "What Is the Difference Between CORSIA Eligible Credits and Regular Carbon Credits?"
 excerpt: "The difference between CORSIA eligible credits and regular carbon credits: purpose, ICAO approval, unit conditions, vintage, host-country authorisation, corresponding adjustments, price factors and how to check eligibility."
 date: "2026-11-28"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-26"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -89,7 +89,7 @@ The differences in detail:
 
 ### Project and methodology restrictions
 
-- **CORSIA eligible credits:** limited to approved scopes. For example, Verra methodologies VMR0006 and AMS-II.G are excluded for the First Phase.
+- **CORSIA eligible credits:** limited to approved scopes. For example, for 2027–2029 Verra cookstove units that calculate fNRB with CDM TOOL 30 are not eligible ([Verra, 20 Nov 2025](https://verra.org/program-notice/icaos-approves-the-vcs-program-for-second-phase-of-corsia-the-details/)).
 - **Regular credits:** any methodology the programme approves.
 
 ### Vintage and issuance dates
@@ -126,7 +126,7 @@ The differences in detail:
 - **The programme is not approved** for the relevant compliance period.
 - **The project activity is outside** the programme's approved scope.
 - **The vintage is outside** the eligible dates, for example a 2019 vintage for the First Phase.
-- **The methodology is excluded**, such as Verra's VMR0006 for the First Phase.
+- **The methodology is excluded**, such as Verra cookstove units that use CDM TOOL 30 for 2027–2029.
 - **Host-country authorisation is missing**, or no corresponding adjustment or compensation arrangement exists.
 - **Double-counting risks** have not been addressed.
 - **The unit lacks the CORSIA label** for the period in the registry.

@@ -1,95 +1,249 @@
 {
   "checked": "2026-12-26",
   "sources": [
-    {"id": "s1", "title": "Verra Applies First CORSIA Labels to Credits", "publisher": "Verra", "url": "https://verra.org/verra-applies-first-corsia-labels-to-credits/", "published": "2026-01-30", "checked": "2026-12-26"},
-    {"id": "s2", "title": "DelAgua Improved Cookstove Grouped Project (public comment listing)", "publisher": "Verra", "url": "https://verra.org/projects_public_comm/delagua-improved-cookstove-grouped-project", "published": "2022-11-10", "checked": "2026-12-26"},
-    {"id": "s3", "title": "The VCS Under CORSIA", "publisher": "Verra", "url": "https://verra.org/programs/verified-carbon-standard/vcs-under-corsia/", "published": null, "checked": "2026-12-26"},
-    {"id": "s4", "title": "DelAgua Improved Cookstove Grouped Project (VCS-3699)", "publisher": "CarbonMeld (third-party registry mirror; labels read 20 Dec 2026)", "url": "https://carbonmeld.com/projects/VCS-3699", "published": null, "checked": "2026-12-26"},
-    {"id": "s5", "title": "DelAgua Clean Cooking Grouped Project (VCS-2749)", "publisher": "CarbonMeld (third-party registry mirror; labels read 20 Dec 2026)", "url": "https://carbonmeld.com/projects/VCS-2749", "published": null, "checked": "2026-12-26"},
-    {"id": "s6", "title": "Madagascar Improved Cook Stove Project by KCM-Wood#CPA-W-030 (VCS-2794)", "publisher": "CarbonMeld (third-party registry mirror; labels read 20 Dec 2026)", "url": "https://carbonmeld.com/projects/VCS-2794", "published": null, "checked": "2026-12-26"},
-    {"id": "s7", "title": "Reducing Gas Leakages within the Hududgaz Gas Distribution Networks across Uzbekistan (VCS-4531)", "publisher": "CarbonMeld (third-party registry mirror; labels read 20 Dec 2026)", "url": "https://carbonmeld.com/projects/VCS-4531", "published": null, "checked": "2026-12-26"},
-    {"id": "s8", "title": "Ecoeye's methane reduction project in Uzbekistan secures CORSIA Phase 1 label from Verra", "publisher": "ccarbon.info", "url": "https://www.ccarbon.info/news/ecoeyes-methane-reduction-project-in-uzbekistan-secures-corsia-phase-1-label-from-verra/", "published": "2026-04-28", "checked": "2026-12-26"},
-    {"id": "s9", "title": "Rwandan Improved Cookstove Project (VCS-2984)", "publisher": "CarbonMeld (third-party registry mirror; labels read 20 Dec 2026)", "url": "https://carbonmeld.com/projects/VCS-2984", "published": null, "checked": "2026-12-26"},
-    {"id": "s10", "title": "Improved cookstove grouped project in Rwanda (VCS-3654)", "publisher": "CarbonMeld (third-party registry mirror; labels read 20 Dec 2026)", "url": "https://carbonmeld.com/projects/VCS-3654", "published": null, "checked": "2026-12-26"}
+    {
+      "id": "r3654",
+      "title": "Improved cookstove grouped project in Rwanda (VCS 3654), project record and documents",
+      "publisher": "Verra Registry",
+      "url": "https://registry.verra.org/app/projectDetail/VCS/3654",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "r2984",
+      "title": "Rwandan Improved Cookstove Project (VCS 2984), project record and documents",
+      "publisher": "Verra Registry",
+      "url": "https://registry.verra.org/app/projectDetail/VCS/2984",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "r4531",
+      "title": "Reducing Gas Leakages within the Hududgaz Gas Distribution Networks across Uzbekistan (VCS 4531), project record and documents",
+      "publisher": "Verra Registry",
+      "url": "https://registry.verra.org/app/projectDetail/VCS/4531",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "r2794",
+      "title": "Madagascar Improved Cook Stove Project by KCM-Wood#CPA-W-030 (VCS 2794), project record and documents",
+      "publisher": "Verra Registry",
+      "url": "https://registry.verra.org/app/projectDetail/VCS/2794",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "r2749",
+      "title": "DelAgua Clean Cooking Grouped Project (VCS 2749), project record and documents",
+      "publisher": "Verra Registry",
+      "url": "https://registry.verra.org/app/projectDetail/VCS/2749",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "r3699",
+      "title": "DelAgua Improved Cookstove Grouped Project (VCS 3699), project record and documents",
+      "publisher": "Verra Registry",
+      "url": "https://registry.verra.org/app/projectDetail/VCS/3699",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s1",
+      "title": "Verra Applies First CORSIA Labels to Credits",
+      "publisher": "Verra",
+      "url": "https://verra.org/verra-applies-first-corsia-labels-to-credits/",
+      "published": "2026-01-30",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s2",
+      "title": "DelAgua Improved Cookstove Grouped Project (public comment listing)",
+      "publisher": "Verra",
+      "url": "https://verra.org/projects_public_comm/delagua-improved-cookstove-grouped-project",
+      "published": "2022-11-10",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s3",
+      "title": "The VCS Under CORSIA",
+      "publisher": "Verra",
+      "url": "https://verra.org/programs/verified-carbon-standard/vcs-under-corsia/",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s4",
+      "title": "DelAgua Improved Cookstove Grouped Project (VCS-3699)",
+      "publisher": "CarbonMeld (third-party registry mirror; labels read 20 Dec 2026)",
+      "url": "https://carbonmeld.com/projects/VCS-3699",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s5",
+      "title": "DelAgua Clean Cooking Grouped Project (VCS-2749)",
+      "publisher": "CarbonMeld (third-party registry mirror; labels read 20 Dec 2026)",
+      "url": "https://carbonmeld.com/projects/VCS-2749",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s6",
+      "title": "Madagascar Improved Cook Stove Project by KCM-Wood#CPA-W-030 (VCS-2794)",
+      "publisher": "CarbonMeld (third-party registry mirror; labels read 20 Dec 2026)",
+      "url": "https://carbonmeld.com/projects/VCS-2794",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s7",
+      "title": "Reducing Gas Leakages within the Hududgaz Gas Distribution Networks across Uzbekistan (VCS-4531)",
+      "publisher": "CarbonMeld (third-party registry mirror; labels read 20 Dec 2026)",
+      "url": "https://carbonmeld.com/projects/VCS-4531",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s8",
+      "title": "Ecoeye's methane reduction project in Uzbekistan secures CORSIA Phase 1 label from Verra",
+      "publisher": "ccarbon.info",
+      "url": "https://www.ccarbon.info/news/ecoeyes-methane-reduction-project-in-uzbekistan-secures-corsia-phase-1-label-from-verra/",
+      "published": "2026-04-28",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s9",
+      "title": "Rwandan Improved Cookstove Project (VCS-2984)",
+      "publisher": "CarbonMeld (third-party registry mirror; labels read 20 Dec 2026)",
+      "url": "https://carbonmeld.com/projects/VCS-2984",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s10",
+      "title": "Improved cookstove grouped project in Rwanda (VCS-3654)",
+      "publisher": "CarbonMeld (third-party registry mirror; labels read 20 Dec 2026)",
+      "url": "https://carbonmeld.com/projects/VCS-3654",
+      "published": null,
+      "checked": "2026-12-26"
+    }
   ],
   "projects": [
     {
-      "id": "VCS 3699", "slug": "vcs-3699", "status": "draft",
+      "id": "VCS 3699",
+      "slug": "vcs-3699",
+      "status": "published",
       "name": "DelAgua Improved Cookstove Grouped Project",
       "country": "Rwanda",
       "type": "Improved household cookstoves (grouped project)",
-      "methodology": "VM0050",
-      "proponent": null,
-      "registryStatus": null,
-      "corsiaLabelledVintages": null,
-      "labelNote": "Verra named 3699 among the first four projects to receive CORSIA labels (January 2026). A third-party mirror of the registry shows a CORSIA First Phase (2024–2026) label as of 20 Dec 2026, but does not say which vintages carry it. Verra describes the projects as DelAgua-led; the registry proponent field could not be read.",
+      "methodology": "VM0050 (version 1)",
+      "proponent": "DelAgua Trans Africa Stoves Pte. Ltd.",
+      "registryStatus": "Registered",
+      "corsiaLabelledVintages": [],
+      "labelNote": "The Verra registry lists the host-country letter of authorization, Verra's assessment of that letter, and signed CORSIA accounting representation deeds for monitoring periods 1 to 3 (dated January and July 2026). Verra named this project among the first four to receive CORSIA labels (January 2026). The registry record does not say which vintages carry the label. Check the label on each unit before you buy.",
       "registryUrl": "https://registry.verra.org/app/projectDetail/VCS/3699",
-      "sources": ["s1", "s2", "s4", "s3"]
+      "sources": [
+        "r3699",
+        "s1",
+        "s2",
+        "s3"
+      ]
     },
     {
-      "id": "VCS 2749", "slug": "vcs-2749", "status": "draft",
+      "id": "VCS 2749",
+      "slug": "vcs-2749",
+      "status": "draft",
       "name": "DelAgua Clean Cooking Grouped Project",
       "country": "Rwanda",
       "type": "High-efficiency firewood cookstoves",
-      "methodology": "VMR0006",
-      "proponent": null,
+      "methodology": "VMR0006 (version 1.1)",
+      "proponent": "DelAgua Health Rwanda (Voluntary) Limited",
       "registryStatus": "Registered",
       "corsiaLabelledVintages": [],
-      "labelNote": "A third-party mirror of the registry shows no CORSIA label as of 20 Dec 2026. Issued vintages are 2019–2021; under Verra's rules, 2021-onward units also need an Article 6 authorisation label to be CORSIA-eligible.",
+      "labelNote": "The Verra registry lists a host-country letter of authorization, an amendment to it and Verra's assessment. No CORSIA accounting representation deed is listed (26 Dec 2026).",
       "registryUrl": "https://registry.verra.org/app/projectDetail/VCS/2749",
-      "sources": ["s5", "s3"]
+      "sources": [
+        "r2749",
+        "s5",
+        "s3"
+      ]
     },
     {
-      "id": "VCS 2794", "slug": "vcs-2794", "status": "draft",
+      "id": "VCS 2794",
+      "slug": "vcs-2794",
+      "status": "draft",
       "name": "Madagascar Improved Cook Stove Project by KCM-Wood#CPA-W-030",
       "country": "Madagascar",
       "type": "Improved cookstoves",
-      "methodology": "AMS-II.G",
-      "proponent": null,
-      "registryStatus": null,
+      "methodology": "AMS-II.G (version 9)",
+      "proponent": "Korea Carbon Management Ltd",
+      "registryStatus": "Verification approval requested",
       "corsiaLabelledVintages": null,
-      "labelNote": "A third-party mirror of the registry shows a CORSIA First Phase (2024–2026) label as of 20 Dec 2026. Issued vintages are 2022–2026, but which of them carry the label is not shown; check the label on each unit.",
+      "labelNote": "The Verra registry lists a host-country letter of authorization and Verra's assessment. No CORSIA accounting representation deed is listed (26 Dec 2026). A third-party registry mirror showed a CORSIA First Phase label on 20 Dec 2026.",
       "registryUrl": "https://registry.verra.org/app/projectDetail/VCS/2794",
-      "sources": ["s6"]
+      "sources": [
+        "r2794",
+        "s6"
+      ]
     },
     {
-      "id": "VCS 4531", "slug": "vcs-4531", "status": "draft",
+      "id": "VCS 4531",
+      "slug": "vcs-4531",
+      "status": "published",
       "name": "Reducing Gas Leakages within the Hududgaz Gas Distribution Networks across Uzbekistan",
       "country": "Uzbekistan",
       "type": "Methane leak reduction in gas distribution networks",
       "methodology": "AM0023",
-      "proponent": null,
-      "registryStatus": null,
-      "corsiaLabelledVintages": null,
-      "labelNote": "A third-party mirror of the registry shows a CORSIA First Phase (2024–2026) label and an ICVCM Core Carbon Principles label as of 20 Dec 2026, without saying which vintages carry them. A news report (April 2026) says the Government of Uzbekistan authorised international transfer of the reductions; no LoA reference was given.",
+      "proponent": "GasGreen Asia LLC",
+      "registryStatus": "Registered",
+      "corsiaLabelledVintages": [],
+      "labelNote": "The Verra registry lists Verra's assessment of the host-country letter of authorization and CORSIA accounting representation documents, one of them for 1,068,083 tonnes (January 2026). A news report (April 2026) says the project received a CORSIA First Phase label. The registry record does not say which vintages carry the label. Check the label on each unit before you buy.",
       "registryUrl": "https://registry.verra.org/app/projectDetail/VCS/4531",
-      "sources": ["s7", "s8"]
+      "sources": [
+        "r4531",
+        "s8",
+        "s3"
+      ],
+      "shortName": "Hududgaz gas leak reduction, Uzbekistan"
     },
     {
-      "id": "VCS 2984", "slug": "vcs-2984", "status": "draft",
+      "id": "VCS 2984",
+      "slug": "vcs-2984",
+      "status": "published",
       "name": "Rwandan Improved Cookstove Project",
       "country": "Rwanda",
       "type": "High-efficiency firewood cookstoves",
-      "methodology": "VMR0006",
-      "proponent": null,
-      "registryStatus": "Issuance requested",
+      "methodology": "VMR0006 (version 1.1)",
+      "proponent": "Likano Project Development GmbH",
+      "registryStatus": "Registered",
       "corsiaLabelledVintages": [],
-      "labelNote": "A third-party mirror of the registry shows no CORSIA label as of 20 Dec 2026, but shows an Article 6 label (authorised by the host country for international mitigation purposes), without saying which vintages carry it.",
+      "labelNote": "The Verra registry lists the host-country letter of authorization (Article 6), Verra's public assessment of it, and CORSIA accounting representation deeds for vintage 2022 (21,536 VCUs), 2023 (216,397 VCUs) and 2024 (246,793 VCUs). A deed is a step towards the label, not the label itself. Check the label on each unit before you buy.",
       "registryUrl": "https://registry.verra.org/app/projectDetail/VCS/2984",
-      "sources": ["s9", "s3"]
+      "sources": [
+        "r2984",
+        "s3"
+      ]
     },
     {
-      "id": "VCS 3654", "slug": "vcs-3654", "status": "draft",
+      "id": "VCS 3654",
+      "slug": "vcs-3654",
+      "status": "draft",
       "name": "Improved cookstove grouped project in Rwanda",
       "country": "Rwanda",
       "type": "Improved household cookstoves (grouped project)",
-      "methodology": "VMR0006",
-      "proponent": null,
-      "registryStatus": null,
+      "methodology": "VMR0006 (version 1.1)",
+      "proponent": "B.B. Energy (Asia) Pte Ltd",
+      "registryStatus": "Verification approval requested",
       "corsiaLabelledVintages": [],
-      "labelNote": "A third-party mirror of the registry describes the project as in scope but not yet CORSIA-eligible as of 20 Dec 2026, pending host-country authorisation.",
+      "labelNote": "The Verra registry lists a host-country letter of authorization and Verra's public assessment of it. No CORSIA accounting representation deed is listed (26 Dec 2026).",
       "registryUrl": "https://registry.verra.org/app/projectDetail/VCS/3654",
-      "sources": ["s10", "s3"]
+      "sources": [
+        "r3654",
+        "s10",
+        "s3"
+      ]
     }
   ]
 }
