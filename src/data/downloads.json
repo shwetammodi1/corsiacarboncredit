@@ -1,0 +1,85 @@
+{
+  "downloads": [
+    {
+      "slug": "corsia-quick-guide",
+      "file": "/downloads/corsia-quick-guide.pdf",
+      "title": "CORSIA quick guide",
+      "format": "PDF",
+      "pages": 10,
+      "description": "A plain-English guide to CORSIA: who it covers, how the offsetting number is worked out, which units count and what a buyer checks before paying.",
+      "contents": [
+        "What CORSIA is and who is covered",
+        "Phases, compliance periods and the 85% of 2019 baseline",
+        "The offsetting formula, with a worked example",
+        "Which emissions units count, and the First Phase rules on authorisation and adjustment",
+        "Supply, demand and a buyer's due diligence checklist",
+        "Glossary and dated sources"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "slug": "corsia-rfp-template",
+      "file": "/downloads/corsia-rfp-template.pdf",
+      "title": "CORSIA request for proposal template",
+      "format": "PDF",
+      "pages": 5,
+      "description": "A fill-in request for proposal for buying CORSIA eligible emissions units. Every seller answers the same questions, so offers can be compared side by side.",
+      "contents": [
+        "Buyer details, volume, compliance period and vintage range",
+        "Programmes accepted, CORSIA label and Letter of Authorization",
+        "Corresponding adjustment cover, delivery by transfer or cancellation, and timeline",
+        "Payment terms and the documents each seller must send",
+        "Evaluation criteria with weights, and a seller response sheet"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "slug": "corsia-due-diligence-workbook",
+      "file": "/downloads/corsia-due-diligence-workbook.xlsx",
+      "title": "CORSIA due diligence workbook",
+      "format": "Excel",
+      "sheets": 3,
+      "description": "Our due diligence checklist as an Excel workbook, one copy per lot. Record a result, the evidence and the date for each check.",
+      "contents": [
+        "19 checks in six groups, from registry record to after delivery",
+        "Result column with a Yes, No or Open drop-down",
+        "Columns for evidence or source link, date checked and notes",
+        "Summary sheet that counts results by group",
+        "About sheet with how to use it"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "slug": "corsia-seller-document-checklist",
+      "file": "/downloads/corsia-seller-document-checklist.pdf",
+      "title": "CORSIA seller document checklist",
+      "format": "PDF",
+      "pages": 4,
+      "description": "The papers a buyer will ask a seller of CORSIA units for, what the buyer checks in each, and who issues it.",
+      "contents": [
+        "Registry record, issuance record and proof of holding",
+        "Project Design Document, validation and verification reports",
+        "Letter of Authorization, adjustment evidence or insurance, and the CORSIA label",
+        "Ownership proof, mandate letter and KYC pack",
+        "Common mistakes and a tick-box folder list"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "slug": "corsia-offsetting-cost-worksheet",
+      "file": "/downloads/corsia-offsetting-cost-worksheet.xlsx",
+      "title": "CORSIA offsetting and cost worksheet",
+      "format": "Excel",
+      "sheets": 3,
+      "description": "Estimate an operator's offsetting requirement for a three-year compliance period and the cost at a price you enter. Growth factors are left blank for you to enter ICAO's published values.",
+      "contents": [
+        "Annual requirement for each year, with the 85/15 split from 2033",
+        "Compliance period total, less eligible fuel reductions",
+        "Cost in USD at your price, with an optional rupee figure",
+        "Helpers for fuel to CO2 and a simple growth factor",
+        "A worked example clearly marked as not real data"
+      ],
+      "checked": "2026-12-26"
+    }
+  ]
+}

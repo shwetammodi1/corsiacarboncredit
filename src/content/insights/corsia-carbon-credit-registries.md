@@ -2,7 +2,7 @@
 title: "CORSIA Registries: How to Open an Account, Transfer and Cancel Units"
 excerpt: "How carbon credit registries support CORSIA compliance: issuance, serial numbers, accounts, transfers and cancellation, programme registries vs the ICAO CORSIA Central Registry, double counting and registry checks for airlines."
 date: "2026-12-01"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-26"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -214,7 +214,7 @@ Depending on the programme's rules and ICAO's requirements, a registry may recor
 9. **Cancel the units** for CORSIA and the relevant compliance period.
 10. **Obtain cancellation evidence,** such as registry statements listing the serial numbers.
 11. **Prepare the Emissions Unit Cancellation Report** using ICAO's template.
-12. **Submit the report,** with the required verification documentation, to the attributed State. For 2024–2026, the deadline is **31 January 2028**.
+12. **Submit the report,** with the required verification documentation, to the attributed State. For 2024–2026, the units must be cancelled by **31 January 2028** and the verified report is due by **30 April 2028**.
 
 **Purchasing, transferring and cancelling are separate actions.** A purchase is a contract. A transfer moves units into an account. Only cancellation for CORSIA, reported to the State, counts towards compliance. Our guide to [CORSIA monitoring and reporting](https://corsiacarboncredit.in/blog/corsia-monitoring-and-reporting/) explains how cancellation reporting fits into the wider process.
 
@@ -226,7 +226,7 @@ Depending on the programme's rules and ICAO's requirements, a registry may recor
 - It buys **12,000 units** from a trader, who transfers them to the airline's account in an approved programme's registry.
 - The airline checks that serial numbers **XYZ-0001 to XYZ-12000** carry the programme's CORSIA First Phase label and are still active.
 - It cancels them for CORSIA, naming itself and the 2024–2026 period, and downloads the registry's cancellation statement.
-- It lists the serial numbers in its Emissions Unit Cancellation Report, has the report verified and submits it to its State before 31 January 2028.
+- It lists the serial numbers in its Emissions Unit Cancellation Report, cancels before 31 January 2028, and submits the verified report to its State by 30 April 2028.
 
 ## How Can Airlines Verify Carbon Credits Through a Registry?
 
@@ -279,7 +279,7 @@ A registry record proves facts about a unit but not its eligibility, and each pr
 - [ ] Confirm the units carry the programme's CORSIA label for the compliance period.
 - [ ] Cancel the units for CORSIA, naming the aeroplane operator and the compliance period.
 - [ ] Download the cancellation statement and keep copies of every registry statement.
-- [ ] List the serial numbers in the Emissions Unit Cancellation Report and submit it, verified, to your State (for 2024–2026, by 31 January 2028).
+- [ ] List the serial numbers in the Emissions Unit Cancellation Report and submit it, verified, to your State (for 2024–2026, units cancelled by 31 January 2028 and the report filed by 30 April 2028).
 
 ## Frequently Asked Questions
 

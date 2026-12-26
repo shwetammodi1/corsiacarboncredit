@@ -1,0 +1,285 @@
+{
+  "checked": "2026-12-26",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Chart of the Week: CORSIA First Phase in Numbers",
+      "publisher": "IATA Sustainability and Economics",
+      "url": "https://www.iata.org/en/iata-repository/publications/economic-reports/corsia-first-phase-in-numbers/",
+      "published": "2026-10-30",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s2",
+      "title": "Chart of the Week: CORSIA EEU Supply is Growing but not Fast Enough",
+      "publisher": "IATA Sustainability and Economics",
+      "url": "https://www.iata.org/en/iata-repository/publications/economic-reports/corsia-eeu-supply-is-growing-but-not-fast-enough/",
+      "published": "2026-09-18",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s3",
+      "title": "ICAO Joins Supporting Alliance for CORSIA EEU Supply (Press Release No. 48)",
+      "publisher": "IATA",
+      "url": "https://www.iata.org/en/pressroom/2026-releases/10-13-icao-joins-supporting-alliance-for-corsia-eeu-supply",
+      "published": "2026-10-13",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s4",
+      "title": "Airlines Navigate Next Stage Of CORSIA Compliance",
+      "publisher": "Aviation Week (Air Transport World)",
+      "url": "https://aviationweek.com/air-transport/airlines-lessors/airlines-navigate-next-stage-corsia-compliance",
+      "published": "2026-11-20",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s5",
+      "title": "CORSIA at a crossroads: The next year will determine its course",
+      "publisher": "Environmental Defense Fund (EDF Blogs)",
+      "url": "https://blogs.edf.org/energyexchange/2026/07/27/corsia-at-a-crossroads-the-next-year-will-determine-its-course/",
+      "published": "2026-07-27",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s6",
+      "title": "CORSIA could face a 125 million carbon credit gap before 2028, says Sylvera",
+      "publisher": "CarbonCredits.com",
+      "url": "https://carboncredits.com/corsia-could-face-a-125-million-carbon-credit-gap-before-2028-says-sylvera/",
+      "published": "2026-07-13",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s7",
+      "title": "CORSIA Countdown report",
+      "publisher": "Sylvera",
+      "url": "https://www.sylvera.com/reports/corsia-countdown",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s8",
+      "title": "Verra Applies First CORSIA Labels to Credits",
+      "publisher": "Verra",
+      "url": "https://verra.org/verra-applies-first-corsia-labels-to-credits/",
+      "published": "2026-01-30",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s9",
+      "title": "Government of Guyana announces ART issuance of TREES carbon credits for year 2023 labelled CORSIA eligible",
+      "publisher": "Department of Public Information, Government of Guyana",
+      "url": "https://dpi.gov.gy/press-release-government-of-guyana-announces-art-issuance-of-trees-carbon-credits-for-year-2023-labelled-corsia-eligible",
+      "published": "2026-02-03",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s10",
+      "title": "First large-scale CORSIA retirement of Gold Standard carbon credits by a commercial airline",
+      "publisher": "Gold Standard",
+      "url": "https://goldstandard.org/news/first-large-scale-corsia-retirement-of-gold-standard-carbon-credits-by-a-commercial-airline",
+      "published": "2026-03-24",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s11",
+      "title": "CORSIA Eligible Emissions Units (EEU)",
+      "publisher": "IATA",
+      "url": "https://www.iata.org/en/programs/sustainability/corsia/corsia-eligible-emissions-units-eeu/",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s12",
+      "title": "IATA press release, 29 September 2025 (CORSIA first-phase EEU demand)",
+      "publisher": "IATA",
+      "url": "https://www.iata.org/en/pressroom/2025-releases/2025-09-29-01/",
+      "published": "2025-09-29",
+      "checked": "2026-12-26"
+    }
+  ],
+  "supply": [
+    {
+      "date": "2025-09-29",
+      "what": "units available as CORSIA eligible for 2024–2026",
+      "programme": "ART TREES",
+      "value": 15800000,
+      "unit": "tCO2e units",
+      "note": "IATA said first-phase supply was then limited to credits made available by Guyana.",
+      "sources": ["s12"]
+    },
+    {
+      "date": "2026-01-30",
+      "what": "units labelled CORSIA eligible for 2024–2026",
+      "programme": "Verra VCS",
+      "value": 4776194,
+      "unit": "tCO2e units",
+      "note": "Verra's first batch of first-phase CORSIA labels.",
+      "sources": ["s8"]
+    },
+    {
+      "date": "2026-02-03",
+      "what": "units issued and labelled CORSIA eligible",
+      "programme": "ART TREES",
+      "value": 9085923,
+      "unit": "tCO2e units",
+      "note": "One issuance to Guyana, vintage 2023. The release does not name the phase.",
+      "sources": ["s9"]
+    },
+    {
+      "date": "2026-03-24",
+      "what": "units labelled CORSIA eligible for 2024–2026",
+      "programme": "Gold Standard",
+      "value": 2000000,
+      "unit": "tCO2e units",
+      "note": "Gold Standard said 'nearly two million'; treat as an upper round figure.",
+      "sources": ["s10"]
+    },
+    {
+      "date": "2026-07-13",
+      "what": "credits that qualify as CORSIA eligible for 2024–2026",
+      "programme": "All",
+      "value": 38000000,
+      "unit": "tCO2e units",
+      "note": "Sylvera estimate (June 2026 report): about 38 million of roughly 300 million issued credits clear the authorisation rules.",
+      "sources": ["s6", "s7"]
+    },
+    {
+      "date": "2026-07-27",
+      "what": "units verified, issued and labelled CORSIA eligible for 2024–2026",
+      "programme": "All",
+      "value": 41000000,
+      "unit": "tCO2e units",
+      "note": "EDF, citing ICAO's live tracker: 'only around 41 million'.",
+      "sources": ["s5"]
+    },
+    {
+      "date": "2026-09-18",
+      "what": "units covered by CORSIA-compatible Letters of Authorization (not all labelled)",
+      "programme": "All",
+      "value": 72000000,
+      "unit": "tCO2e units",
+      "note": "As of August 2026, 42 LoAs. Includes unissued but verified units, so not the same as labelled supply.",
+      "sources": ["s2", "s3"]
+    },
+    {
+      "date": "2026-10-13",
+      "what": "units covered by CORSIA-compatible Letters of Authorization at the start of 2026",
+      "programme": "All",
+      "value": 40000000,
+      "unit": "tCO2e units",
+      "note": "IATA figure for the beginning of 2026, used to show growth to 72 million by August.",
+      "sources": ["s3"]
+    },
+    {
+      "date": "2026-10-30",
+      "what": "units tagged CORSIA eligible and available for 2024–2026",
+      "programme": "All",
+      "value": 43000000,
+      "unit": "tCO2e units",
+      "note": "IATA: 'only around 43 million tagged units are currently available'.",
+      "sources": ["s1"]
+    },
+    {
+      "date": "2026-11-20",
+      "what": "units tagged CORSIA eligible for 2024–2026",
+      "programme": "All",
+      "value": 43000000,
+      "unit": "tCO2e units",
+      "note": "Aviation Week: 'around 43 million units' tagged, no source named. Latest figure found.",
+      "sources": ["s4"]
+    }
+  ],
+  "demand": [
+    {
+      "period": "2024–2026",
+      "estimate": "146–236 million units",
+      "low": 146000000,
+      "high": 236000000,
+      "by": "IATA",
+      "published": "2025-09-29",
+      "note": "Earlier IATA forecast of units airlines will require for the first phase.",
+      "sources": ["s12"]
+    },
+    {
+      "period": "2024–2026",
+      "estimate": "100–150 million tCO2",
+      "low": 100000000,
+      "high": 150000000,
+      "by": "ICAO (quoted by EDF)",
+      "published": "2026-07-27",
+      "note": "ICAO's expected first-phase offsetting requirement, as quoted by EDF. In tonnes, not units.",
+      "sources": ["s5"]
+    },
+    {
+      "period": "2024–2026",
+      "estimate": "about 163 million units (up to 198 million)",
+      "low": 163000000,
+      "high": 198000000,
+      "by": "Sylvera",
+      "published": "2026-07-13",
+      "note": "163 million base case excludes intra-EEA flights and small markets; 198 million assumes full implementation.",
+      "sources": ["s6", "s7"]
+    },
+    {
+      "period": "2024–2026",
+      "estimate": "200–250 million units",
+      "low": 200000000,
+      "high": 250000000,
+      "by": "IATA",
+      "published": "2026-09-18",
+      "note": "Based on IATA air traffic forecasts; units needed by January 2028. Repeated in IATA's 13 October 2026 release.",
+      "sources": ["s2", "s3"]
+    },
+    {
+      "period": "2024–2026",
+      "estimate": "169.5–214.8 million tCO2",
+      "low": 169500000,
+      "high": 214800000,
+      "by": "IATA",
+      "published": "2026-10-30",
+      "note": "Updated growth-factor scenarios; lower 2026 traffic and Dominica and Viet Nam joining. Also cites about 200 million units.",
+      "sources": ["s1"]
+    },
+    {
+      "period": "2024–2026",
+      "estimate": "about 200 million units",
+      "low": 200000000,
+      "high": 200000000,
+      "by": "IATA (reported by Aviation Week)",
+      "published": "2026-11-20",
+      "note": "IATA forecast as reported by Aviation Week; same IATA view, shown separately because it is a single figure.",
+      "sources": ["s4"]
+    },
+    {
+      "period": "2024–2026",
+      "estimate": "around 200 million units",
+      "low": 200000000,
+      "high": 200000000,
+      "by": "IATA (citing an ICAO working paper)",
+      "published": null,
+      "note": "Purchases expected by January 2028, worth an estimated USD 4–5 billion.",
+      "sources": ["s11"]
+    },
+    {
+      "period": "2027–2035",
+      "estimate": "880–1,350 million tCO2",
+      "low": 880000000,
+      "high": 1350000000,
+      "by": "ICAO (quoted by EDF)",
+      "published": "2026-07-27",
+      "note": "ICAO estimate for the whole second phase, as quoted by EDF. In tonnes.",
+      "sources": ["s5"]
+    },
+    {
+      "period": "2024–2035",
+      "estimate": "nearly 2 billion units",
+      "low": null,
+      "high": 2000000000,
+      "by": "IATA",
+      "published": null,
+      "note": "IATA says demand could rise to nearly 2 billion units through 2035.",
+      "sources": ["s11"]
+    }
+  ]
+}

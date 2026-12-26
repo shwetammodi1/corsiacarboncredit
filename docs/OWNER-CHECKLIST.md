@@ -8,6 +8,23 @@ Only what the owner alone can give. Nothing on the live site is invented: dummy 
 - [ ] **Carbon team profiles** (real people only): name, qualification, role, LinkedIn link, square photo, in `src/data/authors.js`. Replace a placeholder, set `status: "published"` and remove `dummy: true`. Until then the About page shows three role cards with "Profile coming soon" (`src/data/desk-roles.js`); set a role's `filledBy` to the author id and its card is replaced by the person.
 - [ ] **Search Console 404 list.** The site's own internal links and sitemap have 0 broken URLs (checked 25 Dec 2026, with Sanity content). `/cdn-cgi/l/email-protection` is Cloudflare's and is ignored.
 
+## Needed from Shwetam (copilot prompt, 26 Dec 2026)
+
+- [ ] **A real author** for articles: name, qualification, square photo, LinkedIn (`src/data/authors.js`). New posts show "By the CORSIA Carbon Credit desk" until then.
+- [ ] **About page role cards:** names and roles for the three "Profile coming soon" boxes, or say "hide them".
+- [ ] **Registration number** (GST, Udyam or other), only if you want it shown in Company details and on /verify-us/. None is shown now.
+- [ ] **Yes / no to the weekly market update** (`docs/WEEKLY-UPDATE.md`). It is ready and not switched on.
+- [ ] **Analytics tool for events.** Only Cloudflare Web Analytics is installed, and it cannot record custom events. The site already sends quote_sent, units_offered, questionnaire_finished, download, whatsapp_click, call_click and email_click to Zaraz, Google Analytics or Umami when one is present. Free options: Cloudflare Zaraz (free tier, set up in the Cloudflare dashboard), Google Analytics 4, or Umami Cloud (free hobby plan). Pick one.
+- [ ] **Newsletter sign-up:** say if you want one, and which free tool (e.g. Buttondown free plan, MailerLite free plan).
+- [ ] **ICAO pages could not be opened by our tools** (icao.int blocks automated access). Please check by hand:
+  - whether ICAO's *CORSIA Eligible Emissions Units* has a 15th edition (November 2026). /corsia-eligible-programmes/ cites the 14th edition (April 2026);
+  - the programmes TAB assessed in 2026 for 2027–2029. Search results named BioCarbon Standard, Cercarbono, Climate Action Reserve, COLCX, Puro, PV Climate and Rainbow; not published until confirmed;
+  - whether ICAO lifted the first-phase exclusion of VMR0006 / AMS-II.G (a Verra notice says so). Our eligibility posts may be out of date;
+  - exact letter dates on the UNFCCC CARP list for the LoA tracker (most rows show no date).
+- [ ] **Labelled project pages** (VCS 3699, 2749, 2794, 4531, 2984, 3654) are drafts in `src/data/corsia-projects.json`. The facts come from a third-party registry copy, because the Verra registry did not load for our tools. Check each on registry.verra.org, then set `"status": "published"`.
+- [ ] **/verify-us/:** check the lines on what the MCA, GST and Udyam searches show against the live portals.
+- [ ] **Articles 4–20** of the list: two or three a week, as the prompt says. Three are published now.
+
 ## Owner decisions on record (24–25 Dec 2026)
 
 - All 24 listings stay "sample" (`"dummy": true`), noindex and out of the sitemap; marketplace banner "We source CORSIA Phase 1 units on request".

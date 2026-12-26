@@ -101,6 +101,7 @@ export const site = {
 };
 
 export const nav = [
+  { href: "/corsia-hub/", label: "CORSIA Hub" },
   { href: "/marketplace/", label: "Marketplace" },
   { href: "/services/", label: "CORSIA Services" },
   { href: "/knowledge-base/", label: "Knowledge Base" },

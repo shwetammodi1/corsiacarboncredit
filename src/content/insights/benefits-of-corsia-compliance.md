@@ -2,7 +2,7 @@
 title: "The Business Case for CORSIA Compliance: What Airlines Gain"
 excerpt: "The benefits of CORSIA compliance for airlines, the aviation industry and the carbon market: better emissions data, regulatory preparedness, efficiency incentives, eligible fuels, a global framework, and the costs and limits to weigh against them."
 date: "2026-12-03"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-26"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -227,7 +227,7 @@ CORSIA is one part of a wider strategy, which also includes:
 - **States enforce:** each administering State implements CORSIA through its own national laws, and is responsible for oversight and enforcement.
 - **ICAO reporting:** States report information on their operators to ICAO, which publishes CORSIA information in its Central Registry.
 - **Consequences vary:** penalties and enforcement measures are set by national implementation rules, not by a single ICAO penalty system. They differ between States.
-- **Preparation helps:** accurate records and early planning reduce the risk of missing deadlines, such as the 30 April annual reporting deadline and, for 2024–2026, the 31 January 2028 cancellation reporting deadline.
+- **Preparation helps:** accurate records and early planning reduce the risk of missing deadlines, such as the 30 April annual reporting deadline and, for 2024–2026, the 31 January 2028 cancellation deadline and the 30 April 2028 cancellation report deadline.
 
 Airlines should check their own State's implementing legislation for the consequences that apply to them.
 

@@ -2,7 +2,7 @@
 title: "How Does Carbon Offset Monitoring and Reporting Work Under CORSIA?"
 excerpt: "How CORSIA monitoring, reporting and verification work: Emissions Monitoring Plans, fuel use methods, ICAO CORSIA CERT, the 30 April Emissions Report, third-party verification, State review, offsetting calculations and unit cancellation reports."
 date: "2026-12-01"
-lastUpdated: "2026-12-09"
+lastUpdated: "2026-12-26"
 author: "todo-author"
 reviewedBy: ""
 reviewedDate: ""
@@ -210,7 +210,7 @@ Once the State has notified the final requirement:
 5. **Cancel the units** in the programme's registry, for CORSIA and for the compliance period.
 6. **Obtain cancellation evidence,** including serial numbers.
 7. **Prepare the Emissions Unit Cancellation Report** using ICAO's template.
-8. **Have it verified** and submit it, with the Verification Report, to the State. For the First Phase, the deadline is **31 January 2028**.
+8. **Have it verified** and submit it, with the Verification Report, to the State. For the First Phase, the units must be cancelled by **31 January 2028** and the verified report is due by **30 April 2028**.
 
 **Buying credits and cancelling them are different actions.** A purchase transfers ownership. Only cancellation for CORSIA, reported to the State, meets the obligation. Our page on [registry accounts for buyers](https://corsiacarboncredit.in/knowledge-base/registry-accounts-for-buyers/) explains how cancellation works in practice.
 
@@ -225,8 +225,8 @@ Once the State has notified the final requirement:
 **Every three-year compliance period** (2024–2026, 2027–2029, 2030–2032, 2033–2035):
 
 - **After the period ends:** the State calculates the final offsetting requirement and notifies it, by 30 November of the year after the period. For 2024–2026, that is **30 November 2027**.
-- **Cancellation:** the operator cancels eligible units.
-- **By 31 January of the second year after the period:** the verified Emissions Unit Cancellation Report is due. For 2024–2026, that is **31 January 2028**.
+- **By 31 January of the second year after the period:** the operator cancels eligible units. For 2024–2026, that is **31 January 2028**.
+- **By 30 April of that year:** the verified Emissions Unit Cancellation Report is due. For 2024–2026, that is **30 April 2028**.
 
 Annual emissions reporting and cancellation reporting are **separate deadlines**. National regulators can set earlier internal dates, and those apply only in that State. The [compliance calendar in our knowledge base](https://corsiacarboncredit.in/knowledge-base/corsia-compliance-calendar/) shows the dates together.
 
@@ -279,7 +279,7 @@ A compliance team can track the yearly MRV cycle and the later offsetting steps 
 - [ ] Fuel and flight records complete, with any data gaps documented
 - [ ] Internal pre-verification done and an accredited verifier engaged early
 - [ ] Verified Emissions Report and Verification Report submitted to the State by 30 April
-- [ ] After the State's notification, eligible units cancelled and the verified Emissions Unit Cancellation Report filed (31 January 2028 for 2024–2026)
+- [ ] After the State's notification, eligible units cancelled (by 31 January 2028 for 2024–2026) and the verified Emissions Unit Cancellation Report filed (by 30 April 2028)
 - [ ] Compliance records kept for 10 years
 
 ## Frequently Asked Questions

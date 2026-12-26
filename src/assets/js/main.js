@@ -3,6 +3,24 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const fmt = (n, d = 0) => Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
   const WA = document.body.dataset.wa;
+  // Analytics events. No analytics tool that records custom events is installed yet, so this does nothing
+  // until one is added: it forwards to Cloudflare Zaraz, Google Analytics (gtag) or Umami if present.
+  const track = (name, props = {}) => {
+    try {
+      if (window.zaraz && zaraz.track) zaraz.track(name, props);
+      if (window.gtag) gtag("event", name, props);
+      if (window.umami && umami.track) umami.track(name, props);
+    } catch (e) {}
+  };
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest && e.target.closest("a[href]");
+    if (!a) return;
+    const h = a.getAttribute("href");
+    if (/^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(h)) track("whatsapp_click", { page: location.pathname });
+    else if (h.startsWith("tel:")) track("call_click", { page: location.pathname });
+    else if (h.startsWith("mailto:") || a.closest("[data-cfemail]")) track("email_click", { page: location.pathname });
+    else if (/^\/downloads\/.+\.(pdf|xlsx|csv|ics)$/.test(h)) track("download", { file: h });
+  });
 
   /* mobile nav */
   const menuBtn = $(".menu-btn");
@@ -336,16 +354,20 @@
     const PAGE = 18;
     let topic = new URLSearchParams(location.search).get("topic") || "All";
     let shown = PAGE;
+    const qIn = $("#ins-q"), qN = $("#ins-n");
+    const txt = items.map((it) => it.textContent.toLowerCase());
     function apply() {
       let n = 0, total = 0;
-      items.forEach((it) => {
-        const ok = topic === "All" || it.dataset.topic === topic;
+      const q = qIn ? qIn.value.trim().toLowerCase() : "";
+      items.forEach((it, i) => {
+        const ok = (topic === "All" || it.dataset.topic === topic) && (!q || q.split(/\s+/).every((w) => txt[i].includes(w)));
         if (ok) total++;
         const vis = ok && n < shown;
         if (vis) n++;
         it.classList.toggle("hidden", !vis);
       });
       more.classList.toggle("hidden", n >= total);
+      if (qN) qN.textContent = q ? `${total} matching ${total === 1 ? "article" : "articles"}` : "";
       $$(".chip[data-topic]", ins).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.topic === topic)));
     }
     $$(".chip[data-topic]", ins).forEach((b) => b.addEventListener("click", () => {
@@ -355,6 +377,7 @@
       history.replaceState(null, "", url);
     }));
     more.addEventListener("click", () => { shown += PAGE; apply(); });
+    if (qIn) qIn.addEventListener("input", () => { shown = PAGE; apply(); });
     apply();
   }
 
@@ -410,6 +433,13 @@
         about.hidden = false;
       }
     }
+    // Prefill from the CORSIA questionnaires ("Send this to our desk").
+    for (const k of ["role", "sellerType", "notes"]) {
+      const v = qp.get(k), el = qf.elements[k];
+      if (!v || !el) continue;
+      if (el.tagName === "SELECT") { if ([...el.options].some((o) => o.value === v)) el.value = v; }
+      else el.value = v.slice(0, 2000);
+    }
     const errBox = $(".qform__err", qf);
     const fieldErr = (name, msg) => {
       const el = qf.elements[name], out = $(`#q-${name}-err`);
@@ -435,6 +465,7 @@
     };
     // The thank-you screen. delivered: the desk already has it; otherwise ask the visitor to send it by WhatsApp or email.
     const showDone = (ref, delivered) => {
+      track(kind === "quote" ? "quote_sent" : "units_offered", { delivered });
       const done = $("#qdone");
       $("#qdone-ref").textContent = ref;
       $("#qdone-ok").hidden = !delivered;
@@ -545,4 +576,52 @@
       $(".form__ok", form).style.display = "block";
     });
   }
+
+  /* data tables and question hub: type to filter rows */
+  $$("[data-filter]").forEach((inp) => {
+    const id = inp.dataset.filter;
+    const table = $(`[data-filter-table="${id}"]`);
+    const rows = table ? $$("tbody tr", table) : $$(`[data-filter-item="${id}"]`);
+    const count = $(`[data-filter-count="${id}"]`), empty = $(`[data-filter-empty="${id}"]`);
+    const txt = rows.map((r) => r.textContent.toLowerCase());
+    inp.addEventListener("input", () => {
+      const ws = inp.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      let n = 0;
+      rows.forEach((r, i) => { const ok = ws.every((w) => txt[i].includes(w)); r.hidden = !ok; if (ok) n++; });
+      $$(".qgroup").forEach((g) => { g.hidden = ws.length > 0 && !$$("[data-filter-item]", g).some((x) => !x.hidden); });
+      if (count) count.textContent = ws.length ? `${n} of ${rows.length} shown` : "";
+      if (empty) empty.hidden = n > 0;
+    });
+  });
+
+  /* CORSIA questionnaires: result on the page, no email; "Send this to our desk" pre-fills the form */
+  $$("form[data-quiz]").forEach((qz) => {
+    const res = qz.parentElement.querySelector(".quiz-res"), err = $(".quiz__err", qz);
+    const qs = $$(".quiz__q", qz);
+    const escH = (t) => t.replace(/[<>&]/g, (c) => ({ "<": "&lt;", ">": "&gt;", "&": "&amp;" })[c]);
+    const li = (a) => a.map((t) => `<li>${escH(t)}</li>`).join("") || "<li>None</li>";
+    qz.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const ans = qs.map((f) => (f.querySelector("input:checked") || {}).value);
+      qs.forEach((f, i) => f.classList.toggle("is-missing", !ans[i]));
+      if (ans.some((a) => !a)) { err.hidden = false; qs[ans.findIndex((a) => !a)].scrollIntoView({ behavior: "smooth", block: "center" }); return; }
+      err.hidden = true;
+      const ok = [], miss = [], next = [];
+      qs.forEach((f, i) => { const q = f.dataset.q; if (ans[i] === "yes") ok.push(q); else { miss.push(`${q} (${ans[i] === "no" ? "no" : "not sure"})`); next.push(f.dataset.next); } });
+      $(".quiz-res__ok", res).innerHTML = li(ok);
+      $(".quiz-res__miss", res).innerHTML = li(miss);
+      $(".quiz-res__next", res).innerHTML = next.length ? li(next) : "<li>You answered yes to every question. Keep the documents ready and check the dates on the deadlines page.</li>";
+      $(".quiz-res__sum", res).textContent = `${ok.length} of ${qs.length} ready. ${miss.length ? `${miss.length} to sort out.` : "Nothing missing."}`;
+      const notes = `${qz.dataset.title}: ${ok.length}/${qs.length} ready.\nMissing or not sure:\n${miss.map((m) => "- " + m).join("\n") || "- none"}`.slice(0, 2000);
+      const send = $(".quiz-res__send", res);
+      const u = new URL(send.getAttribute("href").split("?")[0], location.href);
+      u.searchParams.set(qz.dataset.kind === "quote" ? "role" : "sellerType", qz.dataset.role);
+      u.searchParams.set("notes", notes);
+      send.href = u.pathname + u.search;
+      res.hidden = false;
+      track("questionnaire_finished", { quiz: qz.dataset.quiz, ready: ok.length });
+      res.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    $("[data-quiz-reset]", res).addEventListener("click", () => { qz.reset(); res.hidden = true; qs.forEach((f) => f.classList.remove("is-missing")); qz.scrollIntoView({ behavior: "smooth" }); });
+  });
 })();

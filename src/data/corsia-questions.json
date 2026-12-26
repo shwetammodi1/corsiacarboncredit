@@ -1,0 +1,437 @@
+{
+  "checked": "2026-12-26",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Fact sheet: The Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA), June 2026",
+      "publisher": "IATA",
+      "url": "https://www.iata.org/en/iata-repository/pressroom/fact-sheets/fact-sheet-corsia/",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s2",
+      "title": "CORSIA",
+      "publisher": "IATA",
+      "url": "https://www.iata.org/en/programs/sustainability/corsia/",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s3",
+      "title": "ICAO Carbon Offsetting and Reduction Scheme for International Aviation (CORSIA)",
+      "publisher": "European Union Aviation Safety Agency (EASA)",
+      "url": "https://www.easa.europa.eu/en/domains/environment/icao-carbon-offsetting-and-reduction-scheme-international-aviation-corsia",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s4",
+      "title": "CORSIA: how to comply (last updated 12 April 2024)",
+      "publisher": "UK Government (GOV.UK)",
+      "url": "https://www.gov.uk/guidance/corsia-how-to-comply",
+      "published": "2021-06-07",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s5",
+      "title": "VCS under CORSIA",
+      "publisher": "Verra",
+      "url": "https://verra.org/programs/verified-carbon-standard/vcs-under-corsia/",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s6",
+      "title": "A guide for buyers: choosing the right Article 6 label",
+      "publisher": "Verra",
+      "url": "https://verra.org/documents/buyer-guide-choosing-the-right-article-6-label",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s7",
+      "title": "Gold Standard launches insurance assessment process to support CORSIA credit eligibility",
+      "publisher": "Gold Standard",
+      "url": "https://goldstandard.org/news/gold-standard-launches-insurance-assessment-process-support-corsia-credit-eligibility",
+      "published": "2025-07-17",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s8",
+      "title": "CORSIA: a market update",
+      "publisher": "Norton Rose Fulbright",
+      "url": "https://www.nortonrosefulbright.com/en/insights/publications/2025/06/corsia-a-market-update",
+      "published": null,
+      "checked": "2026-12-26"
+    }
+  ],
+  "groups": [
+    {
+      "id": "airlines",
+      "title": "Airlines",
+      "questions": [
+        {
+          "id": "few-international-routes",
+          "q": "Do I need to offset if I fly only a few international routes?",
+          "a": "Not always. CORSIA reporting starts when your international flights by aeroplanes over 5,700 kg maximum take-off mass emit more than 10,000 tonnes of CO2 a year. Humanitarian, medical and firefighting flights are left out. Offsetting then applies only to routes where both the departure and arrival States take part in CORSIA that year. So a small network may mean reporting only, or nothing at all. Your State authority confirms your status.",
+          "link": {
+            "href": "/knowledge-base/is-your-airline-covered-by-corsia/",
+            "label": "Is your airline covered by CORSIA? A five-test self-check"
+          },
+          "sources": [
+            "s4",
+            "s3"
+          ]
+        },
+        {
+          "id": "state-not-joined",
+          "q": "What happens if my State has not joined CORSIA?",
+          "a": "Until the end of 2026, offsetting applies only to flights between States that volunteered to take part. A route to or from a State that has not joined creates no offsetting duty, though you may still have to report those emissions. From 2027, all international flights are covered, except flights to and from certain exempt States, such as least developed countries and small island developing States, unless those States volunteer.",
+          "link": {
+            "href": "/knowledge-base/is-your-airline-covered-by-corsia/",
+            "label": "Is your airline covered by CORSIA?"
+          },
+          "sources": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "id": "units-2024-for-2026",
+          "q": "Can I use units bought for 2024 against my 2026 requirement?",
+          "a": "In most cases, yes. CORSIA counts offsetting over a three-year compliance period, and 2024, 2025 and 2026 all sit in the first phase. You meet the whole period's requirement by cancelling units once it ends. What matters is that each unit is eligible for the 2024 to 2026 period when you cancel it, with the right label, authorisation and dates. Check the units, not the date you bought them.",
+          "link": {
+            "href": "/knowledge-base/corsia-compliance-calendar/",
+            "label": "The CORSIA compliance calendar"
+          },
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "id": "carry-units-forward",
+          "q": "Can I carry unused units into the next period?",
+          "a": "Only if the units are also eligible for the next period. Each phase has its own approved programmes and conditions. Verra, for example, sets separate conditions for 2024 to 2026 and for 2027 to 2029, and a unit cleared for one period is not automatically cleared for the other. Units you hold but have not cancelled stay in your account. Check the next period's rules and the unit's labels before planning to reuse them.",
+          "link": {
+            "href": "/blog/corsia-phase-1-vs-phase-2/",
+            "label": "CORSIA Phase 1 vs Phase 2"
+          },
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "id": "miss-january-2028",
+          "q": "What happens if I miss the January 2028 deadline?",
+          "a": "The deadline for cancelling units for the 2024 to 2026 period is 31 January 2028. What happens if you miss it is set by your own State's law, not by one global penalty. In the UK, for example, an operator that does not comply may have to pay a civil penalty. Ask your State authority how it enforces the rule, and plan to cancel well before the date.",
+          "link": {
+            "href": "/knowledge-base/corsia-compliance-calendar/",
+            "label": "The CORSIA compliance calendar"
+          },
+          "sources": [
+            "s4",
+            "s8"
+          ]
+        },
+        {
+          "id": "parent-cancels-for-me",
+          "q": "Can my parent company or another airline cancel units for me?",
+          "a": "Possibly, but check first. Your State must be able to link each cancellation to your operator and to the compliance purpose. Some States let a group be treated as one operator. The UK, for example, lets an operator with a wholly owned UK subsidiary seek approval to be treated as a single consolidated operator. Other arrangements vary by registry and State. Get your State authority's agreement in writing before you rely on one.",
+          "link": {
+            "href": "/how-a-deal-works/",
+            "label": "How a deal works: transfer or cancellation on your behalf"
+          },
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "id": "fuel-or-units",
+          "q": "Is it cheaper to use eligible fuel or units?",
+          "a": "There is no fixed answer. CORSIA eligible fuels reduce your offsetting requirement, but only if the fuel meets the sustainability criteria, cuts life-cycle emissions by at least 10% against the fossil reference, and comes from a certified producer. Compare the cost of each tonne of CO2 saved through fuel with the price of eligible units at the time. The answer changes with prices, so many airlines plan for both.",
+          "link": {
+            "href": "/blog/sustainable-aviation-fuel-in-corsia-compliance/",
+            "label": "Sustainable aviation fuel in CORSIA compliance"
+          },
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buying",
+      "title": "Buying",
+      "questions": [
+        {
+          "id": "buy-now-or-wait",
+          "q": "Should I buy now or wait until 2027?",
+          "a": "Nobody can tell you where prices will go. Buying now fixes a price and leaves time to check documents, but prices could fall. Waiting keeps cash free, but supply of eligible units has been tight, and IATA reports that delays in authorisation letters have held supply back. Many buyers spread purchases across the period. Decide your volume, your budget and how much price risk you can accept.",
+          "link": {
+            "href": "/corsia-price/",
+            "label": "CORSIA price"
+          },
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "id": "spot-forward-offtake",
+          "q": "What is the difference between spot, forward and offtake?",
+          "a": "A spot deal is for units already issued and held in the seller's registry account, delivered soon after the deal closes. A forward deal is for units that will be issued or labelled later, at a price agreed now. An offtake agreement commits a buyer to take some or all of a project's future units, often over several years. Forwards and offtakes carry delivery risk, so the contract must cover late or missing units.",
+          "link": {
+            "href": "/knowledge-base/spot-issued-and-forward-credits/",
+            "label": "Spot, issued and forward credits"
+          },
+          "sources": []
+        },
+        {
+          "id": "smallest-lot",
+          "q": "What is the smallest lot I can buy?",
+          "a": "Each unit represents one tonne of CO2. There is no standard lot size across the market. The smallest lot depends on the seller, the registry and the cost of checking and moving units. Small lots can cost more per tonne, because the checks and paperwork are the same as for a large lot. Tell the seller your exact volume early, and ask whether they will split a lot.",
+          "link": {
+            "href": "/knowledge-base/choosing-vintage-and-volume/",
+            "label": "Choosing vintage and volume"
+          },
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "id": "when-pay-when-delivered",
+          "q": "When do I pay, and when do I get the units?",
+          "a": "It depends on the contract. For spot units, a common approach is for payment and the registry transfer to happen together, or close together, so neither side carries all the risk. For forward units, there may be a deposit, with the balance due on delivery. The contract should name who is paid, how much, when, and what proof of delivery you get. Our desk does not take or hold payments.",
+          "link": {
+            "href": "/how-a-deal-works/",
+            "label": "How a deal works"
+          },
+          "sources": []
+        },
+        {
+          "id": "what-is-escrow",
+          "q": "What is escrow in a carbon credit deal?",
+          "a": "Escrow means a neutral third party, such as a bank or licensed escrow agent, holds the buyer's money until agreed conditions are met. In a carbon deal, the usual condition is proof that the units were transferred or cancelled in the buyer's name. The money is then released to the seller. Check who the agent is, who pays its fee and what evidence triggers release. Our desk does not act as escrow.",
+          "link": {
+            "href": "/how-a-deal-works/",
+            "label": "How a deal works"
+          },
+          "sources": []
+        },
+        {
+          "id": "buyer-kyc",
+          "q": "What does a buyer have to give for KYC?",
+          "a": "Expect to share your company registration documents, registered address, ownership details down to the people who control the company, and the names and identity documents of authorised signatories. If units will move to your own account, you will also give your registry account details. Some sellers run sanctions checks too. The exact list depends on the seller, the registry account holder and the law where they operate.",
+          "link": {
+            "href": "/how-a-deal-works/",
+            "label": "How a deal works: buyer KYC"
+          },
+          "sources": []
+        },
+        {
+          "id": "unit-loses-eligibility",
+          "q": "Who is responsible if a unit loses its eligibility after I buy it?",
+          "a": "That depends on the programme rules and your contract. If a host country does not apply the corresponding adjustment, Verra and Gold Standard rely on a signed deed and approved insurance, which lead to replacement units or compensation. Other problems are covered only if your contract says so. Agree before you sign who replaces affected units, and by when. Ask a lawyer to review those terms.",
+          "link": {
+            "href": "/due-diligence/",
+            "label": "Our due diligence checklist"
+          },
+          "sources": [
+            "s5",
+            "s7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "letters",
+      "title": "Letters and adjustments",
+      "questions": [
+        {
+          "id": "loa-contents",
+          "q": "What must a letter of authorization say?",
+          "a": "A letter of authorization comes from the host country's government. For CORSIA, it should identify the project and cover the units on offer, authorise their use for international mitigation purposes including CORSIA, and state the first transfer condition. Verra advises buyers to check that the letter covers that use explicitly and defines the first transfer clearly. Read the letter itself, not a seller's summary of it.",
+          "link": {
+            "href": "/blog/how-to-read-a-corsia-letter-of-authorization/",
+            "label": "How to read a letter of authorization"
+          },
+          "sources": [
+            "s6",
+            "s5"
+          ]
+        },
+        {
+          "id": "loa-revoked",
+          "q": "Can a country take back its letter?",
+          "a": "It depends on the host country's own rules and the wording of the letter. The standards plan for this risk. Under Verra's CORSIA rules, the project owner signs a deed committing to compensate for affected units if the letter is revoked or withdrawn, or if no corresponding adjustment is applied. Before buying, check the host country's record and your contract's replacement terms. Ask a lawyer about the letter's terms.",
+          "link": {
+            "href": "/blog/host-country-withdraws-letter-of-authorization/",
+            "label": "What happens if a country withdraws its letter"
+          },
+          "sources": [
+            "s5",
+            "s8"
+          ]
+        },
+        {
+          "id": "btr-vs-insurance",
+          "q": "What is the difference between the transparency report route and the insurance route?",
+          "a": "Both aim to show the tonne will not be counted twice. In the transparency report route, the host country has already confirmed the corresponding adjustment in its Biennial Transparency Report to the UNFCCC. In the insurance route, that evidence is not yet available, so the project owner signs a deed and provides insurance from an approved product. The report route gives more certainty. The insurance route lets units be used sooner.",
+          "link": {
+            "href": "/blog/corsia-transparency-report-vs-insurance-route/",
+            "label": "Transparency report route or insurance route"
+          },
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "id": "insurance-cover",
+          "q": "What does CORSIA insurance cover, and what does it not cover?",
+          "a": "It covers one main risk: the host country does not apply the corresponding adjustment, so the tonne could be claimed twice. Gold Standard says approved policies then provide replacement credits or financial compensation. It is not general deal insurance. Do not assume it covers a seller who fails to deliver, fraud, or problems with the project itself. Read the actual policy wording and its exclusions before relying on it.",
+          "link": {
+            "href": "/blog/corsia-carbon-credits-insurance/",
+            "label": "CORSIA carbon credits insurance"
+          },
+          "sources": [
+            "s7",
+            "s5"
+          ]
+        },
+        {
+          "id": "first-transfer",
+          "q": "What does \"first transfer\" mean?",
+          "a": "First transfer is the point at which a unit is treated as leaving the host country's accounts under the Article 6 rules. That is what triggers the corresponding adjustment. The host country sets this point in its letter of authorization. For CORSIA units, Verra notes it is typically issuance or use for CORSIA. Check that the letter states it clearly, because it affects when the host country must adjust.",
+          "link": {
+            "href": "/knowledge-base/corresponding-adjustments-made-simple/",
+            "label": "Corresponding adjustments, made simple"
+          },
+          "sources": [
+            "s6"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "selling",
+      "title": "Selling",
+      "questions": [
+        {
+          "id": "registered-not-eligible",
+          "q": "My project is registered. Why are my credits not CORSIA eligible?",
+          "a": "Registration alone is not enough. The units must come from a programme approved by ICAO for that compliance period and fall within the eligible date range. They also need the host country's letter of authorization, plus evidence of a corresponding adjustment or a signed deed with approved insurance. Only then does the registry add the CORSIA eligible label. Check each condition against your programme's current CORSIA rules.",
+          "link": {
+            "href": "/blog/what-makes-a-carbon-credit-corsia-eligible/",
+            "label": "What makes a carbon credit CORSIA eligible"
+          },
+          "sources": [
+            "s5",
+            "s3"
+          ]
+        },
+        {
+          "id": "loa-timing",
+          "q": "How long does a letter of authorization take?",
+          "a": "There is no standard time. It depends on the host country, whether it has an authorization process in place, and how complete your application is. IATA reports that slow issuance of letters of authorization has been one of the biggest barriers in the first phase. Ask your national authority about its process early, and do not promise buyers a delivery date until you hold the letter.",
+          "link": {
+            "href": "/sell-corsia-credits/",
+            "label": "Sell CORSIA credits"
+          },
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "id": "sell-before-label",
+          "q": "Can I sell units before they get the CORSIA label?",
+          "a": "You can agree a sale, usually as a forward contract, but the buyer cannot use the units for CORSIA until they carry the eligible label. Verra's buyer guide tells forward buyers to look for an authorization label and a CORSIA scope label, and to check the host country's record. Your contract should say what happens if the label never comes, such as a refund or replacement units.",
+          "link": {
+            "href": "/knowledge-base/forward-sales-and-offtake-agreements/",
+            "label": "Forward sales and offtake agreements"
+          },
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "id": "registry-account-to-sell",
+          "q": "Do I need to be a registry account holder to sell?",
+          "a": "Someone must hold the units in a registry account to transfer or cancel them. That is usually the project owner or its appointed representative. You do not need your own account if the account holder makes the transfer under a clear written agreement with you. A seller who holds no units and has no mandate cannot deliver anything. Check your programme's rules on who may open accounts.",
+          "link": {
+            "href": "/knowledge-base/who-can-list-credits/",
+            "label": "Who can list credits"
+          },
+          "sources": []
+        },
+        {
+          "id": "papers-buyer-asks",
+          "q": "What papers will a buyer ask for first?",
+          "a": "Most buyers start with the project ID and public registry link, the serial number range, vintage and volume, and proof that you hold the units or have the owner's mandate. For CORSIA they will also ask for the letter of authorization, the label status and the corresponding adjustment evidence or insurance. Have your business registration details and an authorised signatory ready as well.",
+          "link": {
+            "href": "/knowledge-base/project-documents-buyers-receive/",
+            "label": "Project documents buyers receive"
+          },
+          "sources": []
+        },
+        {
+          "id": "broker-needs",
+          "q": "What does a broker need from the project owner?",
+          "a": "A broker needs a signed mandate letter from the project owner or account holder. It should name the broker, the project, the units or volume, any price limits, and how long the mandate lasts. The broker also needs the registry link, serial numbers and CORSIA documents. Without a mandate, a buyer has little reason to trust the offer. Put commission terms in a separate written agreement.",
+          "link": {
+            "href": "/sell-corsia-credits/",
+            "label": "Sell CORSIA credits"
+          },
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "safety",
+      "title": "Safety",
+      "questions": [
+        {
+          "id": "seller-owns-credits",
+          "q": "How do I check that a seller really owns the credits?",
+          "a": "Open the registry's public view yourself, using the project ID the seller gives you. Check that the account holder matches the seller, or the owner who signed the seller's mandate. Check that the serial numbers, vintage and volume match the offer. Never accept a screenshot or a PDF as proof. Pay only against a registry transfer or cancellation, or through an escrow agent.",
+          "link": {
+            "href": "/knowledge-base/carbon-registries-and-serial-numbers/",
+            "label": "Carbon registries and serial numbers"
+          },
+          "sources": []
+        },
+        {
+          "id": "fake-offer-signs",
+          "q": "What are the signs of a fake carbon credit offer?",
+          "a": "Watch for prices far below the market, pressure to pay fast, and refusal to share a project ID or serial numbers. Other signs include screenshots offered as proof, long chains of brokers with no mandate, requests for upfront fees, and payment to a personal or unrelated account. Names that differ across the contract, invoice and registry are a warning. Walk away if checks are refused.",
+          "link": {
+            "href": "/due-diligence/",
+            "label": "Our due diligence checklist"
+          },
+          "sources": []
+        },
+        {
+          "id": "seller-hides-project-id",
+          "q": "Why does a seller refuse to give the project ID?",
+          "a": "Some sellers fear the buyer will go around them to the project owner. That is a fair commercial worry, and an NDA can deal with it. But without the project ID you cannot check the units in the public registry. A seller who still refuses after an NDA is signed may not own the units or have a mandate. Do not go ahead without it.",
+          "link": {
+            "href": "/knowledge-base/reading-a-carbon-credit-listing/",
+            "label": "Reading a carbon credit listing"
+          },
+          "sources": []
+        },
+        {
+          "id": "ncnda-enough",
+          "q": "Is an NCNDA enough to protect my commission?",
+          "a": "An NCNDA, a non-circumvention and non-disclosure agreement, helps. It records that the parties will not bypass each other or share information. But it is only as strong as your ability to enforce it, which depends on its wording, the governing law and the other party. A separate signed commission agreement is clearer. This is not legal advice. Ask a lawyer before you rely on any agreement.",
+          "link": null,
+          "sources": []
+        }
+      ]
+    }
+  ]
+}

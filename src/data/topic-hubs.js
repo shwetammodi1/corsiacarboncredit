@@ -4,7 +4,7 @@
 export const topicHubs = [
   {
     topic: "CORSIA eligibility", hub: "/blog/corsia-eligible-carbon-credits/", label: "CORSIA eligible credits: the complete guide",
-    members: ["corsia-carbon-credit-eligibility-criteria", "corsia-carbon-credit-requirements-eligibility-guide", "corsia-eligible-credits-vs-regular-carbon-credits", "corsia-eligible-emissions-units", "what-makes-a-carbon-credit-corsia-eligible", "how-to-identify-corsia-eligible-carbon-credits-buyers-guide", "how-to-choose-corsia-eligible-carbon-credits", "corsia-approved-carbon-credit-programs-and-registries", "corsia-carbon-credit-verification", "corsia-carbon-credits-aviation-sustainability", "what-is-corsia-carbon-credit-a-guide-for-aviation"],
+    members: ["corsia-carbon-credit-eligibility-criteria", "corsia-carbon-credit-requirements-eligibility-guide", "corsia-eligible-credits-vs-regular-carbon-credits", "corsia-eligible-emissions-units", "what-makes-a-carbon-credit-corsia-eligible", "how-to-identify-corsia-eligible-carbon-credits-buyers-guide", "how-to-choose-corsia-eligible-carbon-credits", "corsia-approved-carbon-credit-programs-and-registries", "corsia-carbon-credit-verification", "corsia-carbon-credits-aviation-sustainability", "corsia-approved-carbon-credits-eligible-programmes-rules"],
   },
   {
     topic: "CORSIA prices", hub: "/blog/corsia-carbon-credit-price-2026/", label: "CORSIA carbon credit price trend",
@@ -12,11 +12,22 @@ export const topicHubs = [
   },
   {
     topic: "Airline compliance", hub: "/blog/corsia-phase-1-requirements/", label: "CORSIA Phase 1 requirements for airlines",
-    members: ["corsia-requirements", "corsia-compliance", "corsia-compliance-requirements-and-airline-obligations", "how-airlines-calculate-corsia-offset-requirements", "how-does-corsia-work", "corsia-monitoring-and-reporting", "corsia-phase-1-vs-phase-2", "corsia-carbon-offsetting-and-reduction-scheme", "benefits-of-corsia-compliance", "corsia-full-form-meaning-purpose-and-working-in-aviation", "icao-corsia", "corsia-aviation"],
+    members: ["corsia-requirements", "corsia-compliance", "corsia-compliance-requirements-and-airline-obligations", "corsia-monitoring-and-reporting", "corsia-phase-1-vs-phase-2", "benefits-of-corsia-compliance"],
+  },
+  // Added 26 Dec 2026 (docs/SEO-OVERLAP.md, priority group e): the "what is CORSIA" posts, moved out of
+  // Airline compliance and CORSIA eligibility.
+  {
+    topic: "What is CORSIA", hub: "/blog/corsia-full-form-meaning-purpose-and-working-in-aviation/", label: "CORSIA full form: meaning, phases and how it works",
+    members: ["corsia-carbon-offsetting-and-reduction-scheme", "icao-corsia", "corsia-aviation", "what-is-corsia-carbon-credit-a-guide-for-aviation"],
+  },
+  // Added 26 Dec 2026 (docs/SEO-OVERLAP.md, priority group b): both posts answer how the offsetting requirement is worked out.
+  {
+    topic: "How offsetting is calculated", hub: "/blog/how-airlines-calculate-corsia-offset-requirements/", label: "How airlines calculate their CORSIA offset requirements",
+    members: ["how-does-corsia-work"],
   },
   {
     topic: "Buying CORSIA units", hub: "/blog/how-to-buy-corsia-eligible-carbon-credits/", label: "How to buy CORSIA eligible carbon credits",
-    members: ["how-airlines-source-corsia-eligible-emissions-units", "corsia-carbon-market", "corsia-carbon-credit-market", "carbon-offset-providers-registry-management-corsia-eligible-credits", "corsia-carbon-credit-registries", "corsia-carbon-credits-trading-in-india", "corsia-carbon-credit-india-eligibility-sourcing-guide", "corsia-carbon-credit-supply-shortage", "corsia-carbon-credits-insurance", "carbon-credit-near-me-how-to-find-and-evaluate-providers"],
+    members: ["how-airlines-source-corsia-eligible-emissions-units", "corsia-carbon-market", "corsia-carbon-credit-market", "carbon-offset-providers-registry-management-corsia-eligible-credits", "corsia-carbon-credit-registries", "corsia-carbon-credits-trading-in-india", "corsia-carbon-credit-india-eligibility-sourcing-guide", "corsia-carbon-credit-supply-shortage", "corsia-carbon-credits-demand", "corsia-carbon-credits-insurance", "carbon-credit-near-me-how-to-find-and-evaluate-providers"],
   },
   {
     topic: "Carbon credit prices", hub: "/blog/carbon-credit-price-per-ton/", label: "Carbon credit price per tonne: the pricing guide",
@@ -40,6 +51,8 @@ export const topicHubs = [
   },
   {
     topic: "Sustainable aviation fuel", hub: "/blog/corsia-eligible-fuels-sustainable-aviation-fuel/", label: "CORSIA eligible fuels and SAF",
+    // Life cycle emissions values stay here rather than in their own hub: the second life cycle post is
+    // already canonicalised to this member (docs/SEO-OVERLAP.md, priority group a).
     members: ["corsia-methodology-actual-life-cycle-emissions-values"],
   },
   {

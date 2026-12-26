@@ -15,6 +15,7 @@ import { listingErrors, showDeveloper } from "./src/lib/listing-check.mjs";
 const TURNSTILE_KEY = (process.env.PUBLIC_TURNSTILE_SITE_KEY || site.turnstileSiteKey || "").trim();
 import { ddChecks } from "./src/data/due-diligence.js";
 import { topicHubs } from "./src/data/topic-hubs.js";
+import { makeHub } from "./src/lib/hub-pages.mjs";
 import { deskRoles } from "./src/data/desk-roles.js";
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
@@ -571,9 +572,9 @@ ${programmeStrip()}
     <p class="lede" style="max-width:40ch">The registry keeps the official record of every transfer and retirement. We take care of the paperwork around it.</p>
   </div>
   <div class="steps">
-    <div class="step"><div class="step__n">01</div><h3>Choose &amp; hold</h3><p>Tell us the lot and the quantity. We hold it for you and put availability, vintage and registry details in writing.</p></div>
+    <div class="step"><div class="step__n">01</div><h3>Choose &amp; reserve</h3><p>Tell us the lot and the quantity. We ask the seller to reserve it and to put availability, vintage and registry details in writing.</p></div>
     <div class="step"><div class="step__n">02</div><h3>Due diligence</h3><p>PDD, validation and verification reports and the issuance record are shared and checked against your requirement.</p></div>
-    <div class="step"><div class="step__n">03</div><h3>Transfer or retire</h3><p>Units go into your own registry account, or we retire them for you in the name of the beneficiary you choose.</p></div>
+    <div class="step"><div class="step__n">03</div><h3>Transfer or retire</h3><p>The seller transfers the units to your own registry account, or cancels them in the name of the beneficiary you choose. We check the registry record.</p></div>
     <div class="step"><div class="step__n">04</div><h3>Proof in hand</h3><p>The retirement certificate and serial numbers come to you with a file your auditors can check line by line.</p></div>
   </div>
 </div></section>
@@ -608,7 +609,7 @@ ${programmeStrip()}
   <div class="impact__bg" data-parallax><img src="${PHOTOS.impact}" srcset="${srcset(PHOTOS.impact, [800, 1400, 2000])}" sizes="100vw" alt="" loading="lazy"></div>
   <div class="wrap">
     <p class="eyebrow" style="color:rgba(255,255,255,.7)">Why it matters</p>
-    <blockquote style="margin-top:20px">Every tonne we sell is <em>traceable to a registry serial</em> — and retired in your name.</blockquote>
+    <blockquote style="margin-top:20px">We introduce buyers and sellers and <em>check every unit against its registry record</em>. We do not hold credits or client money.</blockquote>
     ${verifiedProjects.length ? `<div class="impact__nums">
       <div><b><span data-count="${Math.round(totalVolume / 1000)}">${Math.round(totalVolume / 1000)}</span>k</b><span>tonnes of CO₂e confirmed available</span></div>
       <div><b><span data-count="${new Set(verifiedProjects.flatMap((p) => p.sdgs)).size}">${new Set(verifiedProjects.flatMap((p) => p.sdgs)).size}</span> of 17</b><span>UN Sustainable Development Goals supported</span></div>
@@ -1119,7 +1120,7 @@ ${phead({
   <div class="sec-head"><div><p class="eyebrow">What this leaves out</p><h2 class="h2">Why the real number will differ</h2></div></div>
   <div class="values">
     <div><b>Route scope</b><p>Only flights between participating States count, and participation changes by year. Your emissions on covered routes may be well below total international emissions.</p></div>
-    <div><b>Sectoral vs individual</b><p>From 2030 part of the requirement is calculated on your own growth rather than the sector’s. This estimator uses a single factor.</p></div>
+    <div><b>Sectoral vs individual</b><p>From 2033, 15% of the requirement is calculated on your own growth and 85% on the sector’s. Until then it is all sectoral. This estimator uses a single factor.</p></div>
     <div><b>Verified data</b><p>The obligation is built on your verified Annual Emissions Report and the monitoring method in your approved Emissions Monitoring Plan.</p></div>
     <div><b>Unit eligibility</b><p>Only CORSIA Eligible Emissions Units with the right vintage and a corresponding adjustment discharge the obligation.</p></div>
   </div>
@@ -1223,6 +1224,7 @@ ${ctaBand()}`;
     <div class="art-meta"><a class="art-meta__topic" href="/knowledge-base/topic/${t.slug}/">${topicIcon(t, "kbt-ico kbt-ico--xs")}${esc(a.section)}</a><span>${r.minutes} min read</span><span>Article ${String(a.order).padStart(2, "0")} of ${kb.length}</span></div>
     <hr style="border:0;border-top:1px solid var(--line);margin:28px 0 36px">
     <div class="prose">${r.html}</div>
+    ${HUB.related(a)}
     <div class="pager">
       ${prev ? `<a href="/knowledge-base/${prev.slug}/"><span>← Previous</span><b>${esc(prev.title)}</b></a>` : "<div></div>"}
       ${next ? `<a class="next" href="/knowledge-base/${next.slug}/"><span>Next →</span><b>${esc(next.title)}</b></a>` : ""}
@@ -1256,6 +1258,9 @@ for (const h of topicHubs) {
 }
 
 // ---------------------------------------------------------------- insights
+// CORSIA hub, data pages, questions, questionnaires, downloads and /verify-us/ (src/lib/hub-pages.mjs).
+const HUB = makeHub({ page, phead, emit, esc, arrow, site, dateFull, shortDate: (d) => new Date(d + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }), renderMarkdown, SRC, OUT, ctaBand, ORG_ID, PHOTOS });
+
 function insightsPages() {
   const tc = (t) => insights.filter((a) => a.topic === t).length;
   const body = `
@@ -1273,6 +1278,7 @@ ${insights.length ? "" : `<section class="section section--tight"><div class="wr
   <div class="hero__actions"><a class="btn" href="/knowledge-base/">Open the knowledge base ${arrow}</a><a class="btn btn--ghost" href="/marketplace/">Browse the marketplace</a></div>
 </div></div></section>`}
 ${insights.length ? `<section class="section section--tight" id="insights"><div class="wrap">
+  <div class="lsearch"><label for="ins-q" class="sr-only">Search the blog</label><input id="ins-q" class="dfilter__in" type="search" placeholder="Search ${insights.length} articles, e.g. letter of authorization, price, India" autocomplete="off"><span id="ins-n" class="small muted" aria-live="polite"></span></div>
   <div class="chips" role="group" aria-label="Topic" style="margin-bottom:40px">
     <button class="chip" data-topic="All" aria-pressed="true">All <span>${insights.length}</span></button>
     ${topics.map((t) => `<button class="chip" data-topic="${esc(t)}" aria-pressed="false">${esc(t)} <span>${tc(t)}</span></button>`).join("")}
@@ -1327,6 +1333,7 @@ ${ctaBand()}`;
       ${hubNote(a)}
       <div class="prose">${prose}</div>
       ${hubList(a)}
+      ${HUB.related(a)}
       ${a.tags?.length ? `<div class="tags">${a.tags.map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : ""}
     </article>
     <aside class="toc" aria-label="On this page">${tocLinks(r.toc)}</aside>
@@ -1477,6 +1484,18 @@ ${phead({
       <a class="link office__map" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(`${o.street}, ${o.city}${o.region ? `, ${o.region}` : ""}${o.postcode ? ` ${o.postcode}` : ""}, ${o.countryName}`)}" target="_blank" rel="noopener">Get directions ↗</a>
     </div>`).join("")}
   </div>
+</div></section>
+<section class="section section--rule section--paper2" id="company-details"><div class="wrap">
+  <div class="sec-head"><div><p class="eyebrow"><span class="n">06</span> Company details</p><h2 class="h2">Company details</h2></div><a class="btn btn--ghost" href="/verify-us/">How to verify us ${arrow}</a></div>
+  <dl class="kv kv--wide">
+    <div><dt>Business</dt><dd>DS Technoverse (DSTechnoverse)</dd></div>
+    <div><dt>Legal form</dt><dd>Sole proprietorship</dd></div>
+    <div><dt>Proprietor</dt><dd>Shwetam Modi</dd></div>
+    ${site.offices.map((o) => `<div><dt>${esc(o.label)}</dt><dd>${o.lines.map(esc).join(", ")}</dd></div>`).join("")}
+    <div><dt>Phone</dt><dd><a href="${site.phoneHref}">${esc(site.phone)}</a></dd></div>
+    <div><dt>Email</dt><dd><a href="mailto:${site.email}">${esc(site.email)}</a></dd></div>
+  </dl>
+  <p class="small muted" style="margin-top:16px">We introduce buyers and sellers and check units against public registry records. We do not hold carbon credits or client money.</p>
 </div></section>
 ${ctaBand()}`;
   emit("/about/", page({
@@ -1867,6 +1886,7 @@ about();
 contact();
 enquiryPages();
 businessPages();
+HUB.build(topicHubs);
 legal();
 assets();
 console.log(`Built ${pages.length} pages → dist/`);

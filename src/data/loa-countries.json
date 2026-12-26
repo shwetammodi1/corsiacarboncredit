@@ -1,0 +1,881 @@
+{
+  "checked": "2026-12-26",
+  "note": "A letter here means a host country authorisation (Letter of Authorization, LoA) that lets emissions units be used under CORSIA, with a promise to apply a corresponding adjustment. 'issued' means a public source we opened says a letter was issued. Dates are letter dates where shown, otherwise the month it was announced. An LoA alone does not make a credit eligible: the registry must also apply the CORSIA label.",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "CORSIA Eligible Emissions Units (EEUs)",
+      "publisher": "IATA",
+      "url": "https://www.iata.org/en/programs/sustainability/corsia/corsia-eligible-emissions-units-eeu/",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s2",
+      "title": "Host countries that have provided CORSIA-compatible LoAs (map embedded on the IATA EEU page, data last updated 30 Oct 2026)",
+      "publisher": "IATA (Flourish map)",
+      "url": "https://flo.uri.sh/visualisation/24143552/embed",
+      "published": "2026-10-30",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s3",
+      "title": "Verra Applies First CORSIA Labels to Credits",
+      "publisher": "Verra",
+      "url": "https://verra.org/verra-applies-first-corsia-labels-to-credits/",
+      "published": "2026-01-30",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s4",
+      "title": "CORSIA prices extend losses as Verra-tagged supply enters market, plus Koko's Kenya LoA refusal reshapes Phase 1 pipeline",
+      "publisher": "Fastmarkets",
+      "url": "https://www.fastmarkets.com/insights/corsia-prices-extend-losses-as-verra-tagged-supply-enters-market/",
+      "published": "2026-02-09",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s5",
+      "title": "Rwanda authorizes 1.77 million carbon credits from clean cooking project for potential CORSIA eligibility",
+      "publisher": "Africa Sustainability Matters",
+      "url": "https://africasustainabilitymatters.com/rwanda-authorizes-1-77-million-carbon-credits-from-clean-cooking-project-for-potential-corsia-eligibility/",
+      "published": "2026-08-13",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s6",
+      "title": "Oka, The Carbon Insurance Company (Oka) and DelAgua enter the compliance carbon markets with Article 6 insurance",
+      "publisher": "PR Newswire",
+      "url": "https://prnewswire.com/news-releases/oka-the-carbon-insurance-companyoka-and-delagua-enter-the-compliance-carbon-markets-with-article-6-insurance-302165599.html",
+      "published": "2024-06-06",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s7",
+      "title": "DelAgua's African cookstove projects receive CORSIA credits eligibility tags",
+      "publisher": "GreenAir News",
+      "url": "https://www.greenairnews.com/?p=8564",
+      "published": "2026-02-19",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s8",
+      "title": "DelAgua secures CORSIA eligibility for over 4.7 million carbon credits across African clean cooking projects",
+      "publisher": "Africa Sustainability Matters",
+      "url": "https://africasustainabilitymatters.com/delagua-secures-corsia-eligibility-for-over-4-7-million-carbon-credits-across-african-clean-cooking-projects/",
+      "published": "2026-02-04",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s9",
+      "title": "Econetix Secures Historic 10M Ton Article 6 Authorization In Uganda",
+      "publisher": "Carbon Herald",
+      "url": "https://carbonherald.com/econetix-secures-historic-10m-ton-article-6-authorization-in-uganda/",
+      "published": "2026-08-10",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s10",
+      "title": "BURN announces Letter of Authorization from DRC's Ministry of Environment, Sustainable Development and the New Climate Economy, to sell ITMO credits to international CORSIA scheme",
+      "publisher": "BURN",
+      "url": "https://www.burnstoves.com/media/newsroom/newsroom-16",
+      "published": "2026-04-30",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s11",
+      "title": "BURN Wins DRC Authorization To Sell Cookstove Carbon Credits To Aviation Market",
+      "publisher": "Carbon Herald",
+      "url": "https://carbonherald.com/burn-wins-dr-congo-authorization-to-sell-cookstove-carbon-credits-to-aviation-market/",
+      "published": "2026-05-04",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s12",
+      "title": "Madagascar Project Achieves BTR-based CORSIA Phase 1 Label",
+      "publisher": "WeAct",
+      "url": "https://weact.com.au/madagascar-project-achieves-corsia-phase-1-label/",
+      "published": "2026-04-13",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s13",
+      "title": "Verra tags Madagascar cookstoves project as Corsia-eligible",
+      "publisher": "Quantum Commodity Intelligence",
+      "url": "https://www.qcintel.com/carbon/article/verra-tags-madagascar-cookstoves-project-as-corsia-eligible-62617.html",
+      "published": "2026-04-13",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s14",
+      "title": "Gold Standard Labels First Credits as Eligible for CORSIA Compliance",
+      "publisher": "Gold Standard",
+      "url": "https://goldstandard.org/news/first-project-approved-for-corsia",
+      "published": "2025-11-05",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s15",
+      "title": "BURN receives Letter of Authorization from Nigeria's National Council on Climate Change",
+      "publisher": "BURN",
+      "url": "https://www.burnstoves.com/media/newsroom/newsroom-14",
+      "published": "2026-03-11",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s16",
+      "title": "BURN Secures Nigeria's Authorization To Sell Carbon Credits To CORSIA",
+      "publisher": "Carbon Herald",
+      "url": "https://carbonherald.com/burn-secures-nigerias-authorization-to-sell-carbon-credits-to-corsia/",
+      "published": "2026-03-12",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s17",
+      "title": "CORSIA Phase 1 cookstove supply tighter than market expects as LOA constraints, rising costs bite",
+      "publisher": "Fastmarkets",
+      "url": "https://www.fastmarkets.com/insights/corsia-phase-1-cookstove-supply-tighter-than-market-expects-as-loa-constraints-rising-costs-bite/",
+      "published": "2026-03-23",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s18",
+      "title": "Tanzania Grants BURN 2nd Letter Of Authorization For CORSIA Carbon Credits",
+      "publisher": "Carbon Herald",
+      "url": "https://carbonherald.com/tanzania-grants-burn-2nd-letter-of-authorization-for-corsia-carbon-credits/",
+      "published": "2026-09-24",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s19",
+      "title": "UpEnergy Announces Tanzania's First Article 6 Authorized Carbon Credits",
+      "publisher": "Carbon Herald",
+      "url": "https://carbonherald.com/upenergy-announces-tanzanias-first-article-6-authorized-carbon-credits/",
+      "published": "2024-04-10",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s20",
+      "title": "BURN Secures Zambia's First CORSIA Authorization For Clean Cooking Credits",
+      "publisher": "Carbon Herald",
+      "url": "https://carbonherald.com/burn-secures-zambias-first-corsia-authorization-for-clean-cooking-credits/",
+      "published": "2026-11-04",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s21",
+      "title": "Host Country Letter of Assurance and Authorisation related to REDD+ and Guyana's Jurisdictional ART TREES Programme (ART Programme ID 102), year 2021",
+      "publisher": "Government of Guyana, UNFCCC Designated National Authority (hosted on UNFCCC REDD+ Web Platform)",
+      "url": "https://redd.unfccc.int/uploads/2_307_guyana_-_loaa_2021.pdf",
+      "published": "2024-02-12",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s22",
+      "title": "CORSIA's missing credits: 18 million Southeast Asian credits are waiting for one signature",
+      "publisher": "AQUILA",
+      "url": "https://aquila.is/2026/corsia-missing-credits-southeast-asia/",
+      "published": "2026-10-02",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s23",
+      "title": "Uzbekistan emerges as key supplier of aviation carbon credits as global shortage looms",
+      "publisher": "UzDaily",
+      "url": "https://www.uzdaily.uz/en/uzbekistan-emerges-as-key-supplier-of-aviation-carbon-credits-as-global-shortage-looms/",
+      "published": "2026-06-08",
+      "checked": "2026-12-26"
+    }
+  ],
+  "countries": [
+    {
+      "slug": "rwanda",
+      "name": "Rwanda",
+      "region": "East Africa",
+      "loaStatus": "issued",
+      "summary": "Rwanda is on IATA's list of countries that have given CORSIA-compatible letters. It has authorised several clean cooking projects, and Verra-labelled credits from Rwanda were among the first CORSIA-eligible units.",
+      "answers": {
+        "issued": {
+          "text": "Yes. A developer said in June 2024 that it already held Rwandan letters for its cookstove projects. The Rwanda Environment Management Authority (REMA) issued another letter on 28 July 2026 for a separate cookstove project.",
+          "sources": [
+            "s2",
+            "s6",
+            "s5"
+          ]
+        },
+        "projects": {
+          "text": "Mostly clean cooking. The July 2026 letter covers up to 1.77 million tCO2e from the Rwandan Improved Cookstove Project (VCS 2984). Verra labelled 4,776,194 credits from four DelAgua-led projects in Rwanda, Sierra Leone and The Gambia, and more than 4.5 million of them came from Rwanda. Gold Standard tagged 20,657 credits from water filter project GS 11639.",
+          "sources": [
+            "s5",
+            "s8",
+            "s3",
+            "s4"
+          ]
+        },
+        "registries": {
+          "text": "Verra VCS and Gold Standard.",
+          "sources": [
+            "s3",
+            "s4",
+            "s5"
+          ]
+        },
+        "adjustment": {
+          "text": "For the July 2026 letter, Rwanda says it will apply a corresponding adjustment and show it in its Biennial Transparency Report. The first DelAgua credits came through the insurance route, which needs a letter, approved insurance and a signed accounting deed.",
+          "sources": [
+            "s5",
+            "s4",
+            "s6"
+          ]
+        },
+        "buyerChecks": {
+          "text": "Check that the serial numbers carry the registry's CORSIA label, not only an Article 6 label. Check whether eligibility rests on a reported adjustment or on insurance. A letter may cover more tonnes than are labelled today.",
+          "sources": [
+            "s5",
+            "s4",
+            "s3"
+          ]
+        }
+      },
+      "firstLetterDate": null,
+      "projects": [
+        {
+          "name": "Rwandan Improved Cookstove Project",
+          "programme": "Verra VCS",
+          "id": "VCS 2984",
+          "url": null,
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "name": "Water filtration project (Rwanda)",
+          "programme": "Gold Standard",
+          "id": "GS 11639",
+          "url": null,
+          "sources": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "uganda",
+      "name": "Uganda",
+      "region": "East Africa",
+      "loaStatus": "issued",
+      "summary": "Uganda's Ministry of Water and Environment gave a carbon asset manager a letter for up to 10 million tCO2e from a clean cooking programme. Uganda was not on IATA's map of countries supplying CORSIA units as of 30 October 2026.",
+      "answers": {
+        "issued": {
+          "text": "Yes. A letter from the Ministry of Water and Environment was reported on 10 August 2026. The exact letter date was not published in the source.",
+          "sources": [
+            "s9"
+          ]
+        },
+        "projects": {
+          "text": "Up to 10 million tCO2e from the Empower Communities Through Clean Energy programme and its cookstove projects, vintages 2025 to 2030.",
+          "sources": [
+            "s9"
+          ]
+        },
+        "registries": null,
+        "adjustment": {
+          "text": "The source says the authorisations come with corresponding adjustment commitments. It gives no detail for the Uganda letter.",
+          "sources": [
+            "s9"
+          ]
+        },
+        "buyerChecks": {
+          "text": "Uganda was not on IATA's supplier map as of October 2026. Ask for the letter itself, the registry project ID, and proof that units carry a CORSIA label before you buy.",
+          "sources": [
+            "s2",
+            "s9"
+          ]
+        }
+      },
+      "firstLetterDate": "2026-08",
+      "projects": []
+    },
+    {
+      "slug": "democratic-republic-of-congo",
+      "name": "Democratic Republic of Congo",
+      "region": "Central Africa",
+      "loaStatus": "issued",
+      "summary": "The DRC issued its first Article 6 letter in April 2026 to a clean cooking company, so it can sell credits for CORSIA. The DRC was not on IATA's supplier map as of 30 October 2026.",
+      "answers": {
+        "issued": {
+          "text": "Yes. The Ministry of Environment, Sustainable Development and the New Climate Economy issued the letter in April 2026. It was the country's first Article 6 letter.",
+          "sources": [
+            "s10",
+            "s11"
+          ]
+        },
+        "projects": {
+          "text": "930,000 credits from clean cooking activities by BURN and its partners.",
+          "sources": [
+            "s10",
+            "s11"
+          ]
+        },
+        "registries": null,
+        "adjustment": null,
+        "buyerChecks": {
+          "text": "The public notices do not name the standard, project ID or adjustment terms. Ask for these, and check the registry for a CORSIA label. The DRC was not on IATA's supplier map as of October 2026.",
+          "sources": [
+            "s10",
+            "s2"
+          ]
+        }
+      },
+      "firstLetterDate": "2026-04",
+      "projects": []
+    },
+    {
+      "slug": "madagascar",
+      "name": "Madagascar",
+      "region": "East Africa (Indian Ocean)",
+      "loaStatus": "issued",
+      "summary": "Madagascar is on IATA's list of CORSIA letter countries. A Verra cookstove project got the CORSIA Phase 1 label in April 2026 after Madagascar reported the adjustment in its Biennial Transparency Report.",
+      "answers": {
+        "issued": {
+          "text": "Yes. The national carbon market authority (ANDMC) in the Ministry of the Environment issued the letters. The developer did not publish the dates.",
+          "sources": [
+            "s2",
+            "s12"
+          ]
+        },
+        "projects": {
+          "text": "Madagascar Clean Cookstove Project (developed by WeAct with Korea Carbon Management). The developers plan to bring about 2.7 million CORSIA-eligible credits to market.",
+          "sources": [
+            "s12",
+            "s13"
+          ]
+        },
+        "registries": {
+          "text": "Verra VCS. The project is also listed as UNFCCC Cooperative Approach CA0043.",
+          "sources": [
+            "s12",
+            "s13"
+          ]
+        },
+        "adjustment": {
+          "text": "Two steps. One letter approves the activity and transfer. A second records the units in the national Article 6.2 registry. Adjustments were reported in the first Biennial Transparency Report, and Verra checked this before labelling.",
+          "sources": [
+            "s12"
+          ]
+        },
+        "buyerChecks": {
+          "text": "Ask for both Madagascar letters, not just the first. Confirm the CORSIA label on the exact serial numbers.",
+          "sources": [
+            "s12"
+          ]
+        }
+      },
+      "firstLetterDate": null,
+      "projects": [
+        {
+          "name": "Madagascar Clean Cookstove Project",
+          "programme": "Verra VCS",
+          "id": null,
+          "url": null,
+          "sources": [
+            "s12"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "malawi",
+      "name": "Malawi",
+      "region": "Southern Africa",
+      "loaStatus": "issued",
+      "summary": "Malawi is on IATA's list of CORSIA letter countries. Its government applied corresponding adjustments to a Gold Standard cookstove programme, and the first Gold Standard CORSIA labels went to it.",
+      "answers": {
+        "issued": {
+          "text": "Yes, per IATA's map. We did not find a public letter date.",
+          "sources": [
+            "s2"
+          ]
+        },
+        "projects": {
+          "text": "More than 1.5 million credits from the Biomass Energy Conservation Programme (GS11677), a clean cooking programme run by Hestian.",
+          "sources": [
+            "s14"
+          ]
+        },
+        "registries": {
+          "text": "Gold Standard.",
+          "sources": [
+            "s14"
+          ]
+        },
+        "adjustment": {
+          "text": "The Government of Malawi applied corresponding adjustments to the labelled credits and reported them to the UNFCCC in its Article 6 reporting.",
+          "sources": [
+            "s14"
+          ]
+        },
+        "buyerChecks": {
+          "text": "Confirm that your serial numbers are among the labelled Phase 1 credits from GS11677.",
+          "sources": [
+            "s14"
+          ]
+        }
+      },
+      "firstLetterDate": null,
+      "projects": [
+        {
+          "name": "Biomass Energy Conservation Programme",
+          "programme": "Gold Standard",
+          "id": "GS11677",
+          "url": null,
+          "sources": [
+            "s14"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "laos",
+      "name": "Lao PDR",
+      "region": "Southeast Asia",
+      "loaStatus": "issued",
+      "summary": "Laos is on IATA's list of CORSIA letter countries. Verra tagged credits from a Lao cookstove project and a water filter project after Laos applied adjustments in its January 2026 transparency report.",
+      "answers": {
+        "issued": {
+          "text": "Yes, per IATA's map. We did not find public letter dates.",
+          "sources": [
+            "s2"
+          ]
+        },
+        "projects": {
+          "text": "Verra tagged 400,000 tCO2e as eligible from cookstove project VCS 2924 and water filter project VCS 3204. A third project, VCS 2521, was adjusted but not yet tagged in February 2026.",
+          "sources": [
+            "s4"
+          ]
+        },
+        "registries": {
+          "text": "Verra VCS.",
+          "sources": [
+            "s4"
+          ]
+        },
+        "adjustment": {
+          "text": "Laos sent an updated Biennial Transparency Report to the UN in January 2026 and applied corresponding adjustments to these credits.",
+          "sources": [
+            "s4"
+          ]
+        },
+        "buyerChecks": {
+          "text": "Check that each project is tagged, not only adjusted. VCS 2521 was adjusted but untagged in February 2026.",
+          "sources": [
+            "s4"
+          ]
+        }
+      },
+      "firstLetterDate": null,
+      "projects": [
+        {
+          "name": "Cookstove project (Laos)",
+          "programme": "Verra VCS",
+          "id": "VCS 2924",
+          "url": null,
+          "sources": [
+            "s4",
+            "s22"
+          ]
+        },
+        {
+          "name": "Water filtration project (Laos)",
+          "programme": "Verra VCS",
+          "id": "VCS 3204",
+          "url": null,
+          "sources": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sierra-leone",
+      "name": "Sierra Leone",
+      "region": "West Africa",
+      "loaStatus": "issued",
+      "summary": "Sierra Leone is on IATA's list of CORSIA letter countries. DelAgua cookstove credits from Sierra Leone were part of the first Verra CORSIA labels in January 2026.",
+      "answers": {
+        "issued": {
+          "text": "Yes. The developer said it holds letters from all its host governments, Sierra Leone included. We did not find the letter date in a source we could open.",
+          "sources": [
+            "s2",
+            "s7",
+            "s8"
+          ]
+        },
+        "projects": {
+          "text": "Clean cooking. Sierra Leone is one of three countries in a batch of 4,776,194 Verra-labelled credits from four projects (VCS 3699, 3837, 4000, 4150). Verra did not split the volume by country.",
+          "sources": [
+            "s3",
+            "s8"
+          ]
+        },
+        "registries": {
+          "text": "Verra VCS.",
+          "sources": [
+            "s3"
+          ]
+        },
+        "adjustment": {
+          "text": "These credits came through the insurance route. It needs a letter, approved insurance and a signed accounting deed. The developer holds insurance against a missed adjustment.",
+          "sources": [
+            "s4",
+            "s7"
+          ]
+        },
+        "buyerChecks": {
+          "text": "Ask which of the four labelled project IDs is in Sierra Leone. Ask for the insurance policy that backs the units.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        }
+      },
+      "firstLetterDate": null,
+      "projects": []
+    },
+    {
+      "slug": "nigeria",
+      "name": "Nigeria",
+      "region": "West Africa",
+      "loaStatus": "issued",
+      "summary": "Nigeria's National Council on Climate Change issued a letter in March 2026 for 5.2 million cookstove credits for CORSIA. Nigeria is on IATA's list of CORSIA letter countries.",
+      "answers": {
+        "issued": {
+          "text": "Yes. The National Council on Climate Change (NCCC) letter was announced on 11 March 2026.",
+          "sources": [
+            "s15",
+            "s16",
+            "s2"
+          ]
+        },
+        "projects": {
+          "text": "About 5.2 million credits from BURN's clean cooking activities. The developer expects about 3.4 million to go into Phase 1, and the rest needs more investment for Phase 2.",
+          "sources": [
+            "s15",
+            "s17"
+          ]
+        },
+        "registries": null,
+        "adjustment": {
+          "text": "The letter is for CORSIA use, not for other countries' NDCs. The developer planned to reach Phase 1 eligibility through the insurance route.",
+          "sources": [
+            "s17"
+          ]
+        },
+        "buyerChecks": {
+          "text": "A letter for 5.2 million does not mean 5.2 million eligible Phase 1 units. Check the label on each serial number and the insurance behind it.",
+          "sources": [
+            "s17"
+          ]
+        }
+      },
+      "firstLetterDate": "2026-03",
+      "projects": []
+    },
+    {
+      "slug": "tanzania",
+      "name": "Tanzania",
+      "region": "East Africa",
+      "loaStatus": "issued",
+      "summary": "Tanzania is on IATA's list of CORSIA letter countries. A cookstove company got a second Tanzanian letter for CORSIA credits in September 2026.",
+      "answers": {
+        "issued": {
+          "text": "Yes. A second letter to BURN for CORSIA credits was reported on 24 September 2026. An earlier Article 6 letter to another cookstove firm was reported in April 2024, but that report did not mention CORSIA.",
+          "sources": [
+            "s18",
+            "s19",
+            "s2"
+          ]
+        },
+        "projects": {
+          "text": "The second letter covers 785,000 credits, vintages 2022 to 2025. A BURN cookstove project in Tanzania is listed as GS 11732.",
+          "sources": [
+            "s18",
+            "s4"
+          ]
+        },
+        "registries": {
+          "text": "Gold Standard.",
+          "sources": [
+            "s18",
+            "s4"
+          ]
+        },
+        "adjustment": {
+          "text": "The second letter is under Article 6.2. The report does not give adjustment details.",
+          "sources": [
+            "s18"
+          ]
+        },
+        "buyerChecks": {
+          "text": "In September 2026 the developer was still working on CORSIA certification. Check that the CORSIA label is on the units before you pay.",
+          "sources": [
+            "s18"
+          ]
+        }
+      },
+      "firstLetterDate": null,
+      "projects": [
+        {
+          "name": "BURN cookstove project (Tanzania)",
+          "programme": "Gold Standard",
+          "id": "GS 11732",
+          "url": null,
+          "sources": [
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "zambia",
+      "name": "Zambia",
+      "region": "Southern Africa",
+      "loaStatus": "issued",
+      "summary": "Zambia's Ministry of Green Economy and Environment issued its first CORSIA letter, for a clean cooking project, reported on 4 November 2026. Zambia was not on IATA's supplier map as of 30 October 2026.",
+      "answers": {
+        "issued": {
+          "text": "Yes. The first CORSIA letter was reported on 4 November 2026. The letter date was not given.",
+          "sources": [
+            "s20"
+          ]
+        },
+        "projects": {
+          "text": "BURN's clean cooking project. It covers credits from Zambia's 2025 to 2030 NDC period. No volume was published.",
+          "sources": [
+            "s20"
+          ]
+        },
+        "registries": null,
+        "adjustment": null,
+        "buyerChecks": {
+          "text": "This letter is new. Ask for the letter, the volume, the standard and the project ID. Check the registry label.",
+          "sources": [
+            "s20"
+          ]
+        }
+      },
+      "firstLetterDate": "2026-11",
+      "projects": []
+    },
+    {
+      "slug": "guyana",
+      "name": "Guyana",
+      "region": "South America",
+      "loaStatus": "issued",
+      "summary": "Guyana issues yearly letters of assurance and authorisation for its national forest programme under ART TREES. Its 2021 letter allows use by airlines under CORSIA.",
+      "answers": {
+        "issued": {
+          "text": "Yes. The letter for 2021 credits is dated 12 February 2024. It is signed by Guyana's UNFCCC national focal point.",
+          "sources": [
+            "s21",
+            "s2"
+          ]
+        },
+        "projects": {
+          "text": "National REDD+ forest programme, ART Programme ID 102. The 2021 letter covers up to 7,144,362 tCO2e. 9.09 million vintage 2023 credits were tagged eligible in February 2026.",
+          "sources": [
+            "s21",
+            "s4"
+          ]
+        },
+        "registries": {
+          "text": "ART TREES.",
+          "sources": [
+            "s21",
+            "s4"
+          ]
+        },
+        "adjustment": {
+          "text": "Guyana says it will not use these reductions for its own NDC. It will account for their use through adjustments in its Biennial Transparency Reports.",
+          "sources": [
+            "s21"
+          ]
+        },
+        "buyerChecks": {
+          "text": "Each vintage has its own letter. Match your vintage to the right letter and check the volume cap.",
+          "sources": [
+            "s21"
+          ]
+        }
+      },
+      "firstLetterDate": "2024-02-12",
+      "projects": [
+        {
+          "name": "Guyana Jurisdictional ART TREES Programme",
+          "programme": "ART TREES",
+          "id": "ART 102",
+          "url": null,
+          "sources": [
+            "s21",
+            "s4"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "the-gambia",
+      "name": "The Gambia",
+      "region": "West Africa",
+      "loaStatus": "issued",
+      "summary": "The Gambia is on IATA's list of CORSIA letter countries. Cookstove credits from The Gambia were in Verra's first CORSIA-labelled batch in January 2026.",
+      "answers": {
+        "issued": {
+          "text": "Yes, per IATA's map. The developer says it holds letters from all its host governments.",
+          "sources": [
+            "s2",
+            "s8"
+          ]
+        },
+        "projects": {
+          "text": "Clean cooking. The Gambia is one of three countries in a batch of 4,776,194 labelled credits from four projects (VCS 3699, 3837, 4000, 4150). No split by country was given.",
+          "sources": [
+            "s3",
+            "s8"
+          ]
+        },
+        "registries": {
+          "text": "Verra VCS.",
+          "sources": [
+            "s3"
+          ]
+        },
+        "adjustment": {
+          "text": "These credits came through the insurance route, which needs a letter, approved insurance and a signed accounting deed.",
+          "sources": [
+            "s4"
+          ]
+        },
+        "buyerChecks": {
+          "text": "Ask which labelled project ID is in The Gambia and which insurance policy backs it.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        }
+      },
+      "firstLetterDate": null,
+      "projects": []
+    },
+    {
+      "slug": "cambodia",
+      "name": "Cambodia",
+      "region": "Southeast Asia",
+      "loaStatus": "issued",
+      "summary": "Cambodia is on IATA's list of CORSIA letter countries. Cambodia and Laos together had about 2.6 million authorised cookstove and water purifier credits in October 2026.",
+      "answers": {
+        "issued": {
+          "text": "Yes, per IATA's map. We did not find a public letter date.",
+          "sources": [
+            "s2"
+          ]
+        },
+        "projects": {
+          "text": "Four cookstove and water purifier projects in Cambodia and Laos hold about 2.6 million authorised credits combined. The source did not split this by country.",
+          "sources": [
+            "s22"
+          ]
+        },
+        "registries": {
+          "text": "Verra VCS.",
+          "sources": [
+            "s22"
+          ]
+        },
+        "adjustment": null,
+        "buyerChecks": {
+          "text": "Ask for the Cambodian project ID and the letter. Check the CORSIA label on the Verra registry.",
+          "sources": [
+            "s2",
+            "s22"
+          ]
+        }
+      },
+      "firstLetterDate": null,
+      "projects": []
+    },
+    {
+      "slug": "uzbekistan",
+      "name": "Uzbekistan",
+      "region": "Central Asia",
+      "loaStatus": "issued",
+      "summary": "Uzbekistan is on IATA's list of CORSIA letter countries. A gas network methane leak project is its main CORSIA supply.",
+      "answers": {
+        "issued": {
+          "text": "Yes, per IATA's map. A June 2026 report says Uzbekistan has authorised credits for CORSIA but gives no letter date.",
+          "sources": [
+            "s2",
+            "s23"
+          ]
+        },
+        "projects": {
+          "text": "Hududgaz gas network upgrade to find and fix methane leaks (VCS 4531), with 1,568,083 credits issued by June 2026.",
+          "sources": [
+            "s23"
+          ]
+        },
+        "registries": {
+          "text": "Verra VCS.",
+          "sources": [
+            "s23"
+          ]
+        },
+        "adjustment": null,
+        "buyerChecks": {
+          "text": "The report does not say how many credits are CORSIA-labelled. Check the label on each serial number in the Verra registry.",
+          "sources": [
+            "s23"
+          ]
+        }
+      },
+      "firstLetterDate": null,
+      "projects": [
+        {
+          "name": "Hududgaz gas distribution network modernisation",
+          "programme": "Verra VCS",
+          "id": "VCS 4531",
+          "url": null,
+          "sources": [
+            "s23"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kenya",
+      "name": "Kenya",
+      "region": "East Africa",
+      "loaStatus": "none-found",
+      "summary": "We found no Kenyan CORSIA letter. In early 2026 Kenya refused a letter to a large cookstove company, which then stopped operating.",
+      "answers": {
+        "issued": {
+          "text": "No letter found. In early 2026 Kenya refused a CORSIA letter for a large cookstove project. A minister said on 4 February 2026 that its volume could take all of Kenya’s exportable credits for the period.",
+          "sources": [
+            "s4",
+            "s7"
+          ]
+        },
+        "projects": null,
+        "registries": null,
+        "adjustment": null,
+        "buyerChecks": {
+          "text": "Do not treat Kenyan credits as CORSIA-eligible without a letter. Credits planned on a letter that was never given can lose their CORSIA value.",
+          "sources": [
+            "s4"
+          ]
+        }
+      },
+      "firstLetterDate": null,
+      "projects": []
+    }
+  ]
+}

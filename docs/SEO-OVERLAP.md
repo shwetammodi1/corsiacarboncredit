@@ -1,124 +1,250 @@
-# Blog overlap review (Phase 6)
+# Blog and knowledge base overlap review (Phase 6)
 
-Generated 2026-12-24. One row per blog post.
+**Updated 26 Dec 2026.** Nothing was deleted, redirected or re-canonicalised in this update. No posts were merged. The only site change is in `src/data/topic-hubs.js`: two new hubs ("What is CORSIA" and "How offsetting is calculated") and some posts moved between hubs (listed under "Hub changes on 26 Dec 2026"). Owner rule: no merges or redirects until after 6 Jan 2027.
 
-- **Main search phrase:** a guess from the title. Check it against Search Console queries before acting.
-- **Topic and hub:** which topic cluster the post belongs to (`src/data/topic-hubs.js`). Every member post now shows a "Main guide on this topic" link to its hub, and every hub lists its members.
-- **Action:** a suggestion only. Nothing has been deleted, redirected or re-canonicalised. Merges need your approval.
+First generated 2026-12-24. One row per blog post and one row per knowledge base article, taken from the built site in `dist/` (CMS-only posts included).
+
+- **Title:** the page's `<title>` as built.
+- **Main search question:** a guess from the title and headings, written as the question a searcher would type. Check it against Search Console queries before acting.
+- **Topic and hub:** which topic cluster the post belongs to (`src/data/topic-hubs.js`). Every member post shows a "Main guide on this topic" link to its hub, and every hub lists its members. Knowledge base articles are not part of the hub system; they are grouped by their knowledge base section.
+- **Also answered by:** other pages on this site that answer the same question, in full or in a major section.
+- **Action:** a suggestion only. Merges need your approval.
 
 ## Main page per topic
 
 - **CORSIA eligibility:** /blog/corsia-eligible-carbon-credits/ (11 related posts)
 - **CORSIA prices:** /blog/corsia-carbon-credit-price-2026/ (4 related posts)
-- **Airline compliance:** /blog/corsia-phase-1-requirements/ (12 related posts)
-- **Buying CORSIA units:** /blog/how-to-buy-corsia-eligible-carbon-credits/ (10 related posts)
+- **Airline compliance:** /blog/corsia-phase-1-requirements/ (6 related posts)
+- **What is CORSIA (new 26 Dec):** /blog/corsia-full-form-meaning-purpose-and-working-in-aviation/ (4 related posts)
+- **How offsetting is calculated (new 26 Dec):** /blog/how-airlines-calculate-corsia-offset-requirements/ (1 related post)
+- **Buying CORSIA units:** /blog/how-to-buy-corsia-eligible-carbon-credits/ (11 related posts)
 - **Carbon credit prices:** /blog/carbon-credit-price-per-ton/ (9 related posts)
 - **India's carbon market:** /blog/carbon-credit-trading-scheme-in-india-how-it-works/ (5 related posts)
 - **Carbon credit basics:** /blog/what-is-carbon-credit-meaning-types-and-how-it-works/ (12 related posts)
 - **Earning from carbon credits:** /blog/how-do-you-get-paid-for-carbon-credits/ (5 related posts)
 - **Standards and quality:** /blog/carbon-credits-standards/ (4 related posts)
-- **Sustainable aviation fuel:** /blog/corsia-eligible-fuels-sustainable-aviation-fuel/ (1 related posts)
-- **Singapore:** /blog/singapore-carbon-credit-eligibility-list/ (1 related posts)
+- **Sustainable aviation fuel:** /blog/corsia-eligible-fuels-sustainable-aviation-fuel/ (1 related post; it includes the life cycle emissions values page)
+- **Singapore:** /blog/singapore-carbon-credit-eligibility-list/ (1 related post)
 
-The new business pages sit beside these hubs with a different job: /corsia-phase-1-credits/ (buy), /sell-corsia-credits/ (sell), /corsia-price/ (dated price data), /due-diligence/ (our lot checks), /how-a-deal-works/ (process).
+The new business pages sit beside these hubs with a different job: /corsia-phase-1-credits/ (buy), /sell-corsia-credits/ (sell), /corsia-price/ (dated price data), /due-diligence/ (our lot checks), /how-a-deal-works/ (process), /calculator/ (offsetting estimate).
 
-## All posts
+## Hub changes on 26 Dec 2026
 
-| URL | Main search phrase (guess) | Topic | Overlap | Suggested action |
-|---|---|---|---|---|
-| /blog/benefits-of-corsia-compliance/ | the business case for corsia compliance | Airline compliance | Low | Keep; link to hub |
-| /blog/carbon-credit-certification-process/ | carbon credit certification | Standards and quality | Low | Keep; link to hub |
-| /blog/carbon-credit-costs-of-corsia-icao/ | corsia carbon credit prices by programme and project type | CORSIA prices | Medium: prices by programme overlaps the price trend hub | Keep as the by-programme angle; link to hub |
-| /blog/carbon-credit-explained/ | carbon credits for beginners | Carbon credit basics | Medium: beginner FAQ overlaps the basics hub | Keep as FAQ/myths; link to hub |
-| /blog/carbon-credit-near-me-how-to-find-and-evaluate-providers/ | find and vet a carbon credit provider | Buying CORSIA units | Low | Keep; link to hub |
-| /blog/carbon-credit-price-australia-chart/ | carbon credit price australia chart | Carbon credit prices | Medium: overlaps the ACCU value post | Keep; link to hub |
-| /blog/carbon-credit-price-chart/ | carbon credit price chart | Carbon credit prices | Medium: overlaps carbon-credit-price-history | Keep as last-12-months view; link to hub |
-| /blog/carbon-credit-price-history/ | carbon credit price history | Carbon credit prices | Medium: overlaps carbon-credit-price-chart | Keep as long-term history; link to hub |
-| /blog/carbon-credit-price-now/ | compliance carbon prices today | Carbon credit prices | Low | Keep; link to hub |
-| /blog/carbon-credit-price-per-ton/ | the price of carbon credits per ton | **Hub: Carbon credit prices** | Main page for its topic | Keep and expand; it lists the related guides |
-| /blog/carbon-credit-trading-scheme-in-india-how-it-works/ | carbon credit trading scheme in india | **Hub: India's carbon market** | Main page for its topic | Keep and expand; it lists the related guides |
-| /blog/carbon-credit-use-cases-by-industry/ | carbon credit use cases | Carbon credit basics | Low | Keep; link to hub |
-| /blog/carbon-credit-vs-rec-differences-uses-and-benefits/ | carbon credit vs rec | Carbon credit basics | Low | Keep; link to hub |
-| /blog/carbon-credits-criteria/ | carbon credit quality criteria | Standards and quality | Low | Keep; link to hub |
-| /blog/carbon-credits-law-in-india/ | carbon credit law in india | India's carbon market | Low: timeline of acts, a distinct angle | Keep; link to hub |
-| /blog/carbon-credits-regulations-in-india/ | ccts compliance mechanism in india | India's carbon market | Medium: CCTS compliance overlaps the CCTS hub | Keep as the compliance-mechanism angle; link to hub |
-| /blog/carbon-credits-regulations/ | carbon credits regulations | Standards and quality | Low | Keep; link to hub |
-| /blog/carbon-credits-standards/ | carbon credits standards | **Hub: Standards and quality** | Main page for its topic | Keep and expand; it lists the related guides |
-| /blog/carbon-market-policy-in-india/ | india's carbon market policy | India's carbon market | Low | Keep; link to hub |
-| /blog/carbon-offset-providers-registry-management-corsia-eligible-credits/ | carbon offset providers and registry management for corsia-eligible credits | Buying CORSIA units | Low | Keep; link to hub |
-| /blog/carbon-trading-regulations-in-india/ | carbon trading regulations in india | India's carbon market | High: overlaps carbon-credits-regulations-in-india and the CCTS hub | Link to hub; consider merge (needs your approval) |
-| /blog/ccp-label-core-carbon-principles/ | the ccp label | Standards and quality | Low | Keep; link to hub |
-| /blog/corsia-approved-carbon-credit-programs-and-registries/ | icao approves carbon credit programmes for corsia | CORSIA eligibility | Low | Keep; link to hub |
-| /blog/corsia-aviation/ | corsia and aviation's basket of measures | Airline compliance | Low | Keep; link to hub |
-| /blog/corsia-carbon-credit-eligibility-criteria/ | icao's emissions unit criteria | CORSIA eligibility | Medium: ICAO criteria overlap the eligibility hub | Keep as the criteria-by-criteria page; link to hub |
-| /blog/corsia-carbon-credit-india-eligibility-sourcing-guide/ | corsia carbon credit india | Buying CORSIA units | Low | Keep; link to hub |
-| /blog/corsia-carbon-credit-market/ | corsia carbon credit market | Buying CORSIA units | High: overlaps corsia-carbon-market | Link to corsia-carbon-market; consider merge (needs your approval) |
-| /blog/corsia-carbon-credit-price-2026/ | corsia carbon credit price trend | **Hub: CORSIA prices** | Main page for its topic | Keep and expand; it lists the related guides |
-| /blog/corsia-carbon-credit-registries/ | corsia registries | Buying CORSIA units | Low | Keep; link to hub |
-| /blog/corsia-carbon-credit-requirements-eligibility-guide/ | corsia carbon credit requirements | CORSIA eligibility | High: eligibility requirements overlap corsia-eligible-carbon-credits and the eligibility criteria post | Link to eligibility hub; consider merge (needs your approval) |
-| /blog/corsia-carbon-credit-supply-shortage/ | why corsia eligible supply is short | Buying CORSIA units | Low | Keep; link to hub |
-| /blog/corsia-carbon-credit-verification/ | corsia carbon credit verification | CORSIA eligibility | Low | Keep; link to hub |
-| /blog/corsia-carbon-credits-aviation-sustainability/ | corsia eligible carbon credits important for aviation sustainability | CORSIA eligibility | Low | Keep; link to hub |
-| /blog/corsia-carbon-credits-insurance/ | corsia carbon credits insurance | Buying CORSIA units | Low | Keep; link to hub |
-| /blog/corsia-carbon-credits-news/ | corsia carbon credits news | - | None found | Keep |
-| /blog/corsia-carbon-credits-price-costs-and-pricing-factors/ | corsia carbon credits price | CORSIA prices | High: same intent as the CORSIA price trend hub and carbon-credit-costs-of-corsia-icao | Link to hub now; consider merging into the hub (needs your approval) |
-| /blog/corsia-carbon-credits-price-rates-and-pricing-factors/ | estimate an airline's corsia compliance cost | CORSIA prices | Low: compliance cost estimate, a different task | Keep; link to hub and to /calculator/ |
-| /blog/corsia-carbon-credits-trading-in-india/ | corsia carbon credits trading in india | Buying CORSIA units | Low | Keep; link to hub |
-| /blog/corsia-carbon-market/ | corsia credits trade | Buying CORSIA units | High: same topic as corsia-carbon-credit-market (how CORSIA credits trade) | Keep one as the main page (suggest corsia-carbon-market, more specific); expand it; link the other to it |
-| /blog/corsia-carbon-offsetting-and-reduction-scheme/ | corsia scheme timeline | Airline compliance | Low | Keep; link to hub |
-| /blog/corsia-carbon-pulse/ | corsia market indicators | CORSIA prices | Low | Keep; link to hub |
-| /blog/corsia-compliance-requirements-and-airline-obligations/ | corsia compliance calendar | Airline compliance | Low | Keep; link to hub |
-| /blog/corsia-compliance/ | airlines meet their corsia carbon offset obligations | Airline compliance | Medium: how to meet obligations overlaps the Phase 1 requirements hub | Keep; link to hub |
-| /blog/corsia-eligible-carbon-credits/ | corsia eligible credits and corsia carbon offset units | **Hub: CORSIA eligibility** | Main page for its topic | Keep and expand; it lists the related guides |
-| /blog/corsia-eligible-credits-vs-regular-carbon-credits/ | the difference between corsia eligible credits and regular carbon credits | CORSIA eligibility | Low | Keep; link to hub |
-| /blog/corsia-eligible-emissions-units/ | read icao's corsia eligible emissions units list | CORSIA eligibility | Low: how to read ICAO's list, distinct | Keep; link to hub |
-| /blog/corsia-eligible-fuels-sustainable-aviation-fuel/ | corsia eligible fuels | **Hub: Sustainable aviation fuel** | Main page for its topic | Keep and expand; it lists the related guides |
-| /blog/corsia-full-form-meaning-purpose-and-working-in-aviation/ | corsia full form | Airline compliance | Low | Keep; link to hub |
-| /blog/corsia-methodology-actual-life-cycle-emissions-values/ | corsia methodology for calculating actual life cycle emissions values | Sustainable aviation fuel | Low | Keep; link to hub |
-| /blog/corsia-methodology-for-actual-life-cycle-emissions-values/ | corsia methodology for actual life cycle emissions values | - | Already canonicalised to /blog/corsia-methodology-actual-life-cycle-emissions-values/ | Keep as is |
-| /blog/corsia-monitoring-and-reporting/ | does carbon offset monitoring and reporting work under corsia | Airline compliance | Low | Keep; link to hub |
-| /blog/corsia-phase-1-requirements/ | corsia phase 1 requirements | **Hub: Airline compliance** | Main page for its topic | Keep and expand; it lists the related guides |
-| /blog/corsia-phase-1-vs-phase-2/ | corsia phase 1 vs phase 2 | Airline compliance | Low | Keep; link to hub |
-| /blog/corsia-requirements/ | corsia requirements checklist | Airline compliance | Medium: checklist overlaps corsia-phase-1-requirements | Keep as the who-is-covered checklist; link to hub |
-| /blog/current-price-of-carbon-credits-uk/ | current price of carbon credits uk | Carbon credit prices | Low | Keep; link to hub |
-| /blog/current-value-of-carbon-credits/ | voluntary carbon credit prices by project type in 2026 | Carbon credit prices | Medium: overlaps value-of-carbon-credits | Keep as prices by project type; link to hub |
-| /blog/difference-between-carbon-credit-and-carbon-offset/ | the difference between carbon credit and carbon offset | Carbon credit basics | Low | Keep; link to hub |
-| /blog/difference-between-green-credit-and-carbon-credit/ | the difference between green credit and carbon credit | India's carbon market | Low | Keep; link to hub |
-| /blog/how-airlines-calculate-corsia-offset-requirements/ | airlines calculate their corsia offset requirements | Airline compliance | High: overlaps how-does-corsia-work | Keep as the main calculation page; expand |
-| /blog/how-airlines-source-corsia-eligible-emissions-units/ | airlines plan corsia procurement | Buying CORSIA units | Low | Keep; link to hub |
-| /blog/how-are-carbon-credits-created/ | carbon credits created | Carbon credit basics | Low | Keep; link to hub |
-| /blog/how-are-carbon-credits-earned/ | who can earn carbon credits | Earning from carbon credits | Low | Keep; link to hub |
-| /blog/how-are-carbon-credits-used-applications-and-benefits/ | carbon credits used | Carbon credit basics | Low | Keep; link to hub |
-| /blog/how-do-you-calculate-carbon-credits-from-solar/ | calculate carbon credits from solar | Earning from carbon credits | Low | Keep; link to hub |
-| /blog/how-do-you-calculate-carbon-credits/ | calculate carbon credits | Earning from carbon credits | Low | Keep; link to hub |
-| /blog/how-do-you-get-paid-for-carbon-credits/ | get paid for carbon credits | **Hub: Earning from carbon credits** | Main page for its topic | Keep and expand; it lists the related guides |
-| /blog/how-does-corsia-work/ | corsia offsetting requirements are calculated for airlines | Airline compliance | High: title is about calculating offsetting requirements, same as how-airlines-calculate-corsia-offset-requirements | Expand how-airlines-calculate-corsia-offset-requirements as the main page; link this one to it |
-| /blog/how-much-can-you-earn-from-carbon-credits/ | much can you earn from carbon credits | Earning from carbon credits | Low | Keep; link to hub |
-| /blog/how-much-is-a-carbon-credit-worth-in-australia/ | an accu worth | Carbon credit prices | Medium: overlaps carbon-credit-price-australia-chart | Keep; link the two to each other and to hub |
-| /blog/how-to-buy-corsia-eligible-carbon-credits/ | buy corsia eligible carbon credits | **Hub: Buying CORSIA units** | Main page for its topic | Keep and expand; it lists the related guides |
-| /blog/how-to-choose-corsia-eligible-carbon-credits/ | choosing between corsia eligible carbon credits | CORSIA eligibility | Low | Keep; link to hub |
-| /blog/how-to-identify-corsia-eligible-carbon-credits-buyers-guide/ | verify a credit is corsia eligible | CORSIA eligibility | Low | Keep; link to hub |
-| /blog/how-to-measure-carbon-credits/ | measure carbon credits | Earning from carbon credits | Low | Keep; link to hub |
-| /blog/how-to-offset-carbon-emissions-methods-and-best-practices/ | offset carbon emissions | Carbon credit basics | Low | Keep; link to hub |
-| /blog/icao-corsia/ | icao's role in corsia | Airline compliance | Low | Keep; link to hub |
-| /blog/singapore-carbon-credit-eligibility-list/ | singapore eligible carbon credits list | **Hub: Singapore** | Main page for its topic | Keep and expand; it lists the related guides |
-| /blog/singapore-eligibility-criteria-carbon-credits/ | singapore carbon credit eligibility criteria | Singapore | High: overlaps singapore-carbon-credit-eligibility-list | Link to the list page; consider merge (needs your approval) |
-| /blog/sustainable-aviation-fuel-in-corsia-compliance/ | the role of sustainable aviation fuel in corsia compliance | - | Already canonicalised to /blog/corsia-eligible-fuels-sustainable-aviation-fuel/ | Keep as is |
-| /blog/types-of-carbon-credit-categories-uses-and-differences/ | types of carbon credit | Carbon credit basics | Medium: types overlap the basics hub | Keep; link to hub |
-| /blog/value-of-carbon-credits/ | what makes a carbon credit worth more | Carbon credit prices | Medium: overlaps current-value-of-carbon-credits | Keep as value drivers; link to hub |
-| /blog/value-of-one-carbon-credit-in-india/ | the value of one carbon credit in india | Carbon credit prices | Low | Keep; link to hub |
-| /blog/what-are-carbon-credits-and-how-do-they-work/ | carbon credits work | Carbon credit basics | High: overlaps the basics hub (what is carbon credit) | Keep as the life-of-a-credit angle; link to hub |
-| /blog/what-are-carbon-credits-meaning-types-and-benefits/ | benefits of carbon credits for businesses, project owners and communities | Carbon credit basics | Medium: title says benefits, slug says meaning and types | Keep as the benefits page; link to hub |
-| /blog/what-is-a-carbon-credit-marketplace/ | a carbon credit marketplace | Carbon credit basics | Low | Keep; link to hub |
-| /blog/what-is-carbon-credit-meaning-types-and-how-it-works/ | carbon credit | **Hub: Carbon credit basics** | Main page for its topic | Keep and expand; it lists the related guides |
-| /blog/what-is-carbon-trading-and-carbon-credit/ | carbon trading vs carbon credits | Carbon credit basics | Low | Keep; link to hub |
-| /blog/what-is-corsia-carbon-credit-a-guide-for-aviation/ | corsia carbon credit | CORSIA eligibility | Low | Keep; link to hub |
-| /blog/what-makes-a-carbon-credit-corsia-eligible/ | a project can make its carbon credits corsia eligible | CORSIA eligibility | Low | Keep; link to hub |
+- **New hub "What is CORSIA"**, main page /blog/corsia-full-form-meaning-purpose-and-working-in-aviation/ (was a member of Airline compliance). Members moved in: corsia-carbon-offsetting-and-reduction-scheme, icao-corsia, corsia-aviation (all from Airline compliance) and what-is-corsia-carbon-credit-a-guide-for-aviation (from CORSIA eligibility).
+- **New hub "How offsetting is calculated"**, main page /blog/how-airlines-calculate-corsia-offset-requirements/ (was a member of Airline compliance). Member moved in: how-does-corsia-work (from Airline compliance).
+- **Life cycle emissions values: no new hub.** The two posts are already one page for search engines (corsia-methodology-for-actual-life-cycle-emissions-values is canonicalised to corsia-methodology-actual-life-cycle-emissions-values), and the duplicate already links to the main page in its related list. A hub with one canonicalised member would add nothing, and moving the main page out of the Sustainable aviation fuel hub would leave that hub with no listed guides. The main page stays a member of the Sustainable aviation fuel hub.
+- **Two posts that were in no hub were added:** corsia-approved-carbon-credits-eligible-programmes-rules to CORSIA eligibility, corsia-carbon-credits-demand to Buying CORSIA units.
+- Airline compliance now has 6 members (corsia-requirements, corsia-compliance, corsia-compliance-requirements-and-airline-obligations, corsia-monitoring-and-reporting, corsia-phase-1-vs-phase-2, benefits-of-corsia-compliance).
+
+## Priority groups
+
+These five groups have the most pages answering the same question. For each, the suggested main page and the angle every other page should keep so they stop competing. No merges until after 6 Jan 2027.
+
+### (a) Life cycle emissions values
+
+- **Pages:** /blog/corsia-methodology-actual-life-cycle-emissions-values/, /blog/corsia-methodology-for-actual-life-cycle-emissions-values/. Related: /blog/corsia-eligible-fuels-sustainable-aviation-fuel/ (section "How are SAF lifecycle emissions calculated under CORSIA?").
+- **Main page:** /blog/corsia-methodology-actual-life-cycle-emissions-values/ (already the canonical target).
+- **Other pages:**
+  - /blog/corsia-methodology-for-actual-life-cycle-emissions-values/: already canonicalised to the main page; leave as is. If you later want it gone, it is the one to redirect (after 6 Jan 2027, with your approval).
+  - /blog/corsia-eligible-fuels-sustainable-aviation-fuel/: keep only a short summary of life cycle values (default vs actual, why it matters for the SAF claim) and link to the main page for the method.
+
+### (b) How offsetting is calculated
+
+- **Pages:** /blog/how-airlines-calculate-corsia-offset-requirements/, /blog/how-does-corsia-work/, /calculator/, /knowledge-base/corsia-explained-for-airlines/ (section "How the cost is built up"), /blog/corsia-carbon-credits-price-rates-and-pricing-factors/. Sections also in /blog/corsia-phase-1-requirements/ ("Phase 1 baseline and offset calculation"), /blog/corsia-compliance/ and /blog/corsia-monitoring-and-reporting/ ("How are CORSIA offsetting obligations calculated?").
+- **Main page:** /blog/how-airlines-calculate-corsia-offset-requirements/ (now its own hub).
+- **Other pages:**
+  - /blog/how-does-corsia-work/: its title says "How CORSIA offsetting requirements are calculated", the same question as the main page. Keep it as the broad "how CORSIA works for an international airline" overview (coverage, phases, buying and cancelling, what happens on non-compliance) with one short calculation summary that links to the main page. A title change back toward "How does CORSIA work" would end the clash; needs your approval.
+  - /calculator/: the tool. Keep it as "enter your numbers, get an estimate"; link to the main page for the method.
+  - /knowledge-base/corsia-explained-for-airlines/: the management brief. Keep the cost build-up at summary level and link to the calculator and main page.
+  - /blog/corsia-carbon-credits-price-rates-and-pricing-factors/: the money side (requirement times price, budget ranges). Keep it on cost estimation, stays in the CORSIA prices hub, links to the main page for the tonnes.
+  - /blog/corsia-phase-1-requirements/, /blog/corsia-compliance/, /blog/corsia-monitoring-and-reporting/: keep their calculation sections to two or three sentences and link to the main page.
+
+### (c) CORSIA prices
+
+- **Pages:** /blog/corsia-carbon-credit-price-2026/, /blog/corsia-carbon-credits-price-costs-and-pricing-factors/, /blog/carbon-credit-costs-of-corsia-icao/, /blog/corsia-carbon-credits-price-rates-and-pricing-factors/, /blog/corsia-carbon-pulse/, /blog/corsia-carbon-credits-demand/, /corsia-price/, /knowledge-base/how-carbon-credit-prices-are-quoted/.
+- **Main page:** /blog/corsia-carbon-credit-price-2026/ (price trend, eligible vs non-eligible).
+- **Other pages:**
+  - /blog/corsia-carbon-credits-price-costs-and-pricing-factors/: highest overlap (same "what is the CORSIA credit price" question). Keep only as the "what drives the price" page (cost drivers), cut repeated price tables and link to the main page. Merge candidate after 6 Jan 2027.
+  - /blog/carbon-credit-costs-of-corsia-icao/: prices by programme and project type.
+  - /blog/corsia-carbon-credits-price-rates-and-pricing-factors/: an airline's total compliance cost estimate.
+  - /blog/corsia-carbon-pulse/: market indicators to watch, not prices.
+  - /blog/corsia-carbon-credits-demand/: demand outlook; refer to the main page for price levels.
+  - /corsia-price/: the dated price data (tracker). Blog posts should link to it for "today's number" instead of repeating figures.
+  - /knowledge-base/how-carbon-credit-prices-are-quoted/: how our marketplace quotes prices (USD per tonne, indicative). Keep it about our quotes only.
+
+### (d) Eligibility
+
+- **Pages:** /blog/corsia-eligible-carbon-credits/, /blog/corsia-carbon-credit-requirements-eligibility-guide/, /blog/corsia-carbon-credit-eligibility-criteria/, /blog/corsia-approved-carbon-credits-eligible-programmes-rules/, /blog/corsia-approved-carbon-credit-programs-and-registries/, /blog/corsia-eligible-emissions-units/, /blog/what-makes-a-carbon-credit-corsia-eligible/, /blog/corsia-eligible-credits-vs-regular-carbon-credits/, /blog/how-to-identify-corsia-eligible-carbon-credits-buyers-guide/, /blog/how-to-choose-corsia-eligible-carbon-credits/, /blog/corsia-carbon-credit-verification/, /blog/corsia-carbon-credits-aviation-sustainability/, /knowledge-base/corsia-eligible-units-checklist/. Related but different question (is the airline covered, not the credit): /knowledge-base/is-your-airline-covered-by-corsia/, /blog/corsia-requirements/.
+- **Main page:** /blog/corsia-eligible-carbon-credits/.
+- **Other pages:**
+  - /blog/corsia-carbon-credit-requirements-eligibility-guide/: highest overlap. Keep only as the short yes/no checklist; link to the main page and the criteria page. Merge candidate after 6 Jan 2027.
+  - /blog/corsia-carbon-credit-eligibility-criteria/: ICAO's criteria one by one.
+  - /blog/corsia-approved-carbon-credits-eligible-programmes-rules/: which programmes are approved now (the list). Overlaps the main page and the next page; keep it to the current list and rules, link to both.
+  - /blog/corsia-approved-carbon-credit-programs-and-registries/: how ICAO and the TAB approve a programme (the process).
+  - /blog/corsia-eligible-emissions-units/: how to read ICAO's eligible units document.
+  - /blog/what-makes-a-carbon-credit-corsia-eligible/: the project owner's route to eligibility.
+  - /blog/corsia-eligible-credits-vs-regular-carbon-credits/: the comparison.
+  - /blog/how-to-identify-corsia-eligible-carbon-credits-buyers-guide/: registry checks a buyer runs.
+  - /blog/how-to-choose-corsia-eligible-carbon-credits/: choosing among eligible lots (quality, risk, price).
+  - /blog/corsia-carbon-credit-verification/: third-party verification process.
+  - /blog/corsia-carbon-credits-aviation-sustainability/: why eligible credits matter (the "why", not the "what").
+  - /knowledge-base/corsia-eligible-units-checklist/: our printable buyer checklist; link to the main page for explanations.
+
+### (e) What is CORSIA
+
+- **Pages:** /blog/corsia-full-form-meaning-purpose-and-working-in-aviation/, /blog/corsia-carbon-offsetting-and-reduction-scheme/, /blog/icao-corsia/, /blog/corsia-aviation/, /blog/what-is-corsia-carbon-credit-a-guide-for-aviation/, /blog/how-does-corsia-work/ (opening sections), /knowledge-base/corsia-explained-for-airlines/, /knowledge-base/carbon-credit-glossary/ (CORSIA terms).
+- **Main page:** /blog/corsia-full-form-meaning-purpose-and-working-in-aviation/ (now its own hub). Its title already targets "CORSIA full form, meaning, phases and how it works". It is a CMS post with a markdown override, so expand it in `src/content/insights/` (set lastUpdated).
+- **Other pages:**
+  - /blog/corsia-carbon-offsetting-and-reduction-scheme/: the timeline (pilot, first and second phase). It still opens with "What is CORSIA?" and "What is the full form of CORSIA?" sections; shorten those to a line and a link to the main page.
+  - /blog/icao-corsia/: ICAO's role (Annex 16, the TAB, eligible units decisions). Shorten its "What is ICAO CORSIA?" opener.
+  - /blog/corsia-aviation/: CORSIA as one of aviation's basket of measures (SAF, technology, operations, offsets). Shorten its "What is CORSIA in aviation?" opener.
+  - /blog/what-is-corsia-carbon-credit-a-guide-for-aviation/: the unit, not the scheme (what a CORSIA carbon credit is and how an airline uses one). Links to the eligibility hub for the rules.
+  - /blog/how-does-corsia-work/: see group (b).
+  - /knowledge-base/corsia-explained-for-airlines/: the one-page management brief (who owns what, decisions). Keep it short.
+  - /knowledge-base/carbon-credit-glossary/: definitions only.
+
+## All blog posts
+
+| URL | Title | Main search question (guess) | Topic | Overlap | Also answered by | Suggested action |
+|---|---|---|---|---|---|---|
+| /blog/benefits-of-corsia-compliance/ | CORSIA Compliance: The Business Case for Airlines | What is the business case for CORSIA compliance? | Airline compliance | Low | /blog/corsia-aviation/ and /blog/icao-corsia/ (benefits sections) | Keep; link to hub |
+| /blog/carbon-credit-certification-process/ | Carbon Credit Certification: How Audits Work | How does carbon credit certification work? | Standards and quality | Low | /blog/corsia-carbon-credit-verification/, /knowledge-base/project-documents-buyers-receive/ | Keep; link to hub |
+| /blog/carbon-credit-costs-of-corsia-icao/ | CORSIA Credit Prices by Programme & Type (Dec 2026) | What do CORSIA carbon credits cost by programme and project type? | CORSIA prices | Medium: prices by programme overlaps the price trend hub | /blog/corsia-carbon-credit-price-2026/, /blog/corsia-carbon-credits-price-costs-and-pricing-factors/, /corsia-price/ | Keep as the by-programme angle; link to hub |
+| /blog/carbon-credit-explained/ | Carbon Credits for Beginners: Common Questions and Myths | What do beginners need to know about carbon credits? | Carbon credit basics | Medium: beginner FAQ overlaps the basics hub | /blog/what-is-carbon-credit-meaning-types-and-how-it-works/, /knowledge-base/carbon-credit-glossary/ | Keep as FAQ/myths; link to hub |
+| /blog/carbon-credit-near-me-how-to-find-and-evaluate-providers/ | How to Find and Vet a Carbon Credit Provider: Checklist | How do I find and vet a carbon credit provider? | Buying CORSIA units | Low | /blog/carbon-offset-providers-registry-management-corsia-eligible-credits/ | Keep; link to hub |
+| /blog/carbon-credit-price-australia-chart/ | ACCU Price Chart: Carbon Credit Price Australia (Dec 2026) | What is the carbon credit price in Australia? | Carbon credit prices | Medium: overlaps the ACCU value post | /blog/how-much-is-a-carbon-credit-worth-in-australia/ | Keep; link to hub |
+| /blog/carbon-credit-price-chart/ | Carbon Credit Price Chart: Last 12 Months (Dec 2026) | What does the carbon credit price chart show for the last 12 months? | Carbon credit prices | Medium: overlaps carbon-credit-price-history | /blog/carbon-credit-price-history/ | Keep as last-12-months view; link to hub |
+| /blog/carbon-credit-price-history/ | Carbon Credit Price History: Kyoto to 2026 (Dec 2026) | How have carbon credit prices changed over time? | Carbon credit prices | Medium: overlaps carbon-credit-price-chart | /blog/carbon-credit-price-chart/ | Keep as long-term history; link to hub |
+| /blog/carbon-credit-price-now/ | Compliance Carbon Prices Today: EU & UK ETS (Dec 2026) | What are compliance carbon prices today? | Carbon credit prices | Low | /blog/current-price-of-carbon-credits-uk/ (UK allowances) | Keep; link to hub |
+| /blog/carbon-credit-price-per-ton/ | Carbon Credit Price Per Ton: Rates by Market (Dec 2026) | What is the price of a carbon credit per ton? | **Hub: Carbon credit prices** | Main page for its topic | /blog/current-value-of-carbon-credits/, /knowledge-base/how-carbon-credit-prices-are-quoted/ | Keep and expand; it lists the related guides |
+| /blog/carbon-credit-trading-scheme-in-india-how-it-works/ | Carbon Credit Trading Scheme in India: How It Works | How does India's carbon credit trading scheme work? | **Hub: India's carbon market** | Main page for its topic | /blog/carbon-credits-regulations-in-india/, /blog/carbon-trading-regulations-in-india/ | Keep and expand; it lists the related guides |
+| /blog/carbon-credit-use-cases-by-industry/ | Carbon Credit Use Cases by Industry, Airlines and Business | What are carbon credits used for in each industry? | Carbon credit basics | Low | /blog/how-are-carbon-credits-used-applications-and-benefits/ | Keep; link to hub |
+| /blog/carbon-credit-vs-rec-differences-uses-and-benefits/ | Carbon Credit vs REC: Differences, Uses and Benefits | What is the difference between a carbon credit and a REC? | Carbon credit basics | Low | None found | Keep; link to hub |
+| /blog/carbon-credits-criteria/ | Carbon Credit Quality Criteria: CCPs and Red Flags | What makes a high-quality carbon credit? | Standards and quality | Low | /blog/ccp-label-core-carbon-principles/, /knowledge-base/additionality-permanence-and-leakage/ | Keep; link to hub |
+| /blog/carbon-credits-law-in-india/ | Carbon Credit Law in India: Acts and Notifications Timeline | What is the carbon credit law in India? | India's carbon market | Low: timeline of acts, a distinct angle | /blog/carbon-trading-regulations-in-india/ | Keep; link to hub |
+| /blog/carbon-credits-regulations-in-india/ | CCTS Compliance Mechanism: Rules for Obligated Entities | How does the CCTS compliance mechanism work in India? | India's carbon market | Medium: CCTS compliance overlaps the CCTS hub | /blog/carbon-credit-trading-scheme-in-india-how-it-works/, /blog/carbon-trading-regulations-in-india/ | Keep as the compliance-mechanism angle; link to hub |
+| /blog/carbon-credits-regulations/ | Carbon Credits Regulations: Global Rules and Policies Guide | What regulations govern carbon credits? | Standards and quality | Low | None found | Keep; link to hub |
+| /blog/carbon-credits-standards/ | Carbon Credits Standards Explained: A Complete Guide | What are carbon credit standards? | **Hub: Standards and quality** | Main page for its topic | /knowledge-base/carbon-standards-compared/ | Keep and expand; it lists the related guides |
+| /blog/carbon-market-policy-in-india/ | India's Carbon Market Policy: What It Means for Sellers | What is India's carbon market policy? | India's carbon market | Low | /blog/carbon-credit-trading-scheme-in-india-how-it-works/ | Keep; link to hub |
+| /blog/carbon-offset-providers-registry-management-corsia-eligible-credits/ | Carbon Offset Providers & Registries for CORSIA Credits | Who provides and registers CORSIA eligible carbon offsets? | Buying CORSIA units | Low | /blog/corsia-carbon-credit-registries/, /blog/carbon-credit-near-me-how-to-find-and-evaluate-providers/ | Keep; link to hub |
+| /blog/carbon-trading-regulations-in-india/ | Carbon Trading Regulations in India: Rules and Mechanisms | What are the carbon trading regulations in India? | India's carbon market | High: overlaps carbon-credits-regulations-in-india and the CCTS hub | /blog/carbon-credits-regulations-in-india/, /blog/carbon-credit-trading-scheme-in-india-how-it-works/, /blog/carbon-credits-law-in-india/ | Link to hub; consider merge (needs your approval) |
+| /blog/ccp-label-core-carbon-principles/ | CCP Label Explained: ICVCM's Core Carbon Principles | What is the CCP label? | Standards and quality | Low | /blog/carbon-credits-criteria/ | Keep; link to hub |
+| /blog/corsia-approved-carbon-credit-programs-and-registries/ | How ICAO Approves Carbon Programmes for CORSIA | How does ICAO approve carbon credit programmes for CORSIA? | CORSIA eligibility | Low | /blog/corsia-approved-carbon-credits-eligible-programmes-rules/, /blog/icao-corsia/ (TAB section) | Keep; link to hub |
+| /blog/corsia-approved-carbon-credits-eligible-programmes-rules/ | CORSIA Approved Carbon Credits: Eligible Programmes & Rules | Which carbon credits are CORSIA approved? | CORSIA eligibility (added to hub 26 Dec) | High: overlaps the eligibility hub and corsia-approved-carbon-credit-programs-and-registries | /blog/corsia-eligible-carbon-credits/, /blog/corsia-approved-carbon-credit-programs-and-registries/, /blog/corsia-eligible-emissions-units/ | Keep as the current-list-and-rules angle; link to hub (see priority group d) |
+| /blog/corsia-aviation/ | CORSIA and Aviation's Basket of Measures: SAF to Offsets | Where does CORSIA fit in aviation's basket of measures? | What is CORSIA (moved 26 Dec from Airline compliance) | Low | /blog/corsia-full-form-meaning-purpose-and-working-in-aviation/ (its "What is CORSIA in aviation?" opener), /blog/corsia-eligible-fuels-sustainable-aviation-fuel/ | Keep; link to hub |
+| /blog/corsia-carbon-credit-eligibility-criteria/ | ICAO Emissions Unit Criteria: Each CORSIA Rule Explained | What are ICAO's emissions unit criteria for CORSIA? | CORSIA eligibility | Medium: ICAO criteria overlap the eligibility hub | /blog/corsia-carbon-credit-requirements-eligibility-guide/, /blog/what-makes-a-carbon-credit-corsia-eligible/, /blog/corsia-eligible-emissions-units/ | Keep as the criteria-by-criteria page; link to hub |
+| /blog/corsia-carbon-credit-india-eligibility-sourcing-guide/ | CORSIA Carbon Credit India: Eligibility & Sourcing Guide | How do you source CORSIA carbon credits from India? | Buying CORSIA units | Low | /blog/corsia-carbon-credits-trading-in-india/ | Keep; link to hub |
+| /blog/corsia-carbon-credit-market/ | CORSIA Carbon Credit Market: How It Works and Who Takes Part | How does the CORSIA carbon credit market work? | Buying CORSIA units | High: overlaps corsia-carbon-market | /blog/corsia-carbon-market/ | Link to corsia-carbon-market; consider merge (needs your approval) |
+| /blog/corsia-carbon-credit-price-2026/ | CORSIA Price Trend: Eligible vs Non-Eligible (Dec 2026) | What is the CORSIA carbon credit price trend? | **Hub: CORSIA prices** | Main page for its topic | /blog/corsia-carbon-credits-price-costs-and-pricing-factors/, /blog/carbon-credit-costs-of-corsia-icao/, /corsia-price/ | Keep and expand; it lists the related guides |
+| /blog/corsia-carbon-credit-registries/ | CORSIA Registries: Open an Account and Cancel Units | How do you open a CORSIA registry account and cancel units? | Buying CORSIA units | Low | /knowledge-base/registry-accounts-for-buyers/, /knowledge-base/carbon-registries-and-serial-numbers/ | Keep; link to hub |
+| /blog/corsia-carbon-credit-requirements-eligibility-guide/ | CORSIA Carbon Credit Requirements: Eligibility Checklist | What are the CORSIA carbon credit requirements? | CORSIA eligibility | High: eligibility requirements overlap corsia-eligible-carbon-credits and the eligibility criteria post | /blog/corsia-eligible-carbon-credits/, /blog/corsia-carbon-credit-eligibility-criteria/, /knowledge-base/corsia-eligible-units-checklist/ | Link to eligibility hub; consider merge (needs your approval) |
+| /blog/corsia-carbon-credit-supply-shortage/ | Why CORSIA Eligible Supply Is Short: The LoA Bottleneck | Why is CORSIA eligible supply short? | Buying CORSIA units | Low | /blog/corsia-carbon-credits-demand/ (supply section), /knowledge-base/corresponding-adjustments-made-simple/ | Keep; link to hub |
+| /blog/corsia-carbon-credit-verification/ | CORSIA Carbon Credit Verification: Standards and Process | How are CORSIA carbon credits verified? | CORSIA eligibility | Low | /blog/how-to-identify-corsia-eligible-carbon-credits-buyers-guide/, /blog/carbon-credit-certification-process/ | Keep; link to hub |
+| /blog/corsia-carbon-credits-aviation-sustainability/ | CORSIA Eligible Carbon Credits and Aviation Sustainability | Why are CORSIA eligible carbon credits important for aviation sustainability? | CORSIA eligibility | Low | /blog/corsia-aviation/ | Keep; link to hub |
+| /blog/corsia-carbon-credits-demand/ | CORSIA Carbon Credits Demand: Market Trends and Outlook | What is driving demand for CORSIA carbon credits? | Buying CORSIA units (added to hub 26 Dec) | Medium: supply section overlaps corsia-carbon-credit-supply-shortage; signals overlap corsia-carbon-pulse | /blog/corsia-carbon-credit-supply-shortage/, /blog/corsia-carbon-pulse/ | Keep as the demand outlook; link to hub |
+| /blog/corsia-carbon-credits-insurance/ | CORSIA Carbon Credits Insurance: Coverage, Risks, Protection | What does CORSIA carbon credit insurance cover? | Buying CORSIA units | Low | None found | Keep; link to hub |
+| /blog/corsia-carbon-credits-news/ | CORSIA Carbon Credits News and Market Updates (2026) | What is the latest CORSIA carbon credits news? | - | None found | None found | Keep |
+| /blog/corsia-carbon-credits-price-costs-and-pricing-factors/ | CORSIA Carbon Credit Price: Costs & Drivers (Dec 2026) | What is the price of CORSIA carbon credits? | CORSIA prices | High: same intent as the CORSIA price trend hub and carbon-credit-costs-of-corsia-icao | /blog/corsia-carbon-credit-price-2026/, /blog/carbon-credit-costs-of-corsia-icao/, /corsia-price/ | Link to hub now; consider merging into the hub (needs your approval) |
+| /blog/corsia-carbon-credits-price-rates-and-pricing-factors/ | How to Estimate an Airline's CORSIA Cost (Dec 2026) | How much will CORSIA cost an airline? | CORSIA prices | Low: compliance cost estimate, a different task | /calculator/, /knowledge-base/corsia-explained-for-airlines/ (cost build-up), /blog/carbon-credit-costs-of-corsia-icao/ (compliance cost section) | Keep; link to hub and to /calculator/ |
+| /blog/corsia-carbon-credits-trading-in-india/ | CORSIA Carbon Credits Trading in India: Rules and Process | How are CORSIA carbon credits traded in India? | Buying CORSIA units | Low | /blog/corsia-carbon-credit-india-eligibility-sourcing-guide/ | Keep; link to hub |
+| /blog/corsia-carbon-market/ | How CORSIA Credits Trade: Primary, OTC and Exchanges | How do CORSIA credits trade? | Buying CORSIA units | High: same topic as corsia-carbon-credit-market (how CORSIA credits trade) | /blog/corsia-carbon-credit-market/ | Keep one as the main page (suggest corsia-carbon-market, more specific); expand it; link the other to it |
+| /blog/corsia-carbon-offsetting-and-reduction-scheme/ | CORSIA Scheme Timeline: Pilot, First and Second Phase | What is the CORSIA timeline from pilot to second phase? | What is CORSIA (moved 26 Dec from Airline compliance) | Low | /blog/corsia-full-form-meaning-purpose-and-working-in-aviation/ (its "What is CORSIA" and "full form" sections), /blog/corsia-phase-1-vs-phase-2/ | Keep; link to hub |
+| /blog/corsia-carbon-pulse/ | CORSIA Market Indicators: What Buyers Should Track | Which CORSIA market indicators should buyers track? | CORSIA prices | Low | /blog/corsia-carbon-credits-demand/ | Keep; link to hub |
+| /blog/corsia-compliance-requirements-and-airline-obligations/ | CORSIA Compliance Calendar: MRV and Cancellation Deadlines | What are the CORSIA compliance deadlines? | Airline compliance | Low | /knowledge-base/corsia-compliance-calendar/ (same calendar), /blog/corsia-monitoring-and-reporting/ | Keep; link to hub |
+| /blog/corsia-compliance/ | CORSIA Compliance: How Airlines Meet Offset Obligations | How do airlines meet their CORSIA offset obligations? | Airline compliance | Medium: how to meet obligations overlaps the Phase 1 requirements hub | /blog/corsia-phase-1-requirements/, /blog/how-airlines-calculate-corsia-offset-requirements/ (calculation section) | Keep; link to hub |
+| /blog/corsia-eligible-carbon-credits/ | CORSIA Eligible Carbon Credits: Emissions Units Explained | What are CORSIA eligible credits and CORSIA carbon offset units? | **Hub: CORSIA eligibility** | Main page for its topic | /blog/corsia-approved-carbon-credits-eligible-programmes-rules/, /blog/corsia-eligible-emissions-units/, /blog/corsia-carbon-credit-requirements-eligibility-guide/ | Keep and expand; it lists the related guides |
+| /blog/corsia-eligible-credits-vs-regular-carbon-credits/ | CORSIA Eligible Credits vs Regular Carbon Credits Explained | What is the difference between CORSIA eligible credits and regular carbon credits? | CORSIA eligibility | Low | /blog/corsia-eligible-carbon-credits/ (comparison section) | Keep; link to hub |
+| /blog/corsia-eligible-emissions-units/ | ICAO's CORSIA Eligible Emissions Units List Explained | How do you read ICAO's CORSIA eligible emissions units list? | CORSIA eligibility | Low: how to read ICAO's list, distinct | /blog/corsia-approved-carbon-credits-eligible-programmes-rules/ | Keep; link to hub |
+| /blog/corsia-eligible-fuels-sustainable-aviation-fuel/ | CORSIA Eligible Fuels: How SAF Cuts Airline Offsetting Needs | What are CORSIA eligible fuels? | **Hub: Sustainable aviation fuel** | Main page for its topic | /blog/sustainable-aviation-fuel-in-corsia-compliance/ (canonicalised here) | Keep and expand; it lists the related guides |
+| /blog/corsia-full-form-meaning-purpose-and-working-in-aviation/ | CORSIA Full Form: Meaning, Phases & How It Works (2026) | What is CORSIA, and what does CORSIA stand for? | **Hub: What is CORSIA** (new 26 Dec; was in Airline compliance) | Main page for its topic | /blog/corsia-carbon-offsetting-and-reduction-scheme/, /blog/icao-corsia/, /blog/corsia-aviation/, /knowledge-base/corsia-explained-for-airlines/ | Keep and expand; it lists the related guides (see priority group e) |
+| /blog/corsia-methodology-actual-life-cycle-emissions-values/ | CORSIA Actual Life Cycle Emissions Values: SAF Methodology | How are actual life cycle emissions values calculated under CORSIA? | Sustainable aviation fuel | Low | /blog/corsia-methodology-for-actual-life-cycle-emissions-values/ (canonicalised here) | Keep; link to hub (main page of priority group a) |
+| /blog/corsia-methodology-for-actual-life-cycle-emissions-values/ | CORSIA Methodology for Actual Life Cycle Emissions Values | What is the CORSIA methodology for actual life cycle emissions values? | - | Already canonicalised to /blog/corsia-methodology-actual-life-cycle-emissions-values/ | /blog/corsia-methodology-actual-life-cycle-emissions-values/ | Keep as is |
+| /blog/corsia-monitoring-and-reporting/ | Carbon Offset Monitoring and Reporting Under CORSIA | How does carbon offset monitoring and reporting work under CORSIA? | Airline compliance | Low | /blog/corsia-compliance-requirements-and-airline-obligations/, /knowledge-base/corsia-compliance-calendar/ | Keep; link to hub |
+| /blog/corsia-phase-1-requirements/ | CORSIA Phase 1 Requirements: What Airlines Need to Know | What are the CORSIA Phase 1 requirements? | **Hub: Airline compliance** | Main page for its topic | /blog/corsia-requirements/, /blog/corsia-phase-1-vs-phase-2/ | Keep and expand; it lists the related guides |
+| /blog/corsia-phase-1-vs-phase-2/ | CORSIA Phase 1 vs Phase 2: Key Differences and Requirements | What is the difference between CORSIA Phase 1 and Phase 2? | Airline compliance | Low | /blog/corsia-carbon-offsetting-and-reduction-scheme/ (phases section) | Keep; link to hub |
+| /blog/corsia-requirements/ | CORSIA Requirements Checklist: Who Is Covered, What to File | Which airlines does CORSIA cover and what must they file? | Airline compliance | Medium: checklist overlaps corsia-phase-1-requirements | /blog/corsia-phase-1-requirements/, /knowledge-base/is-your-airline-covered-by-corsia/ | Keep as the who-is-covered checklist; link to hub |
+| /blog/current-price-of-carbon-credits-uk/ | UK Carbon Credit Prices: UKA, Woodland, Peatland (Dec 2026) | What is the current price of carbon credits in the UK? | Carbon credit prices | Low | /blog/carbon-credit-price-now/ (UK ETS) | Keep; link to hub |
+| /blog/current-value-of-carbon-credits/ | Voluntary Carbon Credit Prices by Project Type | What do voluntary carbon credits cost by project type in 2026? | Carbon credit prices | Medium: overlaps value-of-carbon-credits | /blog/value-of-carbon-credits/, /blog/carbon-credit-price-per-ton/ | Keep as prices by project type; link to hub |
+| /blog/difference-between-carbon-credit-and-carbon-offset/ | Carbon Credit vs Carbon Offset: Key Differences Explained | What is the difference between a carbon credit and a carbon offset? | Carbon credit basics | Low | None found | Keep; link to hub |
+| /blog/difference-between-green-credit-and-carbon-credit/ | Green Credit vs Carbon Credit: Meaning and Key Differences | What is the difference between a green credit and a carbon credit? | India's carbon market | Low | None found | Keep; link to hub |
+| /blog/how-airlines-calculate-corsia-offset-requirements/ | How Do Airlines Calculate Their CORSIA Offset Requirements? | How do airlines calculate their CORSIA offset requirements? | **Hub: How offsetting is calculated** (new 26 Dec; was in Airline compliance) | Main page for its topic; High overlap with how-does-corsia-work | /blog/how-does-corsia-work/, /calculator/, /blog/corsia-phase-1-requirements/ (baseline section), /blog/corsia-compliance/, /blog/corsia-monitoring-and-reporting/ | Keep as the main calculation page; expand (see priority group b) |
+| /blog/how-airlines-source-corsia-eligible-emissions-units/ | How Airlines Plan CORSIA Procurement: Timing and Contracts | How should airlines plan CORSIA procurement? | Buying CORSIA units | Low | /blog/how-to-buy-corsia-eligible-carbon-credits/, /knowledge-base/choosing-vintage-and-volume/ | Keep; link to hub |
+| /blog/how-are-carbon-credits-created/ | How Are Carbon Credits Created? Step-by-Step Process Guide | How are carbon credits created? | Carbon credit basics | Low | /blog/what-are-carbon-credits-and-how-do-they-work/ | Keep; link to hub |
+| /blog/how-are-carbon-credits-earned/ | Who Can Earn Carbon Credits? Farmers, MSMEs and Projects | Who can earn carbon credits? | Earning from carbon credits | Low | /blog/how-do-you-get-paid-for-carbon-credits/ | Keep; link to hub |
+| /blog/how-are-carbon-credits-used-applications-and-benefits/ | How Are Carbon Credits Used? Applications and Benefits | How are carbon credits used? | Carbon credit basics | Low | /blog/carbon-credit-use-cases-by-industry/ | Keep; link to hub |
+| /blog/how-do-you-calculate-carbon-credits-from-solar/ | How Do You Calculate Carbon Credits from Solar? Full Guide | How do you calculate carbon credits from solar? | Earning from carbon credits | Low | /blog/how-do-you-calculate-carbon-credits/, /knowledge-base/renewable-energy-credits/ | Keep; link to hub |
+| /blog/how-do-you-calculate-carbon-credits/ | How to Calculate Carbon Credits: Formula and Worked Example | How do you calculate carbon credits? | Earning from carbon credits | Low | /blog/how-to-measure-carbon-credits/ | Keep; link to hub |
+| /blog/how-do-you-get-paid-for-carbon-credits/ | How Do You Get Paid for Carbon Credits? A Complete Guide | How do you get paid for carbon credits? | **Hub: Earning from carbon credits** | Main page for its topic | /blog/how-much-can-you-earn-from-carbon-credits/ | Keep and expand; it lists the related guides |
+| /blog/how-does-corsia-work/ | How CORSIA Offsetting Requirements Are Calculated | How are CORSIA offsetting requirements calculated for airlines? | How offsetting is calculated (moved 26 Dec from Airline compliance) | High: title is about calculating offsetting requirements, same as how-airlines-calculate-corsia-offset-requirements | /blog/how-airlines-calculate-corsia-offset-requirements/, /blog/corsia-full-form-meaning-purpose-and-working-in-aviation/ (opening sections) | Expand how-airlines-calculate-corsia-offset-requirements as the main page; link this one to it |
+| /blog/how-much-can-you-earn-from-carbon-credits/ | How Much Can You Earn From Carbon Credits? Worked Examples | How much can you earn from carbon credits? | Earning from carbon credits | Low | /blog/how-do-you-get-paid-for-carbon-credits/ | Keep; link to hub |
+| /blog/how-much-is-a-carbon-credit-worth-in-australia/ | What Is an ACCU Worth? Value by Project Method (Dec 2026) | What is an ACCU worth? | Carbon credit prices | Medium: overlaps carbon-credit-price-australia-chart | /blog/carbon-credit-price-australia-chart/ | Keep; link the two to each other and to hub |
+| /blog/how-to-buy-corsia-eligible-carbon-credits/ | How to Buy CORSIA Eligible Credits: Channels and Steps | How do you buy CORSIA eligible carbon credits? | **Hub: Buying CORSIA units** | Main page for its topic | /knowledge-base/buying-carbon-credits-step-by-step/, /blog/how-airlines-source-corsia-eligible-emissions-units/ | Keep and expand; it lists the related guides |
+| /blog/how-to-choose-corsia-eligible-carbon-credits/ | Choosing CORSIA Eligible Credits: Quality, Risk and Price | How do you choose between CORSIA eligible carbon credits? | CORSIA eligibility | Low | /knowledge-base/corsia-eligible-units-checklist/ | Keep; link to hub |
+| /blog/how-to-identify-corsia-eligible-carbon-credits-buyers-guide/ | How to Verify a Credit Is CORSIA Eligible: Registry Checks | How do you verify a credit is CORSIA eligible? | CORSIA eligibility | Low | /blog/corsia-carbon-credit-verification/, /knowledge-base/corsia-eligible-units-checklist/, /knowledge-base/carbon-registries-and-serial-numbers/ | Keep; link to hub |
+| /blog/how-to-measure-carbon-credits/ | How Do You Measure Carbon Credits? Full Calculation Guide | How do you measure carbon credits? | Earning from carbon credits | Low | /blog/how-do-you-calculate-carbon-credits/ | Keep; link to hub |
+| /blog/how-to-offset-carbon-emissions-methods-and-best-practices/ | How to Offset Carbon Emissions: Methods and Best Practices | How do you offset carbon emissions? | Carbon credit basics | Low | None found | Keep; link to hub |
+| /blog/icao-corsia/ | ICAO's Role in CORSIA: Annex 16, TAB and Eligible Units | What is ICAO's role in CORSIA? | What is CORSIA (moved 26 Dec from Airline compliance) | Low | /blog/corsia-approved-carbon-credit-programs-and-registries/ (TAB), /blog/corsia-full-form-meaning-purpose-and-working-in-aviation/ (its "What is ICAO CORSIA?" opener) | Keep; link to hub |
+| /blog/singapore-carbon-credit-eligibility-list/ | Singapore Eligible Carbon Credits List Explained | Which carbon credits are eligible in Singapore? | **Hub: Singapore** | Main page for its topic | /blog/singapore-eligibility-criteria-carbon-credits/ | Keep and expand; it lists the related guides |
+| /blog/singapore-eligibility-criteria-carbon-credits/ | Singapore Carbon Credit Eligibility Criteria (Carbon Tax) | What are Singapore's carbon credit eligibility criteria? | Singapore | High: overlaps singapore-carbon-credit-eligibility-list | /blog/singapore-carbon-credit-eligibility-list/ | Link to the list page; consider merge (needs your approval) |
+| /blog/sustainable-aviation-fuel-in-corsia-compliance/ | Sustainable Aviation Fuel in CORSIA: Role, Rules and Claims | What role does sustainable aviation fuel play in CORSIA compliance? | - | Already canonicalised to /blog/corsia-eligible-fuels-sustainable-aviation-fuel/ | /blog/corsia-eligible-fuels-sustainable-aviation-fuel/ | Keep as is |
+| /blog/types-of-carbon-credit-categories-uses-and-differences/ | Types of Carbon Credit: Categories, Uses and Differences | What are the types of carbon credit? | Carbon credit basics | Medium: types overlap the basics hub | /blog/what-is-carbon-credit-meaning-types-and-how-it-works/ | Keep; link to hub |
+| /blog/value-of-carbon-credits/ | What Makes a Carbon Credit Worth More? Value Factors | What makes a carbon credit worth more? | Carbon credit prices | Medium: overlaps current-value-of-carbon-credits | /blog/current-value-of-carbon-credits/, /knowledge-base/how-carbon-credit-prices-are-quoted/ | Keep as value drivers; link to hub |
+| /blog/value-of-one-carbon-credit-in-india/ | What Is the Value of One Carbon Credit in India? 2026 Guide | What is the value of one carbon credit in India? | Carbon credit prices | Low | None found | Keep; link to hub |
+| /blog/what-are-carbon-credits-and-how-do-they-work/ | How Carbon Credits Work: From Project to Retirement | How do carbon credits work? | Carbon credit basics | High: overlaps the basics hub (what is carbon credit) | /blog/what-is-carbon-credit-meaning-types-and-how-it-works/, /blog/how-are-carbon-credits-created/ | Keep as the life-of-a-credit angle; link to hub |
+| /blog/what-are-carbon-credits-meaning-types-and-benefits/ | Benefits of Carbon Credits for Businesses and Project Owners | What are the benefits of carbon credits for businesses, project owners and communities? | Carbon credit basics | Medium: title says benefits, slug says meaning and types | /blog/how-are-carbon-credits-used-applications-and-benefits/ | Keep as the benefits page; link to hub |
+| /blog/what-is-a-carbon-credit-marketplace/ | What Is a Carbon Credit Marketplace? Buyers, Sellers, Prices | What is a carbon credit marketplace? | Carbon credit basics | Low | /knowledge-base/using-the-marketplace/ (our marketplace only) | Keep; link to hub |
+| /blog/what-is-carbon-credit-meaning-types-and-how-it-works/ | What Is a Carbon Credit? Meaning, Types & How It Works | What is a carbon credit? | **Hub: Carbon credit basics** | Main page for its topic | /blog/what-are-carbon-credits-and-how-do-they-work/, /blog/carbon-credit-explained/ | Keep and expand; it lists the related guides |
+| /blog/what-is-carbon-trading-and-carbon-credit/ | Carbon Trading vs Carbon Credits: Meaning, Types & Process | What is the difference between carbon trading and carbon credits? | Carbon credit basics | Low | None found | Keep; link to hub |
+| /blog/what-is-corsia-carbon-credit-a-guide-for-aviation/ | What Is a CORSIA Carbon Credit? Simple Guide for Airlines | What is a CORSIA carbon credit? | What is CORSIA (moved 26 Dec from CORSIA eligibility) | Low | /blog/corsia-eligible-carbon-credits/, /blog/corsia-full-form-meaning-purpose-and-working-in-aviation/ | Keep; link to hub |
+| /blog/what-makes-a-carbon-credit-corsia-eligible/ | How a Project Can Make Its Credits CORSIA Eligible | How can a project make its carbon credits CORSIA eligible? | CORSIA eligibility | Low | /blog/corsia-carbon-credit-eligibility-criteria/, /blog/corsia-carbon-credit-india-eligibility-sourcing-guide/ | Keep; link to hub |
+
+## All knowledge base articles
+
+Knowledge base articles are short, practical pages tied to how this site's marketplace works. They are not in the blog hub system. Where a blog post answers the same question, the knowledge base page should stay the short practical version and link to the blog post for the long explanation.
+
+| URL | Title | Main search question (guess) | Section | Also answered by | Suggested action |
+|---|---|---|---|---|---|
+| /knowledge-base/additionality-permanence-and-leakage/ | Additionality, Permanence and Leakage in Plain Language | What do additionality, permanence and leakage mean for carbon credits? | Quality & Registries | /blog/carbon-credits-criteria/ | Keep |
+| /knowledge-base/agriculture-and-cookstove-credits/ | Cookstove and Agriculture Carbon Credits: Buyer Checks | What should buyers check before buying cookstove or agriculture carbon credits? | Project Types | None found | Keep |
+| /knowledge-base/blue-carbon-credits/ | Blue Carbon Credits: Mangroves, Seagrass and Wetlands | What are blue carbon credits? | Project Types | None found | Keep |
+| /knowledge-base/buying-carbon-credits-step-by-step/ | Buying Carbon Credits Step by Step: Enquiry to Certificate | How do you buy carbon credits step by step on this marketplace? | Buying Credits | /blog/how-to-buy-corsia-eligible-carbon-credits/, /how-a-deal-works/ | Keep as our process; link to the blog hub for CORSIA buying |
+| /knowledge-base/carbon-credit-glossary/ | Carbon Credit Glossary for Buyers, Sellers and Airlines | What do common carbon credit and CORSIA terms mean? | Reference | /blog/carbon-credit-explained/ | Keep as definitions only |
+| /knowledge-base/carbon-registries-and-serial-numbers/ | Carbon Registries and Serial Numbers: How to Check a Credit | How do you check a carbon credit's registry and serial number? | Quality & Registries | /blog/how-to-identify-corsia-eligible-carbon-credits-buyers-guide/, /blog/corsia-carbon-credit-registries/ | Keep |
+| /knowledge-base/carbon-standards-compared/ | Carbon Standards Compared: Verra, Gold Standard and GCC | How do Verra, Gold Standard and GCC compare? | Quality & Registries | /blog/carbon-credits-standards/ | Keep as the comparison; link to the standards hub |
+| /knowledge-base/choosing-vintage-and-volume/ | Choosing Carbon Credit Vintage and Volume for Your Purpose | Which vintage and how many carbon credits should I buy? | Buying Credits | /blog/how-airlines-source-corsia-eligible-emissions-units/ | Keep |
+| /knowledge-base/claims-after-retiring-credits/ | Claims After Retiring Credits: What You Can Say Publicly | What can you claim publicly after retiring carbon credits? | Buying Credits | None found | Keep |
+| /knowledge-base/corresponding-adjustments-made-simple/ | Corresponding Adjustments: Authorisation and Claims | What is a corresponding adjustment? | Quality & Registries | /blog/corsia-carbon-credit-supply-shortage/ (LoA section), /blog/corsia-carbon-credit-eligibility-criteria/ (host-country authorisation section) | Keep |
+| /knowledge-base/corsia-compliance-calendar/ | The CORSIA Compliance Calendar: An Airline's Yearly Rhythm | What does an airline have to do each year under CORSIA, and when? | CORSIA for Airlines | /blog/corsia-compliance-requirements-and-airline-obligations/ (same calendar), /blog/corsia-monitoring-and-reporting/ | Keep as the planning template; link to the blog calendar for deadlines |
+| /knowledge-base/corsia-eligible-units-checklist/ | CORSIA-Eligible Units: A Buyer's Checklist for Airlines | What should an airline check before buying CORSIA eligible units? | CORSIA for Airlines | /blog/corsia-carbon-credit-requirements-eligibility-guide/, /blog/how-to-identify-corsia-eligible-carbon-credits-buyers-guide/ | Keep as the checklist (priority group d) |
+| /knowledge-base/corsia-explained-for-airlines/ | CORSIA Explained for Airline Management: A One-Page Brief | What does CORSIA mean for an airline's management? | CORSIA for Airlines | /blog/corsia-full-form-meaning-purpose-and-working-in-aviation/, /blog/how-airlines-calculate-corsia-offset-requirements/ (cost build-up) | Keep as the management brief (priority groups b and e) |
+| /knowledge-base/forestry-and-agroforestry-credits/ | Forestry and Agroforestry Carbon Credits: A Buyer's Guide | What should buyers know about forestry carbon credits? | Project Types | None found | Keep |
+| /knowledge-base/forward-sales-and-offtake-agreements/ | Forward Sales and Offtake Agreements for Carbon Credits | How do forward sales and offtake agreements for carbon credits work? | Selling & Listing | /knowledge-base/spot-issued-and-forward-credits/ (forward section) | Keep |
+| /knowledge-base/how-carbon-credit-prices-are-quoted/ | How Carbon Credit Prices Are Quoted on Our Marketplace | How are carbon credit prices quoted? | Marketplace Basics | /blog/carbon-credit-price-per-ton/, /blog/value-of-carbon-credits/ | Keep about our quotes only (priority group c) |
+| /knowledge-base/industrial-efficiency-credits/ | Industrial Efficiency Credits: Waste Heat and Fuel Switch | What are industrial efficiency carbon credits? | Project Types | None found | Keep |
+| /knowledge-base/information-needed-to-list-a-project/ | What Information You Need to List a Carbon Project | What information do I need to list a carbon project? | Selling & Listing | /knowledge-base/who-can-list-credits/ | Keep |
+| /knowledge-base/is-your-airline-covered-by-corsia/ | Is Your Airline Covered by CORSIA? A Five-Test Self-Check | Is my airline covered by CORSIA? | CORSIA for Airlines | /blog/corsia-requirements/ (who is covered) | Keep as the self-check |
+| /knowledge-base/marketplace-faq/ | Marketplace FAQ: Buying, Selling and CORSIA on This Desk | How does buying and selling work on this desk? | Reference | /knowledge-base/buying-carbon-credits-step-by-step/, /knowledge-base/using-the-marketplace/ | Keep |
+| /knowledge-base/pricing-credits-for-sale/ | How to Price Carbon Credits for Sale | How should I price carbon credits for sale? | Selling & Listing | /blog/value-of-carbon-credits/ | Keep |
+| /knowledge-base/project-documents-buyers-receive/ | Carbon Project Documents: What Buyers Receive and Check | Which project documents does a carbon credit buyer receive? | Marketplace Basics | /blog/carbon-credit-certification-process/ | Keep |
+| /knowledge-base/reading-a-carbon-credit-listing/ | How to Read a Carbon Credit Listing, Field by Field | How do you read a carbon credit listing? | Marketplace Basics | None found | Keep |
+| /knowledge-base/registry-accounts-for-buyers/ | Registry Accounts: Own Account or Retire on Your Behalf | Do I need my own registry account to buy carbon credits? | Buying Credits | /blog/corsia-carbon-credit-registries/ | Keep |
+| /knowledge-base/renewable-energy-credits/ | Renewable Energy Carbon Credits: Solar, Wind and Small Hydro | What should buyers know about renewable energy carbon credits? | Project Types | /blog/how-do-you-calculate-carbon-credits-from-solar/ (seller side) | Keep |
+| /knowledge-base/retirement-certificates-explained/ | Retirement Certificates: Serials, Beneficiary and Checks | What does a carbon credit retirement certificate show? | Buying Credits | /knowledge-base/carbon-registries-and-serial-numbers/ (after-purchase section) | Keep |
+| /knowledge-base/sdgs-and-co-benefits/ | SDGs and Co-Benefits on Carbon Credit Listings | How should SDGs and co-benefits on a carbon credit listing be read? | Quality & Registries | None found | Keep |
+| /knowledge-base/spot-issued-and-forward-credits/ | Spot, Issued and Forward Carbon Credits: Which to Choose | What is the difference between spot, issued and forward carbon credits? | Marketplace Basics | /knowledge-base/forward-sales-and-offtake-agreements/ | Keep |
+| /knowledge-base/using-the-marketplace/ | How to Use the Carbon Credit Marketplace on This Site | How do I use this carbon credit marketplace? | Marketplace Basics | /blog/what-is-a-carbon-credit-marketplace/ (general) | Keep |
+| /knowledge-base/waste-and-biogas-credits/ | Waste and Biogas Carbon Credits: Methane Capture Explained | What are waste and biogas carbon credits? | Project Types | None found | Keep |
+| /knowledge-base/what-buyers-check-before-buying/ | What Buyers Check Before Buying: A Seller's Guide | What do carbon credit buyers check before buying? | Selling & Listing | /due-diligence/, /blog/carbon-credit-near-me-how-to-find-and-evaluate-providers/ (buyer side) | Keep |
+| /knowledge-base/who-can-list-credits/ | Who Can List Carbon Credits on the Marketplace | Who can list carbon credits on this marketplace? | Selling & Listing | /knowledge-base/information-needed-to-list-a-project/ | Keep |
 
 ## Merges that need your approval
+
+None before 6 Jan 2027.
 
 - /blog/corsia-carbon-credits-price-costs-and-pricing-factors/: High: same intent as the CORSIA price trend hub and carbon-credit-costs-of-corsia-icao
 - /blog/corsia-carbon-credit-market/: High: overlaps corsia-carbon-market
 - /blog/corsia-carbon-credit-requirements-eligibility-guide/: High: eligibility requirements overlap corsia-eligible-carbon-credits and the eligibility criteria post
 - /blog/carbon-trading-regulations-in-india/: High: overlaps carbon-credits-regulations-in-india and the CCTS hub
 - /blog/singapore-eligibility-criteria-carbon-credits/: High: overlaps singapore-carbon-credit-eligibility-list
+- /blog/how-does-corsia-work/: High: same question as how-airlines-calculate-corsia-offset-requirements. A title change (back to "How does CORSIA work") is an alternative to a merge.
+- /blog/corsia-approved-carbon-credits-eligible-programmes-rules/: High: overlaps the eligibility hub and corsia-approved-carbon-credit-programs-and-registries. Watch in Search Console first.

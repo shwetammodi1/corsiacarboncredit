@@ -1,0 +1,245 @@
+{
+  "checked": "2026-12-26",
+  "document": {
+    "title": "CORSIA Eligible Emissions Units",
+    "edition": "14th edition",
+    "date": "2026-04-01",
+    "url": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf"
+  },
+  "sources": [
+    {
+      "id": "s2",
+      "title": "CORSIA Eligible Emissions Units (14th edition, April 2026)",
+      "publisher": "ICAO",
+      "url": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Documents/CORSIA%20Eligible%20Emissions%20Units/CORSIA-Eligible-Emissions-Units_April-2026.pdf",
+      "published": "2026-04-01",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s3",
+      "title": "ICAO expands approved emissions unit programmes for effective CORSIA implementation",
+      "publisher": "ICAO",
+      "url": "https://www.icao.int/news/icao-expands-approved-emissions-unit-programmes-effective-corsia-implementation",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s5",
+      "title": "CORSIA Newsletter, August–September 2026",
+      "publisher": "ICAO",
+      "url": "https://www.icao.int/sites/default/files/environmental-protection/CORSIA/Newsletter/CORSIA-Newsletter_August-September-2026_Final.pdf",
+      "published": null,
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "s6",
+      "title": "CORSIA Eligible Emissions Units",
+      "publisher": "ICAO",
+      "url": "https://www.icao.int/CORSIA/corsia-eligible-emissions-units",
+      "published": null,
+      "checked": "2026-12-26"
+    }
+  ],
+  "programmes": [
+    {
+      "slug": "acr",
+      "name": "American Carbon Registry",
+      "short": "ACR",
+      "registry": "ACR Registry",
+      "phase1": "approved",
+      "phase2": "approved",
+      "phase2Since": "2025-11",
+      "conditions": [
+        "Only ACR Emission Reduction Tonnes (ERTs) qualify.",
+        "California and Washington compliance offset credits are excluded.",
+        "Units need host-country authorisation for use in CORSIA.",
+        "Some large land-use activities in REDD+ countries are excluded."
+      ],
+      "sources": [
+        "s2",
+        "s6"
+      ]
+    },
+    {
+      "slug": "art-trees",
+      "name": "Architecture for REDD+ Transactions (TREES standard)",
+      "short": "ART TREES",
+      "registry": "ART Registry",
+      "phase1": "approved",
+      "phase2": "approved",
+      "phase2Since": "2025-11",
+      "conditions": [
+        "Units without host-country authorisation are excluded.",
+        "For 2027–2029, the jurisdiction must show its baseline is set below business-as-usual."
+      ],
+      "sources": [
+        "s2",
+        "s6"
+      ]
+    },
+    {
+      "slug": "isfl",
+      "name": "BioCarbon Fund Initiative for Sustainable Forest Landscapes",
+      "short": "BioCarbon Fund ISFL",
+      "registry": "Verra Registry (cancellation for CORSIA)",
+      "phase1": "approved",
+      "phase2": "approved",
+      "phase2Since": "2026-11",
+      "conditions": [
+        "Host-country authorisation is required.",
+        "A corresponding adjustment, or an approved guarantee, must cover the units.",
+        "A mechanism to manage reversals must be in place.",
+        "CORSIA cancellations go through the Verra Registry."
+      ],
+      "sources": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "slug": "climate-action-reserve",
+      "name": "Climate Action Reserve",
+      "short": "CAR",
+      "registry": "Climate Action Reserve registry",
+      "phase1": "approved",
+      "phase2": "not-approved",
+      "phase2Since": null,
+      "conditions": [
+        "Units without sustainable-development reporting are excluded.",
+        "Units without a verified corresponding adjustment are excluded.",
+        "Still under TAB assessment for 2027–2029."
+      ],
+      "sources": [
+        "s2"
+      ]
+    },
+    {
+      "slug": "fcpf",
+      "name": "Forest Carbon Partnership Facility (World Bank)",
+      "short": "FCPF",
+      "registry": "ART Registry (cancellation for CORSIA)",
+      "phase1": "approved",
+      "phase2": "approved",
+      "phase2Since": "2026-11",
+      "conditions": [
+        "Host-country authorisation is required.",
+        "A corresponding adjustment, or an approved guarantee, must cover the units.",
+        "A mechanism to manage reversals must be in place.",
+        "CORSIA cancellations go through the ART Registry."
+      ],
+      "sources": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "slug": "global-carbon-council",
+      "name": "Global Carbon Council",
+      "short": "GCC",
+      "registry": "GCC Registry",
+      "phase1": "approved",
+      "phase2": "not-approved",
+      "phase2Since": null,
+      "conditions": [
+        "REDD, afforestation and carbon capture and storage projects are excluded.",
+        "Units without host-country authorisation are excluded.",
+        "Large grid-connected renewable energy projects are excluded.",
+        "Not on ICAO's eight-programme list for 2027–2029."
+      ],
+      "sources": [
+        "s2"
+      ]
+    },
+    {
+      "slug": "gold-standard",
+      "name": "Gold Standard for the Global Goals",
+      "short": "Gold Standard",
+      "registry": "Gold Standard Impact Registry",
+      "phase1": "approved",
+      "phase2": "approved",
+      "phase2Since": "2025-11",
+      "conditions": [
+        "Host-country authorisation and a corresponding adjustment (or approved guarantee) are required.",
+        "Planned Emission Reductions are excluded.",
+        "Engineered removals are excluded."
+      ],
+      "sources": [
+        "s2",
+        "s6"
+      ]
+    },
+    {
+      "slug": "isometric",
+      "name": "Isometric",
+      "short": "Isometric",
+      "registry": "Isometric Registry",
+      "phase1": "approved",
+      "phase2": "approved",
+      "phase2Since": "2026-11",
+      "conditions": [
+        "Host-country authorisation is required.",
+        "Restrictions apply depending on the protocol category."
+      ],
+      "sources": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "slug": "premium-t-ver",
+      "name": "Premium Thailand Voluntary Emission Reduction Program",
+      "short": "Premium T-VER",
+      "registry": "T-VER registry (Thailand Greenhouse Gas Management Organization)",
+      "phase1": "approved",
+      "phase2": "approved",
+      "phase2Since": "2026-11",
+      "conditions": [
+        "Only units issued under the Premium T-VER Standard qualify.",
+        "Credits from the Standard T-VER and JCM are excluded.",
+        "Host-country authorisation and a verified corresponding adjustment are required."
+      ],
+      "sources": [
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "slug": "verra-vcs",
+      "name": "Verified Carbon Standard (Verra)",
+      "short": "Verra VCS",
+      "registry": "Verra Registry",
+      "phase1": "approved",
+      "phase2": "approved",
+      "phase2Since": "2025-11",
+      "conditions": [
+        "Host-country authorisation and a corresponding adjustment (or approved guarantee) are required.",
+        "Some methodologies are excluded; check the current edition for which ones.",
+        "Large project-level REDD+ activities are excluded.",
+        "Jurisdictional and Nested REDD+ is covered for 2027–2029."
+      ],
+      "sources": [
+        "s2",
+        "s6"
+      ]
+    },
+    {
+      "slug": "pacm",
+      "name": "Paris Agreement Crediting Mechanism (Article 6.4)",
+      "short": "PACM",
+      "registry": "PACM mechanism registry (not yet operating)",
+      "phase1": "conditional",
+      "phase2": "conditional",
+      "phase2Since": null,
+      "conditions": [
+        "Conditionally approved for 2024–2026 and 2027–2029; further programme action is needed first.",
+        "Its registry is not yet operating, so no units can be labelled yet.",
+        "Not yet in the main programme list of the current edition."
+      ],
+      "sources": [
+        "s5"
+      ]
+    }
+  ],
+  "pending": [],
+  "note": "Approval status as of November 2026. Conditions summarise the 2024–2026 scope in ICAO’s 14th edition (April 2026); ICAO’s later editions may change them."
+}
